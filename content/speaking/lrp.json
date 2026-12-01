@@ -733,5 +733,50 @@
    "If a dog seems nervous, give it some water and a quiet place to rest.",
    "At the end of the day, help us clean the cages and count the forms."
   ]
+ },
+ {
+  "id": "S-LRP-C-050",
+  "level": "C",
+  "title": "Science fair judging assistant",
+  "scenario": "You are a student assistant at the regional science fair held on campus. The head judge is explaining how you will support the judging panel.",
+  "sentences": [
+   "Please check that every project has a card.",
+   "Each judge will visit about ten projects.",
+   "Remind nervous students that judges value their reasoning.",
+   "Do not discuss the scores until the committee decides.",
+   "Collect the forms every hour and check each signature.",
+   "If a project needs power, tell the technician instead of moving equipment.",
+   "After the ceremony, help families carry their displays out safely."
+  ]
+ },
+ {
+  "id": "S-LRP-C-051",
+  "level": "C",
+  "title": "Study abroad orientation leader",
+  "scenario": "You are a returning student who helps lead the orientation for students about to study abroad. The program director is explaining your role.",
+  "sentences": [
+   "Thank you for sharing your experience.",
+   "Explain which documents students must carry.",
+   "Encourage them to register with the embassy.",
+   "Describe how you managed culture shock during your first month.",
+   "Suggest opening a bank account to avoid transfer fees.",
+   "If parents ask about safety, direct them to the written guidelines.",
+   "Remind everyone to contact our office, because we review progress each term."
+  ]
+ },
+ {
+  "id": "S-LRP-C-052",
+  "level": "C",
+  "title": "Campus sustainability audit",
+  "scenario": "You are a student intern on the campus sustainability audit. The project supervisor is describing the work for this week.",
+  "sentences": [
+   "We will measure energy use tonight.",
+   "Please begin with the library building.",
+   "Record every reading in the shared spreadsheet with the time.",
+   "Report broken windows to facilities, not to us.",
+   "Interview five students about their daily habits and recycling.",
+   "Our findings will go to the university council, so accuracy matters.",
+   "On Friday, we will compare results and decide which improvements come first."
+  ]
  }
 ]

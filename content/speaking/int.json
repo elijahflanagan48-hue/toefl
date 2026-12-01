@@ -706,5 +706,41 @@
    "Some people say that weather affects how people feel and work. Do you agree or disagree?",
    "How should a university prepare students for very hot or very cold days?"
   ]
+ },
+ {
+  "id": "S-INT-C-060",
+  "level": "C",
+  "title": "Studying abroad",
+  "scenario": "A university magazine is preparing an article about international education. You will answer four questions from a journalist.",
+  "questions": [
+   "Would you like to study in another country for a semester? Please explain why or why not.",
+   "What challenges do you think students face when they study in a foreign language?",
+   "Some people argue that studying abroad is a privilege that mainly benefits wealthy students. To what extent do you agree?",
+   "How could universities make international experiences more accessible and meaningful for all students?"
+  ]
+ },
+ {
+  "id": "S-INT-C-061",
+  "level": "C",
+  "title": "Creativity and innovation",
+  "scenario": "A student innovation center is collecting opinions about creativity. You will answer four questions from a program coordinator.",
+  "questions": [
+   "Do you consider yourself a creative person? Please give an example.",
+   "In your opinion, what conditions help people come up with new ideas?",
+   "Some experts claim that strict rules and deadlines limit creativity, while others say that they encourage it. What is your view?",
+   "How should schools and universities encourage students to take risks and try original approaches?"
+  ]
+ },
+ {
+  "id": "S-INT-C-062",
+  "level": "C",
+  "title": "Attention and distraction",
+  "scenario": "A university wellbeing office is studying how students concentrate. You will answer four questions from a researcher.",
+  "questions": [
+   "What usually distracts you when you are trying to focus on an important task?",
+   "How do you think constant notifications from phones affect the way people think and work?",
+   "Some researchers believe that the ability to concentrate deeply is becoming rare. Do you find this claim convincing? Why or why not?",
+   "What responsibility, if any, do technology companies have to help people manage their attention?"
+  ]
  }
 ]

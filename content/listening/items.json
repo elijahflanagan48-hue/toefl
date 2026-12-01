@@ -26204,5 +26204,1257 @@
    "Factual",
    "Inference"
   ]
+ },
+ {
+  "id": "L-ANN-B-090",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-090",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-090.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2",
+  "words": 65,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, students. During Thanksgiving week, the campus shuttle will run on a reduced schedule. From Monday to Wednesday, buses will leave every thirty minutes, not every fifteen. On Thursday and Friday there will be no service at all. Normal service returns on Saturday morning. Students who need a ride to the train station should reserve a seat on the website at least one day ahead."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mainly about?",
+    "opts": [
+     "A new bus route to the train station",
+     "A price increase for all bus tickets",
+     "Plans for a Thanksgiving celebration on campus",
+     "Shuttle service changes in holiday week"
+    ]
+   },
+   {
+    "stem": "What should students do to get to the train station?",
+    "opts": [
+     "Call the shuttle driver directly",
+     "Arrive at the stop early in the morning",
+     "Reserve a seat online in advance",
+     "Use a bus that leaves every fifteen minutes"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*the campus shuttle will run on a reduced schedule*. A — новый маршрут не упоминается; B — цены не упоминаются; C — праздник — лишь фон",
+   "*reserve a seat on the website at least one day ahead*. A — звонки не упоминаются; B — про раннее прибытие не сказано; D — интервал 15 минут — обычный"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-091",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-091",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-091.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M3",
+  "words": 71,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "The Environmental Club invites everyone to join our annual river cleanup this Saturday at nine a.m. Meet at the footbridge behind the sports center. Gloves and trash bags will be provided, but please wear boots or old shoes, because the riverbank can be muddy. Volunteers will receive a free lunch from the dining hall and a certificate for community service hours. To register, send an email to the club before Friday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What should volunteers wear?",
+    "opts": [
+     "Gloves from the club",
+     "Clothes for rain and cold",
+     "Boots or old shoes",
+     "Shirts with the club's logo"
+    ]
+   },
+   {
+    "stem": "What will the volunteers receive for helping?",
+    "opts": [
+     "A free ticket to a sports event on campus",
+     "Money for the hours worked",
+     "A free lunch and a certificate",
+     "A gift from the university"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2
+  ],
+  "explain": [
+   "*please wear boots or old shoes*. A — перчатки выдаёт клуб; B — дождь не упоминается; D — футболки не упоминаются",
+   "*a free lunch from the dining hall and a certificate*. A — билеты не упоминаются; B — оплаты нет; D — подарок не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-092",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-092",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-092.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F3",
+  "words": 72,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "This is a reminder that the Photography Club's spring exhibition opens on Monday in the gallery on the first floor of the Arts Building. The show includes sixty photographs taken by students during the semester, and the theme this year is Everyday Campus. The gallery is open from ten to six every day, and admission is free. On Monday evening at seven, the winners will be announced, and refreshments will be served."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the theme of the exhibition?",
+    "opts": [
+     "Nature and wildlife",
+     "City architecture",
+     "Portraits of famous people",
+     "Everyday life on campus"
+    ]
+   },
+   {
+    "stem": "What will happen on Monday evening?",
+    "opts": [
+     "The gallery will close earlier than usual",
+     "New photographs will be added",
+     "Students will take a group photo",
+     "Winners of the contest will be announced"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*the theme this year is Everyday Campus*. A — природа не упоминается; B — архитектура не упоминается; C — портреты не упоминаются",
+   "*the winners will be announced*. A — галерея открыта обычно; B — добавление фото не упоминается; C — групповое фото не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-093",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-093",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-093.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 84,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Starting next week, all three dining halls will introduce a composting program. Food scraps, paper napkins, and compostable containers should go into the green bins near the exits, while plastic and glass go into the blue bins. Staff members will stand by the bins during lunch for the first two weeks to help students sort their waste. The university hopes that composting will reduce the amount of garbage sent to landfills by about a third. Students with questions can visit the sustainability office website."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What will staff members do during the first two weeks?",
+    "opts": [
+     "Collect food scraps from tables",
+     "Help students sort their waste",
+     "Teach a class on recycling",
+     "Count how much food is wasted"
+    ]
+   },
+   {
+    "stem": "What is the goal of the new program?",
+    "opts": [
+     "To make dining halls cheaper to run",
+     "To replace plastic in the cafeterias",
+     "To grow food on campus",
+     "To cut the garbage sent to landfills"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*to help students sort their waste*. A — уборка столов не упоминается; C — занятие не упоминается; D — подсчёт не упоминается",
+   "*reduce the amount of garbage sent to landfills by about a third*. A — расходы не упоминаются; B — замена пластика не упоминается; C — огород не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-ANN-C-094",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-094",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-094.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F",
+  "words": 75,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Residents of Parker Hall, please note that the water will be shut off on Tuesday from eight a.m. to two p.m. so that workers can replace an old pipe in the basement. Bathrooms and kitchens will be unavailable during that time. Bottled water will be provided in the lobby, and students may use the showers in the fitness center until six p.m. If the repair takes longer than expected, residents will receive a text message."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why will the water be turned off?",
+    "opts": [
+     "The building will be cleaned",
+     "A new kitchen is being installed",
+     "The water is not safe to drink",
+     "A pipe needs to be replaced"
+    ]
+   },
+   {
+    "stem": "What will residents get if the repair takes longer?",
+    "opts": [
+     "Free meals in the dining hall",
+     "A room in another building",
+     "A text message with news",
+     "A refund on their housing fee"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*replace an old pipe in the basement*. A — уборка не упоминается; B — кухня не упоминается; C — качество воды не обсуждается",
+   "*residents will receive a text message*. A — питание не упоминается; B — переселение не упоминается; D — возврат не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-095",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-095",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-095.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2",
+  "words": 83,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "The Housing Office reminds students that the lottery for next year's rooms begins on Monday. Each student will receive a number by email, and lower numbers choose first. Students who want to live with friends must form a group of up to four people and submit the group's names together before Wednesday at noon. Students who miss this deadline will be placed in a random room after the lottery ends. An information session will be held in the student union tomorrow at six."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What must students do to live with friends?",
+    "opts": [
+     "Submit the names of the group on time",
+     "Send each person's lottery number by email",
+     "Attend the lottery on Monday",
+     "Ask the housing office for a form"
+    ]
+   },
+   {
+    "stem": "What happens to students who miss the deadline?",
+    "opts": [
+     "They lose their right to housing",
+     "They are given a random room",
+     "They choose first after the lottery",
+     "They must live off campus"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*submit the group's names together before Wednesday at noon*. B — номера приходят по почте; C — присутствовать на лотерее не нужно; D — форма не упоминается",
+   "*placed in a random room after the lottery ends*. A — права на жильё они не теряют; C — выбирают не первыми; D — вне кампуса жить не обязаны"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-100",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-100",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-100.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2, Man = TOEFL UK-M",
+  "words": 87,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a media lab assistant."
+   },
+   {
+    "who": "Woman",
+    "text": "Media lab. Can I help you?"
+   },
+   {
+    "who": "Man",
+    "text": "Hi. I'd like to borrow a video camera for my communications project."
+   },
+   {
+    "who": "Woman",
+    "text": "Sure. You'll need to show your student ID and sign the equipment form."
+   },
+   {
+    "who": "Man",
+    "text": "How long can I keep it?"
+   },
+   {
+    "who": "Woman",
+    "text": "Three days. If you need more time, you can renew it once, as long as nobody else has reserved it."
+   },
+   {
+    "who": "Man",
+    "text": "Great. Does it come with a tripod?"
+   },
+   {
+    "who": "Woman",
+    "text": "The tripod is separate. I can add it for you, but it must be returned together with the camera."
+   },
+   {
+    "who": "Man",
+    "text": "Perfect. I'll take both."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man go to the media lab?",
+    "opts": [
+     "To edit a video that he has already made",
+     "To ask about a repair for a broken camera",
+     "To borrow equipment for a class project",
+     "To sign up for a communications course"
+    ]
+   },
+   {
+    "stem": "What does the woman say about renewing the camera?",
+    "opts": [
+     "It is allowed only for the tripod",
+     "It is possible if no one else has reserved it",
+     "It costs an extra fee every day",
+     "It must be done in person each morning"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*borrow a video camera for my communications project*. A — монтаж не упоминается; B — ремонт не упоминается; D — запись на курс не упоминается",
+   "*you can renew it once, as long as nobody else has reserved it*. A — продление касается камеры; C — платы не упоминается; D — ежедневная явка не упоминается"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-101",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-101",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-101.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F, Man = TOEFL CA-M2",
+  "words": 77,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Woman",
+    "text": "Did you hear? Ms. Patel is leaving after this semester to start her doctorate in Chicago."
+   },
+   {
+    "who": "Man",
+    "text": "That's sad. She's been such a great teaching assistant."
+   },
+   {
+    "who": "Woman",
+    "text": "I was thinking we could throw her a small surprise party after our last lab."
+   },
+   {
+    "who": "Man",
+    "text": "Good idea. Should we invite the whole class?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, but let's keep it a secret. I'll order a cake, and you could collect a few dollars from everyone for a gift."
+   },
+   {
+    "who": "Man",
+    "text": "Sure. I'll start asking people tomorrow."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What are the speakers mainly discussing?",
+    "opts": [
+     "A surprise celebration for their teaching assistant",
+     "A farewell trip to Chicago that the class is planning",
+     "A change in the lab schedule",
+     "A gift for the professor of the course"
+    ]
+   },
+   {
+    "stem": "What will the man do?",
+    "opts": [
+     "Order a cake for the party",
+     "Tell Ms. Patel about the plan",
+     "Collect money for a gift",
+     "Cancel the last lab"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2
+  ],
+  "explain": [
+   "*throw her a small surprise party*. B — в Чикаго едет только ассистент; C — расписание лаб не меняется; D — подарок для ассистента, не для профессора",
+   "*you could collect a few dollars from everyone for a gift*. A — торт заказывает женщина; B — план держат в секрете; D — лабу не отменяют"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-102",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-102",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-102.mp3",
+  "voices": "Narrator, Man = TOEFL US-M, Woman = TOEFL UK-F2",
+  "words": 86,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a bookstore clerk."
+   },
+   {
+    "who": "Man",
+    "text": "Hi. I need the biology textbook, but the new copy is a hundred and forty dollars."
+   },
+   {
+    "who": "Woman",
+    "text": "You could rent it instead. A rental costs sixty dollars for the semester."
+   },
+   {
+    "who": "Man",
+    "text": "That's much cheaper. Is there a catch?"
+   },
+   {
+    "who": "Woman",
+    "text": "You can't write in the book, and you have to return it by the last day of finals, or you'll pay a late fee."
+   },
+   {
+    "who": "Man",
+    "text": "I usually highlight my books."
+   },
+   {
+    "who": "Woman",
+    "text": "Then buying a used copy might be better. We have one for eighty-five dollars."
+   },
+   {
+    "who": "Man",
+    "text": "I'll take a look at that one."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the man have?",
+    "opts": [
+     "The store has run out of books",
+     "He lost his textbook last week",
+     "He cannot find the biology classroom",
+     "A required book costs too much"
+    ]
+   },
+   {
+    "stem": "Why might renting be a poor choice for the man?",
+    "opts": [
+     "The rental costs more than a new copy",
+     "He likes to mark his books",
+     "Rental books are always damaged",
+     "He wants to return the book early"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*the new copy is a hundred and forty dollars*. A — книги в наличии; B — потери не упоминается; C — аудитория не упоминается",
+   "*You can't write in the book* и *I usually highlight my books*. A — аренда дешевле; C — про состояние книг не сказано; D — сдать нужно к концу сессии"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-C-103",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-103",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-103.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2, Woman = TOEFL CA-F2",
+  "words": 84,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Man",
+    "text": "Professor Nguyen, I read about your coastal erosion study, and I'd love to volunteer on it."
+   },
+   {
+    "who": "Woman",
+    "text": "I appreciate that. Right now I can't pay assistants, so it would be unpaid, though you could earn independent study credit."
+   },
+   {
+    "who": "Man",
+    "text": "That would be fine. What would I do?"
+   },
+   {
+    "who": "Woman",
+    "text": "Mostly measuring the shoreline every other weekend and entering the data. Have you worked with spreadsheets?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, I took a statistics course last year."
+   },
+   {
+    "who": "Woman",
+    "text": "Great. Please come to our team meeting on Thursday, and we'll take it from there."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the man want to do?",
+    "opts": [
+     "Write a long paper about the ocean for credit",
+     "Apply for a paid job in a lab",
+     "Change his major to statistics",
+     "Take part in a research project"
+    ]
+   },
+   {
+    "stem": "What can the man gain from the work?",
+    "opts": [
+     "A salary every two weeks",
+     "A recommendation to a graduate school",
+     "Credit for an independent study",
+     "A place on a research boat"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*I'd love to volunteer on it*. A — статью он не пишет; B — работа неоплачиваемая; C — смена специальности не обсуждается",
+   "*you could earn independent study credit*. A — она не может платить; B — рекомендация не упоминается; D — лодка не упоминается"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-104",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-104",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-104.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2, Man = TOEFL US-M2",
+  "words": 97,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a financial aid officer."
+   },
+   {
+    "who": "Woman",
+    "text": "Financial Aid Office. How can I help?"
+   },
+   {
+    "who": "Man",
+    "text": "I received a work-study award, but I don't understand how the hours work."
+   },
+   {
+    "who": "Woman",
+    "text": "You can work up to twelve hours a week during the semester. You're paid every two weeks, and unused hours don't carry over."
+   },
+   {
+    "who": "Man",
+    "text": "So if I work only six hours one week, I can't make up the rest later?"
+   },
+   {
+    "who": "Woman",
+    "text": "Right. But if your award runs out before the semester ends, we can review your case."
+   },
+   {
+    "who": "Man",
+    "text": "Good to know. Where do I find the job listings?"
+   },
+   {
+    "who": "Woman",
+    "text": "On the student employment page. Campus positions fill quickly, so apply soon."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the man confused about?",
+    "opts": [
+     "When his tuition payment is due this semester",
+     "How his work-study hours are counted",
+     "Which classes he should take",
+     "Where the financial aid office is"
+    ]
+   },
+   {
+    "stem": "What does the woman say about unused hours?",
+    "opts": [
+     "They cannot be added to another week",
+     "They are paid at the end of the term",
+     "They can be used during the summer",
+     "They are lost only after two weeks"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0
+  ],
+  "explain": [
+   "*I don't understand how the hours work*. A — оплата обучения не упоминается; C — курсы не обсуждаются; D — офис он нашёл",
+   "*unused hours don't carry over*. B — оплаты за неотработанные нет; C — лето не упоминается; D — срок в две недели — это выплата"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-105",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-105",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-105.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M2, Woman = TOEFL CA-F",
+  "words": 94,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a housing office worker."
+   },
+   {
+    "who": "Man",
+    "text": "I'm thinking about moving off campus next year, and I have a few questions about leases."
+   },
+   {
+    "who": "Woman",
+    "text": "Sure, I can help you with that. We review contracts for free. Have you found a place?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, but the landlord wants a twelve-month lease, and I'd only need the apartment for ten months."
+   },
+   {
+    "who": "Woman",
+    "text": "That's quite common. Some landlords will accept a shorter lease if you ask, or you can find someone to take over the last two months."
+   },
+   {
+    "who": "Man",
+    "text": "Can I bring the lease here to have it checked?"
+   },
+   {
+    "who": "Woman",
+    "text": "Of course. Just make an appointment before you sign."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man visit the housing office?",
+    "opts": [
+     "To get advice about renting an apartment",
+     "To apply for a room in a campus dormitory",
+     "To complain about a landlord",
+     "To pay the rent for next month"
+    ]
+   },
+   {
+    "stem": "What does the woman suggest the man do before signing?",
+    "opts": [
+     "Ask his friends to sign it first",
+     "Have her office look over the lease",
+     "Pay the first two months early",
+     "Look for a room on campus"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*questions about leases*. B — общежитие он не просит; C — жалоб нет; D — оплату он не вносит",
+   "*make an appointment before you sign*. A — друзья не упоминаются; C — предоплата не упоминается; D — он ищет жильё вне кампуса"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-082",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-082",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-082.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M2",
+  "words": 199,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Man",
+    "text": "Let's talk about something dramatic: lightning. Lightning is a giant spark of electricity that jumps between a cloud and the ground, or between two clouds. To understand how it forms, we need to look inside a thunderstorm. Inside the cloud, small pieces of ice and water droplets are constantly moving up and down in strong air currents. As they collide, they exchange tiny electrical charges. Over time, lighter pieces with a positive charge collect near the top of the cloud, while heavier pieces with a negative charge collect near the bottom. The ground beneath the cloud then develops a positive charge. When the difference becomes large enough, the air can no longer keep the charges apart, and a bolt of lightning releases the energy in a fraction of a second. The flash heats the air around it to about thirty thousand degrees Celsius, which is hotter than the surface of the sun. This sudden heat makes the air expand explosively, and that is what we hear as thunder. Because light travels much faster than sound, we see the flash first. By counting the seconds between the flash and the thunder, you can estimate how far away the storm is."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why storm clouds look dark from the ground",
+     "How scientists protect buildings from storms",
+     "Why the sun is hotter than the air",
+     "How lightning forms and why thunder follows it"
+    ]
+   },
+   {
+    "stem": "According to the professor, where do the negative charges collect?",
+    "opts": [
+     "Near the bottom of the cloud",
+     "At the top of the cloud",
+     "On the ground below the cloud",
+     "Inside the air around the flash"
+    ]
+   },
+   {
+    "stem": "What causes the sound of thunder?",
+    "opts": [
+     "Ice pieces that collide inside the stormy cloud",
+     "Strong currents that move up and down",
+     "Air that expands quickly after being heated",
+     "Light that travels faster than sound"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention counting seconds?",
+    "opts": [
+     "To show how to estimate how far a storm is",
+     "To explain how long a flash lasts",
+     "To compare light with thunder in strength",
+     "To prove that storms move quickly"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0,
+   2,
+   0
+  ],
+  "explain": [
+   "Лекция о возникновении молнии и грома. A — цвет облаков не обсуждается; B — защита зданий не обсуждается; C — солнце упомянуто лишь для сравнения",
+   "*heavier pieces with a negative charge collect near the bottom*. B — наверху собираются положительные; C — на земле положительный заряд; D — воздух — не место сбора",
+   "*the air expand explosively, and that is what we hear as thunder*. A — столкновения создают заряды, а не гром; B — потоки воздуха не создают гром; D — скорость света объясняет порядок, а не гром",
+   "*you can estimate how far away the storm is*. B — длительность вспышки — доля секунды, это другой факт; C — сравнение силы не обсуждается; D — скорость бури не обсуждается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-B-083",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-083",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-083.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F",
+  "words": 198,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a linguistics class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today I'd like to discuss how languages borrow words from each other. Linguists call these borrowed words loanwords. English has plenty of them. The word 'pajamas' came from Hindi, 'ketchup' came from Chinese, and 'ballet' came from French. Languages usually borrow when speakers meet new things or ideas. When English speakers first encountered tea, they adopted the word from the Chinese traders who brought it. In the same way, many words about music come from Italian, because Italian composers dominated European music for centuries. Borrowed words often change to fit the sounds of the new language. For example, the Japanese word for 'ice cream' sounds like 'aisu kurimu', because Japanese syllables are different from English ones. Some people worry that borrowing damages a language. Linguists, however, usually see it differently. They point out that English has absorbed words for a thousand years and has only become richer. Some countries even have official committees that try to replace foreign words with native ones, but they rarely succeed for long. In fact, a language that never borrows is probably a language that has little contact with others. So loanwords can be seen as evidence that people and cultures are connected."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the talk?",
+    "opts": [
+     "English is becoming simpler and easier every year for everyone",
+     "Languages take words from others when people and ideas meet",
+     "Foreign words are harmful to a language",
+     "Japanese has borrowed more than English"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention Italian?",
+    "opts": [
+     "To explain why Italian composers moved to England",
+     "To prove that Italian is easy for English speakers",
+     "To compare Italian with Hindi and Chinese",
+     "To show how one field can supply many borrowed words"
+    ]
+   },
+   {
+    "stem": "How do borrowed words often change?",
+    "opts": [
+     "They are adjusted to the sounds of the new language",
+     "They lose their original meaning completely over time",
+     "They become shorter than native words",
+     "They are written in a different alphabet"
+    ]
+   },
+   {
+    "stem": "What do most linguists think about borrowing?",
+    "opts": [
+     "It makes a language richer",
+     "It should be controlled by committees",
+     "It happens only in small languages",
+     "It shows that a language is weak"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3,
+   0,
+   0
+  ],
+  "explain": [
+   "*Languages usually borrow when speakers meet new things or ideas*. A — упрощение не обсуждается; C — лектор считает заимствование полезным; D — сравнения по числу нет",
+   "*many words about music come from Italian*. A — переезд композиторов не упоминается; B — лёгкость итальянского не обсуждается; C — сравнение языков не цель",
+   "*change to fit the sounds of the new language*. B — значение не теряется полностью; C — длина не упоминается; D — алфавит не упоминается",
+   "*English ... has only become richer*. B — комитеты редко успешны; C — заимствуют многие языки; D — заимствование — не слабость"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Purpose",
+   "Factual",
+   "Attitude"
+  ]
+ },
+ {
+  "id": "L-TALK-B-084",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-084",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-084.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M3",
+  "words": 189,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a zoology class."
+   },
+   {
+    "who": "Man",
+    "text": "Let's look at one of nature's best examples of teamwork: the ant colony. A single ant is not very smart. Its brain is smaller than a grain of sand. Yet a colony of thousands can build complex nests, find food, and defend itself. How is that possible? The answer is that ants communicate with chemicals called pheromones. When a worker ant finds food, it returns to the nest and leaves a trail of pheromones on the ground. Other ants smell the trail and follow it. When they find the food, they also carry some back and strengthen the trail. The shorter the path, the faster ants travel along it, so shorter trails collect more pheromones. Over time, the colony naturally settles on the best route, even though no ant knows the whole map. If an obstacle suddenly blocks the path, the pheromones fade, and ants quickly create a new trail. Scientists call this kind of group behavior swarm intelligence. Engineers have even borrowed the idea to design computer programs that route internet traffic. So, simple individuals following simple rules can solve problems that none of them could solve alone."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why ants have very small brains",
+     "How ants solve problems as a group",
+     "How ants build nests underground",
+     "Why some ants work harder than others"
+    ]
+   },
+   {
+    "stem": "How does an ant that finds food help the others?",
+    "opts": [
+     "It draws a simple map of the nest on the ground",
+     "It carries them to the food",
+     "It makes a sound that they can hear",
+     "It leaves a chemical trail for them to follow"
+    ]
+   },
+   {
+    "stem": "Why do shorter trails become stronger?",
+    "opts": [
+     "Ants move faster there, so more scent builds up",
+     "Ants always prefer to walk in straight lines",
+     "The scent lasts much longer on short paths",
+     "Fewer ants try to use the long paths"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention internet traffic?",
+    "opts": [
+     "To show that ants can use computers",
+     "To give an example of a practical use of the idea",
+     "To explain how pheromones are measured",
+     "To argue that engineers are less skilled than ants"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3,
+   0,
+   1
+  ],
+  "explain": [
+   "Лекция о коллективном поведении муравьёв. A — размер мозга — деталь; C — гнёзда — лишь пример; D — разные усилия не обсуждаются",
+   "*leaves a trail of pheromones*. A — карты нет; B — переносить они не умеют; C — звук не упоминается",
+   "*The shorter the path, the faster ants travel along it, so shorter trails collect more pheromones*. B — прямые линии не упоминаются; C — стойкость запаха не упоминается; D — число муравьёв не объясняет",
+   "*Engineers have even borrowed the idea*. A — муравьи не используют компьютеры; C — измерение не упоминается; D — сравнения квалификации нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-C-085",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-085",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-085.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3",
+  "words": 199,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a sociology class."
+   },
+   {
+    "who": "Woman",
+    "text": "In sociology, we often assume that our closest friends are the most helpful people in our lives. But a famous study from the 1970s challenged that idea. The researcher interviewed people who had recently found new jobs and asked how they had learned about them. Surprisingly, most people had not heard about the job from close friends. Instead, the information came from acquaintances, people they saw only occasionally. The researcher called these connections weak ties. His explanation was simple. Close friends tend to know the same people and the same information we do, so they rarely tell us anything new. Acquaintances, on the other hand, move in different circles, so they connect us to opportunities that we could not reach otherwise. This does not mean that strong ties are unimportant. When we need emotional support or practical help, we turn to people we trust deeply. But for spreading information, weak ties act like bridges between separate groups. More recent studies of social media have found a similar pattern: ideas and news spread widely mainly because of casual connections. Critics note, however, that the original study looked at a small group of workers, so the result may not apply everywhere."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Close friends are never helpful when people need advice",
+     "Casual acquaintances can be more helpful than friends for finding jobs",
+     "Social media has replaced all personal conversations today",
+     "People who change jobs often lose their old friends"
+    ]
+   },
+   {
+    "stem": "According to the study, where did most people learn about their new jobs?",
+    "opts": [
+     "From people they knew only slightly",
+     "From a company's website or advertisement",
+     "From their closest friends",
+     "From a teacher at a university"
+    ]
+   },
+   {
+    "stem": "Why do close friends rarely offer new information?",
+    "opts": [
+     "They are too busy to talk about work",
+     "They do not trust people from other groups",
+     "They tend to share the same contacts and knowledge",
+     "They live too far away from each other"
+    ]
+   },
+   {
+    "stem": "What criticism of the study does the professor mention?",
+    "opts": [
+     "It ignored the role of social media",
+     "It was made too long ago to be read",
+     "It examined only a small group of workers",
+     "It studied people who never changed jobs"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0,
+   2,
+   2
+  ],
+  "explain": [
+   "*most people had not heard about the job from close friends*. A — сильные связи важны; C — соцсети — лишь пример; D — потеря друзей не обсуждается",
+   "*the information came from acquaintances*. B — сайты не упоминаются; C — не от близких друзей; D — учителя не упоминаются",
+   "*Close friends tend to know the same people and the same information*. A — занятость не упоминается; B — недоверие не упоминается; D — расстояние не упоминается",
+   "*the original study looked at a small group of workers*. A — соцсети изучены в новых работах; B — возраст не критикуется; D — они как раз сменили работу"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-C-086",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-086",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-086.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 198,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a physics class."
+   },
+   {
+    "who": "Man",
+    "text": "Have you ever wondered how noise-cancelling headphones work? The idea is based on a property of sound waves. A sound wave is a pattern of high and low air pressure. If you could create a second wave that is the exact opposite of the first, with a high where the first has a low, the two waves would cancel each other out when they meet. This is called destructive interference. In headphones, tiny microphones on the outside listen to the surrounding noise. A small processor then calculates the opposite wave and plays it through the speaker, almost instantly. The result is a much quieter sound for the listener. However, the technology has limits. It works best on steady, low sounds, such as the hum of an airplane engine, because those sounds are predictable. Sudden, sharp noises, such as a person's voice or a door slamming, change too quickly for the processor to match. For that reason, many headphones also use soft padding to block high sounds physically. Some people say that noise cancelling makes them feel strange pressure in their ears. Researchers believe this is a psychological effect, because the ear detects no real change in air pressure."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "How headphones use opposite sound waves to reduce noise",
+     "Why airplane engines produce such a steady hum",
+     "How small microphones record human voices clearly",
+     "How soft padding is made for modern headphones"
+    ]
+   },
+   {
+    "stem": "What do the microphones on the outside of the headphones do?",
+    "opts": [
+     "They record the listener's own voice clearly",
+     "They measure the pressure in the ear",
+     "They play the opposite wave",
+     "They pick up the noise around the listener"
+    ]
+   },
+   {
+    "stem": "Why does the technology work best on engine hum?",
+    "opts": [
+     "Steady sounds are predictable enough to match",
+     "Engines are quieter than human voices",
+     "High sounds are blocked by padding first",
+     "The hum always has a high pressure"
+    ]
+   },
+   {
+    "stem": "What does the professor say about the feeling of pressure?",
+    "opts": [
+     "It is caused by a fault in the processor",
+     "It is probably a psychological effect",
+     "It shows that the headphones work well",
+     "It happens only on airplanes"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3,
+   0,
+   1
+  ],
+  "explain": [
+   "*the exact opposite* волна и *destructive interference*. B — гул двигателя — пример; C — запись голоса не обсуждается; D — подушки — дополнение",
+   "*tiny microphones on the outside listen to the surrounding noise*. A — голос слушателя не записывается; B — давление в ухе не измеряют; C — противоволну играет динамик",
+   "*it works best on steady, low sounds ... because those sounds are predictable*. B — громкость не причина; C — подушки блокируют высокие звуки отдельно; D — давление не постоянно высокое",
+   "*Researchers believe this is a psychological effect*. A — неисправность не упоминается; C — признак работы не упоминается; D — только в самолётах не сказано"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-C-087",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-087",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-087.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2",
+  "words": 185,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an anthropology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Most of us think of economics in terms of buying and selling. But anthropologists have found societies where giving, not trading, is the center of economic life. A well-known example is the potlatch ceremony of Indigenous peoples on the Pacific Northwest coast. At a potlatch, a host family invites guests to a large feast and then gives away valuable goods, such as blankets, carved boxes, and food. Observers once saw this as wasteful. But anthropologists now understand that the giving had important purposes. By distributing wealth, a family showed its status, and the community recognized its leadership. Guests who accepted gifts also accepted a duty to hold their own feast in return, so the cycle of giving created lasting relationships. Notice that this system is different from charity. The goal was not simply to help the poor but to build social bonds and balance power. Governments in the nineteenth century banned potlatches, believing that they were harmful to economic progress. The ban lasted for decades and damaged community traditions. Today, many communities have revived the ceremony, and it has become a symbol of cultural identity."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the talk?",
+    "opts": [
+     "Societies without money are always very poor",
+     "Giving can build status and relationships in a society",
+     "Feasts are the best way to help the needy",
+     "Governments should control all trade"
+    ]
+   },
+   {
+    "stem": "What does a guest who accepts gifts agree to do?",
+    "opts": [
+     "Pay for the blankets and boxes",
+     "Leave the community after the feast",
+     "Hold a feast in return later",
+     "Share the gifts with the government"
+    ]
+   },
+   {
+    "stem": "How does the professor contrast potlatch with charity?",
+    "opts": [
+     "It was open only to the richest and most powerful families",
+     "It gave less than charity does",
+     "It was organized by the government",
+     "Its goal was to build bonds, not only to help the needy"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention the ban?",
+    "opts": [
+     "To prove that the ceremony was dangerous",
+     "To explain why the ceremony ended forever",
+     "To show how outsiders misunderstood the ceremony",
+     "To describe the economy of the nineteenth century"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2,
+   3,
+   2
+  ],
+  "explain": [
+   "*giving, not trading, is the center of economic life*. A — бедность не обсуждается; C — помощь бедным — не цель; D — контроль торговли не обсуждается",
+   "*a duty to hold their own feast in return*. A — оплаты нет; B — уезжать не нужно; D — государство не участвует",
+   "*The goal was not simply to help the poor but to build social bonds and balance power*. A — участие не ограничено богатыми; B — объём не сравнивается; C — правительство запрещало, а не организовывало",
+   "*believing that they were harmful to economic progress* и *revived*. A — опасность не доказывается; B — церемония возрождена; D — экономика XIX века не цель"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
  }
 ]
