@@ -823,5 +823,50 @@
    "If you do not know an answer, ask the coordinator for help at once.",
    "At the end of the day, count the maps that are left and write the number down."
   ]
+ },
+ {
+  "id": "S-LRP-C-056",
+  "level": "C",
+  "title": "Research poster session volunteer",
+  "scenario": "You are a volunteer at a student research poster session. The organizer is explaining what you should do.",
+  "sentences": [
+   "Please set up the poster boards early.",
+   "Each presenter will have a numbered table.",
+   "Direct visitors to the posters that match their interests.",
+   "Keep the aisles clear so that everyone can move freely.",
+   "If a presenter needs extra tape, ask the front desk for supplies.",
+   "Judges arrive at noon, so make sure every poster is displayed correctly.",
+   "When the session ends, help presenters take down their posters and move the tables."
+  ]
+ },
+ {
+  "id": "S-LRP-C-057",
+  "level": "C",
+  "title": "Career center peer advisor",
+  "scenario": "You are a peer advisor at the university career center. A supervisor is explaining your responsibilities.",
+  "sentences": [
+   "Please welcome students at the front desk.",
+   "Ask each visitor what kind of job they want.",
+   "Show them how to search the online job database for openings.",
+   "Encourage students to update their resumes before the career fair.",
+   "Schedule practice interviews on Tuesday and Thursday afternoons.",
+   "If a student seems nervous, suggest simple ways to stay calm during an interview.",
+   "At the end of each shift, write the number of students you helped in the report."
+  ]
+ },
+ {
+  "id": "S-LRP-C-058",
+  "level": "C",
+  "title": "Innovation lab assistant",
+  "scenario": "You are a student assistant in the university innovation lab. The lab manager is explaining the safety rules.",
+  "sentences": [
+   "Please wear safety glasses at all times.",
+   "Never use a machine without training first.",
+   "Report any damaged equipment to me immediately.",
+   "Students must reserve the printer a day before they need it.",
+   "Keep your work area clean, and store materials in the labeled boxes.",
+   "The lab closes at nine, so remind everyone to save their files and log out.",
+   "If something looks unsafe, stop the project, switch off the machine, and call me."
+  ]
  }
 ]

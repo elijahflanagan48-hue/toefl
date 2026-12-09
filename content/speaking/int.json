@@ -778,5 +778,41 @@
    "What is the most difficult thing about English for you?",
    "What advice would you give to a new student of English?"
   ]
+ },
+ {
+  "id": "S-INT-C-066",
+  "level": "C",
+  "title": "Money and happiness",
+  "scenario": "A university magazine is writing about money and well-being. You will answer four questions from a reporter.",
+  "questions": [
+   "Do you think money can make people happy? Why or why not?",
+   "How do you decide what to spend money on and what to save?",
+   "Some people say experiences are worth more than things. What do you think?",
+   "Should schools teach students how to manage money? Why or why not?"
+  ]
+ },
+ {
+  "id": "S-INT-C-067",
+  "level": "C",
+  "title": "Risk and change",
+  "scenario": "A career advising office is asking students about big decisions. You will answer four questions from an advisor.",
+  "questions": [
+   "Do you enjoy trying new things, or do you prefer familiar routines? Why?",
+   "Describe a time when you took a risk. What happened?",
+   "Is it better to make a big change quickly or slowly? Please explain.",
+   "What helps people feel confident when they face a major change?"
+  ]
+ },
+ {
+  "id": "S-INT-C-068",
+  "level": "C",
+  "title": "Tourism and local culture",
+  "scenario": "A travel research project is collecting opinions about tourism. You will answer four questions from an interviewer.",
+  "questions": [
+   "How does tourism affect the town or region where you live?",
+   "Do you think tourists should be required to learn about local customs? Why?",
+   "Some people prefer organized tours, while others travel independently. Which do you prefer, and why?",
+   "How can popular places protect their culture and nature from too many visitors?"
+  ]
  }
 ]

@@ -28704,5 +28704,1237 @@
    "Inference",
    "Attitude"
   ]
+ },
+ {
+  "id": "L-ANN-A-102",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-102",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-102.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2",
+  "words": 55,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, students. The Recreation Center is starting a free yoga class for beginners. It meets every Tuesday and Thursday at six p.m. in Room 12. You do not need any experience, and mats are provided. Please wear comfortable clothes and bring a bottle of water. To join, sign up at the front desk before Monday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mainly about?",
+    "opts": [
+     "A contest for the best athlete",
+     "A sale of sports equipment",
+     "A new yoga class for beginners",
+     "A new gym for teachers"
+    ]
+   },
+   {
+    "stem": "What should students bring to the class?",
+    "opts": [
+     "A yoga mat",
+     "A towel and shoes",
+     "A bottle of water",
+     "A signed form"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2
+  ],
+  "explain": [
+   "*starting a free yoga class for beginners*. A — конкурса спортсменов нет; B — распродажи нет; D — про новый зал для преподавателей не сказано",
+   "*mats are provided ... bring a bottle of water*. A — коврики выдают на месте; B — полотенце и обувь не просят; D — подписанная форма не нужна"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-103",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-103",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-103.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 62,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Good news, everyone. The Student Union Café is holding an open mic night this Friday at eight o'clock. Students can sing, play music, read poems, or tell jokes. Each person has five minutes on stage. If you want to perform, write your name on the list at the café counter. The show is free, and snacks are half price during the event."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What can students do at the event?",
+    "opts": [
+     "Learn to play an instrument",
+     "Watch a movie",
+     "Buy tickets for a concert",
+     "Perform in front of an audience"
+    ]
+   },
+   {
+    "stem": "What should students do if they want to perform?",
+    "opts": [
+     "Pay a small fee",
+     "Send an email to a teacher",
+     "Put their names on a list",
+     "Come an hour early"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*Students can sing, play music, read poems, or tell jokes*. A — учиться играть там не будут; B — кино не показывают; C — вход свободный, билеты не нужны",
+   "*write your name on the list at the café counter*. A — шоу бесплатное; B — писать преподавателю не нужно; D — приходить заранее не просят"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-104",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-104",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-104.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 56,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, students. The City Art Museum now offers a student discount. Show your student ID at the ticket desk, and you will pay only five dollars instead of twelve. The museum is open from ten a.m. to six p.m., every day except Monday. On the first Sunday of each month, all visitors can enter for free."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mainly about?",
+    "opts": [
+     "A new art class at the museum",
+     "A free trip to the city on Monday",
+     "A lower ticket price for students",
+     "A job at the ticket desk"
+    ]
+   },
+   {
+    "stem": "How much will a student pay for a ticket?",
+    "opts": [
+     "Five dollars",
+     "Twelve dollars",
+     "Nothing",
+     "Ten dollars"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*now offers a student discount*. A — художественного курса нет; B — в понедельник музей закрыт; D — о работе в кассе не говорится",
+   "*only five dollars instead of twelve*. B — двенадцать долларов — обычная цена; C — бесплатно только в первое воскресенье; D — десять долларов не называют"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-105",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-105",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-105.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 52,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Hello, everyone. The Gardening Club needs volunteers this Saturday morning. We will plant flowers and vegetables behind the library from nine to twelve. We will provide gloves and tools. Volunteers will also get a free lunch at noon. If you want to help, meet us at the garden gate at nine o'clock."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What will the volunteers do on Saturday?",
+    "opts": [
+     "Clean the library",
+     "Paint the garden gate",
+     "Plant flowers and vegetables",
+     "Sell plants to visitors"
+    ]
+   },
+   {
+    "stem": "What will the volunteers get at noon?",
+    "opts": [
+     "A new pair of gloves",
+     "A free lunch",
+     "A small plant",
+     "A club T-shirt"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*plant flowers and vegetables behind the library*. A — библиотеку убирать не будут; B — красить ворота не будут; D — продавать растения не будут",
+   "*a free lunch at noon*. A — перчатки дают для работы; C — растения не дарят; D — футболки не упоминаются"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-106",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-106",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-106.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F3",
+  "words": 60,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, students. The Student Union is showing a movie this Thursday at seven p.m. in the main hall. The movie is a comedy about a group of friends on a road trip. Admission is free, and popcorn costs one dollar. Seats are limited, so please come early. If the hall is full, we will show the movie again on Friday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mainly about?",
+    "opts": [
+     "A new film class for students",
+     "A concert in the main hall",
+     "A free movie at the Student Union",
+     "A trip with a group of friends"
+    ]
+   },
+   {
+    "stem": "What can students do if the hall is full?",
+    "opts": [
+     "Watch it online",
+     "Come back on Friday",
+     "Wait outside for a seat",
+     "Buy tickets for a later show"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*showing a movie this Thursday ... Admission is free*. A — киноклассов нет; B — концерта нет; D — поездка — только сюжет фильма",
+   "*we will show the movie again on Friday*. A — онлайн-показа нет; C — ждать у входа не предлагают; D — вход бесплатный, билетов нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-107",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-107",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-107.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2",
+  "words": 61,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Hello, students. The Art Club is holding a sale of student paintings and drawings next Wednesday and Thursday. It will be in the lobby of the Fine Arts Building from ten in the morning to four in the afternoon. Prices start at five dollars. All the money will go to a children's hospital. Students and teachers are both welcome to buy."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Where will the art sale be held?",
+    "opts": [
+     "In the library lobby",
+     "At the Student Union",
+     "In the Fine Arts Building",
+     "In the Art Club room"
+    ]
+   },
+   {
+    "stem": "What will happen to the money from the sale?",
+    "opts": [
+     "It will buy supplies for the club",
+     "It will help a children's hospital",
+     "It will pay the artists",
+     "It will go to a new building"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*in the lobby of the Fine Arts Building*. A — в библиотеке продажи нет; B — студенческий союз не упоминается; D — комната клуба не названа",
+   "*All the money will go to a children's hospital*. A — на материалы клуба деньги не идут; C — художникам не платят; D — новое здание не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-112",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-112",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-112.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL US-M2",
+  "words": 56,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a print shop clerk."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi. I need twenty copies of this flyer for the hiking club."
+   },
+   {
+    "who": "Man",
+    "text": "Sure. Do you want color or black and white?"
+   },
+   {
+    "who": "Woman",
+    "text": "Color, please. How much is that?"
+   },
+   {
+    "who": "Man",
+    "text": "Color copies are ten cents each, so twenty copies is two dollars."
+   },
+   {
+    "who": "Woman",
+    "text": "That's fine. Can I pick them up this afternoon?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes. They will be ready at three o'clock."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman visit the print shop?",
+    "opts": [
+     "To buy paper for a school project",
+     "To print her homework for class",
+     "To make copies of a flyer for a club",
+     "To ask about a job in the shop"
+    ]
+   },
+   {
+    "stem": "How much will the copies cost?",
+    "opts": [
+     "Two dollars",
+     "Ten cents",
+     "Twenty dollars",
+     "Three dollars"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*I need twenty copies of this flyer for the hiking club*. A — бумагу она не покупает; B — домашнее задание не упоминается; D — о работе речи нет",
+   "*ten cents each, so twenty copies is two dollars*. B — 10 центов — цена одной копии; C — двадцать — это количество копий; D — три — это время получения"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-113",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-113",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-113.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M, Woman = TOEFL UK-F",
+  "words": 55,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "Hi, Lisa. I missed economics class on Tuesday because I was sick. Can I copy your notes?"
+   },
+   {
+    "who": "Woman",
+    "text": "Of course. My notes are on my laptop, so I can send them to you by email."
+   },
+   {
+    "who": "Man",
+    "text": "That would be great. Was there any homework?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes. Please read chapter four before Thursday."
+   },
+   {
+    "who": "Man",
+    "text": "Thanks. I owe you a coffee."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man ask the woman for help?",
+    "opts": [
+     "He was absent from a class",
+     "He lost his textbook",
+     "He needs a ride to school",
+     "He wants to join a study group"
+    ]
+   },
+   {
+    "stem": "How will the woman give the man her notes?",
+    "opts": [
+     "She will send them by email",
+     "She will lend him her notebook",
+     "She will print them at the library",
+     "She will bring them to his room"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*I missed economics class on Tuesday because I was sick*. B — учебник он не терял; C — о поездке речи нет; D — учебная группа не упоминается",
+   "*I can send them to you by email*. B — конспекты у неё на ноутбуке, не в тетради; C — печатать она не предлагает; D — приносить в комнату она не обещает"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-114",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-114",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-114.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2, Man = TOEFL AU-M2",
+  "words": 51,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a pharmacist."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello. I have a runny nose and itchy eyes. Do you have something for allergies?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes. This one works well. Take one pill every morning with water."
+   },
+   {
+    "who": "Woman",
+    "text": "Does it make you sleepy?"
+   },
+   {
+    "who": "Man",
+    "text": "Sometimes, so please don't drive after you take it."
+   },
+   {
+    "who": "Woman",
+    "text": "OK. I'll take it. How much is it?"
+   },
+   {
+    "who": "Man",
+    "text": "Twelve dollars."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman come to the pharmacy?",
+    "opts": [
+     "She wants to get a flu shot",
+     "She needs medicine for allergies",
+     "She is picking up a friend's order",
+     "She needs a bandage for her hand"
+    ]
+   },
+   {
+    "stem": "What does the man warn the woman about?",
+    "opts": [
+     "The pill is not safe for students",
+     "The pill may make her sleepy",
+     "The pill costs too much money",
+     "The pill must be taken with milk"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1
+  ],
+  "explain": [
+   "*Do you have something for allergies?* A — прививка не обсуждается; C — заказ друга не упоминается; D — бинт ей не нужен",
+   "*Sometimes, so please don't drive after you take it*. A — о безопасности для студентов речи нет; C — цену он не называет дорогой; D — таблетку запивают водой, не молоком"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-115",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-115",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-115.mp3",
+  "voices": "Narrator, Man = TOEFL US-M, Woman = TOEFL CA-F2",
+  "words": 45,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two roommates."
+   },
+   {
+    "who": "Man",
+    "text": "I'm going to the store. Do we need anything?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes. We're out of milk and eggs. Also, we need bread."
+   },
+   {
+    "who": "Man",
+    "text": "OK. What about rice? I think we still have enough."
+   },
+   {
+    "who": "Woman",
+    "text": "You're right. Oh, and please buy some apples."
+   },
+   {
+    "who": "Man",
+    "text": "Sure. I'll be back in an hour."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What are the speakers mainly discussing?",
+    "opts": [
+     "What to buy at the store",
+     "Where to cook dinner",
+     "How to share the housework",
+     "Which store has lower prices"
+    ]
+   },
+   {
+    "stem": "Which item do the roommates decide not to buy?",
+    "opts": [
+     "Eggs",
+     "Bread",
+     "Apples",
+     "Rice"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3
+  ],
+  "explain": [
+   "*Do we need anything?* B — ужин они не обсуждают; C — домашние дела не упоминаются; D — цены магазинов не сравнивают",
+   "*I think we still have enough*. A — яйца закончились, их купят; B — хлеб нужен; C — яблоки попросила купить соседка"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-116",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-116",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-116.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F, Man = TOEFL UK-M",
+  "words": 64,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a bank clerk."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello. I am a new student, and I want to open a bank account."
+   },
+   {
+    "who": "Man",
+    "text": "Welcome. Do you have your passport and your student ID?"
+   },
+   {
+    "who": "Woman",
+    "text": "I have my passport, but my student ID is in my room."
+   },
+   {
+    "who": "Man",
+    "text": "That's okay. You can bring it tomorrow, and then we'll finish the form."
+   },
+   {
+    "who": "Woman",
+    "text": "Good. Do I need to put in any money today?"
+   },
+   {
+    "who": "Man",
+    "text": "Just twenty dollars to start."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the woman want to do?",
+    "opts": [
+     "Get a student loan",
+     "Cash a check from her parents",
+     "Pay for her room",
+     "Open a bank account"
+    ]
+   },
+   {
+    "stem": "What will the woman bring tomorrow?",
+    "opts": [
+     "Her passport",
+     "Twenty dollars",
+     "A letter from her school",
+     "Her student ID"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*I'd like to open a bank account*. A — кредит не упоминается; B — чек от родителей не упоминается; C — оплата комнаты не обсуждается",
+   "*You can bring it tomorrow*. A — паспорт у неё уже с собой; B — двадцать долларов нужны сегодня; C — письмо из школы не упоминается"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-117",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-117",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-117.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M, Woman = TOEFL CA-F",
+  "words": 54,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a phone conversation between a student and a pizza shop worker."
+   },
+   {
+    "who": "Man",
+    "text": "Pizza Corner. Can I take your order?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes. I'd like two large pizzas, one cheese and one with mushrooms."
+   },
+   {
+    "who": "Man",
+    "text": "Anything to drink?"
+   },
+   {
+    "who": "Woman",
+    "text": "Two bottles of orange juice, please. It's for a study group."
+   },
+   {
+    "who": "Man",
+    "text": "That will be twenty-six dollars. Where should we deliver it?"
+   },
+   {
+    "who": "Woman",
+    "text": "To the library, room 204."
+   },
+   {
+    "who": "Man",
+    "text": "It will arrive in thirty minutes."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the woman order for the study group?",
+    "opts": [
+     "Three pizzas and some water",
+     "Two pizzas and two juices",
+     "Two pizzas and a salad",
+     "One pizza and two juices"
+    ]
+   },
+   {
+    "stem": "Where should the food be delivered?",
+    "opts": [
+     "To her dormitory",
+     "To the student union",
+     "To the pizza shop",
+     "To a room in the library"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*two large pizzas ... Two bottles of orange juice*. A — три пиццы она не заказывала; C — салат не заказан; D — пиццы две, а не одна",
+   "*To the library, room 204*. A — общежитие не названо; B — студенческий союз не упоминается; C — еду доставляют, а не забирают в пиццерии"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-094",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-094",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-094.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2",
+  "words": 190,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a zoology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will talk about hibernation. Hibernation is a long, deep sleep that some animals have in winter. In winter, it is cold, and there is little food. So some animals, like bears and ground squirrels, sleep for months instead of looking for food. Before winter, these animals eat a lot and become very fat. The fat gives them energy during the long sleep. When an animal hibernates, its body changes. Its heart beats much more slowly, and it breathes slowly, too. Its body temperature drops, so the animal uses very little energy. A ground squirrel's body can become almost as cold as ice! Hibernating animals do not sleep all the time, though. Every few weeks, many of them wake up for a short time and then go back to sleep. Bears are different from some other animals. A bear sleeps deeply, but its body does not get very cold, and it can wake up quickly if there is danger. Scientists have also found that female bears often have their babies during the winter sleep. When spring comes, the mother and the babies leave their den to look for food."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why bears are bigger than squirrels",
+     "How some animals survive the winter by sleeping",
+     "How animals find food in the snow",
+     "Where animals build their winter homes"
+    ]
+   },
+   {
+    "stem": "What do hibernating animals do before winter?",
+    "opts": [
+     "They build a warm home",
+     "They eat a lot of food",
+     "They travel to a warmer place",
+     "They sleep less than usual"
+    ]
+   },
+   {
+    "stem": "Why does a hibernating animal need very little energy?",
+    "opts": [
+     "It eats food during the winter",
+     "It sleeps in a very warm place",
+     "It has a lot of fat",
+     "Its body works much more slowly"
+    ]
+   },
+   {
+    "stem": "How are bears different from some other hibernating animals?",
+    "opts": [
+     "They sleep for a shorter time",
+     "They never wake up in winter",
+     "Their bodies do not get very cold",
+     "They sleep together in groups"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1,
+   3,
+   2
+  ],
+  "explain": [
+   "*Hibernation is a long, deep sleep that some animals have in winter*. A — размер медведей не обсуждается; C — поиск еды под снегом не главная тема; D — логова упомянуты лишь в конце",
+   "*Before winter, these animals eat a lot and become very fat*. A — дом они не строят, это не названо; C — переезда в тёплые края нет; D — спят не меньше, а набирают жир",
+   "*Its heart beats much more slowly ... its body temperature drops*. A — зимой животное не ест; B — тёплое место не упоминается; C — жир — запас энергии, а не причина малого расхода",
+   "*its body does not get very cold, and it can wake up quickly*. A — о сроке сна медведя не сказано; B — многие животные просыпаются, медведь тоже может; D — групповой сон не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-095",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-095",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-095.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M",
+  "words": 190,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a history of technology class."
+   },
+   {
+    "who": "Man",
+    "text": "Today I want to tell you about the history of the bicycle. The first bicycle was made in Germany in 1817. It had two wheels, but it had no pedals. Riders sat on a wooden frame and pushed the ground with their feet. People called it the running machine. Later, in the 1860s, French inventors added pedals to the front wheel. This bicycle was faster, but it was also very hard and uncomfortable to ride, so people called it the boneshaker. In the 1870s, a new design became popular. It had a huge front wheel and a very small back wheel. It was fast, but it was dangerous, because riders sat high above the ground, and many people fell. Finally, in the 1880s, inventors made the safety bicycle. It had two wheels of the same size, and a chain connected the pedals to the back wheel. This design is almost the same as the bicycles we use today. The safety bicycle was easy to ride, and for the first time many women could ride, too. Bicycles gave people a cheap way to travel and to visit places far from home."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why bicycles are better than cars",
+     "How to ride a bicycle safely",
+     "How the bicycle changed over time",
+     "Who made the first pedal"
+    ]
+   },
+   {
+    "stem": "What did the first bicycle not have?",
+    "opts": [
+     "Wheels",
+     "A wooden frame",
+     "A seat",
+     "Pedals"
+    ]
+   },
+   {
+    "stem": "Why was the bicycle with the huge front wheel dangerous?",
+    "opts": [
+     "Riders sat high above the ground",
+     "Its back wheel was too heavy",
+     "It had no pedals",
+     "It was too slow to steer"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention that many women could ride?",
+    "opts": [
+     "To show that the new bicycle was easy to use",
+     "To explain who made the first bicycle",
+     "To compare bicycles with other vehicles",
+     "To describe a problem with early designs"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3,
+   0,
+   0
+  ],
+  "explain": [
+   "*the history of the bicycle*. A — сравнения с машинами нет; B — советов по безопасной езде нет; D — изобретатель педали — лишь деталь",
+   "*It had two wheels, but it had no pedals*. A — колёса у неё были; B — рама была деревянная; C — всадники сидели на раме",
+   "*riders sat high above the ground, and many people fell*. B — заднее колесо было маленьким; C — педали у неё были; D — она была быстрой",
+   "*The safety bicycle was easy to ride, and for the first time many women could ride*. B — первого изобретателя профессор не называет через женщин; C — других транспортных средств он не сравнивает; D — проблемы ранних моделей описаны раньше"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-A-096",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-096",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-096.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 184,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will talk about snowflakes. Everyone knows what snow looks like, but how does it form? Snow begins high in the clouds, where the air is very cold. Clouds are made of tiny drops of water. When the air is colder than zero degrees Celsius, some of these drops freeze around very small pieces of dust. This makes a tiny crystal of ice. As the crystal moves through the cloud, more water vapor freezes on it, and the crystal grows. Ice crystals have six sides, so every snowflake has six points or six branches. However, no two snowflakes are exactly alike. This is because each crystal travels along a different path through the clouds, and the temperature and moisture change along the way. When many crystals stick together, they make a big snowflake. Big flakes usually fall when the air is only a little below freezing. When the air is much colder, the flakes are small and dry. Finally, remember that snow does not always reach the ground. If the air near the ground is warm, the snow melts and falls as rain."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why winter is colder than summer",
+     "How clouds are made from water",
+     "How to predict a snowstorm",
+     "How snowflakes form and why they differ"
+    ]
+   },
+   {
+    "stem": "What do water drops freeze around?",
+    "opts": [
+     "Small bits of ice",
+     "Drops of rain",
+     "Grains of salt",
+     "Tiny pieces of dust"
+    ]
+   },
+   {
+    "stem": "Why are no two snowflakes exactly alike?",
+    "opts": [
+     "Each crystal follows a different path",
+     "Each crystal has a different number of sides",
+     "The flakes fall at different speeds",
+     "The flakes form in different seasons"
+    ]
+   },
+   {
+    "stem": "What will probably happen if snow falls through very warm air?",
+    "opts": [
+     "It will become larger",
+     "It will melt and turn into rain",
+     "It will freeze into hard balls",
+     "It will turn into dust"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3,
+   0,
+   1
+  ],
+  "explain": [
+   "*Today we will talk about snowflakes ... how does it form?* A — причины зимнего холода не обсуждаются; B — образование облаков — лишь фон; C — прогноз бурь не рассматривается",
+   "*freeze around very small pieces of dust*. A — кусочки льда образуются позже; B — капли дождя не названы; C — соль не упоминается",
+   "*each crystal travels along a different path through the clouds*. B — у всех кристаллов шесть сторон; C — скорость падения не причина; D — сезоны не упоминаются",
+   "*If the air near the ground is warm, the snow melts and falls as rain*. A — в тёплом воздухе хлопья не растут; C — твёрдых шариков не будет; D — пыль образуется в облаке, а не после таяния"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-A-097",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-097",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-097.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 192,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a physics class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will talk about how a refrigerator keeps food cold. Many people think that a refrigerator makes cold air. In fact, it takes heat out of the food and sends the heat away. Inside the refrigerator, there is a liquid called a refrigerant. The refrigerant flows through thin pipes. When the liquid becomes a gas inside the pipes in the refrigerator, it absorbs heat from the food and the air. A machine called a compressor then pushes this gas toward the pipes at the back of the refrigerator. At the back, the gas gives off its heat to the room, and it becomes a liquid again. That is why the back of a refrigerator feels warm. Then the liquid flows back inside, and the process starts again. A small thermostat measures the temperature. When the inside is cold enough, the thermostat turns the compressor off to save energy. Cold temperatures are important because they slow down the growth of bacteria, so food stays fresh for a longer time. Before refrigerators, people kept food cold with blocks of ice. This was less convenient, because the ice melted and had to be replaced."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "How a refrigerator removes heat to keep food cold",
+     "Why bacteria grow in warm food",
+     "How people kept food before electricity",
+     "What materials are used in kitchen machines"
+    ]
+   },
+   {
+    "stem": "What does the refrigerant do inside the refrigerator?",
+    "opts": [
+     "It makes cold air",
+     "It cleans the pipes",
+     "It takes heat from the food",
+     "It measures the room temperature"
+    ]
+   },
+   {
+    "stem": "Why does the back of a refrigerator feel warm?",
+    "opts": [
+     "The thermostat heats the pipes",
+     "The room is too warm",
+     "The pipes are full of ice",
+     "Heat from inside goes out there"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention blocks of ice?",
+    "opts": [
+     "To explain how a compressor works",
+     "To give an older way of cooling food",
+     "To show that ice is dangerous",
+     "To describe the cost of electricity"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2,
+   3,
+   1
+  ],
+  "explain": [
+   "*how a refrigerator keeps food cold*. B — бактерии упомянуты лишь как причина охлаждения; C — старые способы — лишь пример в конце; D — материалы не обсуждаются",
+   "*it absorbs heat from the food and the air*. A — профессор говорит, что холодный воздух не создаётся; B — о чистке труб ничего нет; D — температуру измеряет термостат",
+   "*the gas gives off its heat to the room*. A — термостат только измеряет температуру; B — температура комнаты не причина; C — льда в трубах нет",
+   "*Before refrigerators, people kept food cold with blocks of ice*. A — компрессор объясняется раньше; C — опасность льда не обсуждается; D — о цене электричества речи нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-A-098",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-098",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-098.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2",
+  "words": 205,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a physics class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will talk about rainbows. A rainbow appears when sunlight meets drops of water in the air. It often happens after rain, when the sun comes out while some drops are still falling. Sunlight looks white, but it is really a mixture of many colors. When a ray of sunlight enters a water drop, it bends, and the colors begin to separate. Then the light reflects off the back of the drop and bends again as it leaves. Each color bends at a slightly different angle, so we see the colors in a band: red on the outside, then orange, yellow, green, blue, and violet on the inside. To see a rainbow, you must stand with the sun behind you and look at the rain in front of you. You can sometimes see a second, fainter rainbow outside the first one. In the second rainbow, the colors are in the opposite order, because the light reflects twice inside the drops. Many people think that a rainbow is an object in one place, but it is not. Each person sees a slightly different rainbow, because it depends on where the person is standing. Two people never see light from exactly the same drops of water."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why the sky is blue after rain",
+     "How white light is made",
+     "Why storms happen in summer",
+     "How rainbows form in the sky"
+    ]
+   },
+   {
+    "stem": "Where must a person stand to see a rainbow?",
+    "opts": [
+     "Facing the bright sun",
+     "With the sun behind them",
+     "Under a large cloud",
+     "Next to a big lake"
+    ]
+   },
+   {
+    "stem": "What does the professor say about the second rainbow?",
+    "opts": [
+     "Its colors are in the opposite order",
+     "It is brighter than the first one",
+     "It appears only in the morning",
+     "It has more colors than the first one"
+    ]
+   },
+   {
+    "stem": "What can be concluded about two people who watch the same rainbow?",
+    "opts": [
+     "They see exactly the same colors",
+     "They must stand in the same place",
+     "They both see two rainbows",
+     "They see light from different water drops"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1,
+   0,
+   3
+  ],
+  "explain": [
+   "*A rainbow appears when sunlight meets drops of water in the air*. A — цвет неба не обсуждается; B — как создаётся белый свет, не объясняется; C — грозы лета не рассматриваются",
+   "*stand with the sun behind you and look at the rain in front of you*. A — лицом к солнцу радугу не увидеть; C — облако не упоминается; D — озеро не упоминается",
+   "*In the second rainbow, the colors are in the opposite order*. B — вторая радуга бледнее, а не ярче; C — время суток не названо; D — число цветов не меняется",
+   "*Two people never see light from exactly the same drops of water*. A — каждый видит чуть иную радугу; B — место стояния у них разное; C — вторую радугу видят не всегда"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-A-099",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-099",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-099.mp3",
+  "voices": "Narrator, Man = TOEFL US-M",
+  "words": 202,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a history class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will talk about the history of coffee. According to an old story, coffee was discovered in Ethiopia about one thousand years ago. A goat herder named Kaldi noticed that his goats became very energetic after eating red berries from a certain bush. He told the people in a nearby monastery. The monks made a drink from the berries, and they found that the drink helped them stay awake during long evening prayers. Scientists are not sure that this story is true, but we know that coffee was first grown in Ethiopia and then traveled across the sea to Yemen. By the fifteenth century, people in the Middle East were drinking coffee in public places called coffeehouses. In these places, people listened to music, played games, and talked about news and ideas, so coffeehouses were sometimes called schools of the wise. In the seventeenth century, coffee arrived in Europe. At first, some people were afraid of it, but soon coffeehouses opened in cities such as London and Paris. Later, Europeans planted coffee in warm countries in Asia and South America. Today, coffee is grown in more than seventy countries, and it is one of the most traded products in the world."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why coffee helps people stay awake",
+     "How coffee spread around the world",
+     "How coffee is grown today",
+     "Who made the first coffeehouse"
+    ]
+   },
+   {
+    "stem": "What did the monks do with the berries?",
+    "opts": [
+     "They made a drink that kept them awake",
+     "They fed their goats",
+     "They made medicine for the sick",
+     "They sold them to travelers"
+    ]
+   },
+   {
+    "stem": "What happened in coffeehouses in the Middle East?",
+    "opts": [
+     "People talked and played games",
+     "People studied at a school",
+     "Farmers sold coffee plants",
+     "Monks held evening prayers"
+    ]
+   },
+   {
+    "stem": "What does the professor suggest about the story of Kaldi?",
+    "opts": [
+     "It happened in Europe",
+     "It was written by scientists",
+     "It may not be true",
+     "It is the only history we have"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0,
+   0,
+   2
+  ],
+  "explain": [
+   "*the history of coffee*. A — бодрость упомянута лишь в легенде; C — современное выращивание — лишь конец; D — первого владельца кофейни профессор не называет",
+   "*The monks made a drink from the berries*. B — коз кормил пастух; C — лекарство не упоминается; D — продажа путникам не упоминается",
+   "*people listened to music, played games, and talked about news and ideas*. B — школой кофейни лишь назвали; C — растения там не продавали; D — молитвы были в монастыре",
+   "*Scientists are not sure that this story is true*. A — действие происходило в Эфиопии; B — историю знают как старую легенду; D — профессор приводит и другие факты"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
  }
 ]
