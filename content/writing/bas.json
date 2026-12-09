@@ -8663,5 +8663,667 @@
   ],
   "extra": "lends",
   "ex": "После No longer в начале — инверсия с does: does the library lend. После does глагол стоит в начальной форме, поэтому lends неверно."
+ },
+ {
+  "id": "W-BAS-A-127",
+  "level": "A",
+  "focus": "Вопрос с where в Present Continuous",
+  "a": "I can't find Jake anywhere.",
+  "parts": [
+   "Where",
+   null,
+   null,
+   null,
+   "now?"
+  ],
+  "slots": [
+   "is",
+   "he",
+   "going"
+  ],
+  "extra": "does",
+  "ex": "Действие сейчас — Present Continuous: Where is he going? Does не сочетается с формой going."
+ },
+ {
+  "id": "W-BAS-A-128",
+  "level": "A",
+  "focus": "Просьба с Can you",
+  "a": "My hands are full with these books.",
+  "parts": [
+   "Can",
+   null,
+   null,
+   null,
+   "for me?"
+  ],
+  "slots": [
+   "you",
+   "open",
+   "the door"
+  ],
+  "extra": "opening",
+  "ex": "После модального can глагол стоит в начальной форме: Can you open the door? Форма opening после can неверна."
+ },
+ {
+  "id": "W-BAS-A-129",
+  "level": "A",
+  "focus": "Сравнительная степень с -er than",
+  "a": "Should we take the bus or walk to the station?",
+  "parts": [
+   "The bus is",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "faster",
+   "than",
+   "walking"
+  ],
+  "extra": "fastest",
+  "ex": "Сравниваем два способа — сравнительная степень: faster than. Превосходная степень fastest не сочетается с than."
+ },
+ {
+  "id": "W-BAS-A-130",
+  "level": "A",
+  "focus": "There is + единственное число",
+  "a": "Is there a printer on this floor?",
+  "parts": [
+   "Yes,",
+   null,
+   null,
+   null,
+   "next to the elevator."
+  ],
+  "slots": [
+   "there",
+   "is",
+   "one"
+  ],
+  "extra": "are",
+  "ex": "One — единственное число, поэтому there is one. There are используется с множественным числом."
+ },
+ {
+  "id": "W-BAS-A-131",
+  "level": "A",
+  "focus": "Отрицание в Past Simple",
+  "a": "Did you like the movie last night?",
+  "parts": [
+   "No, I",
+   null,
+   null,
+   null,
+   "at all."
+  ],
+  "slots": [
+   "didn't",
+   "enjoy",
+   "it"
+  ],
+  "extra": "enjoyed",
+  "ex": "После didn't глагол стоит в начальной форме: I didn't enjoy it. Enjoyed после didn't — двойное прошедшее время."
+ },
+ {
+  "id": "W-BAS-A-132",
+  "level": "A",
+  "focus": "Let's + инфинитив без to",
+  "a": "Should we take a taxi to the station?",
+  "parts": [
+   null,
+   null,
+   null,
+   "; it's not far."
+  ],
+  "slots": [
+   "Let's",
+   "walk",
+   "instead"
+  ],
+  "extra": "to walk",
+  "ex": "После Let's инфинитив без to: Let's walk instead. Let's to walk неверно."
+ },
+ {
+  "id": "W-BAS-A-133",
+  "level": "A",
+  "focus": "Present Perfect с for",
+  "a": "You speak Spanish very well.",
+  "parts": [
+   "Thanks! I",
+   null,
+   null,
+   null,
+   "for six years."
+  ],
+  "slots": [
+   "have",
+   "studied",
+   "it"
+  ],
+  "extra": "studying",
+  "ex": "Действие длится до настоящего момента — Present Perfect: I have studied it for six years. После have нужна третья форма, а не studying."
+ },
+ {
+  "id": "W-BAS-A-134",
+  "level": "A",
+  "focus": "Would like + to-инфинитив",
+  "a": "What do you want to do after class?",
+  "parts": [
+   "I'd",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "like",
+   "to",
+   "get",
+   "a coffee"
+  ],
+  "extra": "getting",
+  "ex": "Would like требует инфинитива с to: I'd like to get a coffee. Форма getting после like to неверна."
+ },
+ {
+  "id": "W-BAS-A-135",
+  "level": "A",
+  "focus": "Because of и because",
+  "a": "Why are you wearing a heavy jacket?",
+  "parts": [
+   null,
+   null,
+   null,
+   "outside."
+  ],
+  "slots": [
+   "Because",
+   "it's",
+   "cold"
+  ],
+  "extra": "Because of",
+  "ex": "Перед придаточным с подлежащим и сказуемым (it's cold) — because. Because of ставится только перед существительным: because of the cold."
+ },
+ {
+  "id": "W-BAS-A-136",
+  "level": "A",
+  "focus": "Объектное местоимение her",
+  "a": "Do you know Professor Hill?",
+  "parts": [
+   "Yes, I",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "met",
+   "her",
+   "at the orientation"
+  ],
+  "extra": "she",
+  "ex": "После глагола нужно объектное местоимение: I met her. She — форма подлежащего."
+ },
+ {
+  "id": "W-BAS-B-129",
+  "level": "B",
+  "focus": "Косвенный вопрос с how much",
+  "a": "I want to buy a bus pass for the semester.",
+  "parts": [
+   "Do you know",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how much",
+   "a monthly pass",
+   "costs"
+  ],
+  "extra": "does",
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: how much a monthly pass costs. Does здесь лишний."
+ },
+ {
+  "id": "W-BAS-B-130",
+  "level": "B",
+  "focus": "Определительное придаточное с предлогом в конце",
+  "a": "Which room is the seminar in this week?",
+  "parts": [
+   "It's the room",
+   null,
+   null,
+   null,
+   null,
+   "in."
+  ],
+  "slots": [
+   "that",
+   "we",
+   "had",
+   "our first class"
+  ],
+  "extra": "where",
+  "ex": "Предлог in в конце уже указывает на место, поэтому нужно that: the room that we had our first class in. Where вместе с in — двойное указание места."
+ },
+ {
+  "id": "W-BAS-B-131",
+  "level": "B",
+  "focus": "Too + прилагательное + for",
+  "a": "Can you carry this box up the stairs alone?",
+  "parts": [
+   "No, it's",
+   null,
+   null,
+   null,
+   null,
+   "to lift."
+  ],
+  "slots": [
+   "too",
+   "heavy",
+   "for",
+   "me"
+  ],
+  "extra": "enough",
+  "ex": "«Слишком тяжёлый для меня» — too heavy for me to lift. Enough ставится после прилагательного (heavy enough) и с for me to lift даёт обратный смысл."
+ },
+ {
+  "id": "W-BAS-B-132",
+  "level": "B",
+  "focus": "Пассив в Past Simple",
+  "a": "Who wrote this report on campus housing?",
+  "parts": [
+   "It",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "was",
+   "written",
+   "by",
+   "the research team"
+  ],
+  "extra": "wrote",
+  "ex": "Отчёт написан командой — пассив: It was written by…. Форма wrote после was неверна."
+ },
+ {
+  "id": "W-BAS-B-133",
+  "level": "B",
+  "focus": "Asked + объект + to-инфинитив",
+  "a": "What did the librarian want from your group?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "down."
+  ],
+  "slots": [
+   "asked",
+   "us",
+   "to",
+   "keep",
+   "our voices"
+  ],
+  "extra": "said",
+  "ex": "Просьба в косвенной речи — asked us to keep. Said не берёт объект без предлога: said us неверно."
+ },
+ {
+  "id": "W-BAS-B-134",
+  "level": "B",
+  "focus": "Future Continuous",
+  "a": "Can I call you tomorrow at ten?",
+  "parts": [
+   "Sorry, I",
+   null,
+   null,
+   null,
+   null,
+   "then."
+  ],
+  "slots": [
+   "will",
+   "be",
+   "taking",
+   "an exam"
+  ],
+  "extra": "take",
+  "ex": "Действие будет в процессе в определённый момент будущего — Future Continuous: will be taking. Will be take неверно."
+ },
+ {
+  "id": "W-BAS-B-135",
+  "level": "B",
+  "focus": "Had to в прошедшем времени",
+  "a": "Why did you miss the party on Friday?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "had",
+   "to",
+   "finish",
+   "my lab report"
+  ],
+  "extra": "must",
+  "ex": "Must не имеет формы прошедшего времени; необходимость в прошлом — had to. Must to finish неверно."
+ },
+ {
+  "id": "W-BAS-B-136",
+  "level": "B",
+  "focus": "Косвенный вопрос с what",
+  "a": "The professor looked confused during the lecture.",
+  "parts": [
+   "I wonder",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "what",
+   "she",
+   "was",
+   "thinking about"
+  ],
+  "extra": "did",
+  "ex": "В косвенном вопросе прямой порядок слов: what she was thinking about. Did не сочетается с формой was thinking."
+ },
+ {
+  "id": "W-BAS-B-137",
+  "level": "B",
+  "focus": "As soon as + настоящее время",
+  "a": "When will you send me the photos from the trip?",
+  "parts": [
+   "I'll send them",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "as soon as",
+   "I",
+   "get",
+   "home"
+  ],
+  "extra": "will get",
+  "ex": "После as soon as будущее выражается настоящим временем: as soon as I get home. Will get после as soon as неверно."
+ },
+ {
+  "id": "W-BAS-B-138",
+  "level": "B",
+  "focus": "Not as … as",
+  "a": "Is the new gym better than the old one?",
+  "parts": [
+   "Well, it's",
+   null,
+   null,
+   null,
+   null,
+   "the old one."
+  ],
+  "slots": [
+   "not",
+   "as",
+   "big",
+   "as"
+  ],
+  "extra": "than",
+  "ex": "Сравнение равенства в отрицании — not as big as. Than используется со сравнительной степенью (bigger than), а не с as."
+ },
+ {
+  "id": "W-BAS-C-127",
+  "level": "C",
+  "focus": "Инверсия после nor",
+  "a": "Did Maria explain why she missed the meeting?",
+  "parts": [
+   "No. She didn't come,",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "nor",
+   "did",
+   "she",
+   "send",
+   "an apology"
+  ],
+  "extra": "sent",
+  "ex": "После nor в начале части — инверсия с did: nor did she send. После did глагол стоит в начальной форме, поэтому sent неверно."
+ },
+ {
+  "id": "W-BAS-C-128",
+  "level": "C",
+  "focus": "Псевдорасщеплённое предложение What … did was",
+  "a": "How did you finally fix the bug in your code?",
+  "parts": [
+   "What",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "I",
+   "did",
+   "was",
+   "rewrite",
+   "the whole function"
+  ],
+  "extra": "rewrote",
+  "ex": "В конструкции What I did was … после was идёт инфинитив без to: was rewrite. Форма rewrote здесь неверна."
+ },
+ {
+  "id": "W-BAS-C-129",
+  "level": "C",
+  "focus": "Инверсия: Not a single",
+  "a": "Did anyone ask questions after the guest talk?",
+  "parts": [
+   "Not a single",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "question",
+   "did",
+   "the audience",
+   "ask",
+   "the speaker"
+  ],
+  "extra": "asked",
+  "ex": "После отрицательного выражения Not a single question в начале — инверсия с did: did the audience ask. После did глагол стоит в начальной форме, поэтому asked неверно."
+ },
+ {
+  "id": "W-BAS-C-130",
+  "level": "C",
+  "focus": "Needn't have + третья форма",
+  "a": "I stayed up all night to prepare, but the exam was moved.",
+  "parts": [
+   "You",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "needn't",
+   "have",
+   "stayed",
+   "up",
+   "so late"
+  ],
+  "extra": "didn't need",
+  "ex": "Сделал, но было не нужно — needn't have + третья форма: You needn't have stayed up. Didn't need без to не сочетается с have stayed."
+ },
+ {
+  "id": "W-BAS-C-131",
+  "level": "C",
+  "focus": "Whereby",
+  "a": "How does the new grading system work?",
+  "parts": [
+   "It's a system",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "whereby",
+   "students",
+   "can",
+   "resubmit",
+   "one assignment"
+  ],
+  "extra": "which",
+  "ex": "Whereby = «посредством которого, при котором»: a system whereby students can resubmit. Which требует пропущенного элемента в придаточном, а здесь он полный."
+ },
+ {
+  "id": "W-BAS-C-132",
+  "level": "C",
+  "focus": "So as not to",
+  "a": "Why did you leave the lecture before it ended?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "the last bus."
+  ],
+  "slots": [
+   "left",
+   "early",
+   "so as",
+   "not to",
+   "miss"
+  ],
+  "extra": "for",
+  "ex": "Отрицательная цель — so as not to + инфинитив: so as not to miss. For перед глаголом в таком значении не употребляется."
+ },
+ {
+  "id": "W-BAS-C-133",
+  "level": "C",
+  "focus": "Модальный перфект в пассиве",
+  "a": "Why is the lab door unlocked this morning?",
+  "parts": [
+   "It",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "must",
+   "have been",
+   "left",
+   "open",
+   "by the cleaners"
+  ],
+  "extra": "had been",
+  "ex": "Уверенное предположение о прошлом в пассиве — must have been left. После must идёт have, а не had."
+ },
+ {
+  "id": "W-BAS-C-134",
+  "level": "C",
+  "focus": "On the grounds that",
+  "a": "Why was the club's funding proposal rejected?",
+  "parts": [
+   "It was rejected",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "on",
+   "the grounds",
+   "that",
+   "it",
+   "was",
+   "too expensive"
+  ],
+  "extra": "because",
+  "ex": "Книжная причина — on the grounds that + придаточное. Because не может заменить ни on, ни that в этой конструкции."
+ },
+ {
+  "id": "W-BAS-C-135",
+  "level": "C",
+  "focus": "Not so … as to",
+  "a": "Was the final exam very difficult?",
+  "parts": [
+   "It was not",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "anyone."
+  ],
+  "slots": [
+   "so",
+   "difficult",
+   "as",
+   "to",
+   "discourage"
+  ],
+  "extra": "that",
+  "ex": "Not so + прилагательное + as to + инфинитив = «не настолько …, чтобы». That не сочетается с to discourage."
+ },
+ {
+  "id": "W-BAS-C-136",
+  "level": "C",
+  "focus": "What we need is for + объект + to",
+  "a": "How can the club attract more members?",
+  "parts": [
+   "What we",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "about us."
+  ],
+  "slots": [
+   "need",
+   "is",
+   "for",
+   "more students",
+   "to hear"
+  ],
+  "extra": "that",
+  "ex": "Конструкция What we need is for + объект + to-инфинитив: for more students to hear. That с инфинитивом to hear не сочетается."
  }
 ]
