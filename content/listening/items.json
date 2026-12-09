@@ -27456,5 +27456,1253 @@
    "Factual",
    "Purpose"
   ]
+ },
+ {
+  "id": "L-ANN-B-096",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-096",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-096.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2",
+  "words": 83,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "The International Office is starting a language partner program this semester. Each international student will be matched with a local student who wants to practice the same language. Partners are asked to meet once a week for coffee or a walk around campus, and conversations can be in both languages. Sign-up forms are available online until the end of next week, and the first matches will be announced the following Monday. Participants are also invited to a welcome party in the student union."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mainly about?",
+    "opts": [
+     "A party for new international students",
+     "A program that pairs students for language practice",
+     "A course on teaching foreign languages",
+     "A contest between local and visiting students"
+    ]
+   },
+   {
+    "stem": "How often are the partners asked to meet?",
+    "opts": [
+     "Once a week",
+     "Twice a month",
+     "Every day",
+     "Only at campus events"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0
+  ],
+  "explain": [
+   "*matched with a local student who wants to practice the same language*. A — вечеринка лишь часть программы; C — курса по преподаванию нет; D — никакого конкурса нет",
+   "*meet once a week*. B — двух раз в месяц нет; C — каждый день не просят; D — встречи не только на мероприятиях"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-097",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-097",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-097.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 82,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Attention students. To help you prepare for final exams, the main library will extend its hours starting next Monday. The building will stay open until two a.m. from Monday to Thursday and until midnight on Friday. After ten p.m., students must show their ID cards at the entrance. The quiet floors will remain quiet, but the first floor will be used for group study during the late hours. The library will also offer free coffee and tea on Wednesday and Thursday evenings."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What will change at the library next week?",
+    "opts": [
+     "It will open earlier in the morning",
+     "It will stay open later at night",
+     "It will close for repairs on weekends",
+     "It will move its quiet floors downstairs"
+    ]
+   },
+   {
+    "stem": "What must students do after ten p.m.?",
+    "opts": [
+     "Leave the quiet floors for the first floor",
+     "Show their ID cards at the entrance",
+     "Reserve a table for group study",
+     "Pay for coffee and tea at the counter"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1
+  ],
+  "explain": [
+   "*will extend its hours starting next Monday*. A — раньше утром открываться не будет; C — закрытия на ремонт нет; D — тихие этажи остаются",
+   "*After ten p.m., students must show their ID cards*. A — тихие этажи остаются тихими; C — бронь столов не упоминается; D — кофе и чай бесплатные"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-098",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-098",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-098.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "The Music Department invites everyone to the winter concert this Friday at seven thirty in the Main Hall. The orchestra and the student choir will perform. Tickets are free for students, but you must reserve a seat online, because the hall is almost full. Faculty and visitors can buy tickets at the door for ten dollars. Late guests will not be seated until the first piece has ended. After the concert, there will be a reception in the lobby."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "How can students get tickets for the concert?",
+    "opts": [
+     "By paying ten dollars at the door",
+     "By joining the student choir",
+     "By asking the orchestra directly",
+     "By reserving a free seat on the website"
+    ]
+   },
+   {
+    "stem": "What will happen to guests who arrive late?",
+    "opts": [
+     "They will be given free tickets for another day",
+     "They will be sent to the lobby for the party",
+     "They will be seated in the back row",
+     "They must wait until the first piece ends"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*Tickets are free for students, but you must reserve a seat online*. A — десять долларов платят гости и преподаватели; B — участие в хоре не требуется; C — оркестр билеты не выдаёт",
+   "*late guests will not be seated until the first piece has ended*. A — бесплатных билетов им не дают; B — приём проходит после концерта; C — места в заднем ряду не упоминаются"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-099",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-099",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-099.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M3",
+  "words": 80,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Reminder from the Registrar's Office: the last day to withdraw from a course without academic penalty is this Friday at five p.m. Students who withdraw by then will receive a W on their transcript, which does not affect the grade point average. After that, withdrawal is possible only for serious medical or family reasons. Dropping below twelve credits may change your financial aid or your visa status. Before you withdraw, we strongly recommend discussing your plan with an academic advisor."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the purpose of the announcement?",
+    "opts": [
+     "To explain how to calculate a grade average",
+     "To announce a change in transcript fees",
+     "To remind students about a course deadline",
+     "To invite students to a meeting with advisors"
+    ]
+   },
+   {
+    "stem": "Why does the speaker recommend speaking with an advisor?",
+    "opts": [
+     "Advisors can extend the deadline for all students",
+     "Withdrawing may have effects beyond the course",
+     "A W lowers the student's grade point average",
+     "Advisors must sign every withdrawal form"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*The last day to withdraw from a course without academic penalty is this Friday*. A — расчёт среднего балла не объясняется; B — сборы за выписки не упоминаются; D — встреча с советниками лишь рекомендация",
+   "*dropping below twelve credits may change your financial aid or your visa status*. A — продлить срок для всех советники не могут; C — W не влияет на средний балл; D — подписи советника не требуются"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-ANN-C-100",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-100",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-100.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3",
+  "words": 70,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Beginning next semester, the university will require two-step verification for all student email and course accounts. After entering your password, you will receive a code on your phone, which you must type to complete the login. This change is intended to protect personal information from unauthorized access. Students can set up the verification in advance on the IT website. Those who wait may be locked out of their accounts temporarily."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What will students have to do to log in after the change?",
+    "opts": [
+     "Type a code sent to their phone",
+     "Visit the help desk every afternoon",
+     "Create a new password each semester",
+     "Scan their ID card at the library"
+    ]
+   },
+   {
+    "stem": "Why is the university introducing the change?",
+    "opts": [
+     "To protect students' personal information",
+     "To reduce the time needed to log in online",
+     "To replace the old email and course system",
+     "To track how often students study at night"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*you will receive a code on your phone, which you must type*. B — помощь нужна только при настройке; C — смена пароля не упоминается; D — карта в библиотеке не нужна",
+   "*intended to protect personal information from unauthorized access*. B — вход, наоборот, станет дольше; C — систему почты не заменяют; D — учёт занятий не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-ANN-C-101",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-101",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-101.mp3",
+  "voices": "Narrator, Man = TOEFL US-M",
+  "words": 83,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Seniors who plan to graduate in May should note that the deadline to apply for graduation is Friday, February fifteenth. The online application costs fifty dollars, and the fee will increase after the deadline. Before submitting it, check your degree audit to ensure that all requirements are listed as complete or in progress. Students who find a problem should meet with their advisors immediately, because a missing requirement can delay graduation by a full semester. Caps and gowns can be ordered in March."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What should students do before submitting the application?",
+    "opts": [
+     "Pay the application fee at the bookstore",
+     "Order their caps and gowns for graduation",
+     "Ask advisors to write recommendation letters",
+     "Check that all requirements are on track"
+    ]
+   },
+   {
+    "stem": "Why does the speaker urge students with a problem to see an advisor at once?",
+    "opts": [
+     "A missing requirement could delay graduation",
+     "The application fee might increase for them",
+     "The bookstore might run out of gowns",
+     "The deadline could move to an earlier date"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0
+  ],
+  "explain": [
+   "*check your degree audit to ensure that all requirements are listed as complete or in progress*. A — оплата идёт онлайн вместе с заявкой; B — мантии заказывают с марта; C — рекомендации не упоминаются",
+   "*a missing requirement can delay graduation by a full semester*. B — плата растёт для всех после срока; C — мантии не связаны с проблемой; D — срок не сдвигается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-B-106",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-106",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-106.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F, Man = TOEFL UK-M2",
+  "words": 90,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a lab manager."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi. I'm in Chemistry 201, and I'd like to start my first lab next week."
+   },
+   {
+    "who": "Man",
+    "text": "Welcome. Before you can enter the lab, you must complete an online safety training and pass a short quiz."
+   },
+   {
+    "who": "Woman",
+    "text": "How long does the training take?"
+   },
+   {
+    "who": "Man",
+    "text": "About forty minutes. Once you pass, the system sends me your certificate, and I add your name to the access list."
+   },
+   {
+    "who": "Woman",
+    "text": "Do I need to bring anything?"
+   },
+   {
+    "who": "Man",
+    "text": "Closed shoes and your own goggles. We have a few spare pairs, but they run out quickly."
+   },
+   {
+    "who": "Woman",
+    "text": "Great. I'll do the training tonight."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman talk to the lab manager?",
+    "opts": [
+     "She needs to buy new safety goggles for her class",
+     "She wants to begin working in the chemistry lab",
+     "She wants to change her lab section this week",
+     "She is applying for a lab assistant position"
+    ]
+   },
+   {
+    "stem": "What must the woman do before she can enter the lab?",
+    "opts": [
+     "Buy her own pair of protective shoes",
+     "Sign up for a guided lab tour on Friday",
+     "Finish an online training and pass a quiz",
+     "Get a letter of permission from her professor"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*I'd like to start my first lab next week*. A — про очки она не просит, это лишь деталь; C — смена секции не обсуждается; D — о работе помощником речи нет",
+   "*complete an online safety training and pass a short quiz*. A — обувь нужна, но это не условие допуска; B — экскурсия не упоминается; D — письмо от профессора не требуется"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-107",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-107",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-107.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M, Woman = TOEFL US-F",
+  "words": 74,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "We only have a week to finish the presentation on renewable energy. Should we divide the work?"
+   },
+   {
+    "who": "Woman",
+    "text": "Good idea. I'm happy to research solar power, because I took a course on it last year."
+   },
+   {
+    "who": "Man",
+    "text": "Then I'll take wind power. Could you also put the slides together? You're better at design."
+   },
+   {
+    "who": "Woman",
+    "text": "Sure, but I'd like you to write the conclusion. I always run out of ideas for endings."
+   },
+   {
+    "who": "Man",
+    "text": "Deal. Let's meet on Friday to practice."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What are the students mainly discussing?",
+    "opts": [
+     "Which course to take together next year",
+     "Why renewable energy matters for the future",
+     "When to submit a written report to the professor",
+     "How to share the work for a group presentation"
+    ]
+   },
+   {
+    "stem": "Why will the woman research solar power?",
+    "opts": [
+     "The man does not like the topic at all",
+     "She already owns solar panels at her home",
+     "She studied the subject in a previous course",
+     "Her professor assigned that topic to her group"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*Should we divide the work?* A — курс на будущий год не обсуждают; B — важность энергии не обсуждают; C — письменный отчёт не упоминается",
+   "*I took a course on it last year*. A — мужчина берёт ветряную энергию по договорённости; B — панелей у неё нет; D — профессор тему не назначал"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-108",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-108",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-108.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M, Woman = TOEFL US-F2",
+  "words": 93,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a music department secretary."
+   },
+   {
+    "who": "Man",
+    "text": "Hello. I'd like to reserve a practice room with a piano, please."
+   },
+   {
+    "who": "Woman",
+    "text": "The practice rooms are reserved for music majors during the day. Other students can use them after six in the evening."
+   },
+   {
+    "who": "Man",
+    "text": "I study biology, but I play the piano to relax. Is six o'clock the earliest I can come?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes. Students may reserve up to three evenings per week. Each booking lasts one hour."
+   },
+   {
+    "who": "Man",
+    "text": "That works. Can I have Monday and Wednesday at seven?"
+   },
+   {
+    "who": "Woman",
+    "text": "Let me check. Monday is free, but Wednesday is full. Would Thursday be possible?"
+   },
+   {
+    "who": "Man",
+    "text": "Thursday is fine."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why can't the man reserve a room during the day?",
+    "opts": [
+     "All the pianos are being repaired",
+     "Daytime sessions cost more money",
+     "The rooms are closed for the semester",
+     "Only music majors may use the rooms then"
+    ]
+   },
+   {
+    "stem": "What will the man probably do next?",
+    "opts": [
+     "Practice on Monday and Wednesday evenings",
+     "Practice on Monday and Thursday evenings",
+     "Change his major from biology to music",
+     "Ask for a practice session during the day"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*reserved for music majors during the day*. A — ремонт не упоминается; B — цена не упоминается; C — комнаты работают, просто по времени",
+   "*Monday is free, but Wednesday is full... Thursday is fine*. A — среда занята; C — смена специальности не обсуждается; D — днём ему нельзя"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-C-109",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-109",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-109.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL UK-M",
+  "words": 97,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a dean's office assistant."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello. I'm thinking about taking a leave of absence next semester. How does that work?"
+   },
+   {
+    "who": "Man",
+    "text": "Certainly. May I ask the reason? It determines which form you submit."
+   },
+   {
+    "who": "Woman",
+    "text": "My father is ill, and I need to help my family at home."
+   },
+   {
+    "who": "Man",
+    "text": "In that case, you can apply for a personal leave of up to one year. You'll need a letter from your advisor and approval from the dean."
+   },
+   {
+    "who": "Woman",
+    "text": "What happens to my scholarship during that time?"
+   },
+   {
+    "who": "Man",
+    "text": "It's paused, not canceled, but you must inform the financial aid office before the semester starts."
+   },
+   {
+    "who": "Woman",
+    "text": "I see. Thank you very much."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man ask about the reason for the leave?",
+    "opts": [
+     "It decides which form the woman needs to complete",
+     "He must report it to her father",
+     "It affects how long the semester lasts",
+     "He wants to offer her advice on her studies"
+    ]
+   },
+   {
+    "stem": "What does the man say about the woman's scholarship?",
+    "opts": [
+     "It will be canceled for the whole time of her leave",
+     "It is paused if she tells financial aid early",
+     "It will keep being paid to her every month",
+     "It will be increased when she returns to classes"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*It determines which form you submit*. B — отцу он ничего не сообщает; C — длительность семестра не зависит; D — советов по учёбе он не предлагает",
+   "*It's paused, not canceled, but you must inform the financial aid office*. A — не отменяется, а приостанавливается; C — выплаты не продолжаются; D — об увеличении речи нет"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-110",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-110",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-110.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2, Woman = TOEFL UK-F2",
+  "words": 99,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "Did you read the article about the new tutoring program? It says the program raised students' grades by twenty percent."
+   },
+   {
+    "who": "Woman",
+    "text": "I did, but I'm not convinced. They only surveyed students who volunteered for the program."
+   },
+   {
+    "who": "Man",
+    "text": "Does that matter? The grades went up."
+   },
+   {
+    "who": "Woman",
+    "text": "It matters a lot. Students who volunteer are probably more motivated, so they might have improved anyway."
+   },
+   {
+    "who": "Man",
+    "text": "Hmm. So the study shows a connection, but not necessarily that the program caused the improvement."
+   },
+   {
+    "who": "Woman",
+    "text": "Exactly. They should have compared the volunteers with a similar group that didn't join."
+   },
+   {
+    "who": "Man",
+    "text": "That's fair. I'll mention it in our discussion post, then."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the woman's main criticism of the study?",
+    "opts": [
+     "It may not show that the program caused the gains",
+     "The program was too expensive for most students",
+     "The grades were reported incorrectly by the authors",
+     "The tutors were not trained well enough"
+    ]
+   },
+   {
+    "stem": "How does the woman think the study could be improved?",
+    "opts": [
+     "By asking the volunteers about their motivation",
+     "By increasing the number of weekly tutoring hours",
+     "By testing the program again at another school",
+     "By comparing volunteers with similar students"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3
+  ],
+  "explain": [
+   "*might have improved anyway*. B — стоимость не обсуждается; C — сомнений в данных об оценках нет; D — качество тьюторов не обсуждается",
+   "*compared the volunteers with a similar group that didn't join*. A — опрос о мотивации она не предлагает; B — количество часов не обсуждается; C — другая школа не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Method"
+  ]
+ },
+ {
+  "id": "L-CONV-C-111",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-111",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-111.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL US-M",
+  "words": 96,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Ortiz, I saw the announcement about the student research conference. Is my project ready for a poster, do you think?"
+   },
+   {
+    "who": "Man",
+    "text": "Your results on water quality are strong, but I'd like to see a clearer explanation of your method before you submit."
+   },
+   {
+    "who": "Woman",
+    "text": "I can revise that section. Is the deadline flexible?"
+   },
+   {
+    "who": "Man",
+    "text": "Unfortunately not. Abstracts are due next Friday, and the committee doesn't accept late submissions."
+   },
+   {
+    "who": "Woman",
+    "text": "Then I'll send you a draft by Tuesday so you can give me feedback."
+   },
+   {
+    "who": "Man",
+    "text": "Perfect. Remember, you will present for ten minutes and then answer questions. Practice with your lab group."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What concern does the professor have about the student's project?",
+    "opts": [
+     "The description of the method is not clear enough",
+     "The results are not strong enough",
+     "The topic is too common for a conference",
+     "The poster is too long to present"
+    ]
+   },
+   {
+    "stem": "What does the student agree to do?",
+    "opts": [
+     "Ask the committee for more time to submit it",
+     "Present the project to her own lab group",
+     "Change the topic of her research project",
+     "Send the professor a draft by Tuesday"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3
+  ],
+  "explain": [
+   "*a clearer explanation of your method*. B — результаты как раз сильные; C — тема не критикуется; D — постер ещё не сделан",
+   "*I'll send you a draft by Tuesday*. A — срок не гибкий, продления не просят; B — репетицию лишь советуют, это не обещание; C — тему менять не собираются"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-088",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-088",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-088.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F",
+  "words": 197,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a paleontology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we're going to talk about fossils, the preserved remains or traces of ancient organisms. Most living things that die simply decompose, so fossils are quite rare. For a fossil to form, an organism must be buried quickly, usually by mud, sand, or volcanic ash. This protects the body from scavengers and from oxygen, which would speed up decay. Over millions of years, layers of sediment pile up and press down on the remains. Water seeps through the buried bones and leaves minerals in the tiny spaces inside them. Gradually, these minerals harden, and the bone turns into stone. This is why many fossils look like bones but are actually rock. Not every fossil is a body part, though. Footprints, burrows, and even droppings can be preserved, and scientists call these trace fossils. They are valuable because they show how animals behaved, not just what they looked like. For example, a trail of footprints can reveal how fast a dinosaur moved, or whether it traveled in a group. Finally, remember that the fossil record is incomplete. Soft-bodied animals, such as jellyfish, rarely become fossils, so our picture of ancient life is biased toward creatures with hard parts."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "How fossils form and what they can tell us",
+     "Why dinosaurs disappeared from the Earth",
+     "How scientists date layers of ancient rock",
+     "Which animals are the easiest to study"
+    ]
+   },
+   {
+    "stem": "According to the professor, why must an organism be buried quickly?",
+    "opts": [
+     "To keep its bones from absorbing minerals",
+     "To protect it from scavengers and from oxygen",
+     "To prevent the mud from becoming too hard",
+     "To make it easier for scientists to find it"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention footprints?",
+    "opts": [
+     "To explain how bones slowly turn into solid rock",
+     "To show that some fossils reveal animal behavior",
+     "To prove that dinosaurs lived together in groups",
+     "To describe the oldest type of fossil ever found"
+    ]
+   },
+   {
+    "stem": "What can be inferred about jellyfish?",
+    "opts": [
+     "They lived before animals with hard parts",
+     "They are hard to study in the laboratory",
+     "Few of them are found as fossils",
+     "They left many footprints and burrows"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1,
+   1,
+   2
+  ],
+  "explain": [
+   "*Today we're going to talk about fossils*. B — вымирание динозавров не обсуждается; C — датировка слоёв не обсуждается; D — изучать «самых удобных» животных не предлагают",
+   "*protects the body from scavengers and from oxygen, which would speed up decay*. A — минералы как раз нужны позже; C — твёрдость грязи не обсуждается; D — поиск учёными не упоминается",
+   "*They are valuable because they show how animals behaved*. A — превращение кости в камень объясняется иначе; C — вывод о стаях лишь пример возможностей; D — возраст следов не обсуждается",
+   "*Soft-bodied animals, such as jellyfish, rarely become fossils*. A — порядок появления видов не обсуждается; B — лабораторные исследования не упоминаются; D — следы и норы у них не упомянуты"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-B-089",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-089",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-089.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 182,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a business class."
+   },
+   {
+    "who": "Man",
+    "text": "When you buy a cotton T-shirt, you probably don't think about the long journey it took to reach you. But that journey is an example of a supply chain, the network of steps and companies that turn raw materials into a finished product. Let's follow the shirt. First, farmers grow cotton in a country with a warm climate. Then a factory spins the cotton into thread, and another factory weaves the thread into cloth. The cloth is cut and sewn in a third country, where labor costs are lower. Finally, the shirts are shipped by sea to a warehouse, and trucks deliver them to stores. Each step adds cost, and each step can fail. A storm can delay a ship, or a factory can close because of a shortage of workers. When one link breaks, the whole chain slows down, and prices may rise. In recent years, some companies have tried to shorten their chains by producing goods closer to their customers. This approach costs more, but it reduces the risk of long delays. So, companies must balance low prices against reliability."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "Why cotton is considered the best material for clothing",
+     "How stores decide the prices of the goods they sell",
+     "How a product moves through linked stages",
+     "Which countries produce the largest amount of clothing"
+    ]
+   },
+   {
+    "stem": "According to the professor, why is the shirt sewn in a third country?",
+    "opts": [
+     "The best cotton is grown there",
+     "The factory there is closer to the stores",
+     "Labor costs there are lower",
+     "The ships travel faster from there"
+    ]
+   },
+   {
+    "stem": "What happens when one link in a supply chain breaks?",
+    "opts": [
+     "The other factories stop producing goods",
+     "Companies immediately change their products",
+     "Customers receive their shirts more quickly",
+     "The whole chain slows down and prices may increase"
+    ]
+   },
+   {
+    "stem": "Why have some companies tried to produce goods closer to their customers?",
+    "opts": [
+     "To pay workers lower wages",
+     "To make the goods cheaper to produce",
+     "To avoid using trucks and ships",
+     "To lower the risk of long delays"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2,
+   3,
+   3
+  ],
+  "explain": [
+   "*an example of a supply chain, the network of steps and companies that turn raw materials into a finished product*. A — лучший материал не обсуждается; B — ценообразование в магазинах не обсуждается; D — рейтинг стран не приводится",
+   "*where labor costs are lower*. A — хлопок выращивают в тёплой стране, но не там; B — близость к магазинам не упоминается; D — скорость судов не упоминается",
+   "*When one link breaks, the whole chain slows down, and prices may rise*. A — остановка других фабрик не упоминается; B — смена продукта не упоминается; C — доставка не ускоряется",
+   "*it reduces the risk of long delays*. A — зарплаты не снижаются; B — такой подход дороже; C — транспорт всё равно нужен"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-B-090",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-090",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-090.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 184,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an archaeology class."
+   },
+   {
+    "who": "Woman",
+    "text": "For centuries, nobody could read ancient Egyptian hieroglyphs. The symbols looked like pictures, and scholars believed that they represented ideas rather than sounds. The key to solving this puzzle was a stone slab discovered in 1799 by French soldiers near the town of Rosetta in Egypt. The Rosetta Stone carries the same text written in three scripts: hieroglyphs, a simpler Egyptian script called Demotic, and ancient Greek. Because scholars could read Greek, they had a starting point. They assumed that the three texts said the same thing, and they began to compare them. The scholar Thomas Young noticed that certain groups of symbols, enclosed in oval frames, were royal names. Then Jean-François Champollion, a French linguist who knew Coptic, a late form of the Egyptian language, made a breakthrough in 1822. He realized that hieroglyphs were a mixture: some symbols represented sounds, while others represented whole ideas. With this insight, he could read the royal names and then much of the rest of the text. Today the stone is displayed in the British Museum, and it remains one of the museum's most visited objects."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the professor mainly discuss?",
+    "opts": [
+     "Why Egyptian kings built so many large monuments",
+     "How a stone helped scholars learn to read hieroglyphs",
+     "How French soldiers explored the land of ancient Egypt",
+     "Which modern languages are related to ancient Greek"
+    ]
+   },
+   {
+    "stem": "Why was the Greek text important for the scholars?",
+    "opts": [
+     "It was the oldest script on the stone",
+     "They could already read it and use it for comparison",
+     "It explained the meaning of the royal names",
+     "It had been written by Egyptian priests"
+    ]
+   },
+   {
+    "stem": "What did Champollion realize about hieroglyphs?",
+    "opts": [
+     "They were only pictures of objects",
+     "They used the same symbols as Greek",
+     "They mixed symbols for sounds and ideas",
+     "They represented only the sounds of speech"
+    ]
+   },
+   {
+    "stem": "What was Thomas Young's contribution?",
+    "opts": [
+     "He found symbols that meant royal names",
+     "He discovered the stone near the town of Rosetta",
+     "He translated the Greek text for the first time",
+     "He found the connection with the Coptic language"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1,
+   2,
+   0
+  ],
+  "explain": [
+   "*The key to solving this puzzle was a stone slab*. A — памятники царей не обсуждаются; C — солдаты упомянуты лишь как первооткрыватели; D — родство языков не обсуждается",
+   "*Because scholars could read Greek, they had a starting point*. A — возраст письменности не обсуждается; C — имена царей объяснил Юнг иначе; D — авторство жрецов не упоминается",
+   "*some symbols represented sounds, while others represented whole ideas*. A — это прежнее заблуждение учёных; B — сходства с греческим нет; D — только звуки — тоже неверно",
+   "*groups of symbols, enclosed in oval frames, were royal names*. B — камень нашли французские солдаты; C — греческий текст читали и раньше; D — с коптским связан Шампольон"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Method"
+  ]
+ },
+ {
+  "id": "L-TALK-C-091",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-091",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-091.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M",
+  "words": 213,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a psychology class."
+   },
+   {
+    "who": "Man",
+    "text": "Imagine that you consider yourself a healthy person, yet you smoke. Or imagine that you value honesty, yet you told a lie yesterday. According to the psychologist Leon Festinger, such conflicts between our beliefs and our actions create an uncomfortable mental tension that he called cognitive dissonance. The theory predicts that people will try to reduce this discomfort, and there are several ways of doing so. They can change their behavior, for instance by quitting smoking. They can add a new belief that justifies the behavior, such as saying that the stress of quitting would be worse for them. Or they can reduce the importance of the conflict by saying that everyone lies sometimes. In a famous experiment, Festinger asked participants to perform a boring task and then to tell the next participant that it was enjoyable. Some were paid one dollar for lying, and others were paid twenty dollars. Surprisingly, those who received only one dollar later rated the task as more enjoyable. The explanation is that twenty dollars was sufficient justification for the lie, while one dollar was not, so the first group changed their opinion of the task to avoid feeling dishonest. This suggests that our attitudes do not only guide our actions; our actions can also reshape our attitudes."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "The reasons why people decide to start smoking",
+     "The best methods for teaching children honesty",
+     "The tension from clashing beliefs and actions",
+     "The effect of money on people's behavior at work"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention a person who smokes?",
+    "opts": [
+     "To prove that smoking harms people's mental health",
+     "To show how stress can be reduced in daily life",
+     "To show a clash between belief and behavior",
+     "To describe a typical participant in the study"
+    ]
+   },
+   {
+    "stem": "Why did the participants paid one dollar rate the task as more enjoyable?",
+    "opts": [
+     "They were pleased to receive any payment",
+     "They actually found the boring task interesting",
+     "They needed a reason to explain their lie",
+     "They wanted to help the next participant"
+    ]
+   },
+   {
+    "stem": "Which way of reducing dissonance does the professor mention?",
+    "opts": [
+     "Avoiding people who hold different opinions",
+     "Asking a close friend for advice about it",
+     "Adding a belief that justifies the behavior",
+     "Forgetting the action that caused the conflict"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2,
+   2,
+   2
+  ],
+  "explain": [
+   "*conflicts between our beliefs and our actions create an uncomfortable mental tension*. A — курение лишь пример; B — воспитание честности не обсуждается; D — деньги — часть эксперимента, а не тема",
+   "*you consider yourself a healthy person, yet you smoke*. A — вред курения не доказывается; B — снижение стресса — лишь вариант оправдания; D — участник эксперимента не курильщик",
+   "*one dollar was not* sufficient justification, *so the first group changed their opinion of the task*. A — радость от оплаты не объясняет результат; B — задание оставалось скучным; D — желание помочь не упоминается",
+   "*They can add a new belief that justifies the behavior*. A — избегание людей не упомянуто; B — совет друга не упомянут; D — забывание не упомянуто"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Purpose",
+   "Inference",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-C-092",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-092",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-092.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2",
+  "words": 203,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a biology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Over the past decade, a tool called CRISPR has transformed biology. Scientists originally discovered it in bacteria, which use it as a defense system: when a virus attacks, the bacterium stores a piece of the virus's DNA and later uses it to recognize and cut the invader. Researchers realized that this natural system could be adapted to cut DNA at almost any chosen location. Once the DNA is cut, the cell repairs the break, and scientists can guide this repair to disable a gene or even to insert a new one. Compared with earlier methods, CRISPR is faster, cheaper, and far more precise, so laboratories around the world now use it. Its promise is enormous: it may allow doctors to correct genetic diseases such as sickle cell anemia. But it also raises ethical questions. Changes to ordinary body cells affect only the patient, whereas changes to embryos are inherited by future generations. In 2018, a Chinese scientist announced that he had edited the genes of twin babies, and the global scientific community condemned the experiment as premature and unsafe. Many experts now argue that society must decide, through open debate, where the limits should lie, rather than leaving these choices to researchers alone."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "A gene-editing tool and its ethical questions",
+     "The history of scientific research on bacteria",
+     "The main causes of genetic diseases in children",
+     "A debate among laboratories about research funding"
+    ]
+   },
+   {
+    "stem": "How do bacteria use the system on which CRISPR is based?",
+    "opts": [
+     "To repair damaged DNA in their cells",
+     "To create new genes for their offspring",
+     "To recognize and cut the DNA of attacking viruses",
+     "To produce chemicals that kill other bacteria"
+    ]
+   },
+   {
+    "stem": "Why are changes to embryos treated differently from changes to body cells?",
+    "opts": [
+     "They are much more expensive to perform",
+     "They are less precise than other methods",
+     "They cannot be reversed by the patient",
+     "They would pass to future generations"
+    ]
+   },
+   {
+    "stem": "What do many experts now argue about the limits of CRISPR?",
+    "opts": [
+     "They should be decided by the researchers alone",
+     "They should depend on each country's laws",
+     "They should not be discussed until it is safer",
+     "They should be set through open public debate"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2,
+   3,
+   3
+  ],
+  "explain": [
+   "*a tool called CRISPR has transformed biology... it also raises ethical questions*. B — бактерии лишь источник открытия; C — причины болезней не обсуждаются; D — финансирование не обсуждается",
+   "*uses it to recognize and cut the invader*. A — ремонт ДНК делает клетка после разреза; B — создание новых генов не упомянуто; D — химическое оружие не упомянуто",
+   "*changes to embryos are inherited by future generations*. A — стоимость не обсуждается; B — точность не сравнивается; C — обратимость не обсуждается",
+   "*society must decide, through open debate, where the limits should lie*. A — как раз не только учёные; B — законы стран не упомянуты; C — обсуждать нужно сейчас"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Attitude"
+  ]
+ },
+ {
+  "id": "L-TALK-C-093",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-093",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-093.mp3",
+  "voices": "Narrator, Man = TOEFL US-M",
+  "words": 189,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an urban studies class."
+   },
+   {
+    "who": "Man",
+    "text": "For much of the twentieth century, cities were designed around the car. Planners built wide roads, large parking lots, and separate areas for housing, shopping, and work, so that residents needed a vehicle to do almost anything. Today, many planners are returning to the idea of the walkable city, in which daily needs are within a short walk. Let's consider why. First, mixed-use neighborhoods put apartments above shops and offices, which keeps streets active throughout the day and makes them safer. Second, fewer cars mean less pollution and noise, and studies suggest that people in walkable areas exercise more. Third, local businesses benefit from foot traffic. Critics, however, point out that walkability can be expensive. When a neighborhood becomes attractive, housing prices tend to rise, and long-time residents may be forced to move, a process called gentrification. Others argue that walkable design works best in dense cities and is difficult to apply to suburbs or rural areas. Supporters respond that even small changes, such as safer crossings and wider sidewalks, can improve a car-oriented suburb. Ultimately, the debate shows that urban design involves trade-offs among convenience, cost, and fairness."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "The pros and cons of designing cities for walkers",
+     "The history of cars in modern American cities",
+     "Methods for reducing traffic jams in large cities",
+     "The cost of building new suburbs and highways"
+    ]
+   },
+   {
+    "stem": "According to the professor, how do mixed-use neighborhoods make streets safer?",
+    "opts": [
+     "They provide more police officers at night",
+     "They keep the streets active throughout the day",
+     "They reduce the number of parking lots",
+     "They separate homes from busy businesses"
+    ]
+   },
+   {
+    "stem": "Why might long-time residents have to leave a walkable neighborhood?",
+    "opts": [
+     "The old buildings are replaced by parking lots",
+     "The noise from local businesses becomes unbearable",
+     "The city requires them to give up their cars",
+     "Rising prices can make staying too expensive"
+    ]
+   },
+   {
+    "stem": "What do supporters say about suburbs?",
+    "opts": [
+     "Small improvements can make them more walkable",
+     "They will always depend on cars and highways",
+     "They should be replaced by much denser cities",
+     "They are already safe enough for pedestrians"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1,
+   3,
+   0
+  ],
+  "explain": [
+   "*many planners are returning to the idea of the walkable city*. B — история автомобилей лишь фон; C — борьба с пробками не обсуждается; D — стоимость пригородов не обсуждается",
+   "*keeps streets active throughout the day and makes them safer*. A — полиция не упоминается; C — парковки не связаны с безопасностью; D — смешанная застройка не разделяет, а объединяет",
+   "*housing prices tend to rise, and long-time residents may be forced to move*. A — парковки как раз сокращают; B — шум, наоборот, снижается; C — отказ от машин не требуют",
+   "*even small changes, such as safer crossings and wider sidewalks, can improve a car-oriented suburb*. B — это позиция критиков; C — замена на плотные города не предлагается; D — пригороды ориентированы на машины"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Attitude"
+  ]
  }
 ]

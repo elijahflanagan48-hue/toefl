@@ -778,5 +778,50 @@
    "Our findings will go to the university council, so accuracy matters.",
    "On Friday, we will compare results and decide which improvements come first."
   ]
+ },
+ {
+  "id": "S-LRP-A-053",
+  "level": "A",
+  "title": "Campus mailroom helper",
+  "scenario": "You are a student helper in the campus mailroom. The manager is explaining your daily duties.",
+  "sentences": [
+   "Please sort the letters by building.",
+   "Please check the name on every package.",
+   "Students must show a student card before taking a package.",
+   "Packages that stay here for a week go back to the sender.",
+   "Put the large boxes on the bottom shelf near the front door.",
+   "If a student asks about a missing package, check the list on the computer.",
+   "Close the window at five o'clock and lock the door after the last student leaves."
+  ]
+ },
+ {
+  "id": "S-LRP-A-054",
+  "level": "A",
+  "title": "Student cinema volunteer",
+  "scenario": "You are a volunteer at the student cinema. The organizer is explaining the evening schedule.",
+  "sentences": [
+   "Open the doors at six thirty.",
+   "Every ticket costs only three dollars.",
+   "Please count the tickets at the entrance before the film starts.",
+   "Remind the guests to turn off their phones during the film.",
+   "Sell popcorn and drinks in the lobby before the film.",
+   "After the movie, collect the empty cups and put them in the bin.",
+   "If someone asks about the next film, give them the printed schedule on the table."
+  ]
+ },
+ {
+  "id": "S-LRP-A-055",
+  "level": "A",
+  "title": "Welcome-week information booth",
+  "scenario": "You are a student volunteer at an information booth during welcome week. The coordinator is explaining what to say.",
+  "sentences": [
+   "Say hello and smile at every student.",
+   "Give each person a campus map.",
+   "Tell new students where to find the library and cafeteria.",
+   "Show them how to find their classroom on the campus map.",
+   "Explain that the free lunch for new students starts at noon.",
+   "If you do not know an answer, ask the coordinator for help at once.",
+   "At the end of the day, count the maps that are left and write the number down."
+  ]
  }
 ]

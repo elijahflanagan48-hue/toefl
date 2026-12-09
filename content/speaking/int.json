@@ -742,5 +742,41 @@
    "Some researchers believe that the ability to concentrate deeply is becoming rare. Do you find this claim convincing? Why or why not?",
    "What responsibility, if any, do technology companies have to help people manage their attention?"
   ]
+ },
+ {
+  "id": "S-INT-A-063",
+  "level": "A",
+  "title": "Birthdays and parties",
+  "scenario": "A party planning website is asking students about celebrations. You will answer four questions from an interviewer.",
+  "questions": [
+   "How do you usually celebrate your birthday?",
+   "Who do you like to invite to a party? Why?",
+   "What kind of food do people eat at parties in your country?",
+   "Would you prefer a big party or a small dinner for your birthday? Why?"
+  ]
+ },
+ {
+  "id": "S-INT-A-064",
+  "level": "A",
+  "title": "Games and puzzles",
+  "scenario": "A game club is collecting opinions from students. You will answer four questions from a club member.",
+  "questions": [
+   "What kind of games do you like to play?",
+   "Do you prefer to play alone or with other people? Why?",
+   "Do you play games on your phone or on a computer? Please explain.",
+   "Do you think games can help people learn? Why or why not?"
+  ]
+ },
+ {
+  "id": "S-INT-A-065",
+  "level": "A",
+  "title": "Learning English",
+  "scenario": "A language school is asking students about learning English. You will answer four questions from a teacher.",
+  "questions": [
+   "Why did you start learning English?",
+   "Where do you practice English outside of class?",
+   "What is the most difficult thing about English for you?",
+   "What advice would you give to a new student of English?"
+  ]
  }
 ]
