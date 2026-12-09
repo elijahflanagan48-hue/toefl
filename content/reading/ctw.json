@@ -588,5 +588,215 @@
   "topic": "Art and music",
   "src": "claude",
   "text": "The invention of photography in the nineteenth century forced painters to reconsider the purpose of their work. Because a camera could record a scene with remarkable accuracy, artists no longer needed to justify their craft solely through realistic representation. Some responded by exploring effects that photographs could not easily capture, such as the changing quality of light or the subjective experience of a moment. Others embraced the new technology, using photographs as references for their compositions. In this sense, photography did not replace painting but encouraged it to develop in new directions."
+ },
+ {
+  "id": "R-CTW-A-128",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Penguins are birds, but they cannot fly. Instead, they use their short wings to swim very fast under the water. Most penguins live in the southern half of the world, and some live in very cold places. Their thick feathers and a layer of fat keep them warm. Penguins eat fish and other small sea animals. Many of them travel long distances to find food for their young. Today, scientists watch penguin groups closely, because changes in the ocean can affect how much food they find."
+ },
+ {
+  "id": "R-CTW-A-129",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "The Great Wall of China is one of the most famous structures in the world. It was not built all at once. Different rulers added new parts over many hundreds of years. The workers used earth, wood, stone, and later bricks. The wall was made to protect the land from attacks by groups from the north. Soldiers watched from tall towers and sent signals with fire and smoke when they saw danger. Today, millions of tourists visit the wall every year, and parts of it need repair."
+ },
+ {
+  "id": "R-CTW-A-130",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Most bread is made with yeast, a tiny living organism. When yeast is mixed with flour, water, and a little sugar, it begins to feed. As it feeds, it produces a gas called carbon dioxide. The gas forms small bubbles in the dough, and these bubbles make the dough rise. Bakers usually leave the dough in a warm place for an hour or two. When the bread goes into the hot oven, the yeast dies, but the bubbles stay. This is why good bread is soft and full of small holes."
+ },
+ {
+  "id": "R-CTW-A-131",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Ants are small insects that live together in large groups. Each group has a queen, whose main job is to lay eggs. The other ants are workers, and they have different tasks. Some look for food, some care for the young, and others protect the nest. When an ant finds food, it leaves a special smell on the ground on its way home. Other ants follow this smell to the same place. In this way, a whole group can quickly find and carry food that one ant could not move alone."
+ },
+ {
+  "id": "R-CTW-A-132",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "The first Olympic Games took place in ancient Greece almost three thousand years ago. They were held every four years, and people traveled from many cities to watch them. At first, there was only one event, a short running race. Later, the games added wrestling, boxing, and races with horses. Only men could take part, and the winners received a simple crown made of olive leaves. The modern Olympic Games began in 1896 in Athens. Today, athletes from more than two hundred countries compete in many different sports."
+ },
+ {
+  "id": "R-CTW-A-133",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "In 1903, the American brothers Orville and Wilbur Wright made the first successful flight in a powered airplane. Before that, they had owned a bicycle shop and built bicycles by hand. They studied how birds turn in the air and tested many wing shapes. Their first flight lasted only twelve seconds and covered about thirty-seven meters. Later that day, they made longer flights. Few people believed the news at first. However, within a few years, airplanes were flying across countries and, later, across oceans."
+ },
+ {
+  "id": "R-CTW-A-134",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Camels are well suited to life in the desert. They can travel for many days without drinking water. Many people believe that a camel stores water in its hump, but this is not true. The hump is mostly fat, which the animal can use for energy when food is hard to find. Camels also have long eyelashes and can close their noses to keep out sand. Their wide feet help them walk on soft ground without sinking. For thousands of years, people have used camels to carry goods across deserts."
+ },
+ {
+  "id": "R-CTW-A-135",
+  "level": "A",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Chocolate is made from the seeds of the cacao tree. These trees grow in warm, wet places near the equator. People in Central America were drinking chocolate thousands of years ago. However, their drink was bitter, not sweet, and they sometimes added spices to it. When chocolate arrived in Europe, people began to mix it with sugar. Much later, factories learned how to make solid chocolate bars. Today, most of the cacao in the world comes from countries in West Africa."
+ },
+ {
+  "id": "R-CTW-A-136",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "Lighthouses have helped sailors find their way at night for more than two thousand years. They are usually built on high ground near rocks or dangerous coasts. In the past, the light came from a fire or from oil lamps, and a keeper lived in the lighthouse to look after it. Each lighthouse had its own pattern of flashes, so sailors could tell which one they were seeing. Today, most lighthouses work automatically, and ships also use satellite systems to know their position."
+ },
+ {
+  "id": "R-CTW-A-137",
+  "level": "A",
+  "topic": "Art and music",
+  "src": "claude",
+  "text": "Drums are among the oldest musical instruments in the world. People have made them from wood, clay, and animal skins for thousands of years. A drum makes a sound when someone hits its surface and makes it shake. Large drums usually make deep sounds, while small drums make higher sounds. In many cultures, drums were used not only for music but also for sending messages over long distances. Today, drums are an important part of many kinds of music, from rock to traditional dance."
+ },
+ {
+  "id": "R-CTW-B-126",
+  "level": "B",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Many animals that live in the deep ocean are able to produce their own light, a process known as bioluminescence. The light comes from a chemical reaction inside special cells, and it produces very little heat. Animals use this ability for different purposes. Some fish have glowing parts that attract smaller animals close enough to be eaten. Others release a sudden flash of light to confuse predators and escape. Because sunlight cannot reach the deepest parts of the sea, bioluminescence is one of the main sources of light there."
+ },
+ {
+  "id": "R-CTW-B-127",
+  "level": "B",
+  "topic": "History",
+  "src": "claude",
+  "text": "The Silk Road was not a single road but a network of trade routes connecting China with the Mediterranean world. Merchants rarely traveled the entire distance themselves; instead, goods passed through many hands, and prices rose at each stage of the journey. Although silk gave the network its name, traders also carried spices, glass, metals, and paper. Equally important were the ideas that moved along these routes. Religions, technologies, and artistic styles spread from one region to another, influencing cultures far from where they began."
+ },
+ {
+  "id": "R-CTW-B-128",
+  "level": "B",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Many airlines and hotels now change their prices several times a day, a practice known as dynamic pricing. Computer programs monitor demand and raise prices when many customers are searching for the same dates. When demand is low, prices fall in order to fill empty seats or rooms. Companies argue that this system uses their resources more efficiently. Customers, however, often find it frustrating, because two people may pay very different amounts for the same service. As a result, some regulators have begun to examine whether such pricing is always fair."
+ },
+ {
+  "id": "R-CTW-B-129",
+  "level": "B",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "The octopus is considered one of the most intelligent animals without a backbone. In laboratory studies, octopuses have learned to open jars, find their way through simple mazes, and recognize individual people. Unlike humans, however, an octopus has most of its nerve cells in its arms rather than in its brain. Each arm can therefore react to touch and taste with a certain degree of independence. Scientists are interested in this unusual design because it shows that complex behavior can develop in very different ways."
+ },
+ {
+  "id": "R-CTW-B-130",
+  "level": "B",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Vaccines protect people by training the immune system to recognize a disease before a real infection occurs. Most vaccines contain a weakened or inactive form of a germ, or only one of its parts. When the body detects this material, it produces antibodies and special cells that remember the threat. If the person later meets the real germ, the immune system can respond much faster. Some vaccines provide protection for life, while others require booster doses because their effect becomes weaker over time."
+ },
+ {
+  "id": "R-CTW-B-131",
+  "level": "B",
+  "topic": "History",
+  "src": "claude",
+  "text": "The great pyramids of Egypt were built more than four thousand years ago as tombs for powerful kings. For a long time, many people believed that they were built by slaves. However, archaeologists have found the remains of villages where the workers lived, together with bakeries and evidence of medical care. These discoveries suggest that the builders were paid laborers who worked in organized teams. Historians are still studying how the enormous stone blocks were moved, but ramps and sledges probably played an important role."
+ },
+ {
+  "id": "R-CTW-B-132",
+  "level": "B",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Children learn many behaviors simply by watching other people. In a famous series of experiments, children observed an adult hitting a large plastic doll. When they were later left alone with the doll, many of them copied the actions of the adult closely. Children who had not seen the adult behave aggressively were much less likely to do so. The psychologist Albert Bandura used these results to argue that learning does not always require direct rewards or punishments."
+ },
+ {
+  "id": "R-CTW-B-133",
+  "level": "B",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "Solar panels convert sunlight directly into electricity. Each panel contains many cells made of silicon, a material that releases electrons when light strikes it. The movement of these electrons creates an electric current, which can be used immediately or stored in batteries. The amount of electricity a panel produces depends on its angle, the weather, and the length of the day. Although panels were once very expensive, their price has fallen sharply, and they are now common on homes and businesses around the world."
+ },
+ {
+  "id": "R-CTW-B-134",
+  "level": "B",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "Noise-cancelling headphones reduce unwanted sound by creating sound of their own. Small microphones on the outside of the headphones continuously measure the noise around the listener. A tiny computer then produces a sound wave that is the exact opposite of the incoming noise. When the two waves meet, they largely cancel each other out, a process known as destructive interference. This technique works best for steady, low sounds such as engine noise, which is why these headphones are popular with airplane passengers."
+ },
+ {
+  "id": "R-CTW-B-135",
+  "level": "B",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Crowdfunding allows people to raise money for a project by collecting small contributions from a large number of supporters, usually through the internet. Instead of persuading a bank or a few wealthy investors, the creator presents the idea directly to the public. In return, supporters may receive an early version of the product or simply the satisfaction of helping. This approach can also show whether there is real demand before production begins. However, many campaigns fail to reach their goal, and some successful projects are delivered late or not at all."
+ },
+ {
+  "id": "R-CTW-C-126",
+  "level": "C",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Gentrification refers to the process by which wealthier residents move into a previously low-income neighborhood, gradually transforming its character. New investment often brings better housing and services to the area, and crime rates may fall. Yet rising rents and property values may force long-term residents to relocate, particularly those who do not own their homes. Researchers disagree about how frequently such displacement occurs, partly because people who leave a neighborhood are difficult to track. What is less disputed is that the benefits of neighborhood change are rarely distributed equally among existing and incoming residents."
+ },
+ {
+  "id": "R-CTW-C-127",
+  "level": "C",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "The hypothesis of linguistic relativity holds that the language a person speaks influences the way he or she perceives and thinks about the world. Early versions of the idea claimed that language strictly determines thought, a position that most researchers now reject. More recent studies, however, have found subtler effects. Speakers of languages that distinguish two shades of blue with separate words, for instance, tend to discriminate between those shades slightly faster. Such findings suggest that language may shape attention and memory without imposing absolute limits on what people can conceive."
+ },
+ {
+  "id": "R-CTW-C-128",
+  "level": "C",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Circadian rhythms are internal cycles of approximately twenty-four hours that regulate sleep, body temperature, hormone release, and other physiological processes. Although these rhythms are generated within the body, they are continuously adjusted by external signals, the most important of which is light. Exposure to bright light in the evening, for instance, can delay the release of melatonin, a hormone that promotes sleep. When daily schedules conflict with internal timing, as in shift work or rapid travel across time zones, people often experience fatigue, reduced concentration, and digestive problems."
+ },
+ {
+  "id": "R-CTW-C-129",
+  "level": "C",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Groupthink describes a pattern in which the desire for harmony within a group overrides a realistic evaluation of alternatives. Members who privately doubt a proposal may remain silent, assuming that others share the majority view or fearing that disagreement will be perceived as disloyalty. The resulting appearance of unanimity reinforces the confidence of the group and discourages further scrutiny. To reduce this risk, organizations sometimes assign a member to argue deliberately against the prevailing position or invite outside experts to challenge their assumptions before a final decision is made."
+ },
+ {
+  "id": "R-CTW-C-130",
+  "level": "C",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Loss aversion describes the tendency for people to feel the pain of a loss more intensely than the pleasure of an equivalent gain. In experiments, many participants refuse a bet on a coin toss in which they could win somewhat more than they could lose, even though accepting it would be profitable on average. Some studies suggest that losses weigh roughly twice as heavily as gains. Marketers exploit this tendency by framing offers in terms of what customers might miss, while policymakers have used it to design programs that encourage saving."
+ },
+ {
+  "id": "R-CTW-C-131",
+  "level": "C",
+  "topic": "History",
+  "src": "claude",
+  "text": "Oral history collects the recollections of people who witnessed past events, often preserving perspectives that are absent from official documents. Historians value such testimony because it can reveal how ordinary individuals experienced and interpreted major developments. Nevertheless, memory is not a fixed record; it is reconstructed each time it is recalled and may be influenced by later knowledge, public narratives, or the circumstances of the interview itself. For this reason, careful researchers compare oral accounts with other sources rather than treating them as entirely reliable or entirely suspect."
+ },
+ {
+  "id": "R-CTW-C-132",
+  "level": "C",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "Astronomers have long observed that galaxies rotate faster than their visible matter alone could explain. If only the stars and gas that we can detect were present, the outer regions of many galaxies should fly apart. To account for this discrepancy, scientists propose the existence of dark matter, an invisible substance that neither emits nor absorbs light but exerts gravitational force. Although its effects appear in many independent observations, dark matter has never been detected directly, and its precise nature remains one of the central unsolved problems in physics."
+ },
+ {
+  "id": "R-CTW-C-133",
+  "level": "C",
+  "topic": "Art and music",
+  "src": "claude",
+  "text": "Minimalist music, which emerged in the United States during the 1960s, is built from short musical patterns repeated many times with gradual variation. Its composers deliberately rejected the complexity of much contemporary concert music in favor of steady pulses and clear harmonies. Listeners who expect constant development may initially find the repetition monotonous. Yet attentive listening often reveals subtle shifts, as patterns move slightly out of alignment and create new combinations. In this sense, the style invites a different kind of attention rather than simply requiring less of it."
+ },
+ {
+  "id": "R-CTW-C-134",
+  "level": "C",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Epigenetics studies changes in how genes are expressed that do not involve alterations to the underlying DNA sequence. Chemical tags attached to DNA or to the proteins that package it can make particular genes more or less accessible to the machinery of the cell. These modifications help explain how cells with identical genetic material develop into tissues as different as skin and muscle. Some epigenetic patterns respond to environmental factors such as diet or stress, although claims that such changes are routinely inherited across human generations remain controversial."
+ },
+ {
+  "id": "R-CTW-C-135",
+  "level": "C",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Moral hazard occurs when people take greater risks because they are protected from the consequences of those risks. An individual with comprehensive car insurance, for example, may drive slightly less cautiously, since the insurer will bear much of the cost of an accident. Insurers attempt to limit this behavior through deductibles, which require policyholders to pay part of any loss themselves. The concept is also applied to financial markets, where critics argue that rescuing failing banks may encourage other institutions to pursue excessively risky strategies in the future."
  }
 ]
