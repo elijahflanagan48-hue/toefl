@@ -31196,5 +31196,1253 @@
    "Purpose",
    "Inference"
   ]
+ },
+ {
+  "id": "L-ANN-B-114",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-114",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-114.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, students. New student ID photos will be taken in the Student Center on Tuesday and Wednesday, from ten to four. If you lost your card or need a new picture, a replacement costs five dollars. First-year students receive their first card for free. Please bring a government ID, and do not wear anything that covers your face, such as sunglasses or a hat. Cards are printed while you wait, and the whole process takes only about five minutes."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Who can get an ID card at no cost?",
+    "opts": [
+     "Students who lost their old cards",
+     "Students who bring a government ID",
+     "Students in their first year",
+     "Students who come before ten o'clock"
+    ]
+   },
+   {
+    "stem": "Why should students avoid wearing sunglasses?",
+    "opts": [
+     "The picture must show their faces",
+     "Sunglasses are not allowed in the building",
+     "The camera cannot take dark pictures",
+     "They must be photographed outdoors"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*First-year students receive their first card for free*. A — потерявшие карту платят пять долларов; B — документ нужен всем, это не льгота; D — часы работы никак не связаны с оплатой",
+   "*do not wear anything that covers your face, such as sunglasses or a hat*. B — в здании очки не запрещены; C — о качестве камеры речи нет; D — фотографируют внутри Student Center"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-ANN-B-115",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-115",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-115.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Good afternoon. Next week is Wellness Week on campus. Each day, there will be a free activity to help students manage stress. On Monday, there is a yoga class on the lawn. Tuesday brings a pet therapy event with trained dogs, and on Wednesday, counselors will lead a short talk about healthy sleep. No registration is required, except for the Thursday cooking class, which is limited to twenty people. You can sign up for it on the university website."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mostly about?",
+    "opts": [
+     "A week of free activities for students",
+     "A new counseling center on campus",
+     "A cooking class for twenty people",
+     "A contest between student groups"
+    ]
+   },
+   {
+    "stem": "Which activity requires students to sign up?",
+    "opts": [
+     "The Thursday cooking class",
+     "The Monday yoga class",
+     "The Tuesday event with dogs",
+     "The Wednesday talk about sleep"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*Next week is Wellness Week on campus*. B — центр консультаций не открывается; C — кулинарный класс — лишь одно из событий; D — соревнования между группами нет",
+   "*No registration is required, except for the Thursday cooking class*. B — на йогу записываться не нужно; C — встреча с собаками без записи; D — беседа про сон без записи"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-116",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-116",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-116.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F",
+  "words": 80,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "This is a reminder from Student Services. Every semester, hundreds of items are left in classrooms and in the library. Anything found before November first is kept at the lost-and-found desk in the Student Center. Items that are not claimed by December fifteenth will be given to local charities. Clothing will go to a shelter, and electronic devices will be cleaned and donated to a school. To claim an item, describe it to the staff and show your student ID."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What will happen to unclaimed items after December fifteenth?",
+    "opts": [
+     "They will be sold at a campus sale",
+     "They will be thrown away",
+     "They will be returned to classrooms",
+     "They will be given to charities"
+    ]
+   },
+   {
+    "stem": "What must students do to claim an item?",
+    "opts": [
+     "Fill out a form online",
+     "Pay a small storage fee",
+     "Bring a person who saw them lose it",
+     "Describe it and show a student ID"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*Items that are not claimed by December fifteenth will be given to local charities*. A — продажи на территории кампуса нет; B — выбрасывать вещи не будут; C — в аудитории их не вернут",
+   "*describe it to the staff and show your student ID*. A — анкета онлайн не упоминается; B — платы за хранение нет; C — свидетели не нужны"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-117",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-117",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-117.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Students, starting next semester, the library will change its printing policy. Until now, printing has been unlimited and free. Because paper use has doubled in three years, each student will receive two hundred free pages per semester. After that, additional pages will cost five cents each. Students who need more pages for their classes may apply for an exemption through their department. The library expects the change to reduce waste, and the savings will pay for new study spaces."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why is the library changing its printing policy?",
+    "opts": [
+     "Paper use has increased too much",
+     "The printers need to be replaced",
+     "Students asked for cheaper printing",
+     "The departments want to sell paper"
+    ]
+   },
+   {
+    "stem": "What can students do if they need more than two hundred pages?",
+    "opts": [
+     "Buy paper from the campus bookstore",
+     "Ask their department for an exemption",
+     "Pay more than five cents a page",
+     "Print at copy shops off campus"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*Because paper use has doubled in three years*. B — замена принтеров не упоминается; C — студенты ничего подобного не просили; D — кафедры бумагу не продают",
+   "*Students who need more pages for their classes may apply for an exemption through their department*. A — покупать бумагу в магазине не предлагают; C — цена сверх лимита пять центов, не больше; D — печатать вне кампуса не нужно"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-118",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-118",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-118.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 78,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, everyone. Beginning Monday, the main walkway between the Science Hall and the library will be closed for six weeks while workers replace underground water pipes. Pedestrians should use the path beside the parking lot, which adds about five minutes to the walk. Because the work will be noisy, library staff are moving the quiet study area to the second floor. The Disability Services office will provide a golf cart for students who have trouble walking longer distances."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why will the walkway be closed?",
+    "opts": [
+     "The library is being enlarged",
+     "The path needs new paint and lights",
+     "Workers will replace water pipes",
+     "A parking lot will be built there"
+    ]
+   },
+   {
+    "stem": "What can be inferred about the library?",
+    "opts": [
+     "It will close for the six weeks",
+     "Construction noise could disturb studying",
+     "Its second floor will also be under repair",
+     "Fewer students will use it this term"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*workers replace underground water pipes*. A — здание библиотеки не расширяют; B — краска и освещение не упоминаются; D — парковка уже есть рядом с дорожкой",
+   "*Because the work will be noisy, library staff are moving the quiet study area to the second floor*. A — библиотека продолжает работать; C — второй этаж как раз подходит для тишины; D — о числе посетителей речи нет"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-ANN-C-119",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-119",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-119.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2",
+  "words": 85,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Dining Services has announced two changes for next semester. First, the unlimited meal plan will be replaced by a plan with a fixed number of meals each week. Many students told us that they wasted food because they felt they had to eat on campus every day. Second, the cafeteria will stay open until midnight on weekdays. Students who prefer the old plan can keep it if they sign a request form before the end of this month. Forms are available at the dining office."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why is the unlimited plan being replaced?",
+    "opts": [
+     "It was too expensive for the university",
+     "Fewer students bought it last year",
+     "Many students wasted food",
+     "The cafeteria will close earlier"
+    ]
+   },
+   {
+    "stem": "How can students keep their current plan?",
+    "opts": [
+     "Ask for a refund at the dining office",
+     "Buy extra meals every week",
+     "Sign a form before the month ends",
+     "Eat in the cafeteria after midnight"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2
+  ],
+  "explain": [
+   "*Many students told us that they wasted food*. A — о стоимости для университета речи нет; B — о числе покупателей речи нет; D — столовая, наоборот, будет работать дольше",
+   "*can keep it if they sign a request form before the end of this month*. A — возврат денег не упоминается; B — дополнительные обеды не покупают; D — ночные часы не связаны с планом"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-124",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-124",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-124.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2, Woman = TOEFL CA-F",
+  "words": 85,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a teaching assistant."
+   },
+   {
+    "who": "Man",
+    "text": "Hi, I'm in your Thursday lab section. Do you have a minute to talk about the lab report?"
+   },
+   {
+    "who": "Woman",
+    "text": "Of course. What's your question?"
+   },
+   {
+    "who": "Man",
+    "text": "I'm not sure how long the discussion section should be."
+   },
+   {
+    "who": "Woman",
+    "text": "About one page. Explain what your results mean and why the experiment might have had errors."
+   },
+   {
+    "who": "Man",
+    "text": "Should I include the graphs there, too?"
+   },
+   {
+    "who": "Woman",
+    "text": "No, put the graphs in the results section and just refer to them. And please send the report as a PDF by Friday at noon."
+   },
+   {
+    "who": "Man",
+    "text": "Got it. Thank you."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the student talk to the teaching assistant?",
+    "opts": [
+     "He has a question about a report",
+     "He missed the lab on Thursday",
+     "He wants to change his lab section",
+     "He needs help with the experiment"
+    ]
+   },
+   {
+    "stem": "Where should the graphs go?",
+    "opts": [
+     "In the discussion section",
+     "On a separate last page",
+     "In the results section",
+     "At the front of the report"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2
+  ],
+  "explain": [
+   "*Do you have a minute to talk about the lab report?* B — он ходит на занятие по четвергам, а не пропустил его; C — о смене группы речи нет; D — вопрос про отчёт, а не про сам эксперимент",
+   "*put the graphs in the results section and just refer to them*. A — в обсуждении на них только ссылаются; B — отдельной страницы не предлагают; D — в начало отчёта их не ставят"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-125",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-125",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-125.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F, Man = TOEFL US-M2",
+  "words": 86,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Woman",
+    "text": "Have you picked your elective for next semester? Registration closes tomorrow."
+   },
+   {
+    "who": "Man",
+    "text": "I'm torn between Introduction to Film and Environmental Ethics."
+   },
+   {
+    "who": "Woman",
+    "text": "Film sounds fun. I took it last year, and there's a lot of reading before every class, plus a paper at the end."
+   },
+   {
+    "who": "Man",
+    "text": "That's a lot. What about Environmental Ethics?"
+   },
+   {
+    "who": "Woman",
+    "text": "There's no paper, but there are three exams. And the class meets at eight in the morning."
+   },
+   {
+    "who": "Man",
+    "text": "Eight? I'm not a morning person. I think I'll take the film class and just plan my time carefully."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the man have?",
+    "opts": [
+     "He cannot find a class for his schedule",
+     "He missed the registration period",
+     "He is not sure he wants to study film",
+     "He cannot decide between two classes"
+    ]
+   },
+   {
+    "stem": "Why does the man choose the film class?",
+    "opts": [
+     "He would rather not attend an early class",
+     "The film class has less reading than the other one",
+     "The woman strongly recommended the film class",
+     "The film class has no paper at the end"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0
+  ],
+  "explain": [
+   "*I'm torn between Introduction to Film and Environmental Ethics*. A — подходящее по времени занятие он не ищет; B — регистрация закрывается только завтра; C — про кино он как раз склоняется",
+   "*Eight? I'm not a morning person. I think I'll take the film class*. B — чтения в киноклассе много; C — женщина ничего не советует, а лишь описывает; D — в киноклассе есть итоговая работа"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-B-126",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-126",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-126.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2, Man = TOEFL AU-M3",
+  "words": 85,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and an outdoor center worker."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi, I'd like to borrow a tent for the weekend. Is that possible?"
+   },
+   {
+    "who": "Man",
+    "text": "Sure. Do you have your student ID? And how many people will be in the tent?"
+   },
+   {
+    "who": "Woman",
+    "text": "Three of us, so I need a three-person tent."
+   },
+   {
+    "who": "Man",
+    "text": "We have one left. It's free for students, but there's a twenty-dollar deposit. You'll get it back when you return the tent clean and dry."
+   },
+   {
+    "who": "Woman",
+    "text": "What if it rains?"
+   },
+   {
+    "who": "Man",
+    "text": "Then let it dry at home before you bring it back. Otherwise, you'll lose part of the deposit."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the woman want to do?",
+    "opts": [
+     "Join an outdoor club at the center",
+     "Buy camping equipment at a discount",
+     "Reserve a campsite for her friends",
+     "Borrow a tent for a trip"
+    ]
+   },
+   {
+    "stem": "What must the woman do to get her whole deposit back?",
+    "opts": [
+     "Bring it back before Friday",
+     "Return the tent clean and dry",
+     "Pay a small fee for each day",
+     "Return it with a friend's student ID"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*I'd like to borrow a tent for the weekend*. A — о вступлении в клуб речи нет; B — покупать она ничего не собирается; C — место для лагеря она не бронирует",
+   "*You'll get it back when you return the tent clean and dry*. A — срок возврата не называется; C — аренда для студентов бесплатна; D — чужой студенческий не нужен"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-127",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-127",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-127.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F, Man = TOEFL CA-M",
+  "words": 95,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Hayes, I'd like to do an independent study on urban gardens next semester. Would you supervise it?"
+   },
+   {
+    "who": "Man",
+    "text": "It's an interesting topic, but my schedule is full. What would you want to study?"
+   },
+   {
+    "who": "Woman",
+    "text": "I want to compare vegetable yields in community gardens with different soil types."
+   },
+   {
+    "who": "Man",
+    "text": "That's a good start, but it's too broad for one semester. Collecting data takes time, and the growing season is short."
+   },
+   {
+    "who": "Woman",
+    "text": "So should I focus on just one soil type?"
+   },
+   {
+    "who": "Man",
+    "text": "Better to choose two types and one vegetable. If you write a one-page proposal by next week, I'll reconsider."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the student ask the professor to do?",
+    "opts": [
+     "Teach a class about urban gardens",
+     "Lend her tools for planting vegetables",
+     "Recommend her for a summer job",
+     "Supervise her research project"
+    ]
+   },
+   {
+    "stem": "Why does the professor suggest a smaller project?",
+    "opts": [
+     "Community gardens do not allow research",
+     "He wants her to choose an easier subject",
+     "Soil types are hard to find in the city",
+     "The time for collecting data is limited"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*Would you be willing to supervise it?* A — новый курс он вести не должен; B — об инструментах речи нет; C — о работе на лето речи нет",
+   "*Collecting data takes time, and the growing season is short*. A — запрета на исследования в садах нет; B — дело не в лёгкости темы; C — о поиске видов почвы речи нет"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-128",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-128",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-128.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M, Woman = TOEFL AU-F3",
+  "words": 94,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "Did you sign up for your research credits yet? I need four hours for Psychology 101."
+   },
+   {
+    "who": "Woman",
+    "text": "I've done two already. One was a questionnaire about sleep, and the other was a reaction-time game."
+   },
+   {
+    "who": "Man",
+    "text": "How long did they take?"
+   },
+   {
+    "who": "Woman",
+    "text": "The questionnaire took thirty minutes, but the game took almost an hour, because the researchers explained the study afterward."
+   },
+   {
+    "who": "Man",
+    "text": "Why did they wait until the end?"
+   },
+   {
+    "who": "Woman",
+    "text": "If participants knew the purpose beforehand, they might change their behavior, and the results wouldn't be reliable."
+   },
+   {
+    "who": "Man",
+    "text": "That makes sense. I'll sign up for the sleep one. Short and simple."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why do the researchers explain the study afterward?",
+    "opts": [
+     "They need extra time to prepare the final results",
+     "Knowing the goal earlier could change behavior",
+     "Participants ask for more information",
+     "They want to keep the sessions short"
+    ]
+   },
+   {
+    "stem": "What can be inferred about the man?",
+    "opts": [
+     "He has already finished his research hours",
+     "He plans to study sleep in his own classes",
+     "He prefers activities that take less time",
+     "He has taken part in the reaction game"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*If participants knew the purpose beforehand, they might change their behavior*. A — результаты они готовят не в это время; C — участники сами не просят объяснений; D — объяснение как раз делает занятие длиннее",
+   "*I'll sign up for the sleep one, then. Short and simple*. A — ему ещё нужны все четыре часа; B — о собственных занятиях про сон речи нет; D — про игру ему только рассказала девушка"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-C-129",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-129",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-129.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL US-M2",
+  "words": 99,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and an academic advisor."
+   },
+   {
+    "who": "Woman",
+    "text": "I took a statistics course at a community college last summer. Does it count toward my major?"
+   },
+   {
+    "who": "Man",
+    "text": "Let me check. Do you have the syllabus and your transcript?"
+   },
+   {
+    "who": "Woman",
+    "text": "I brought the transcript, but I'm not sure I kept the syllabus."
+   },
+   {
+    "who": "Man",
+    "text": "Without the syllabus, the department may not approve it. They compare the topics with our own course."
+   },
+   {
+    "who": "Woman",
+    "text": "I can email my old professor. Would that work?"
+   },
+   {
+    "who": "Man",
+    "text": "That would be ideal. And if the courses are too different, you may still receive general credit, which counts toward graduation but not toward your major."
+   },
+   {
+    "who": "Woman",
+    "text": "So at least it wouldn't be wasted."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the student need to get from her old professor?",
+    "opts": [
+     "A letter saying that she passed",
+     "A description of what it covered",
+     "A copy of her final examination",
+     "Permission to take the class again"
+    ]
+   },
+   {
+    "stem": "What would general credit mean for the student?",
+    "opts": [
+     "The course would meet a major requirement",
+     "She would not have to take any more classes",
+     "She would pay less tuition next term",
+     "The course would count toward graduation only"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*Without the syllabus, the department may not approve it*. A — об успешной сдаче говорит ведомость, а не письмо; C — экзамен никто не просит; D — пересдавать курс она не собирается",
+   "*general credit, which counts toward graduation but not toward your major*. A — для специальности такой курс не засчитают; B — остальные занятия она всё равно проходит; C — о плате за обучение речи нет"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-106",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-106",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-106.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2",
+  "words": 189,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a marine biology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will talk about bioluminescence, which is the ability of living things to produce their own light. Most bioluminescent animals live in the ocean, and many of them live in the deep sea, where sunlight never reaches. The light is made by a chemical reaction inside the animal's body, and it produces very little heat. In the dark ocean, even a small light can be seen from far away, which makes it very useful. Animals use this light for several reasons. The anglerfish, for example, has a glowing piece of flesh that hangs in front of its mouth. Small fish swim toward the light, and the anglerfish catches them. Other animals use light for defense. Some squid release a cloud of glowing liquid, and while a predator is confused, the squid swims away. A third use is communication. Fireflies, which live on land, flash in special patterns so that males and females can find each other. Scientists are interested in bioluminescence for another reason. A protein from a glowing jellyfish is now used in laboratories to mark cells, so researchers can watch how diseases spread inside the body."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "Why the deep sea has no sunlight",
+     "How living things make and use light",
+     "How fish find food in dark water",
+     "Which animals are dangerous to humans"
+    ]
+   },
+   {
+    "stem": "How does the anglerfish catch food?",
+    "opts": [
+     "It sprays a cloud of bright liquid",
+     "It attracts small fish with a glowing part",
+     "It flashes in special patterns like a firefly",
+     "It swims quickly toward the sunlight"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention squid?",
+    "opts": [
+     "To show how animals find partners",
+     "To explain how light creates heat",
+     "To give an example of defense",
+     "To compare them with jellyfish"
+    ]
+   },
+   {
+    "stem": "Why are scientists interested in a protein from a jellyfish?",
+    "opts": [
+     "It lets them grow healthy fish in a research laboratory",
+     "It produces heat for scientific tools",
+     "It protects cells from disease",
+     "It helps them see what happens inside the body"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1,
+   2,
+   3
+  ],
+  "explain": [
+   "*bioluminescence, which is the ability of living things to produce their own light*. A — отсутствие света в глубинах — лишь фон; C — поиск пищи — лишь один пример использования света; D — опасные для людей животные не обсуждаются",
+   "*a glowing piece of flesh that hangs in front of its mouth*. A — светящуюся жидкость выпускает кальмар; C — вспышками общаются светлячки; D — солнечный свет в глубине не доходит",
+   "*Other animals use light for defense. Some squid release a cloud of glowing liquid*. A — партнёров по свету ищут светлячки; B — тепла свет почти не даёт; D — с медузами кальмаров не сравнивают",
+   "*to mark cells, so researchers can watch how diseases spread inside the body*. A — разведение рыбы не упоминается; B — тепла белок не даёт; C — от болезней он не защищает, а лишь помечает клетки"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-107",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-107",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-107.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 191,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an archaeology class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will talk about radiocarbon dating, a method that archaeologists use to find the age of ancient objects. It was developed in the nineteen forties, and it changed archaeology completely. It works because all living things take in carbon from the air or from their food. Most of this carbon is stable, but a tiny part of it is a radioactive form called carbon-fourteen. While an animal or a plant is alive, the amount of carbon-fourteen in its body stays about the same. When it dies, it stops taking in new carbon, and the carbon-fourteen slowly breaks down. It takes about fifty-seven hundred years for half of it to disappear. This number is called the half-life, and it is the key to the whole method. By measuring how much is left in a bone or a piece of wood, scientists can calculate when the organism died. The method has limits, though. After about fifty thousand years, too little carbon-fourteen remains to measure. Also, it cannot date stone or metal, because those materials were never alive. For this reason, archaeologists often combine radiocarbon dating with other methods to check their results."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "How plants take in carbon from the air",
+     "A way to measure the age of old objects",
+     "Why some materials break down quickly",
+     "How archaeologists find ancient bones"
+    ]
+   },
+   {
+    "stem": "What happens to carbon-fourteen after an organism dies?",
+    "opts": [
+     "The organism keeps taking in more",
+     "It becomes part of the soil at once",
+     "It gradually breaks down",
+     "It increases for a few thousand years"
+    ]
+   },
+   {
+    "stem": "Why can radiocarbon dating not be used on stone?",
+    "opts": [
+     "Stone was never a living thing",
+     "Stone is too old to measure",
+     "Stone contains too much carbon",
+     "Stone breaks down too quickly"
+    ]
+   },
+   {
+    "stem": "Why do archaeologists often use other methods too?",
+    "opts": [
+     "Because the carbon method is very expensive",
+     "Because other methods are always more accurate",
+     "Because most objects are younger than expected",
+     "To check what the carbon method shows"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2,
+   0,
+   3
+  ],
+  "explain": [
+   "*radiocarbon dating, a method that archaeologists use to find the age of ancient objects*. A — поглощение углерода растениями — лишь часть объяснения; C — распад материалов — лишь деталь метода; D — поиск костей не обсуждается",
+   "*When it dies, it stops taking in new carbon, and the carbon-fourteen slowly breaks down*. A — после смерти новый углерод не поступает; B — в почву он мгновенно не переходит; D — количество не растёт, а убывает",
+   "*it cannot date stone or metal, because those materials were never alive*. B — дело не в возрасте камня; C — много углерода в камне не упоминается; D — камень не разрушается быстро",
+   "*archaeologists often combine radiocarbon dating with other methods to check their results*. A — о цене метода речи нет; B — другие методы не названы всегда точнее; C — возраст находок не обсуждается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-B-108",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-108",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-108.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F",
+  "words": 191,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a physics class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today I want to explain something that seems ordinary but is actually unusual: ice floats on water. For almost every other substance, the solid form is denser than the liquid form, so the solid sinks. Water behaves differently. As water cools, its molecules move closer together, and the water becomes denser, until it reaches about four degrees Celsius. Below that temperature, something strange happens. The molecules begin to arrange themselves in a regular pattern with empty spaces between them. This pattern takes up more room, so frozen water is less dense than liquid water, and ice floats. Think of a glass of ice water: the ice stays on top instead of falling to the bottom. This fact has important effects in nature. When a lake freezes in winter, the ice forms at the top and works like a lid, which keeps the water underneath warmer. Because of this, fish and other organisms can survive the winter in the deeper water. If ice sank instead, lakes could freeze from the bottom up, and many living things would not survive. Water's strange behavior is one reason our planet can support so much life."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is unusual about water?",
+    "opts": [
+     "Its molecules stop moving at four degrees Celsius",
+     "It freezes more slowly than other liquids",
+     "Its solid form is lighter than its liquid form",
+     "Its liquid form sinks in other liquids"
+    ]
+   },
+   {
+    "stem": "What happens to water below about four degrees Celsius?",
+    "opts": [
+     "Its molecules begin to move much faster than before",
+     "Its molecules form a pattern that needs more space",
+     "Its molecules move closer together",
+     "It begins to sink to the bottom"
+    ]
+   },
+   {
+    "stem": "Why does ice on a lake help fish survive the winter?",
+    "opts": [
+     "It blocks all light from entering",
+     "It keeps the water below warmer",
+     "It supplies food for deep animals",
+     "It makes the water more dense"
+    ]
+   },
+   {
+    "stem": "What would probably happen if ice were denser than water?",
+    "opts": [
+     "Lakes could freeze from the bottom up",
+     "Fish would live near the surface",
+     "Winters would become much shorter",
+     "Water would never reach four degrees"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1,
+   1,
+   0
+  ],
+  "explain": [
+   "*ice floats on water. For almost every other substance, the solid form is denser*. A — молекулы не останавливаются; B — скорость замерзания не обсуждается; D — о других жидкостях речь не идёт",
+   "*The molecules begin to arrange themselves in a regular pattern with empty spaces between them*. A — молекулы не ускоряются; C — сближаются они до четырёх градусов; D — ниже четырёх градусов вода становится легче",
+   "*the ice forms at the top and works like a lid, which keeps the water underneath warmer*. A — о свете речи нет; C — еды лёд не даёт; D — плотнее вода от льда не становится",
+   "*If ice sank instead, lakes could freeze from the bottom up*. B — о месте жизни рыб речи нет; C — длина зимы не меняется; D — температура воды не зависит от этого"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-109",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-109",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-109.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2",
+  "words": 184,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a botany class."
+   },
+   {
+    "who": "Man",
+    "text": "In this lecture, I want to discuss the relationship between trees and fungi. Most trees have a partner in the soil: a fungus called mycorrhiza. The fungus grows thin threads that extend far beyond the tree's roots. These threads absorb water and minerals, such as phosphorus, and pass them to the tree. In return, the tree gives the fungus sugar, which it produces through photosynthesis. Both sides benefit, which biologists call a mutualistic relationship. Scientists estimate that more than ninety percent of land plants have some form of this partnership. Some researchers have gone further. They have proposed that the fungal threads connect many trees into a network, sometimes nicknamed the wood wide web, and that older trees use it to send nutrients to young seedlings growing in the shade. This idea became very popular, but it is controversial. Critics point out that most evidence comes from laboratory studies, and that it is not clear whether seedlings in a real forest actually survive because of the network. Still, nobody disputes that the basic partnership exists, so the real question is how far it extends."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the lecture mainly about?",
+    "opts": [
+     "A partnership between trees and fungi",
+     "How trees produce sugar in sunlight",
+     "Why seedlings need shade to grow",
+     "Ways to protect forests from disease"
+    ]
+   },
+   {
+    "stem": "What does the tree receive from the fungus?",
+    "opts": [
+     "Sugar for energy",
+     "Water and minerals",
+     "Protection from insects",
+     "Shade for its seedlings"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention critics?",
+    "opts": [
+     "To show that one idea is not fully proven",
+     "To prove that fungi harm young trees",
+     "To explain why laboratories are unreliable",
+     "To argue that the partnership does not exist"
+    ]
+   },
+   {
+    "stem": "What does the professor imply about the wood wide web?",
+    "opts": [
+     "It was discovered in a laboratory last year",
+     "It has been proven in every forest",
+     "Its importance is still being debated",
+     "It has little to do with fungi"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1,
+   0,
+   2
+  ],
+  "explain": [
+   "*the relationship between trees and fungi*. B — фотосинтез упомянут лишь как деталь; C — тень упоминается только для саженцев; D — защита лесов от болезней не обсуждается",
+   "*These threads absorb water and minerals, such as phosphorus, and pass them to the tree*. A — сахар дерево само отдаёт грибу; C — о защите от насекомых речи нет; D — тень грибы не дают",
+   "*it is not clear whether seedlings in a real forest actually survive because of the network*. B — вреда саженцам никто не доказывает; C — лаборатории не называют ненадёжными вообще; D — само партнёрство критики не оспаривают",
+   "*This idea became very popular, but it is controversial*. A — о времени открытия речи нет; B — доказательств для каждого леса нет; D — сеть как раз образована нитями грибов"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-110",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-110",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-110.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F",
+  "words": 185,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Woman",
+    "text": "Scientists who study past climates often work with ice cores. An ice core is a long cylinder of ice drilled from a glacier or an ice sheet, in places such as Antarctica and Greenland. Each year, new snow falls and presses on the layers below, which gradually turn into ice. As a result, the core contains yearly layers, much like the rings of a tree. Those layers hold information. Tiny bubbles of ancient air are trapped in the ice, so researchers can measure how much carbon dioxide the atmosphere contained thousands of years ago. The ice itself also records temperature, because the chemical composition of water changes slightly depending on how cold it was when the snow fell. The longest cores reach back about eight hundred thousand years, and they show that carbon dioxide levels and temperatures rose and fell together during that time. However, ice cores have limitations. Layers at the bottom are squeezed so thinly that it is difficult to separate individual years, and drilling sites exist in only a few regions, so scientists must combine ice cores with other sources of evidence."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main purpose of the lecture?",
+    "opts": [
+     "To describe how glaciers move across land",
+     "To explain how ice records past conditions",
+     "To compare Antarctica with Greenland",
+     "To argue for more drilling in cold regions"
+    ]
+   },
+   {
+    "stem": "How can scientists learn about ancient air?",
+    "opts": [
+     "By measuring the thickness of snow layers",
+     "By counting the rings of a tree",
+     "By testing the water at the surface",
+     "By studying bubbles trapped in ice"
+    ]
+   },
+   {
+    "stem": "Why are the layers at the bottom of a core hard to study?",
+    "opts": [
+     "They are squeezed into very thin sheets",
+     "They are mixed with ancient soil",
+     "They contain too few air bubbles",
+     "They melt as soon as the core is removed"
+    ]
+   },
+   {
+    "stem": "What does the professor imply about ice cores as evidence?",
+    "opts": [
+     "They work best alongside other evidence",
+     "They are less reliable than tree rings",
+     "They are available from every region",
+     "They can only measure temperature"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3,
+   0,
+   0
+  ],
+  "explain": [
+   "*Scientists who study past climates often work with ice cores*. A — движение ледников не описывается; C — сравнения двух регионов нет; D — призыва бурить больше нет",
+   "*Tiny bubbles of ancient air are trapped in the ice*. A — толщина слоёв говорит о годах, а не о воздухе; B — кольца дерева — лишь сравнение; C — о воде с поверхности речи нет",
+   "*Layers at the bottom are squeezed so thinly that it is difficult to separate individual years*. B — о примеси почвы речи нет; C — о количестве пузырьков речи нет; D — таяния при извлечении нет",
+   "*scientists must combine ice cores with other sources of evidence*. B — с кольцами деревьев их не сравнивают по надёжности; C — буровые площадки есть лишь в нескольких регионах; D — они показывают и состав воздуха"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-111",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-111",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-111.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2",
+  "words": 186,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an economics class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will look at one of the most famous examples in game theory, the prisoner's dilemma. Imagine that two suspects are arrested and held in separate rooms. The police offer each one the same deal. If you confess and your partner stays silent, you go free, and your partner receives a long sentence. If both stay silent, each receives a short sentence. If both confess, each receives a medium sentence. Now think about each suspect's choice. Whatever the partner does, confessing gives a better result for the individual. So both confess and receive medium sentences, even though both would have been better off staying silent. This shows that when people act only in their own interest, the outcome can be worse for everyone. This is a classic conflict between individual and group interests. The same pattern appears outside of crime. Two companies may lower their prices to win customers, even though both would earn more if prices stayed high. Researchers have also found that when the game is repeated many times, cooperation becomes more likely, because players can reward or punish each other's earlier choices."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What point does the professor make with the prisoner's dilemma?",
+    "opts": [
+     "Criminals usually refuse to work with the police",
+     "Silence is always the best choice in a conflict",
+     "Self-interest can lead to a worse result for all",
+     "Shorter sentences make suspects confess more"
+    ]
+   },
+   {
+    "stem": "What happens if both suspects confess?",
+    "opts": [
+     "Each receives a short sentence",
+     "Both of them go free",
+     "One receives a long sentence",
+     "Each receives a medium sentence"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention companies lowering their prices?",
+    "opts": [
+     "To explain how police set sentences",
+     "To prove that competition is always harmful",
+     "To describe a different kind of game",
+     "To show the same pattern in business"
+    ]
+   },
+   {
+    "stem": "According to the professor, why does repetition increase cooperation?",
+    "opts": [
+     "Players learn to trust the police",
+     "Players receive shorter sentences each time",
+     "Players can reward or punish earlier choices",
+     "Players can talk before every round"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3,
+   3,
+   2
+  ],
+  "explain": [
+   "*when people act only in their own interest, the outcome can be worse for everyone*. A — отношение преступников к полиции не обсуждается; B — молчание выгодно только при общем выборе; D — длина приговоров не связана с признанием",
+   "*If both confess, each receives a medium sentence*. A — короткий приговор при общем молчании; B — на свободу выходит тот, кто признался, а партнёр молчит; C — долгий срок получает молчащий при признании партнёра",
+   "*The same pattern appears outside of crime*. A — приговоры полиция не назначает; B — о вреде любой конкуренции речи нет; C — это тот же самый пример, а не другая игра",
+   "*players can reward or punish each other's earlier choices*. A — доверие к полиции не обсуждается; B — приговоры от повторов не сокращаются; D — разговоры перед раундом не упоминаются"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Factual"
+  ]
  }
 ]

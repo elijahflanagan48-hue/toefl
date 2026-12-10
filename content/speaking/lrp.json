@@ -913,5 +913,50 @@
    "If a student looks lost, smile and offer to take them to the right building.",
    "At the end, remind everyone that the welcome party begins at six o'clock."
   ]
+ },
+ {
+  "id": "S-LRP-C-062",
+  "level": "C",
+  "title": "Public lecture usher",
+  "scenario": "You are a student usher at a public lecture series. The event coordinator is explaining your duties.",
+  "sentences": [
+   "Please arrive early to open the doors.",
+   "Hand a program to every guest.",
+   "Show every guest to an open seat in the first rows.",
+   "Keep the center aisle clear during the whole event.",
+   "Guests with questions should wait for the microphone to reach them.",
+   "If the hall is full, send extra guests to the overflow room next door.",
+   "After the speaker finishes, thank everyone and collect the programs on the chairs."
+  ]
+ },
+ {
+  "id": "S-LRP-C-063",
+  "level": "C",
+  "title": "Language conversation table leader",
+  "scenario": "You are a student leader at a weekly language conversation table. The program director is explaining how to run the group.",
+  "sentences": [
+   "Welcome everyone and learn their names.",
+   "Start with a simple topic for each round.",
+   "Encourage quiet students to share their opinions.",
+   "Correct mistakes gently, without interrupting the speaker.",
+   "Keep one conversation going at a time so everyone can follow.",
+   "If the group runs out of ideas, ask a question about their hometowns.",
+   "At the end of each meeting, record the number of people who came."
+  ]
+ },
+ {
+  "id": "S-LRP-C-064",
+  "level": "C",
+  "title": "Student government event assistant",
+  "scenario": "You are an assistant at a student government forum. The organizer is explaining your responsibilities.",
+  "sentences": [
+   "Please check the names on the guest list.",
+   "Place a name card on each table.",
+   "Make sure the microphones are working before the forum.",
+   "Give every candidate the same amount of speaking time.",
+   "Collect written questions from the audience for the moderator.",
+   "When time is almost over, hold up the sign that shows the remaining minutes.",
+   "After the forum, help volunteers return the chairs and post a summary online."
+  ]
  }
 ]

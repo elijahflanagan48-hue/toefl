@@ -850,5 +850,41 @@
    "What is one place you would like to visit in the future?",
    "What do you usually pack for a trip?"
   ]
+ },
+ {
+  "id": "S-INT-B-072",
+  "level": "B",
+  "title": "Music and concerts",
+  "scenario": "A campus radio station is interviewing students about music. You will answer four questions from a host.",
+  "questions": [
+   "What kind of music do you listen to most often?",
+   "Do you prefer listening to music alone or with other people? Why?",
+   "Some people say that music helps them study, while others find it distracting. What is your opinion?",
+   "How could the university encourage more students to attend live concerts?"
+  ]
+ },
+ {
+  "id": "S-INT-B-073",
+  "level": "B",
+  "title": "Memorable teachers",
+  "scenario": "A university newsletter is collecting stories about teachers. You will answer four questions from a writer.",
+  "questions": [
+   "Can you describe a teacher who was important to you?",
+   "What qualities make someone a good teacher?",
+   "Some people think teachers should be strict, while others prefer a friendly style. Which do you prefer, and why?",
+   "How can students show their teachers that they appreciate them?"
+  ]
+ },
+ {
+  "id": "S-INT-B-074",
+  "level": "B",
+  "title": "Festivals and local events",
+  "scenario": "A city tourism office is asking students about local events. You will answer four questions from an interviewer.",
+  "questions": [
+   "What is a popular festival or event in your hometown?",
+   "Do you enjoy large events, or do you prefer small gatherings? Why?",
+   "Some people think that festivals bring communities together. Do you agree or disagree?",
+   "How could a university help students take part in events in the city?"
+  ]
  }
 ]
