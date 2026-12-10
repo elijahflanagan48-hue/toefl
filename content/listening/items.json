@@ -37808,5 +37808,797 @@
    "Main Idea",
    "Inference"
   ]
+ },
+ {
+  "id": "L-ANN-B-132",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-132",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-132.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M3",
+  "words": 80,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, students. Registration for intramural sports opens Monday at nine a.m. This term, you can join teams in basketball, volleyball, and soccer. Teams have six to ten players, and you can sign up alone or with friends. If you sign up alone, the recreation office will place you on a team that needs more players. Games are on weekday evenings. There is no fee, but each player must bring a student ID to the first game. Registration closes on Friday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the purpose of the announcement?",
+    "opts": [
+     "To announce the results of last season",
+     "To ask students to coach a team",
+     "To describe a new gym on campus",
+     "To explain how to join campus sports teams"
+    ]
+   },
+   {
+    "stem": "What will the recreation office do for students who sign up alone?",
+    "opts": [
+     "Place them on a team with open spots",
+     "Ask them to find friends first",
+     "Send them to a different sport",
+     "Put them on a waiting list for next term"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0
+  ],
+  "explain": [
+   "*Registration for intramural sports opens Monday*. A — результаты прошлого сезона не объявляются; B — тренеров не ищут; C — новый зал не описывается",
+   "*will place you on a team that needs more players*. B — друзей искать не просят; C — другой спорт не предлагают; D — листа ожидания нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-133",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-133",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-133.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2",
+  "words": 74,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Good afternoon. The campus bookstore will hold its textbook buyback week from Monday to Thursday next week. Bring any finished book from this term to the counter on the second floor. If the store needs the title for next term, you will receive up to half of the original price. Otherwise, you may sell the book on Wednesday to a visiting company, but the price will usually be lower. Please bring your student ID."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mostly about?",
+    "opts": [
+     "A chance to sell used textbooks",
+     "A discount on books for next term",
+     "A change in the bookstore's hours",
+     "A sale of notebooks and school supplies"
+    ]
+   },
+   {
+    "stem": "When will students get the highest price for a book?",
+    "opts": [
+     "When the book has no loose papers",
+     "When the store needs it for next term",
+     "When it is sold on Wednesday",
+     "When the student brings a friend"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*textbook buyback week*. B — скидки на новые книги нет; C — часы работы не меняются; D — тетради не продаются",
+   "*If it does, you will receive up to half of the original price*. A — бумаги влияют не на цену; C — в среду цена обычно ниже; D — друг не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-134",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-134",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-134.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M3",
+  "words": 71,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "This is a reminder for all students in chemistry and biology laboratory courses. Before you can start any lab work, you must complete the online safety training. It takes about forty minutes and includes a short quiz. After you pass the quiz, print the certificate and bring it to your first lab session. Students without a certificate will not be allowed to enter the lab, and the instructor cannot make exceptions."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What must students do before the first lab session?",
+    "opts": [
+     "Finish online training and bring a certificate",
+     "Buy protective glasses from the bookstore",
+     "Meet with the instructor in the lab",
+     "Take a written quiz in the classroom"
+    ]
+   },
+   {
+    "stem": "What will happen if a student does not have a certificate?",
+    "opts": [
+     "The student must repeat the course",
+     "The instructor will give a short quiz",
+     "The student will join a different section",
+     "The student cannot enter the lab"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3
+  ],
+  "explain": [
+   "*complete the online safety training* and *bring it to your first lab session*. B — очки не упоминаются; C — встречи с преподавателем нет; D — тест онлайн, не в аудитории",
+   "*Students without a certificate will not be allowed to enter the lab*. A — повтор курса не упоминается; B — преподаватель исключений не делает; C — другая группа не предлагается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-135",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-135",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-135.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F",
+  "words": 82,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, all students. Beginning next semester, the registrar's office will change how course waitlists work. Under the new system, priority will go first to students who need the course to graduate on time, and then to others by the date they signed up. The office made this change because many seniors were unable to enter required courses. Students on a waitlist should check their university email every day, because they will have only twenty-four hours to accept a seat once it opens."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the purpose of the announcement?",
+    "opts": [
+     "To explain a change in waitlist priorities",
+     "To announce that more sections will be added",
+     "To describe how students can drop a course",
+     "To remind seniors to apply for graduation"
+    ]
+   },
+   {
+    "stem": "Why was the policy changed?",
+    "opts": [
+     "Too many students were dropping courses",
+     "The old system took too long to update",
+     "Seniors could not get into required courses",
+     "Professors asked for smaller classes"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2
+  ],
+  "explain": [
+   "*the registrar's office will change how course waitlists work*. B — новых групп не объявляют; C — отказ от курса не описывается; D — заявка на выпуск не упоминается",
+   "*many seniors were unable to enter required courses*. A — отказы от курсов не упоминаются; B — скорость системы не обсуждается; D — просьб преподавателей нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-136",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-136",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-136.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 84,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Because of the renovation project, the third and fourth floors of the main library will close from January fifth until the end of March. The books on those floors will not be available on the shelves, but students may request them at the first-floor desk, and staff will deliver them within one day. To make up for the lost study space, the library will extend its hours until two a.m. on weekdays and will open the Student Union ballroom as a quiet study area."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the announcement say about books on the closed floors?",
+    "opts": [
+     "They will be moved to the Student Union",
+     "They can be borrowed only after March",
+     "Students can ask staff to bring them",
+     "They will be sold at the front desk"
+    ]
+   },
+   {
+    "stem": "How will the library make up for the lost study space?",
+    "opts": [
+     "By building a second library nearby",
+     "By limiting the number of students inside",
+     "By moving classes to the ballroom",
+     "By staying open longer and adding a quiet room"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3
+  ],
+  "explain": [
+   "*students may request them at the first-floor desk, and staff will deliver them*. A — в Student Union переносят места, а не книги; B — книги доступны по запросу; D — продажи нет",
+   "*extend its hours until two a.m.* and *open the Student Union ballroom as a quiet study area*. A — новая библиотека не строится; B — лимита посетителей нет; C — занятия в зал не переносят"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-137",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-137",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-137.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F",
+  "words": 82,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Seniors, here is an important reminder about graduation. Anyone planning to graduate this spring must submit the graduation application by February fifteenth. After you apply, an advisor will review your record to confirm that you have met all the requirements. If something is missing, you will receive an email, and you will have until the end of March to fix the problem. Late applications will not be accepted, which means that students who miss the deadline will graduate in the following term."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main purpose of the announcement?",
+    "opts": [
+     "To explain how to pay a university fee",
+     "To announce a change in course requirements",
+     "To remind seniors of a graduation deadline",
+     "To invite students to a graduation meeting"
+    ]
+   },
+   {
+    "stem": "What happens if a student's record is missing a requirement?",
+    "opts": [
+     "The application is cancelled at once",
+     "The student must pay the fee a second time",
+     "The student must wait until the following term",
+     "The student must fix it by the end of March"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3
+  ],
+  "explain": [
+   "*must submit the graduation application by February fifteenth*. A — оплата — лишь деталь; B — требования не меняются; D — встречи нет",
+   "*you will have until the end of March to fix the problem*. A — заявку не отменяют сразу; B — второй платы нет; C — ждать семестр нужно только после срока"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-128",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-128",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-128.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3",
+  "words": 180,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will look at hurricanes, huge storms that form over warm ocean water. A hurricane begins when the sun heats the sea, and the warm, wet air above it rises. As this air goes up, cooler air rushes in to take its place, and the whole pattern starts to spin. A hurricane needs sea water that is at least about twenty-six degrees Celsius, which is why these storms form in summer and early autumn. In the center is a calm area called the eye, where the wind is light and the sky is often clear. Around the eye are the strongest winds and the heaviest rain. When a hurricane moves over land, it loses its supply of warm water and slowly weakens. However, the danger does not end right away. Often, sea water pushed ashore by the wind, called a storm surge, does the most damage. Forecasters follow hurricanes with satellites and aircraft, and this gives coastal towns several days to prepare. Each storm is also given a short personal name, which makes warnings easier to understand and remember."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why hurricanes happen more often in winter",
+     "How hurricanes form and why they are dangerous",
+     "How aircraft are built to fly through storms",
+     "Which coastal towns have been hit most often"
+    ]
+   },
+   {
+    "stem": "What does a hurricane need in order to form?",
+    "opts": [
+     "A strong wind blowing from the land",
+     "A large mountain near the coast",
+     "Sea water that is warm enough",
+     "Cold air that stays near the ground"
+    ]
+   },
+   {
+    "stem": "Why does a hurricane weaken over land?",
+    "opts": [
+     "It no longer has warm sea water",
+     "The wind from the ocean becomes stronger",
+     "The eye grows larger and calmer",
+     "Forecasters send aircraft to stop it"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention the storm surge?",
+    "opts": [
+     "To explain how the eye of a storm forms",
+     "To show that sea water can cause the most damage",
+     "To show that forecasters can stop a storm",
+     "To describe where hurricanes usually begin"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2,
+   0,
+   1
+  ],
+  "explain": [
+   "*huge storms that form over warm ocean water*, and the talk explains how they work and what damage they do. A — зимой ураганы не усиливаются; C — устройство самолётов не обсуждается; D — города не сравниваются",
+   "*needs sea water that is at least about twenty-six degrees Celsius*. A — ветер с суши не нужен; B — горы не упоминаются; D — холодный воздух у земли не нужен",
+   "*it loses its supply of warm water and slowly weakens*. B — ветер с океана не усиливается; C — глаз бури не растёт; D — самолёты бурю не останавливают",
+   "*sea water pushed ashore by the wind, called a storm surge, does the most damage*. A — образование глаза не объясняется через нагон; C — остановить шторм нельзя; D — место зарождения не описывается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-B-129",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-129",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-129.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 180,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a biology class."
+   },
+   {
+    "who": "Man",
+    "text": "Elephants are the largest land animals, and they are also among the best communicators. Besides trumpeting, which can be heard from far away, elephants make very low sounds called rumbles. Many of these rumbles are so low that humans cannot hear them. This kind of sound is known as infrasound, and it can travel for several kilometers across open land. Researchers have found that elephants also feel these sounds through their feet. When one elephant rumbles, others far away stand still and press their feet to the ground, as if they are listening. Elephants use rumbles to find family members, to warn others of danger, and to call a group together at a water hole. They also greet each other with their trunks, wrapping them together, a bit like a handshake. A herd is led by an older female, called the matriarch, who remembers where food and water can be found, even after many dry years. Young elephants watch her and learn. Because knowledge is passed on in this way, losing an older female can seriously harm the whole herd."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Elephants communicate in ways people cannot always hear",
+     "Elephants are in danger because of their size",
+     "Young elephants cannot find water without help",
+     "Elephants only use sound to call their young"
+    ]
+   },
+   {
+    "stem": "What is infrasound?",
+    "opts": [
+     "A kind of call that is very short",
+     "A sound made only when elephants are afraid",
+     "Sound that is too low for people to hear",
+     "A noise that cannot travel far"
+    ]
+   },
+   {
+    "stem": "Why do elephants press their feet to the ground?",
+    "opts": [
+     "They are trying to find water underground",
+     "They may be sensing sounds from far away",
+     "They want to keep the herd from moving",
+     "They are calling the matriarch to come"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention the matriarch?",
+    "opts": [
+     "To explain why elephants are so large",
+     "To describe who makes the loudest rumble",
+     "To show how knowledge is shared in a herd",
+     "To prove that females live longer than males"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2,
+   1,
+   2
+  ],
+  "explain": [
+   "*very low sounds called rumbles* that *humans cannot hear*. B — размер слонов не обсуждается как угроза; C — вода найдена через матриарха, но это не главная мысль; D — звук нужен не только для детёнышей",
+   "*so low that humans cannot hear them. This kind of sound is known as infrasound*. A — короткие звуки не названы; B — страх не единственная причина; D — инфразвук слышно на километры",
+   "*others far away stand still and press their feet to the ground, as if they are listening*. A — поиск воды под землёй не упоминается; C — они сами замирают, а не останавливают стадо; D — матриарх не призывается",
+   "*Young elephants watch her and learn. Because knowledge is passed on in this way*. A — размер слонов не объясняется; B — громкость рокота не сравнивается; D — продолжительность жизни не сравнивается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-B-130",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-130",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-130.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2",
+  "words": 181,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an art and history class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today I would like to talk about how people make pottery, one of the oldest crafts in the world. Pottery begins with clay, a soft earth that is easy to shape when it is wet. After a potter forms a bowl or a cup, it must dry slowly, because a pot that dries too fast can crack. When it is dry, it goes into a very hot oven called a kiln. The heat changes the clay in a permanent way. It becomes hard, and it will not turn soft again, even if it is put in water. At first, many early pots were baked in open fires, but later people built kilns, which reach higher temperatures. The next step is a glaze, a thin layer of glass-like material that is painted on the pot. The glaze makes the surface smooth, and it keeps liquid from soaking through, so a cup can hold tea. Archaeologists love pottery, because pieces break but do not rot. A broken bowl can tell them where people lived, what they ate, and which villages traded with each other."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "The reasons clay is found near rivers",
+     "How pottery is made and why it matters",
+     "The way modern factories produce cups",
+     "The best tools for shaping a bowl by hand"
+    ]
+   },
+   {
+    "stem": "Why must a pot dry slowly before it is heated?",
+    "opts": [
+     "It would become too hard to shape",
+     "The clay would not take a glaze",
+     "It needs time to cool in the kiln",
+     "It could crack if it dries too fast"
+    ]
+   },
+   {
+    "stem": "What does a glaze do?",
+    "opts": [
+     "It helps the clay dry more quickly",
+     "It makes the surface smooth and waterproof",
+     "It makes the pot ready for the kiln",
+     "It changes the color of the clay inside"
+    ]
+   },
+   {
+    "stem": "Why are archaeologists interested in pottery?",
+    "opts": [
+     "It is the only craft that early people made",
+     "Pieces last a long time and show how people lived",
+     "It is always decorated with writing",
+     "It is usually found in perfect condition"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3,
+   1,
+   1
+  ],
+  "explain": [
+   "*how people make pottery*, and why *archaeologists love pottery*. A — происхождение глины у рек не обсуждается; C — заводское производство не обсуждается; D — инструменты не перечисляются",
+   "*a pot that dries too fast can crack*. A — твёрдость при сушке не упоминается; B — глазурь не зависит от скорости сушки; C — остывание в печи не обсуждается",
+   "*makes the surface smooth and keeps liquid from soaking through*. A — сушку глазурь не ускоряет; C — глазурь наносят после обжига; D — цвет глины внутри не меняется",
+   "*pieces break but do not rot. A broken bowl can tell them where people lived, what they ate*. A — другие ремёсла тоже были; C — надписи не упоминаются; D — находят разбитые черепки"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-131",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-131",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-131.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2",
+  "words": 179,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a lecture in an art history class."
+   },
+   {
+    "who": "Man",
+    "text": "Let's turn to a change that transformed European painting in the fifteenth century: linear perspective. Before this period, painters usually showed important figures larger than less important ones, regardless of where they stood. The goal was to show status, not to copy what the eye sees. Then, around 1420, the architect Filippo Brunelleschi demonstrated a method of drawing buildings so that parallel lines appear to meet at a single point on the horizon, known as the vanishing point. A few years later, the writer Leon Battista Alberti described the method in a book, so painters across Italy could learn it. The effect was striking: a flat surface suddenly looked like a window onto a three-dimensional space. Some historians argue that perspective also changed how people thought, because it placed a single viewer at a fixed point and encouraged people to see the world as something measurable. Critics note, however, that many artists outside Europe developed other ways to show depth, and these were not less sophisticated. So we should be careful about calling perspective the correct way of drawing."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the lecture?",
+    "opts": [
+     "Painters stopped showing important people in art",
+     "Architects became more famous than painters",
+     "Italian artists copied methods from other regions",
+     "A drawing method changed how painters showed space"
+    ]
+   },
+   {
+    "stem": "How did earlier painters show that a figure was important?",
+    "opts": [
+     "They placed it near the horizon line",
+     "They made it larger than other figures",
+     "They painted it with brighter colors",
+     "They drew it in front of a building"
+    ]
+   },
+   {
+    "stem": "What was the effect of using the vanishing point?",
+    "opts": [
+     "Figures looked larger than their real size",
+     "A flat surface looked like a view into space",
+     "Buildings were easier to design in stone",
+     "Colors appeared brighter near the horizon"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention artists outside Europe?",
+    "opts": [
+     "To show that they learned perspective first",
+     "To argue that their paintings lacked depth",
+     "To explain why Alberti wrote his book",
+     "To suggest perspective is not the only good method"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1,
+   1,
+   3
+  ],
+  "explain": [
+   "*a change that transformed European painting in the fifteenth century: linear perspective*. A — важные фигуры рисовали и раньше; B — слава архитекторов не сравнивается; C — заимствование методов не обсуждается",
+   "*painters usually showed important figures larger than less important ones*. A — горизонт не упоминается; C — цвета не упоминаются; D — здания не упоминаются",
+   "*a flat surface suddenly looked like a window onto a three-dimensional space*. A — размер фигур был прежним приёмом; C — проектирование в камне не обсуждается; D — яркость цвета не упоминается",
+   "*many artists outside Europe developed other ways to show depth, and these were not less sophisticated*. A — они не учились первыми; B — глубина у них была; C — книга Альберти не связана с ними"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-C-132",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-132",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-132.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2",
+  "words": 176,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a lecture in a linguistics class."
+   },
+   {
+    "who": "Woman",
+    "text": "Many people think that sign language is simply a set of gestures that copy spoken words. Linguists strongly disagree. Sign languages such as American Sign Language have their own grammar, vocabulary, and even regional accents, and they are not the same as English. In fact, British Sign Language and American Sign Language are quite different, although English is spoken in both places. Meaning in sign language comes not only from hand shapes, but also from movement, location, and facial expression. A raised eyebrow, for instance, can turn a statement into a question. Because several parts of a sign can be produced at the same time, a signer can express information that a speaker would have to say one word after another. Studies of the brain show that signers use the same areas for language as speakers do. Perhaps the most remarkable evidence comes from Nicaragua, where, in the 1980s, deaf children brought together in a new school began to create a sign language of their own, which grew more complex with each new group of students."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the lecture?",
+    "opts": [
+     "Sign languages are real languages with their own rules",
+     "Sign languages are easier to learn than spoken ones",
+     "Gestures can replace speech in most situations",
+     "Deaf children learn language more slowly than others"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention British and American Sign Language?",
+    "opts": [
+     "To compare how many people use each one",
+     "To explain why English has many accents",
+     "To argue that signing is easy to translate",
+     "To show that signing does not copy a spoken language"
+    ]
+   },
+   {
+    "stem": "According to the professor, what can a raised eyebrow do?",
+    "opts": [
+     "Change a statement into a question",
+     "Show that a sign has a regional accent",
+     "Replace a hand shape completely",
+     "Mark the end of a signed sentence"
+    ]
+   },
+   {
+    "stem": "What does the Nicaraguan example suggest?",
+    "opts": [
+     "Schools must teach sign language from the start",
+     "Older signers invent signs faster than children",
+     "Sign languages cannot change over time",
+     "People naturally create language when they live together"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3,
+   0,
+   3
+  ],
+  "explain": [
+   "*Sign languages ... have their own grammar, vocabulary, and even regional accents*. B — сравнения лёгкости нет; C — жесты речь не заменяют; D — скорость обучения не обсуждается",
+   "*quite different, although English is spoken in both places*. A — число пользователей не сравнивается; B — акценты английского не обсуждаются; C — перевод не называется лёгким",
+   "*A raised eyebrow, for instance, can turn a statement into a question*. B — акцент связан с регионом, не с бровью; C — форма руки не заменяется; D — конец предложения не упоминается",
+   "*deaf children brought together in a new school began to create a sign language of their own*. A — обучения с нуля не было; B — сравнения со старшими нет; C — язык как раз усложнялся"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Purpose",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-133",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-133",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-133.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 175,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a lecture in a history class."
+   },
+   {
+    "who": "Man",
+    "text": "How did the Vikings cross the North Atlantic centuries before the compass reached Europe? This question has fascinated historians, and the answer seems to combine several methods. First, Viking sailors relied on close observation. They knew the flight paths of birds, the color of the water, and the shapes of clouds that often form above land. In the open sea, they could estimate their latitude by measuring the height of the sun at noon, and a wooden disc found in Greenland may have been a simple tool for that purpose, although scholars still debate its use. Second, the sagas, the Norse stories, describe sailing along a fixed latitude, for example when a captain sails west until he reaches a known coast. This method required no maps at all. Some researchers also suggest that sailors may have used a special crystal to find the sun on cloudy days, because light passing through it reveals its direction. However, no such crystal has been found on a Viking ship, so the idea remains an interesting but unproven theory."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the lecture?",
+    "opts": [
+     "Vikings relied mainly on a simple compass",
+     "Vikings avoided the open sea whenever possible",
+     "Vikings probably used several methods to find their way",
+     "Historians have solved how Viking ships were built"
+    ]
+   },
+   {
+    "stem": "How could Vikings estimate their latitude?",
+    "opts": [
+     "By measuring the height of the sun at noon",
+     "By watching the flight of the birds",
+     "By comparing the shapes of clouds",
+     "By following a fixed route on a map"
+    ]
+   },
+   {
+    "stem": "What does the professor say about the wooden disc?",
+    "opts": [
+     "It proved that Vikings used a compass",
+     "It was used only on cloudy days",
+     "Scholars still discuss what it was used for",
+     "It was found on a ship in Norway"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention the special crystal?",
+    "opts": [
+     "To show how sailors found the sun at night",
+     "To explain why Vikings avoided cloudy weather",
+     "To present an idea that lacks proof",
+     "To describe a tool the sagas mention often"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0,
+   2,
+   2
+  ],
+  "explain": [
+   "*the answer seems to combine several methods*. A — компас в Европе ещё не появился; B — они пересекали открытое море; D — постройка кораблей не обсуждается",
+   "*estimate their latitude by measuring the height of the sun at noon*. B — птицы помогали находить землю; C — облака указывали на сушу; D — карт у них не было",
+   "*may have been a simple tool for that purpose, although scholars still debate its use*. A — компас диском не доказан; B — облачные дни связаны с кристаллом; D — диск нашли в Гренландии",
+   "*no such crystal has been found on a Viking ship, so the idea remains an interesting but unproven theory*. A — речь о солнце в облачные дни, не ночью; B — облачную погоду они не избегали; D — саги кристалл не упоминают"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Purpose"
+  ]
  }
 ]

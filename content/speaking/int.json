@@ -994,5 +994,41 @@
    "Is it difficult for you to eat healthy food while you are studying? Why or why not?",
    "Do you think schools should teach students more about health? Give your reasons."
   ]
+ },
+ {
+  "id": "S-INT-A-084",
+  "level": "A",
+  "title": "School subjects",
+  "scenario": "A student newspaper is asking about classes. You will answer four questions from a writer.",
+  "questions": [
+   "What is your favorite subject at school or university?",
+   "Which subject is difficult for you? Why?",
+   "Do you like working alone or with other students in class?",
+   "What would you like to learn in the future?"
+  ]
+ },
+ {
+  "id": "S-INT-A-085",
+  "level": "A",
+  "title": "Free time with friends",
+  "scenario": "A youth club is asking about how students spend time with friends. You will answer four questions from a club member.",
+  "questions": [
+   "What do you like to do with your friends?",
+   "How often do you see your friends in a week?",
+   "Do you prefer a small group or a big group of friends? Why?",
+   "What is a good place to meet friends in your city?"
+  ]
+ },
+ {
+  "id": "S-INT-A-086",
+  "level": "A",
+  "title": "Work and jobs",
+  "scenario": "A career center is asking students about work. You will answer four questions from an advisor.",
+  "questions": [
+   "Do you have a job now, or did you have one before?",
+   "What kind of job would you like to have in the future?",
+   "Is it better to work in an office or outside? Why?",
+   "What is the most important thing in a good job?"
+  ]
  }
 ]

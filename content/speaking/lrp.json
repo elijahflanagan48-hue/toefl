@@ -1093,5 +1093,50 @@
    "If the line gets too long, please open a second register and call for help.",
    "Before closing, count the money in each drawer and write the total down."
   ]
+ },
+ {
+  "id": "S-LRP-A-074",
+  "level": "A",
+  "title": "Science club helper",
+  "scenario": "You are a student helper at the science club. The club leader is explaining your job for open day.",
+  "sentences": [
+   "Please welcome every visitor warmly.",
+   "Please give each child a name card and a pen.",
+   "Put the small experiment kits on the long table.",
+   "Show the visitors how to wash their hands before the games.",
+   "Tell the children to wait quietly until I say that we can start.",
+   "If someone has a question, please answer it kindly or call me for help.",
+   "At the end of the day, put the kits in the blue boxes and clean the tables."
+  ]
+ },
+ {
+  "id": "S-LRP-A-075",
+  "level": "A",
+  "title": "Campus coffee cart worker",
+  "scenario": "You are a student worker at the campus coffee cart. The supervisor is telling you what to do each morning.",
+  "sentences": [
+   "Please wash your hands and put on a clean apron.",
+   "Please turn on the coffee machine.",
+   "Fill the cups and napkins before the first customers come.",
+   "Write today's special drink on the board near the coffee cart.",
+   "Take each order carefully and say the price out loud.",
+   "If the line is long, please smile and tell people it will only take a minute.",
+   "When the cart closes, wash the cups and count the money with another worker."
+  ]
+ },
+ {
+  "id": "S-LRP-A-076",
+  "level": "A",
+  "title": "Student radio assistant",
+  "scenario": "You are an assistant at the student radio station. The manager is explaining what to do before each show.",
+  "sentences": [
+   "Please arrive ten minutes early.",
+   "Please check the microphone and the headphones.",
+   "Put the music list on the desk next to the computer.",
+   "Tell the guest to sit down and drink some water before we start.",
+   "Keep the studio door closed while the red light is on.",
+   "If you hear a strange noise, please tell me right away before the show starts.",
+   "After the show, save the sound file and write the date on the program list."
+  ]
  }
 ]
