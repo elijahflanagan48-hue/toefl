@@ -886,5 +886,41 @@
    "Some people think that festivals bring communities together. Do you agree or disagree?",
    "How could a university help students take part in events in the city?"
   ]
+ },
+ {
+  "id": "S-INT-A-075",
+  "level": "A",
+  "title": "Food and favorite meals",
+  "scenario": "A campus magazine is writing about food. You will answer four questions from a writer.",
+  "questions": [
+   "What is your favorite meal of the day?",
+   "Do you prefer eating at home or at a restaurant? Why?",
+   "What is a dish from your country that you would like others to try?",
+   "What do you usually eat when you are very busy?"
+  ]
+ },
+ {
+  "id": "S-INT-A-076",
+  "level": "A",
+  "title": "Homes and neighborhoods",
+  "scenario": "A housing office is asking students about where they live. You will answer four questions from a staff member.",
+  "questions": [
+   "Can you describe the place where you live now?",
+   "Do you like living in a big city or a small town? Why?",
+   "What do you like most about your neighborhood?",
+   "What is one thing you would change about the place where you live?"
+  ]
+ },
+ {
+  "id": "S-INT-A-077",
+  "level": "A",
+  "title": "Daily routines",
+  "scenario": "A student radio show is talking about daily life. You will answer four questions from the host.",
+  "questions": [
+   "What time do you usually wake up on school days?",
+   "Do you prefer studying in the morning or at night? Why?",
+   "What is the best part of your day?",
+   "How do you relax after a busy day?"
+  ]
  }
 ]

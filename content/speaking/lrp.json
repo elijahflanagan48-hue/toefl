@@ -958,5 +958,50 @@
    "When time is almost over, hold up the sign that shows the remaining minutes.",
    "After the forum, help volunteers return the chairs and post a summary online."
   ]
+ },
+ {
+  "id": "S-LRP-A-065",
+  "level": "A",
+  "title": "Campus cafe helper",
+  "scenario": "You are a new helper at the campus cafe. The manager is telling you what to do on your first day.",
+  "sentences": [
+   "Wash your hands well before you start work.",
+   "Put on your apron and name tag.",
+   "Greet every customer with a friendly smile.",
+   "Write each order on a small paper card and give it to the cook.",
+   "Keep the tables clean and wipe them after each guest leaves.",
+   "If the line is long, tell the customers the cafe is getting ready.",
+   "At closing time, put the chairs on the tables and turn off the machines."
+  ]
+ },
+ {
+  "id": "S-LRP-A-066",
+  "level": "A",
+  "title": "Swimming pool desk helper",
+  "scenario": "You are a student helper at the campus swimming pool. The pool manager is explaining your job.",
+  "sentences": [
+   "Check every student card at the door.",
+   "Give each swimmer a towel and a locker key.",
+   "Tell people to take a quick shower before they swim in the pool.",
+   "Remind children to walk and not run near the water.",
+   "Write the number of swimmers on the sheet every hour.",
+   "If someone loses a key, take their name and help them look for it carefully.",
+   "When the pool closes, collect all the wet towels and put them in the basket."
+  ]
+ },
+ {
+  "id": "S-LRP-A-067",
+  "level": "A",
+  "title": "Library book return helper",
+  "scenario": "You are a student helper at the library book return desk. The librarian is telling you how to work.",
+  "sentences": [
+   "Say hello to every student at the desk.",
+   "Scan the code on each book you receive.",
+   "Check the pages to see if anything is torn or broken.",
+   "Put the returned books on the green cart that is behind you.",
+   "Tell students when they have to pay a fee for late books.",
+   "If a student wants to borrow the book again, check if anyone is waiting for it.",
+   "Before you leave, push the full cart to the back room for the library workers."
+  ]
  }
 ]
