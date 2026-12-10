@@ -1048,5 +1048,50 @@
    "Please do not leave your post until another volunteer comes to take your place.",
    "After the last session, help us stack the chairs and collect any signs from the walls."
   ]
+ },
+ {
+  "id": "S-LRP-C-071",
+  "level": "C",
+  "title": "Research lab tour guide",
+  "scenario": "You are a student guide for visitors at a university research laboratory. The lab manager is explaining your duties.",
+  "sentences": [
+   "Greet the visitors at the front desk.",
+   "Check each name against the visitor list.",
+   "Give every guest a safety badge and a pair of glasses.",
+   "Explain that nobody may touch the equipment without permission.",
+   "Lead the group through the main hall and answer their basic questions.",
+   "Please remind everyone to turn off their phones inside the quiet testing room.",
+   "At the end, collect the badges and ask each guest to fill in the short feedback form."
+  ]
+ },
+ {
+  "id": "S-LRP-C-072",
+  "level": "C",
+  "title": "Student newspaper assistant",
+  "scenario": "You are an assistant at the student newspaper. The editor is explaining how to prepare for the weekly issue.",
+  "sentences": [
+   "Collect the articles from the writers.",
+   "Check that every name is spelled correctly.",
+   "Count the words in each story and note them on the list.",
+   "Send the photographs to the designer before Wednesday noon.",
+   "Mark every spelling mistake and return the draft to its author.",
+   "Please keep a copy of every version, in case we compare changes later.",
+   "Once the issue is approved, upload the pages to the website and email the staff."
+  ]
+ },
+ {
+  "id": "S-LRP-C-073",
+  "level": "C",
+  "title": "Campus bookstore clerk",
+  "scenario": "You are a part-time clerk at the campus bookstore. The store manager is giving you instructions for the first week of term.",
+  "sentences": [
+   "Open the doors at eight o'clock sharp.",
+   "Stack the new textbooks near the counter.",
+   "Help students find the books for their courses quickly and politely.",
+   "Offer a used copy if the new book is too expensive.",
+   "Tell customers that returns are accepted only with a receipt.",
+   "If the line gets too long, please open a second register and call for help.",
+   "Before closing, count the money in each drawer and write the total down."
+  ]
  }
 ]

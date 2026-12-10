@@ -37064,5 +37064,749 @@
    "Purpose",
    "Factual"
   ]
+ },
+ {
+  "id": "L-CONV-B-136",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-136",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-136.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL AU-M",
+  "words": 84,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Lee, may I ask you for a favor? I'm afraid I cannot finish my history paper by Friday."
+   },
+   {
+    "who": "Man",
+    "text": "What happened? You usually hand in your work early."
+   },
+   {
+    "who": "Woman",
+    "text": "I had the flu last week, and I missed three days of work in the library."
+   },
+   {
+    "who": "Man",
+    "text": "I see. How much more time do you need?"
+   },
+   {
+    "who": "Woman",
+    "text": "Four more days would be enough. I could send it on the following Tuesday."
+   },
+   {
+    "who": "Man",
+    "text": "That's fine, but please send me a short email today so that I have it in writing."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman want more time?",
+    "opts": [
+     "She chose a topic that is too long",
+     "She lost her notes in the library",
+     "She had to travel for a family event",
+     "She was sick and lost several days"
+    ]
+   },
+   {
+    "stem": "What does the professor ask the woman to do?",
+    "opts": [
+     "Come to his office on Friday",
+     "Bring a note from a doctor",
+     "Email him about the new date",
+     "Turn in half of the paper now"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*I had the flu last week, and I missed three days of work*. A — тема не слишком длинная; B — конспекты она не теряла; C — поездки в разговоре нет",
+   "*please send me a short email today so that I have it in writing*. A — в офис в пятницу он не зовёт; B — справку он не просит; D — половину работы сдавать не нужно"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-137",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-137",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-137.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M, Woman = TOEFL AU-F2",
+  "words": 92,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a library worker."
+   },
+   {
+    "who": "Man",
+    "text": "Excuse me, the printer on the second floor is not working. It shows a red light."
+   },
+   {
+    "who": "Woman",
+    "text": "Thanks for telling me. It probably needs more paper. Did you check the tray?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, the tray is full. I need to print twenty pages for my class in ten minutes."
+   },
+   {
+    "who": "Woman",
+    "text": "Then use the printer in the computer lab on the first floor. It costs five cents a page."
+   },
+   {
+    "who": "Man",
+    "text": "I only have my student card. Can I pay with that?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, you just add money to the card at the machine next to the door."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the man have?",
+    "opts": [
+     "He cannot find the computer lab",
+     "He lost his student card",
+     "He cannot print his pages in time",
+     "He has no paper for the tray"
+    ]
+   },
+   {
+    "stem": "How can the man pay for printing downstairs?",
+    "opts": [
+     "He can put money on his student card",
+     "He can give coins to the librarian",
+     "He can use a credit card at the printer",
+     "He can ask a friend to pay for him"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*the printer on the second floor is not working*; *I need to print twenty pages for my class in ten minutes*. A — лаборатория ему названа; B — карта у него есть; D — лоток полный",
+   "*you just add money to the card at the machine next to the door*. B — монеты библиотекарю не упоминаются; C — кредитки в разговоре нет; D — друга он не просит"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-138",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-138",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-138.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F, Man = TOEFL CA-M",
+  "words": 87,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Woman",
+    "text": "Did you hear that our geology class is going on a field trip next month?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, but I haven't signed up. Do we have to pay for the bus?"
+   },
+   {
+    "who": "Woman",
+    "text": "No, the department pays for it. You only need to bring your own lunch."
+   },
+   {
+    "who": "Man",
+    "text": "That sounds good. Where are we going?"
+   },
+   {
+    "who": "Woman",
+    "text": "To a canyon about two hours away. We will look at the different layers of rock."
+   },
+   {
+    "who": "Man",
+    "text": "Great. Where do I get the permission form?"
+   },
+   {
+    "who": "Woman",
+    "text": "Ask the teaching assistant. She is handing them out after class on Thursday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What do the students need to bring on the trip?",
+    "opts": [
+     "Money for the bus",
+     "Tools for digging",
+     "A letter from the department",
+     "Their own lunch for the day"
+    ]
+   },
+   {
+    "stem": "How can the man get the permission form?",
+    "opts": [
+     "From the teaching assistant after class",
+     "From the geology department's website",
+     "From the woman, before Thursday",
+     "From the driver of the bus"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0
+  ],
+  "explain": [
+   "*You only need to bring your own lunch.* A — автобус оплачивает кафедра; B — инструменты для копания не упоминаются; C — письмо кафедры не нужно",
+   "*Ask the teaching assistant. She is handing them out after class on Thursday.* B — на сайте формы нет; C — у девушки формы нет; D — водитель формы не выдаёт"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-139",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-139",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-139.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F, Man = TOEFL AU-M",
+  "words": 71,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and an academic advisor."
+   },
+   {
+    "who": "Woman",
+    "text": "I'm thinking about adding a second major in economics, but I'm not sure it's realistic."
+   },
+   {
+    "who": "Man",
+    "text": "What is your first major?"
+   },
+   {
+    "who": "Woman",
+    "text": "Statistics. I'm in my third semester, and my grades are good."
+   },
+   {
+    "who": "Man",
+    "text": "Then it is possible, but you would need to take two extra courses each term."
+   },
+   {
+    "who": "Woman",
+    "text": "Would I still graduate in four years?"
+   },
+   {
+    "who": "Man",
+    "text": "Probably, if you take a summer class. Let me print the requirements, and we can make a plan."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the woman asking about?",
+    "opts": [
+     "Whether she can study a second subject",
+     "How to change her major completely",
+     "Where to find a summer job",
+     "How to improve her grades"
+    ]
+   },
+   {
+    "stem": "What does the advisor say about finishing in four years?",
+    "opts": [
+     "It is impossible with two majors",
+     "It is likely if she takes a summer course",
+     "It depends on her grades in statistics",
+     "It requires her to drop a class each term"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*I'm thinking about adding a second major in economics*. B — полностью менять специальность она не хочет; C — о работе речи нет; D — оценки у неё хорошие",
+   "*Probably, if you take a summer class.* A — «невозможно» он не говорит; C — оценки здесь не причина; D — отказываться от курсов не нужно"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-B-140",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-140",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-140.mp3",
+  "voices": "Narrator, Man = TOEFL US-M, Woman = TOEFL UK-F2",
+  "words": 90,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and an employee of the housing office."
+   },
+   {
+    "who": "Man",
+    "text": "Hi, I'd like to change my meal plan. I'm not eating enough of the meals I pay for."
+   },
+   {
+    "who": "Woman",
+    "text": "Which plan do you have now?"
+   },
+   {
+    "who": "Man",
+    "text": "The one with twenty meals a week. I usually skip breakfast, and I eat out with friends on weekends."
+   },
+   {
+    "who": "Woman",
+    "text": "Then the plan with ten meals a week might fit you better. It also costs less."
+   },
+   {
+    "who": "Man",
+    "text": "Is it possible to change it now, in the middle of the term?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, but only until the end of this month. After that, you have to wait for next term."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man want to change his meal plan?",
+    "opts": [
+     "The dining hall food is too expensive",
+     "The dining hall closes too early",
+     "He is moving to a different building",
+     "He does not use all of his meals"
+    ]
+   },
+   {
+    "stem": "What does the woman say about changing plans?",
+    "opts": [
+     "It must be done before the month ends",
+     "It can be done at any time of the year",
+     "It is only allowed once a year",
+     "It costs an extra fee in the middle of a term"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0
+  ],
+  "explain": [
+   "*I'm not eating enough of the meals I pay for.* A — цена еды не обсуждается; B — время закрытия не обсуждается; C — переезда нет",
+   "*Yes, but only until the end of this month.* B — не «в любое время года»; C — про раз в год не говорится; D — доплаты нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-141",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-141",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-141.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2, Woman = TOEFL CA-F",
+  "words": 97,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Man",
+    "text": "Professor Chen, you wanted to see me about my sociology paper?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes. Several paragraphs in your second section are very close to a source on your list, but there are no quotation marks."
+   },
+   {
+    "who": "Man",
+    "text": "Oh. I thought that listing the article at the end was enough."
+   },
+   {
+    "who": "Woman",
+    "text": "Unfortunately, it isn't. When you use someone's exact words, you must mark them as a quotation or put the idea in your own words."
+   },
+   {
+    "who": "Man",
+    "text": "I understand. Will this affect my grade?"
+   },
+   {
+    "who": "Woman",
+    "text": "I'll treat it as a mistake rather than a violation, provided you revise the section and resubmit it by next Friday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main problem the professor discusses?",
+    "opts": [
+     "The paper was handed in later than agreed",
+     "The list of sources was not complete",
+     "Some text was copied without quotation marks",
+     "The conclusion did not match the topic"
+    ]
+   },
+   {
+    "stem": "Why does the professor say she will not punish the student?",
+    "opts": [
+     "She wants to see if he is able to do better",
+     "The mistake appeared only once in the paper",
+     "The source was not important for the topic",
+     "She believes he did not understand the rule"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3
+  ],
+  "explain": [
+   "*very close to a source on your list, but there are no quotation marks*. A — срок не нарушен; B — список источников есть; D — про заключение не говорится",
+   "*I'll treat it as a mistake rather than a violation, provided you revise*; he *thought that listing the article at the end was enough*. A — цель не проверка способностей; B — ошибка не единичная (несколько абзацев); C — важность источника не обсуждается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-C-142",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-142",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-142.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL UK-M",
+  "words": 92,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two classmates."
+   },
+   {
+    "who": "Woman",
+    "text": "Thanks for reading my draft, Marco. Be honest: what did you think of the introduction?"
+   },
+   {
+    "who": "Man",
+    "text": "The idea is interesting, but it takes almost a page to reach your main argument."
+   },
+   {
+    "who": "Woman",
+    "text": "I wanted to give the background first, so that the reader understands the context."
+   },
+   {
+    "who": "Man",
+    "text": "I get that, but a reader may lose interest. Maybe state the argument in the first paragraph and add the background later."
+   },
+   {
+    "who": "Woman",
+    "text": "Hmm. That would mean moving the whole second paragraph."
+   },
+   {
+    "who": "Man",
+    "text": "It's not as much work as it sounds. I could help you reorder it, if you like."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the man suggest about the introduction?",
+    "opts": [
+     "The background should be removed completely",
+     "The main argument should come earlier",
+     "It should be longer and more detailed",
+     "It should include a quotation from an expert"
+    ]
+   },
+   {
+    "stem": "What is the woman's concern about the suggestion?",
+    "opts": [
+     "It would make the paper too short",
+     "The reader might not understand the topic",
+     "It would mean rearranging much of the draft",
+     "The professor did not approve the structure"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*state the argument in the first paragraph and add the background later*. A — фон не убирать полностью, а переносить; C — сокращать, а не удлинять; D — цитата не обсуждается",
+   "*That would mean moving the whole second paragraph.* A — длина работы не обсуждается; B — непонимание темы — довод её первоначального плана; D — мнение профессора не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-C-143",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-143",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-143.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F, Man = TOEFL AU-M",
+  "words": 90,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a landlord."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello, Mr. Walker. I'm calling about the apartment you advertised. I'm interested in renting it for the summer only."
+   },
+   {
+    "who": "Man",
+    "text": "I usually prefer a one-year lease, but I could consider a shorter term for the right tenant."
+   },
+   {
+    "who": "Woman",
+    "text": "I'm a graduate student, and I'll be doing research until August."
+   },
+   {
+    "who": "Man",
+    "text": "In that case, the rent would be slightly higher, since I'd need to find a new tenant in the autumn."
+   },
+   {
+    "who": "Woman",
+    "text": "How much higher? My budget is fairly limited."
+   },
+   {
+    "who": "Man",
+    "text": "About ten percent. But I can include the internet and the electricity in the price."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why would the rent be higher for a short lease?",
+    "opts": [
+     "The apartment would be cleaned more often",
+     "The woman wants to use the apartment more",
+     "The utilities would be more expensive in summer",
+     "The landlord would have to look for another tenant"
+    ]
+   },
+   {
+    "stem": "What does the landlord offer to make the price more attractive?",
+    "opts": [
+     "To reduce the rent after two months",
+     "To add the utilities to the rent",
+     "To leave the furniture in the apartment",
+     "To skip the deposit for the summer"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*the rent would be slightly higher, since I'd need to find a new tenant in the autumn*. A — уборка не упоминается; B — интенсивность использования не обсуждается; C — сезонная цена коммуналки не упоминается",
+   "*I can include the internet and the electricity in the price.* A — скидки через два месяца нет; C — мебель не упоминается; D — залог не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-144",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-144",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-144.mp3",
+  "voices": "Narrator, Man = TOEFL US-M, Woman = TOEFL AU-F",
+  "words": 81,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Man",
+    "text": "Professor Alvarez, I saw your notice about a research assistant position in the language lab."
+   },
+   {
+    "who": "Woman",
+    "text": "Yes. We need someone to help record and organize speech samples."
+   },
+   {
+    "who": "Man",
+    "text": "I have some experience with audio editing from the university radio station."
+   },
+   {
+    "who": "Woman",
+    "text": "That's helpful. The job is ten hours a week, mostly during the daytime."
+   },
+   {
+    "who": "Man",
+    "text": "My classes are mainly in the morning. Could I work in the afternoons instead?"
+   },
+   {
+    "who": "Woman",
+    "text": "That's possible. Send me your schedule, and we'll look for a time that suits you both."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man think he is suitable for the position?",
+    "opts": [
+     "He is studying linguistics as a major",
+     "He has done audio editing before",
+     "He has already worked in the laboratory",
+     "He knows several of the participants"
+    ]
+   },
+   {
+    "stem": "What is the man's concern about the job?",
+    "opts": [
+     "The job requires too many hours each week",
+     "He needs a position with a higher salary",
+     "His morning classes might conflict with the hours",
+     "He has not done research of this kind"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*I have some experience with audio editing from the university radio station.* A — специальность не названа; C — в лаборатории он не работал; D — участников он не знает",
+   "*My classes are mainly in the morning. Could I work in the afternoons instead?* A — десять часов — не слишком много; B — о зарплате не говорится; D — об опыте в исследованиях не говорится"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-C-145",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-145",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-145.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL UK-M2",
+  "words": 98,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a teaching assistant."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi, I wanted to ask about my midterm. I think part of my answer on question three was marked wrong by mistake."
+   },
+   {
+    "who": "Man",
+    "text": "Let me look. You wrote that the experiment had a control group, but the instructions asked for a variable."
+   },
+   {
+    "who": "Woman",
+    "text": "I see, but I explained that the control group changes between trials, so it works as the variable."
+   },
+   {
+    "who": "Man",
+    "text": "That's unusual, though logical. I can't change the score myself, but I can pass it to Professor Hill."
+   },
+   {
+    "who": "Woman",
+    "text": "Would you recommend that I write a short explanation?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, a few sentences would help. Email it to her by Monday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the woman want?",
+    "opts": [
+     "To have her answer on one question reviewed",
+     "To retake the midterm exam",
+     "To receive extra credit for the course",
+     "To change her group in the experiment"
+    ]
+   },
+   {
+    "stem": "Why does the teaching assistant say he will contact the professor?",
+    "opts": [
+     "He is sure the woman's answer is correct",
+     "He is not able to change grades himself",
+     "The professor wrote the test question",
+     "The woman has missed the deadline for questions"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*part of my answer on question three was marked wrong by mistake*. B — пересдачи она не просит; C — дополнительных баллов она не просит; D — смены группы нет",
+   "*I can't change the score myself, but I can pass it to Professor Hill.* A — он не уверен, что ответ верный («необычное чтение»); C — кто писал вопрос, не говорится; D — срок не пропущен"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
  }
 ]
