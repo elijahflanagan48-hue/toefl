@@ -868,5 +868,50 @@
    "The lab closes at nine, so remind everyone to save their files and log out.",
    "If something looks unsafe, stop the project, switch off the machine, and call me."
   ]
+ },
+ {
+  "id": "S-LRP-A-059",
+  "level": "A",
+  "title": "Campus bookstore helper",
+  "scenario": "You are a student helper at the campus bookstore. The manager is explaining your first day.",
+  "sentences": [
+   "Please greet every customer politely.",
+   "Please check the price on every new book.",
+   "Put the new notebooks and pens on the front shelf by the door.",
+   "Tell students that textbooks can be returned within two weeks.",
+   "Keep the cash register clean and count the money carefully.",
+   "If a book is not on the shelf, look in the computer or ask me for help.",
+   "Before closing time, put all the books back in the right places and turn off the lights."
+  ]
+ },
+ {
+  "id": "S-LRP-A-060",
+  "level": "A",
+  "title": "Gym front desk assistant",
+  "scenario": "You are a student assistant at the university gym. The supervisor is explaining the rules for visitors.",
+  "sentences": [
+   "Ask every visitor for a student card.",
+   "Give each person a clean towel.",
+   "Show new members where the lockers are and where to find towels.",
+   "Remind everyone that the gym closes at ten o'clock at night.",
+   "If someone feels sick, bring a cup of water and call the nurse.",
+   "Please check that all the exercise machines are working before the gym opens.",
+   "At the end of your shift, wipe the front desk and write a short note about the day."
+  ]
+ },
+ {
+  "id": "S-LRP-A-061",
+  "level": "A",
+  "title": "Student orientation guide",
+  "scenario": "You are a student guide on orientation day. A coordinator is telling you what to say to new students.",
+  "sentences": [
+   "Welcome new students to our university.",
+   "Introduce yourself and ask for their names.",
+   "Walk with the group to the main library and the science building.",
+   "Tell them the student center has a cafe and a quiet study room.",
+   "Show them where to pick up their student cards and class schedules.",
+   "If a student looks lost, smile and offer to take them to the right building.",
+   "At the end, remind everyone that the welcome party begins at six o'clock."
+  ]
  }
 ]

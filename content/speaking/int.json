@@ -814,5 +814,41 @@
    "Some people prefer organized tours, while others travel independently. Which do you prefer, and why?",
    "How can popular places protect their culture and nature from too many visitors?"
   ]
+ },
+ {
+  "id": "S-INT-A-069",
+  "level": "A",
+  "title": "Sports and exercise",
+  "scenario": "A university magazine is writing about healthy habits. You will answer four questions from a reporter.",
+  "questions": [
+   "Do you play any sports? Why or why not?",
+   "How often do you exercise during a week?",
+   "What is your favorite way to stay healthy?",
+   "Why is exercise important for students?"
+  ]
+ },
+ {
+  "id": "S-INT-A-070",
+  "level": "A",
+  "title": "Reading and books",
+  "scenario": "A campus library is asking students about reading. You will answer four questions from a librarian.",
+  "questions": [
+   "Do you like reading books? Why or why not?",
+   "What kind of books do you enjoy the most?",
+   "Where and when do you usually read?",
+   "Would you rather read a paper book or an e-book? Why?"
+  ]
+ },
+ {
+  "id": "S-INT-A-071",
+  "level": "A",
+  "title": "Travel and vacations",
+  "scenario": "A travel club is asking students about trips. You will answer four questions from a club member.",
+  "questions": [
+   "Where did you go on your last vacation?",
+   "Do you prefer traveling with friends or alone? Why?",
+   "What is one place you would like to visit in the future?",
+   "What do you usually pack for a trip?"
+  ]
  }
 ]

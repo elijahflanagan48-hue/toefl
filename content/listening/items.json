@@ -29936,5 +29936,1265 @@
    "Factual",
    "Inference"
   ]
+ },
+ {
+  "id": "L-ANN-B-108",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-108",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-108.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Good morning, students. The university is starting a bike-share program next Monday. Fifty bicycles will be available at stations near the library, the gym, and the Science Hall. To use one, download the campus app and scan the code on the bike. The first thirty minutes of each ride are free, and after that, the cost is one dollar per hour. Please return the bike to any station, and wear a helmet, which you can borrow at the gym."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "How can students unlock a bike?",
+    "opts": [
+     "By scanning a code with the campus app",
+     "By showing a student card at the library",
+     "By paying a deposit at the gym",
+     "By calling a number on the station"
+    ]
+   },
+   {
+    "stem": "What will happen if a student rides a bike for two hours?",
+    "opts": [
+     "The student will have to pay some money",
+     "The ride will be free of charge",
+     "The student must buy a helmet",
+     "The bike will lock itself automatically"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*download the campus app and scan the code on the bike*. B — карту в библиотеке не нужно показывать; C — залог в спортзале не упоминается; D — звонить по номеру не нужно",
+   "*The first thirty minutes of each ride are free, and after that, the cost is one dollar per hour*. B — бесплатны только первые 30 минут; C — шлем можно взять напрокат; D — автоблокировка не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-ANN-B-109",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-109",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-109.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M3",
+  "words": 73,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, students. Online course evaluations open this Monday and close on December eighteenth. The evaluations are anonymous, so your instructors will see your comments only after grades are submitted. They take about ten minutes per course, and your feedback helps the university improve teaching and decide which courses to offer next year. Students who complete all of their evaluations will be able to see their final grades a day earlier than everyone else."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the purpose of the announcement?",
+    "opts": [
+     "To explain how final grades are calculated",
+     "To announce changes to next year's schedule",
+     "To introduce a new group of instructors",
+     "To encourage students to rate their courses"
+    ]
+   },
+   {
+    "stem": "What is the benefit of completing every evaluation?",
+    "opts": [
+     "Students get priority when they register",
+     "Their comments reach instructors right away",
+     "They may skip one exam in each course",
+     "Students can see their grades one day sooner"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*Online course evaluations open this Monday*. A — расчёт итоговых оценок не объясняется; B — расписание на следующий год не меняется; C — новые преподаватели не представляются",
+   "*Students who complete all of their evaluations will be able to see their final grades a day earlier*. A — приоритета при записи нет; B — комментарии видны преподавателям только после оценок; C — пропуск экзамена не упоминается"
+  ],
+  "qtypes": [
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-110",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-110",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-110.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F",
+  "words": 69,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Good afternoon. The International Student Office is hosting a free workshop on filing tax forms. It will take place on Thursday at four p.m. in the Student Center, Room 210. A volunteer from a local accounting firm will explain which forms you need and answer your questions. Please bring your passport, your visa documents, and any income statements from on-campus jobs. Seats are limited, so register online by Wednesday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Who is the workshop mainly for?",
+    "opts": [
+     "International students with campus jobs",
+     "Students who plan to study abroad next year",
+     "Accounting majors who are looking for jobs",
+     "Students who live in the dormitories"
+    ]
+   },
+   {
+    "stem": "What should students bring to the workshop?",
+    "opts": [
+     "Their passport and visa documents",
+     "A laptop with accounting software",
+     "Receipts from their textbook purchases",
+     "A letter from their landlord"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*workshop on filing tax forms ... International Student Office ... income statements from on-campus jobs*. B — учёба за границей не обсуждается; C — это не карьерная встреча для бухгалтеров; D — проживание в общежитии не при чём",
+   "*Please bring your passport, your visa documents, and any income statements*. B — ноутбук и программа не нужны; C — чеки за учебники не упоминаются; D — письмо от арендодателя не нужно"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-111",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-111",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-111.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2",
+  "words": 84,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, campus community. On Wednesday at noon, the university will test its emergency alert system. You will receive a text message, an email, and a loud siren outside the main buildings. This is only a test, and you do not need to take any action. However, if you have not registered your phone number, you will not receive the text message. To do so, log in to the student portal and update your contact information before Wednesday. Questions can be directed to Campus Safety."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What should students do if they want to receive the text message?",
+    "opts": [
+     "Come to the main building on Wednesday",
+     "Add their phone number in the student portal",
+     "Call the Campus Safety office at noon",
+     "Reply to the email they will receive"
+    ]
+   },
+   {
+    "stem": "Why is the university holding the test?",
+    "opts": [
+     "To respond to a recent emergency on campus",
+     "To train students to leave the buildings",
+     "To collect new contact information",
+     "To check that its warning system works properly"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*log in to the student portal and update your contact information*. A — приходить в здание не нужно; C — звонить в службу безопасности не нужно; D — отвечать на письмо не нужно",
+   "*the university will test its emergency alert system*. A — реального происшествия не было; B — эвакуация не отрабатывается; C — сбор контактов — лишь совет, не цель теста"
+  ],
+  "qtypes": [
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-ANN-C-112",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-112",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-112.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F3",
+  "words": 81,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "The library has an important notice about its online resources. Because of budget changes, our subscription to the Global Business Journals database will end on January first. Articles you have already saved will remain available until June, but we cannot add new ones after the end date. In the meantime, the library offers two alternatives: a smaller database called Market Studies, and an interlibrary loan service, which can deliver most articles within two days. Librarians are available to help you choose."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main reason for the announcement?",
+    "opts": [
+     "The library hours will change in January",
+     "Students must return borrowed journals",
+     "A new database has just been added",
+     "A database will no longer be available"
+    ]
+   },
+   {
+    "stem": "What can students do after the subscription ends?",
+    "opts": [
+     "Request articles through another library service",
+     "Download new articles from the old database",
+     "Keep saving articles until the summer",
+     "Buy journal subscriptions through the library"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0
+  ],
+  "explain": [
+   "*our subscription to the Global Business Journals database will end on January first*. A — часы работы не меняются; B — возврат журналов не требуется; C — новая база — лишь замена",
+   "*an interlibrary loan service, which can deliver most articles within two days*. B — новые статьи из старой базы скачать нельзя; C — сохранять новые статьи после даты нельзя; D — покупка подписок не предлагается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-ANN-C-113",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-113",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-113.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 82,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Student Government is holding a referendum on a proposed transportation fee next week. If approved, every student would pay thirty dollars per semester, and in return, the university would provide free city bus passes and extend the evening shuttle service until two a.m. Supporters say the fee would reduce parking problems and improve safety, while opponents argue that students who live on campus will not benefit. Voting takes place online from Monday to Wednesday, and the result will be announced on Thursday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What would students receive if the fee is approved?",
+    "opts": [
+     "Free bus passes and a longer shuttle service",
+     "Reserved spaces in campus parking lots",
+     "A discount on bicycles and helmets",
+     "Free rides to the airport on holidays"
+    ]
+   },
+   {
+    "stem": "Why do some students oppose the fee?",
+    "opts": [
+     "The shuttle would stop running at night",
+     "It would cost more than regular city bus passes",
+     "Parking would become more difficult",
+     "On-campus residents may not use the service"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3
+  ],
+  "explain": [
+   "*free city bus passes and extend the evening shuttle service until two a.m.* B — парковочные места не обещаны; C — скидка на велосипеды не упоминается; D — поездки в аэропорт не упоминаются",
+   "*opponents argue that students who live on campus will not benefit*. A — шаттл как раз продлевается на вечер; B — сравнения с ценой проездных нет; C — парковку сторонники хотят улучшить"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-B-118",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-118",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-118.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F, Man = TOEFL UK-M2",
+  "words": 90,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a technician at the IT help desk."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi, I can't connect to the campus Wi-Fi in my dorm. It worked yesterday, but now it keeps asking for a password."
+   },
+   {
+    "who": "Man",
+    "text": "Did you change your university password recently?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, I changed it on Monday. I guess my laptop still remembers the old one."
+   },
+   {
+    "who": "Man",
+    "text": "That's the problem. Forget the network in your settings, then reconnect and type the new password."
+   },
+   {
+    "who": "Woman",
+    "text": "OK. And if that doesn't work?"
+   },
+   {
+    "who": "Man",
+    "text": "Come back with your laptop and your student ID, and we'll reset the connection ourselves. We're open until six."
+   },
+   {
+    "who": "Woman",
+    "text": "Thanks. I'll try it now."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the student come to the help desk?",
+    "opts": [
+     "She forgot the number on her student ID",
+     "She wants to change her university password",
+     "Her laptop will not connect to the network",
+     "Her dormitory has no Internet service today"
+    ]
+   },
+   {
+    "stem": "What does the man tell the student to do first?",
+    "opts": [
+     "Restart the laptop at the help desk",
+     "Choose another Wi-Fi network in the dorm",
+     "Remove the saved network and sign in again",
+     "Change the university password once more"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2
+  ],
+  "explain": [
+   "*I can't connect to the campus Wi-Fi in my dorm*. A — номер студенческого не упоминается; B — пароль она уже поменяла в понедельник; D — интернет в общежитии есть, сбой у её ноутбука",
+   "*Forget the network in your settings, then reconnect and type the new password*. A — ноутбук приносить нужно только если не поможет; B — другую сеть он не предлагает; D — пароль она уже сменила, менять снова не нужно"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Method"
+  ]
+ },
+ {
+  "id": "L-CONV-B-119",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-119",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-119.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL US-M2",
+  "words": 99,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a phone conversation between a tenant and a building manager."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello, this is Maria Lopez in apartment 4B. The heater in my bedroom stopped working three days ago."
+   },
+   {
+    "who": "Man",
+    "text": "I'm sorry to hear that. Did you check whether the thermostat is set correctly?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, and I changed the batteries. The living room heater works fine."
+   },
+   {
+    "who": "Man",
+    "text": "Then a repair person should look at it. He can come tomorrow between nine and noon. Will you be home?"
+   },
+   {
+    "who": "Woman",
+    "text": "I have class until eleven, but my roommate will be home. Is it okay if she lets him in?"
+   },
+   {
+    "who": "Man",
+    "text": "That's fine. Just ask her to call me so I can tell her when he arrives."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why is the woman calling?",
+    "opts": [
+     "She wants to move into a larger apartment",
+     "She cannot pay her rent this month",
+     "Her roommate lost the keys to the building",
+     "A heater in her apartment does not work"
+    ]
+   },
+   {
+    "stem": "Why will the roommate need to call the man?",
+    "opts": [
+     "So she can change the time of the woman's class",
+     "So she can ask how much the repair costs",
+     "So she can get a new key to the apartment",
+     "So he can tell her when the repair person arrives"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*The heater in my bedroom stopped working three days ago*. A — о переезде речи нет; B — об оплате аренды она не говорит; C — ключи не упоминаются",
+   "*Just ask her to call me so I can tell her when he arrives*. A — занятия женщины менять никто не просит; B — стоимость ремонта не обсуждается; C — про новый ключ ничего не сказано"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-120",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-120",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-120.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M, Woman = TOEFL US-F2",
+  "words": 82,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "Finals start next week, and I still haven't made a study plan."
+   },
+   {
+    "who": "Woman",
+    "text": "Me neither. Let's make one together. Which exam is first?"
+   },
+   {
+    "who": "Man",
+    "text": "Chemistry, on Monday. Then history on Wednesday, and statistics on Friday."
+   },
+   {
+    "who": "Woman",
+    "text": "Chemistry is my hardest subject, so I'll spend most of my time on it."
+   },
+   {
+    "who": "Man",
+    "text": "Good idea. Maybe we could study together at the library on the weekend."
+   },
+   {
+    "who": "Woman",
+    "text": "Sure, but only if we turn off our phones. Last time, we talked more than we worked."
+   },
+   {
+    "who": "Man",
+    "text": "Fair enough. It's a deal."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What are the speakers mainly discussing?",
+    "opts": [
+     "Which classes to take next semester",
+     "Where to buy books for the exams",
+     "Why they did badly on a test",
+     "How to prepare for their final exams"
+    ]
+   },
+   {
+    "stem": "What does the woman imply about their last study session?",
+    "opts": [
+     "They studied for too many hours",
+     "They forgot to bring their books",
+     "They did not get enough work done",
+     "They finished earlier than planned"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*Finals start next week, and I still haven't made a study plan*. A — курсы следующего семестра не обсуждаются; B — покупка книг не упоминается; C — плохих оценок за тест нет",
+   "*Last time, we talked more than we worked.. A — слишком долго они не занимались; B — книги не упоминаются; D — о раннем окончании речи нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-CONV-C-121",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-121",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-121.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F, Man = TOEFL CA-M2",
+  "words": 96,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Kim, my survey results aren't what I expected. Students who sleep less seem to get better grades."
+   },
+   {
+    "who": "Man",
+    "text": "That is surprising. How many students answered the survey?"
+   },
+   {
+    "who": "Woman",
+    "text": "Only forty, and most were in my own dormitory."
+   },
+   {
+    "who": "Man",
+    "text": "Then the sample may be too small and too similar. The result could be a coincidence."
+   },
+   {
+    "who": "Woman",
+    "text": "So should I change my hypothesis?"
+   },
+   {
+    "who": "Man",
+    "text": "Not yet. First, collect answers from at least a hundred students in different majors, then compare them with your original data."
+   },
+   {
+    "who": "Woman",
+    "text": "That means rewriting my methods section."
+   },
+   {
+    "who": "Man",
+    "text": "Yes, but a stronger design will make your conclusions more convincing."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the professor doubt the student's result?",
+    "opts": [
+     "The survey questions were unclear to the students",
+     "The sample was too small and too similar",
+     "The student ignored her original hypothesis",
+     "Other researchers found the opposite result"
+    ]
+   },
+   {
+    "stem": "What does the professor recommend before changing the hypothesis?",
+    "opts": [
+     "Asking another professor to check the grades",
+     "Repeating the survey in the same dormitory",
+     "Gathering more answers from a wider group",
+     "Writing the conclusion section first"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*the sample may be too small and too similar*. A — вопросы анкеты профессор не критикует; C — гипотезу студентка не игнорировала; D — других исследований он не упоминает",
+   "*collect answers from at least a hundred students in different majors*. A — проверка оценок другим профессором не предлагается; B — опрос в том же общежитии — это и есть проблема; D — вывод пока писать рано"
+  ],
+  "qtypes": [
+   "Inference",
+   "Method"
+  ]
+ },
+ {
+  "id": "L-CONV-C-122",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-122",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-122.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2, Man = TOEFL US-M",
+  "words": 97,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a financial aid officer."
+   },
+   {
+    "who": "Woman",
+    "text": "Excuse me, I received a letter saying my financial aid for next year will be lower. I don't understand why."
+   },
+   {
+    "who": "Man",
+    "text": "Let me check your file. It looks like your family's reported income increased last year."
+   },
+   {
+    "who": "Woman",
+    "text": "My father changed jobs, but he earns less now. The form must be out of date."
+   },
+   {
+    "who": "Man",
+    "text": "In that case, you can submit an appeal with a letter from his new employer."
+   },
+   {
+    "who": "Woman",
+    "text": "How long does the review take?"
+   },
+   {
+    "who": "Man",
+    "text": "About three weeks. Your aid won't change until the committee decides, but please send the documents by the fifteenth."
+   },
+   {
+    "who": "Woman",
+    "text": "I'll bring them tomorrow. Thank you."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the student describe?",
+    "opts": [
+     "Her tuition payment arrived after the deadline",
+     "Her financial aid for next year was reduced",
+     "Her father lost his job last month",
+     "The office lost her application form"
+    ]
+   },
+   {
+    "stem": "What must the student include with her appeal?",
+    "opts": [
+     "A letter from her father's new employer",
+     "A copy of her class schedule",
+     "A signed form from her advisor",
+     "Her family's tax return from last year"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0
+  ],
+  "explain": [
+   "*my financial aid for next year will be lower*. A — просрочки платежа за обучение нет; C — отец сменил работу, но не потерял её; D — потерянная анкета не упоминается",
+   "*submit an appeal with a letter from his new employer*. B — расписание занятий не требуется; C — подпись эдвайзера не требуется; D — налоговая декларация не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-123",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-123",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-123.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M, Woman = TOEFL CA-F2",
+  "words": 93,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "I got two offers for the summer. One is a research position with Dr. Patel, and the other is a paid job at a bookstore."
+   },
+   {
+    "who": "Woman",
+    "text": "Wow, congratulations. Which one pays better?"
+   },
+   {
+    "who": "Man",
+    "text": "The bookstore. The research position is unpaid, but it would look great on my graduate school applications."
+   },
+   {
+    "who": "Woman",
+    "text": "Could you do both?"
+   },
+   {
+    "who": "Man",
+    "text": "Not really. The lab needs me full-time, and I need money for rent."
+   },
+   {
+    "who": "Woman",
+    "text": "Then maybe ask Dr. Patel whether the position can start in the fall, when you can work part-time."
+   },
+   {
+    "who": "Man",
+    "text": "That's a good idea. I'll send her an email tonight."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the man have?",
+    "opts": [
+     "He cannot find any job for the summer",
+     "He must choose between two summer opportunities",
+     "He does not know how to apply to graduate school",
+     "He lost the offer from the bookstore"
+    ]
+   },
+   {
+    "stem": "Why does the woman suggest asking about the fall?",
+    "opts": [
+     "The bookstore will be closed in the autumn",
+     "The lab will pay more money later",
+     "He could keep a job and do research then",
+     "Graduate applications are due next summer"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*I got two offers for the summer*. A — у него два предложения, не ноль; C — про подачу в аспирантуру речи нет; D — предложение из магазина он не терял",
+   "*ask Dr. Patel whether the position can start in the fall, when you can work part-time*. A — закрытие магазина не упоминается; B — оплата лаборатории не меняется; D — сроки подачи в аспирантуру не названы"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-B-100",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-100",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-100.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3",
+  "words": 187,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an environmental science class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will discuss light pollution, which means too much artificial light at night. In cities, streetlights, signs, and buildings send light upward, and this light scatters in the air and forms a bright glow called skyglow. As a result, many people in large cities can see only a few dozen stars, while in a dark rural area, thousands are visible. Light pollution affects more than astronomy. Many animals depend on natural darkness. For example, young sea turtles use the moon's reflection on the ocean to find the water, but bright lights on beaches confuse them, and they crawl in the wrong direction. Migrating birds can also lose their way and hit lit buildings. Humans are affected too. Bright light in the evening can reduce the body's production of melatonin, a chemical that helps us sleep. Fortunately, there are simple solutions. Cities can use shielded lamps that point light downward instead of outward, and they can turn off unneeded lights late at night. Some communities have become dark-sky places, and they now attract visitors who want to see the stars. These changes also save energy and money."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "How astronomers choose places for telescopes",
+     "The causes and effects of too much night light",
+     "Why birds migrate at night in large groups",
+     "Ways to save energy in modern buildings"
+    ]
+   },
+   {
+    "stem": "Why do young sea turtles move in the wrong direction on bright beaches?",
+    "opts": [
+     "The moon reflects less light on the water",
+     "Artificial light confuses them",
+     "Noise from the beach scares them",
+     "Their parents lead them away from the sea"
+    ]
+   },
+   {
+    "stem": "What can be inferred about a dark-sky place?",
+    "opts": [
+     "It has no lights of any kind",
+     "It is located near a large city",
+     "It draws visitors who like stargazing",
+     "It was created to protect sea turtles"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention melatonin?",
+    "opts": [
+     "To show how light affects sleep",
+     "To explain how animals find food",
+     "To describe a new kind of lamp",
+     "To compare people with sea turtles"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1,
+   2,
+   0
+  ],
+  "explain": [
+   "*light pollution, which means too much artificial light at night*. A — выбор мест для телескопов не обсуждается; C — причины ночной миграции птиц не объясняются; D — экономия энергии — лишь побочный плюс",
+   "*bright lights on beaches confuse them, and they crawl in the wrong direction*. A — луна не отражается слабее, их сбивает свет на пляже; C — о шуме речи нет; D — родители черепах не упоминаются",
+   "*dark-sky places, and they now attract visitors who want to see the stars*. A — огни там не отсутствуют полностью; B — такие места как раз вдали от больших городов; D — защита черепах — лишь пример вреда света",
+   "*Bright light in the evening can reduce the body's production of melatonin, a chemical that helps us sleep*. B — поиск еды животными не обсуждается; C — о новой лампе речи нет; D — людей с черепахами профессор не сравнивает"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-B-101",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-101",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-101.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 181,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will talk about auroras, the colorful lights that sometimes appear in the sky near the North and South Poles. The northern ones are called the northern lights. Auroras begin at the sun. The sun constantly sends out a stream of tiny charged particles called the solar wind. When this wind reaches Earth, most of it is pushed away by Earth's magnetic field. However, some particles follow the magnetic field lines toward the poles, where they enter the upper atmosphere. There, the particles collide with gas atoms, and the atoms release energy as light. The color depends on the gas and the height. Oxygen produces green light, or red light higher up, while nitrogen produces blue or purple. This is why auroras are mostly seen near the poles and not near the equator. Auroras are strongest when the sun is very active, because more particles reach Earth. Scientists predict these events, and travelers use the forecasts to choose a good night. Interestingly, auroras also occur on other planets, such as Jupiter, which has a strong magnetic field of its own."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Why the sun's magnetic field is so strong",
+     "How travelers can predict the weather at the poles",
+     "What gases make up the Earth's atmosphere",
+     "How sun particles create colored sky lights"
+    ]
+   },
+   {
+    "stem": "What happens when charged particles hit gas atoms in the atmosphere?",
+    "opts": [
+     "The particles turn into gas",
+     "The magnetic field disappears",
+     "The atoms give off light",
+     "The atoms fall toward the ground"
+    ]
+   },
+   {
+    "stem": "Why are auroras rarely seen near the equator?",
+    "opts": [
+     "The sun is less active in that region",
+     "Particles are guided to the poles",
+     "There is no oxygen in the air above it",
+     "The sky there is too bright at night"
+    ]
+   },
+   {
+    "stem": "What does the professor imply about Jupiter?",
+    "opts": [
+     "It receives no particles from the sun",
+     "Its magnetic field helps produce auroras there",
+     "Its auroras are weaker than Earth's",
+     "Its atmosphere contains only nitrogen"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2,
+   1,
+   1
+  ],
+  "explain": [
+   "*Auroras begin at the sun*. A — магнитное поле Солнца не объясняется; B — прогноз погоды на полюсах — не тема; C — состав атмосферы — лишь деталь",
+   "*the particles collide with gas atoms, and the atoms release energy as light*. A — частицы в газ не превращаются; B — магнитное поле не исчезает; D — атомы не падают на землю",
+   "*some particles follow the magnetic field lines toward the poles*. A — активность Солнца от места не зависит; C — кислород есть везде; D — яркость неба не упоминается",
+   "*auroras also occur on other planets, such as Jupiter, which has a strong magnetic field of its own*. A — частицы Солнца до Юпитера доходят, иначе сияний не было бы; C — сравнения силы сияний нет; D — состав атмосферы Юпитера не назван"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-B-102",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-102",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-102.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F",
+  "words": 196,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an engineering class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will talk about desalination, the process of removing salt from seawater to make it safe to drink. About ninety-seven percent of Earth's water is in the oceans, but people cannot drink it because of the salt. In dry regions with growing populations, such as parts of the Middle East and California, desalination is becoming more important. There are two main methods. The older method is distillation. Seawater is heated until it turns into steam, and then the steam is cooled so that it becomes fresh water, leaving the salt behind. The newer and more common method is reverse osmosis. In this method, high pressure pushes seawater through a very thin membrane. The membrane lets water pass but blocks salt. Reverse osmosis uses less energy than distillation, but it is still expensive. Another problem is what to do with the leftover salty water, called brine. If it is returned to the sea, it may harm marine life near the plant. Engineers are looking for ways to dilute the brine or to use it to produce useful minerals. So, although desalination is not a perfect solution, it will probably play a larger role in the future."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Ways to make seawater safe to drink",
+     "The history of water use in dry regions",
+     "Why the oceans contain so much salt",
+     "How rain is collected in dry cities"
+    ]
+   },
+   {
+    "stem": "How does reverse osmosis remove salt?",
+    "opts": [
+     "Heat changes the salt into steam",
+     "Chemicals in the water make salt sink",
+     "Water is pushed through a thin sheet",
+     "A sand filter catches the salt crystals"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention brine?",
+    "opts": [
+     "To explain how distillation works",
+     "To show a problem with desalination",
+     "To show that membranes are cheap",
+     "To give an example of a useful mineral"
+    ]
+   },
+   {
+    "stem": "What is the professor's attitude toward desalination?",
+    "opts": [
+     "It is useful but has limits",
+     "It will soon replace all other water sources",
+     "It is too harmful to be used",
+     "It is cheaper than any other method"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2,
+   1,
+   0
+  ],
+  "explain": [
+   "*desalination, the process of removing salt from seawater to make it safe to drink*. B — история водопользования не рассматривается; C — причина солёности океанов не объясняется; D — сбор дождевой воды не обсуждается",
+   "*high pressure pushes seawater through a very thin membrane*. A — с паром связана дистилляция, а не обратный осмос; B — химикаты не упоминаются; D — песчаный фильтр не упоминается",
+   "*If it is returned to the sea, it may harm marine life near the plant*. A — дистилляция описана раньше и без рассола; C — мембраны не называются дешёвыми; D — минералы лишь возможное применение",
+   "*although desalination is not a perfect solution, it will probably play a larger role in the future*. B — заменить все источники он не обещает; C — он не называет метод слишком вредным; D — метод всё ещё дорогой"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Method",
+   "Purpose",
+   "Attitude"
+  ]
+ },
+ {
+  "id": "L-TALK-C-103",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-103",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-103.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M3",
+  "words": 202,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will talk about tsunamis. Many people call them tidal waves, but this is misleading, because tsunamis have nothing to do with tides. Most tsunamis are caused by large earthquakes under the ocean floor. When one section of the seafloor suddenly rises or drops, it pushes the entire column of water above it, and waves spread outward in all directions. In deep water, a tsunami may be only a meter high, so a ship at sea would hardly notice it. However, it travels extremely fast, sometimes as fast as a jet plane. As the wave approaches shallow coastal water, it slows down, and the water behind it piles up, creating a wall of water that can be many meters high. Another surprising feature is that the sea often pulls back from the shore just before the wave arrives. Some people walk out to look at the exposed seabed, which is dangerous. Since the 2004 disaster in the Indian Ocean, many countries have built warning systems that detect underwater earthquakes and send alerts. Scientists emphasize that natural signs matter too: if you feel a strong earthquake near the coast, you should move to high ground immediately, without waiting for an official warning."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the professor mainly explain about tsunamis?",
+    "opts": [
+     "How warning systems have changed since 2004",
+     "Which countries are hit by them most often",
+     "How ships can avoid them at sea",
+     "How they form and why they are dangerous"
+    ]
+   },
+   {
+    "stem": "Why would a ship at sea hardly notice a tsunami?",
+    "opts": [
+     "The wave travels slowly there",
+     "The ship moves faster than the wave",
+     "The ocean floor absorbs the wave",
+     "The wave is low in deep water"
+    ]
+   },
+   {
+    "stem": "Why is it dangerous to walk out onto the exposed seabed?",
+    "opts": [
+     "The ground may be covered with sharp rocks",
+     "A large wave will arrive soon afterward",
+     "The seabed is very soft and wet",
+     "Earthquakes continue in that area"
+    ]
+   },
+   {
+    "stem": "Why does the professor say that natural signs matter?",
+    "opts": [
+     "Waiting for an alert may take too long",
+     "Warning systems often send false alarms",
+     "Earthquakes always cause tsunamis",
+     "Scientists cannot detect underwater earthquakes"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3,
+   1,
+   0
+  ],
+  "explain": [
+   "*Most tsunamis are caused by large earthquakes under the ocean floor ... a wall of water that can be many meters high*. A — системы оповещения — лишь часть лекции; B — частота ударов по странам не обсуждается; C — как судам обходить цунами — не тема",
+   "*In deep water, a tsunami may be only a meter high*. A — в глубокой воде волна как раз очень быстрая; B — корабль медленнее волны; C — дно волну не поглощает",
+   "*the sea often pulls back from the shore just before the wave arrives*. A — острые камни не упоминаются; C — мягкость дна не упоминается; D — повторные землетрясения не упоминаются",
+   "*you should move to high ground immediately, without waiting for an official warning*. B — ложные тревоги не упоминаются; C — только большинство цунами вызвано землетрясениями; D — системы как раз обнаруживают подводные землетрясения"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-C-104",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-104",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-104.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F",
+  "words": 192,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a history class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will talk about the Columbian Exchange, a term historians use for the widespread transfer of plants, animals, people, and diseases between the Americas and the rest of the world after 1492. Let's begin with food. Crops from the Americas, such as potatoes, corn, tomatoes, and chocolate, were taken across the Atlantic. Many of them changed diets in Europe, Africa, and Asia. Potatoes, for instance, grew well in poor soil and helped Europe's population increase. In the other direction, Europeans brought wheat, sugar, horses, and cattle to the Americas. Horses transformed life for many Native American groups on the Great Plains, who used them for hunting and travel. But the exchange also had a tragic side. Europeans carried diseases such as smallpox and measles, to which Native Americans had no immunity. Historians estimate that these diseases killed a large share of the population in some regions, which made it easier for European powers to take control. Additionally, the demand for sugar plantations led to the forced transport of millions of Africans. For this reason, historians describe the Columbian Exchange as a major turning point that brought both benefits and terrible suffering."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Europeans developed new farming tools in the Americas",
+     "Native Americans taught Europeans how to grow food",
+     "Exchanges of species and diseases changed the world",
+     "Explorers found trade routes that avoided Africa"
+    ]
+   },
+   {
+    "stem": "How did potatoes affect Europe?",
+    "opts": [
+     "They replaced wheat as the main crop in Asia",
+     "They were first grown on large plantations",
+     "They helped feed a growing population",
+     "They made Europeans trade more with Africa"
+    ]
+   },
+   {
+    "stem": "Why did diseases spread so quickly among Native Americans?",
+    "opts": [
+     "They refused help from European doctors",
+     "They lived too close to the coast",
+     "They did not have enough food",
+     "They had never been exposed to them before"
+    ]
+   },
+   {
+    "stem": "How does the professor describe the Columbian Exchange?",
+    "opts": [
+     "As a purely positive event for agriculture",
+     "As an event with good and bad results",
+     "As a minor event in world history",
+     "As a plan carried out by governments"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2,
+   3,
+   1
+  ],
+  "explain": [
+   "*the widespread transfer of plants, animals, people, and diseases between the Americas and the rest of the world*. A — новые сельхозорудия не обсуждаются; B — обучение европейцев земледелию не упоминается; D — торговые пути вокруг Африки не упоминаются",
+   "*Potatoes ... grew well in poor soil and helped Europe's population increase*. A — об Азии и пшенице в связи с картофелем не сказано; B — плантации связаны с сахаром; D — торговля с Африкой не связана с картофелем",
+   "*diseases such as smallpox and measles, to which Native Americans had no immunity*. A — врачи не упоминаются; B — жизнь у побережья не упоминается; C — нехватка еды не упоминается",
+   "*a major turning point that brought both benefits and terrible suffering*. A — она называет и страдания, не только пользу; C — событие названо важным поворотом, не мелким; D — о плане правительств речи нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Attitude"
+  ]
+ },
+ {
+  "id": "L-TALK-C-105",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-105",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-105.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2",
+  "words": 193,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an economics class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will talk about automation, specifically the use of robots in manufacturing. The first industrial robot began working in a car factory in 1961. Since then, robots have become faster, cheaper, and more flexible. They now weld, paint, and assemble products, and they can work all day without breaks. Companies adopt robots for three main reasons: they improve quality because they repeat the same action precisely, they work safely in dangerous conditions, and they lower costs in the long term. However, automation raises an important question: what happens to workers? Some economists argue that robots destroy jobs, particularly routine factory jobs, and communities that rely on a single factory can suffer. Others point out that new technology also creates new jobs, such as programming, maintaining, and repairing the machines. History supports this view to some extent. When farming was mechanized, many farm workers lost their jobs, but new industries grew. The difficulty is that the new jobs often require different skills, and training takes time. Therefore, many experts believe that governments and companies should invest in retraining programs, so that workers can move into the new roles instead of being left behind."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "Factory robots and how they affect workers",
+     "The history of the first car factory",
+     "How robots are programmed to paint cars",
+     "Why companies prefer to hire older employees"
+    ]
+   },
+   {
+    "stem": "According to the professor, why do companies use robots?",
+    "opts": [
+     "They cost less to buy than human workers",
+     "They can learn new skills without training",
+     "They work precisely in dangerous places",
+     "They need fewer repairs than other machines"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention farming?",
+    "opts": [
+     "To show that robots cannot work in agriculture",
+     "To explain why food costs have risen",
+     "To give an earlier example of job changes",
+     "To compare factory wages with farm wages"
+    ]
+   },
+   {
+    "stem": "What does the professor suggest about retraining programs?",
+    "opts": [
+     "They are too expensive for most companies",
+     "They can help workers adapt to new jobs",
+     "They are unnecessary because new jobs need no skills",
+     "They should replace the use of robots"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2,
+   2,
+   1
+  ],
+  "explain": [
+   "*the use of robots in manufacturing ... what happens to workers?* B — история завода — лишь деталь; C — программирование окраски не объясняется; D — наём пожилых работников не обсуждается",
+   "*they improve quality because they repeat the same action precisely, they work safely in dangerous conditions*. A — о цене покупки роботов не говорится; B — обучение роботов без подготовки не упоминается; D — ремонт роботов называется отдельной работой",
+   "*When farming was mechanized, many farm workers lost their jobs, but new industries grew*. A — работа роботов в сельском хозяйстве не обсуждается; B — цены на еду не упоминаются; D — зарплаты не сравниваются",
+   "*governments and companies should invest in retraining programs, so that workers can move into the new roles*. A — стоимость программ не обсуждается; C — новые профессии требуют других навыков; D — роботов заменять никто не предлагает"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
  }
 ]
