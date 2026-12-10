@@ -35960,5 +35960,1109 @@
    "Inference",
    "Factual"
   ]
+ },
+ {
+  "id": "L-ANN-B-126",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-126",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-126.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 73,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Good morning, everyone. The International Office is starting a language exchange program this term. Students who want to practice a foreign language are matched with students who speak it, and each pair meets for one hour every week. You can talk about anything you like. To join, fill out the short form on the office website before Friday. Partners will be announced by email early next week, so check your inbox on Monday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the purpose of the announcement?",
+    "opts": [
+     "To announce a new language course for beginners",
+     "To ask students to teach a class for free",
+     "To explain how to apply to a program abroad",
+     "To describe a language practice program"
+    ]
+   },
+   {
+    "stem": "What must students do before Friday?",
+    "opts": [
+     "Meet their partner for an hour",
+     "Send an email to the office",
+     "Complete a form on a website",
+     "Choose a language to study"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2
+  ],
+  "explain": [
+   "*starting a language exchange program*. A — новый курс для начинающих не объявляется; B — преподавать бесплатно не просят; C — об обучении за границей не говорится",
+   "*fill out the short form on the office website before Friday*. A — встреча с партнёром будет позже; B — письмо ждут от офиса, а не от студентов; D — язык они выбирают в форме, а не заранее"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-127",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-127",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-127.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M2",
+  "words": 84,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement on campus."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, residents of Pine Hall. Because of the heavy snow forecast for tomorrow, the evening shuttle bus will leave from the north gate instead of the library. The first bus will depart at six o'clock, and the last one will leave at ten. Drivers will wait only two minutes at each stop, so please arrive a little early. If the snow is worse than expected, the shuttle may stop running completely, and the university will send a text message to everyone who has registered."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why is the shuttle schedule changing?",
+    "opts": [
+     "The library is closing early",
+     "There are not enough drivers",
+     "Bad weather is expected",
+     "A new building is being opened"
+    ]
+   },
+   {
+    "stem": "How will students learn if the shuttle stops running?",
+    "opts": [
+     "They will receive a text message",
+     "They will see a notice at the north gate",
+     "They will hear an announcement in the hall",
+     "They will get a call from the driver"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*Because of the heavy snow forecast for tomorrow*. A — библиотека не закрывается; B — нехватка водителей не упоминается; D — новое здание не упоминается",
+   "*the university will send a text message to everyone who has registered*. B — объявления у ворот нет; C — объявления в зале нет; D — звонка водителя нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-128",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-128",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-128.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2",
+  "words": 77,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello, students. A reminder: the university's career fair will take place next Wednesday in the sports hall. More than forty companies will be there, and many of them are looking for interns as well as full-time workers. Please bring several copies of your resume, and dress as you would for a job interview. If you would like help improving your resume, the Career Center is offering free reviews on Monday and Tuesday afternoon. No appointment is needed."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What should students bring to the career fair?",
+    "opts": [
+     "Printed copies of their resume",
+     "A letter from a professor",
+     "A list of questions for the companies",
+     "A form from the Career Center"
+    ]
+   },
+   {
+    "stem": "What can students do at the Career Center before the fair?",
+    "opts": [
+     "Meet with company representatives",
+     "Practice a job interview with a professor",
+     "Get their resume checked at no cost",
+     "Sign up for a paid internship"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2
+  ],
+  "explain": [
+   "*Please bring several copies of your resume*. B — рекомендательное письмо не требуется; C — вопросы не требуются; D — форма центра не требуется",
+   "*the Career Center is offering free reviews on Monday and Tuesday afternoon*. A — компании будут на ярмарке; B — репетиция интервью не упоминается; D — запись на стажировку не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-129",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-129",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-129.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M",
+  "words": 74,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, psychology majors. Starting next semester, the department will change how research participation credit works. Previously, students completed six hours of studies each term. The new requirement is four hours, but at least two must be laboratory sessions rather than online surveys. The department made this change because few students were taking part in the experiments that need them most. Details will be posted on the department website by the end of the month."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main purpose of the announcement?",
+    "opts": [
+     "To invite students to visit a new laboratory",
+     "To announce a decrease in online surveys",
+     "To explain a revised research credit rule",
+     "To ask majors to design experiments"
+    ]
+   },
+   {
+    "stem": "Why did the department change the policy?",
+    "opts": [
+     "Students complained that six hours was too long",
+     "Too few students joined the experiments",
+     "The sign-up system was often unavailable",
+     "The laboratory did not have enough space"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*the department will change how research participation credit works*. A — приглашения в лабораторию нет; B — опросы не отменяются; D — разработка экспериментов не упоминается",
+   "*few students were taking part in the experiments that need them most*. A — жалоб на шесть часов нет; C — система записи будет описана позже; D — места в лаборатории не упоминаются"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-130",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-130",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-130.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2",
+  "words": 77,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement on campus."
+   },
+   {
+    "who": "Woman",
+    "text": "Good afternoon. The parking office has a change to announce. Beginning in January, the university will replace paper stickers with license plate recognition. Cameras at each entrance will read your plate, so nothing needs to be displayed on your windshield. However, you must register the plate of every vehicle you bring, or you may receive a fine. Current sticker holders do not need to pay again, but must update their account online before the end of December."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What change is being announced?",
+    "opts": [
+     "Parking fees will be raised in January",
+     "Cameras will replace paper stickers",
+     "New entrances will be built for cars",
+     "Fines will be given to every driver"
+    ]
+   },
+   {
+    "stem": "What must current sticker holders do?",
+    "opts": [
+     "Pay the permit fee a second time",
+     "Return their stickers to the parking office",
+     "Install a camera in each car",
+     "Add their vehicles' plates to their online accounts"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*the university will replace paper stickers with license plate recognition*. A — повышение платы не упоминается; C — строительство въездов не упоминается; D — штрафы грозят только за незарегистрированные номера",
+   "*they must update their account online before the end of December*; *register the plate of every vehicle*. A — повторно платить не нужно; B — возврат наклеек не упоминается; C — камеры стоят на въездах"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-131",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-131",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-131.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F3",
+  "words": 82,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, please. The scholarship committee has extended the deadline for the merit scholarship by one week, to the fifteenth. Several applicants reported problems with the online portal, which went down twice last weekend, and it would be unfair to penalize them. Note that the extension applies only to the application itself. Recommendation letters must still arrive by the original date, since the committee needs time to review them. If your professor has not yet sent a letter, please remind them this week."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why was the deadline extended?",
+    "opts": [
+     "Not enough students had applied",
+     "A technical problem affected some applicants",
+     "The committee needed more time to decide",
+     "Professors asked for more time to write"
+    ]
+   },
+   {
+    "stem": "What does the speaker imply students should do now?",
+    "opts": [
+     "Wait for a new date for the letters",
+     "Submit the application a second time",
+     "Remind professors to send letters",
+     "Ask the committee to review it early on"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*Several applicants reported problems with the online portal*. A — мало заявок не упоминается; C — комитету время нужно после даты писем; D — профессора просили не о продлении",
+   "*Recommendation letters must still arrive by the original date*; *remind them this week*. A — новая дата для писем не назначена; B — повторная подача не нужна; D — ранний просмотр не предлагается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-B-118",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-118",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-118.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 185,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Man",
+    "text": "Let's talk about tornadoes, one of the most violent kinds of weather on Earth. A tornado is a spinning column of air that reaches from a storm cloud to the ground. Most tornadoes begin inside a very large storm called a supercell. In a supercell, warm, wet air near the ground rises quickly, while cooler, drier air higher up moves in a different direction and at a different speed. This difference makes a large mass of air start to rotate, a little like a horizontal tube. Then the storm's strong upward flow tilts the spinning tube until it stands upright. If the spinning air tightens, it moves faster, in the same way that a skater spins faster when she pulls her arms in. At that point, a funnel can reach down and become a tornado. Tornadoes are rated by the damage they cause, not by their size. Interestingly, many tornadoes are narrow, but some are over a kilometer wide. Scientists still cannot predict exactly where a tornado will form, but radar helps them warn people several minutes in advance, and those minutes save many lives."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "Why storms are more common in summer",
+     "How scientists build tornado shelters",
+     "Which countries have the most tornadoes",
+     "How tornadoes form and are measured"
+    ]
+   },
+   {
+    "stem": "According to the professor, what happens after a rotating tube of air forms inside a supercell?",
+    "opts": [
+     "The storm's strong upward flow turns it upright",
+     "Cool air from above pushes it toward the ground",
+     "It slows down and slowly disappears",
+     "It splits into several smaller tubes of air"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention a skater?",
+    "opts": [
+     "To show how tornadoes move across land",
+     "To compare the speed of two kinds of storm",
+     "To describe the shape of a funnel cloud",
+     "To explain why tightening air spins faster"
+    ]
+   },
+   {
+    "stem": "What does the professor say about warning people?",
+    "opts": [
+     "Scientists can tell exactly where a tornado will form",
+     "Radar gives them a few minutes to prepare",
+     "Most people do not listen to the warnings",
+     "Wide tornadoes can be seen from far away"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0,
+   3,
+   1
+  ],
+  "explain": [
+   "*A tornado is a spinning column of air that reaches from a storm cloud to the ground.* A — сезонность гроз не обсуждается; B — укрытия не обсуждаются; C — страны не сравниваются",
+   "*the storm's strong upward flow tilts the spinning tube until it stands upright*. B — холодный воздух сверху её не опускает; C — она не замедляется, а поднимается; D — на несколько трубок она не делится",
+   "*it moves faster, in the same way that a skater spins faster when she pulls her arms in*. A — движение по земле не сравнивается; B — скорость двух бурь не сравнивается; C — форма воронки не описывается",
+   "*radar helps them warn people several minutes in advance, and those minutes save many lives*. A — точно предсказать место учёные не могут; C — о том, слушают ли люди, не говорится; D — видимость издалека не обсуждается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-119",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-119",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-119.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 179,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a biology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today I would like to talk about how whales communicate. Sound travels much farther in water than light does, so for whales, hearing is more important than sight. Different kinds of whales make very different sounds. The blue whale produces low, deep calls that can travel for hundreds of kilometers. Toothed whales, such as dolphins, use short, fast clicks, and they listen for the echoes to find their food. The most famous example is the humpback whale, which sings long songs. Only the males sing, and each song can last twenty minutes before it repeats. Scientists believe the songs help males to attract females, but they have noticed something surprising. Whales in the same area all sing almost the same song, and the song slowly changes from year to year. Sometimes a new song even spreads across a whole ocean, from one group of whales to the next, a bit like a popular tune among people. Today, noise from ships makes it harder for whales to hear each other, so researchers are studying how to make the oceans quieter."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the talk mainly about?",
+    "opts": [
+     "The reasons whales travel long distances",
+     "How ships find whales in the ocean",
+     "The different sounds whales use to communicate",
+     "The way whales learn to hunt together"
+    ]
+   },
+   {
+    "stem": "Why is hearing more useful than sight for whales?",
+    "opts": [
+     "Sound travels much farther in water",
+     "Whales have very small eyes",
+     "The ocean is dark at every depth",
+     "Their calls are louder than a ship's noise"
+    ]
+   },
+   {
+    "stem": "What does the professor say about humpback whale songs?",
+    "opts": [
+     "Both males and females sing them",
+     "Each whale invents its own song",
+     "They slowly change over the years",
+     "They are too quiet for others to hear"
+    ]
+   },
+   {
+    "stem": "Why does the professor compare a new song to a popular tune?",
+    "opts": [
+     "To prove that whales enjoy music",
+     "To show that songs can spread between groups",
+     "To explain why females choose certain males",
+     "To show that songs are always short"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0,
+   2,
+   1
+  ],
+  "explain": [
+   "*how whales communicate*. A — причины миграций не обсуждаются; B — корабли не ищут китов; D — совместная охота не обсуждается",
+   "*Sound travels much farther in water than light does*. B — размер глаз не упоминается; C — темнота на всех глубинах не утверждается; D — сравнения с шумом кораблей нет",
+   "*the song slowly changes from year to year*. A — поют только самцы; B — киты в районе поют почти одинаково; D — песни слышны далеко, а не тихие",
+   "*a new song even spreads across a whole ocean, from one group of whales to the next, a bit like a popular tune among people*. A — удовольствие китов не обсуждается; C — выбор самок здесь не объясняется; D — песни длинные, до двадцати минут"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Inference",
+   "Factual",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-B-120",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-120",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-120.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2",
+  "words": 181,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a biology class."
+   },
+   {
+    "who": "Man",
+    "text": "In many parts of Africa and Australia, you can see tall towers of hard earth. These are the homes of termites, small insects that live in very large colonies. A single colony can have millions of members, so the nest must stay at a comfortable temperature, and it needs fresh air. Termites solve this problem without any machines. In some species, the mound has many narrow tunnels that run from the cool underground to the top. During the day, the sun heats the outer walls, and the warm air rises through the tunnels. At night, the air cools and sinks, which pulls fresh air in from outside. Because of this daily cycle, the temperature inside stays almost the same all year, even when the weather outside changes a lot. The termites do not plan this, of course. Each worker simply follows simple rules, such as adding earth where the air feels too dry. Engineers have studied termite mounds when they design buildings that stay cool without much air conditioning, and one office building in Zimbabwe uses a similar system of tunnels."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Termites build their homes much faster than people",
+     "Termite nests stay comfortable without machines",
+     "Termites can only live in very hot places",
+     "Insects use machines to cool their nests"
+    ]
+   },
+   {
+    "stem": "According to the professor, what causes air to move in the mound?",
+    "opts": [
+     "Warm air rises as the walls are heated by the sun",
+     "Workers move the air by shaking their wings",
+     "Wind blows directly through every tunnel",
+     "Cool air from the surface falls to the nest"
+    ]
+   },
+   {
+    "stem": "What does the professor imply about how termites build their mounds?",
+    "opts": [
+     "Only the largest termites decide where to build",
+     "No termite directs the whole building process",
+     "The termites copy the tunnels from other species",
+     "They study the weather before each project"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention an office building in Zimbabwe?",
+    "opts": [
+     "To show that termites sometimes live in offices",
+     "To show that engineers use ideas from termites",
+     "To explain why the weather in Africa is hot",
+     "To compare termites with human builders"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0,
+   1,
+   1
+  ],
+  "explain": [
+   "*Termites solve this problem without any machines.* A — скорость строительства не сравнивается; C — жаркие места не названы единственными; D — машины насекомые не используют",
+   "*the sun heats the outer walls, and the warm air rises through the tunnels*. B — крыльями воздух не гоняют; C — ветер здесь не упоминается; D — прохладный воздух поступает ночью снаружи",
+   "*The termites do not plan this, of course. Each worker simply follows simple rules*. A — решают не самые крупные; C — копирование у других видов не упоминается; D — изучения погоды нет",
+   "*one office building in Zimbabwe uses a similar system of tunnels*. A — термиты в офисах не живут; C — климат Африки не объясняется; D — сравнения строителей нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Purpose"
+  ]
+ },
+ {
+  "id": "L-TALK-B-121",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-121",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-121.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3",
+  "words": 187,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an engineering class."
+   },
+   {
+    "who": "Woman",
+    "text": "Why can we build skyscrapers today, when buildings of a hundred years ago were so much shorter? Two inventions made the difference. The first is the steel frame. Old buildings used thick stone or brick walls to hold up the weight, and the taller the building, the thicker the lower walls had to be. At some point, the walls took up all the space on the ground floor. In the late eighteen hundreds, architects began to use a skeleton of steel beams instead. The frame carries the weight, so the walls can be thin, and even made of glass. The second invention is the safe elevator. Before that, few people wanted to climb more than five or six floors, so the upper floors were the cheapest. A man named Elisha Otis showed that an elevator could stop safely even if its cable broke, and after that, the top floors became the most valuable. Today, engineers have a new problem. Very tall buildings sway in strong wind, and the people inside can feel it, so many skyscrapers carry a giant weight near the top to keep them steady."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "The history of a famous city's buildings",
+     "The inventions that made tall buildings possible",
+     "The cost of building in a big city",
+     "The best materials for building houses"
+    ]
+   },
+   {
+    "stem": "According to the professor, what was a problem with old stone walls?",
+    "opts": [
+     "They were too weak to hold a roof",
+     "They had to be very thick near the ground",
+     "They could not be made of glass",
+     "They took too long to paint"
+    ]
+   },
+   {
+    "stem": "Why did the top floors become more valuable after the safe elevator?",
+    "opts": [
+     "The air at the top was cleaner",
+     "The rooms at the top were larger",
+     "The steel frame was stronger at the top",
+     "People no longer had to climb many stairs"
+    ]
+   },
+   {
+    "stem": "What does the professor say about a giant weight near the top of a skyscraper?",
+    "opts": [
+     "It helps the building stay steady in the wind",
+     "It prevents the elevators from falling",
+     "It lets the walls be made of thinner glass",
+     "It supports the steel frame at the bottom"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1,
+   3,
+   0
+  ],
+  "explain": [
+   "*Two inventions made the difference.* A — история конкретного города не обсуждается; C — стоимость строительства не обсуждается; D — речь о высотках, а не о домах",
+   "*the taller the building, the thicker the lower walls had to be*. A — крыши они выдерживали; C — про стекло говорится о каркасе; D — про покраску ничего нет",
+   "*few people wanted to climb more than five or six floors*; after Otis, *the top floors became the most valuable*. A — чистота воздуха не упоминается; B — размер комнат не упоминается; C — прочность каркаса не связана с ценой",
+   "*many skyscrapers carry a giant weight near the top to keep them steady*. B — лифты предохраняют иные устройства; C — стекло к грузу не относится; D — груз вверху, а не внизу"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-122",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-122",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-122.mp3",
+  "voices": "Narrator, Man = TOEFL US-M",
+  "words": 181,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a linguistics class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will look at where the alphabet we use came from. The first writing systems used pictures. In ancient Egypt, a drawing of a house meant house, and many hundreds of different signs were needed to write a language. Such a system was difficult to learn, so only trained scribes could read and write. Around four thousand years ago, workers in the Sinai desert, who spoke a different language from the Egyptians, borrowed some of the Egyptian pictures in a new way. They used each picture for the first sound of its name. A drawing of an ox, called aleph, stood for the sound a, and a house, called beth, stood for b. This idea, that a few signs can stand for sounds rather than whole words, is the key to every alphabet. The Phoenician traders spread this simple system around the Mediterranean, and the Greeks added signs for vowels. Later, the Romans changed the Greek letters a little, and these became the letters of English. Because a few dozen signs were enough, more ordinary people could learn to read."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the lecture?",
+    "opts": [
+     "The Egyptians invented the first spoken language",
+     "Scribes created the simplest writing system",
+     "English is the oldest alphabet in the world",
+     "The alphabet developed from older picture writing"
+    ]
+   },
+   {
+    "stem": "Why could only trained scribes read and write in ancient Egypt?",
+    "opts": [
+     "The signs were kept secret by the priests",
+     "The writing used sounds from many languages",
+     "Writing materials were very expensive",
+     "A great number of signs had to be learned"
+    ]
+   },
+   {
+    "stem": "What was the new idea of the workers in the Sinai desert?",
+    "opts": [
+     "A picture could stand for the first sound of its name",
+     "A picture could show a whole sentence",
+     "The signs could be written in two directions",
+     "Each sound needed its own picture of an animal"
+    ]
+   },
+   {
+    "stem": "What did the Greeks contribute to the alphabet?",
+    "opts": [
+     "The names aleph and beth",
+     "A way to write numbers",
+     "Letters for the sounds of English",
+     "Signs for vowel sounds"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3,
+   0,
+   3
+  ],
+  "explain": [
+   "*where the alphabet we use came from*. A — речь о письме, а не о происхождении языка; B — простую систему создали не писцы; C — английский не самый древний алфавит",
+   "*many hundreds of different signs were needed to write a language. Such a system was difficult to learn*. A — секрет жрецов не упоминается; B — звуки многих языков не упоминаются; C — цена материалов не упоминается",
+   "*They used each picture for the first sound of its name.* B — целое предложение рисунком они не передавали; C — направление письма не обсуждается; D — не только рисунки животных",
+   "*the Greeks added signs for vowels*. A — названия aleph и beth уже были финикийскими; B — числа не обсуждаются; C — английские буквы пришли через римлян"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-C-123",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-123",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-123.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2",
+  "words": 204,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an economics class."
+   },
+   {
+    "who": "Woman",
+    "text": "Let's consider why auctions are such a useful tool for economists. Suppose a seller wants to sell a painting but has no idea what buyers are willing to pay. Setting a fixed price is risky, because a price that is too high leaves the painting unsold, while one that is too low wastes money. An auction solves this problem by letting the buyers reveal the price themselves. Now, the most interesting design is the sealed-bid, second-price auction. Everyone submits a secret bid, the highest bidder wins, but the winner pays only the amount of the second-highest bid. At first, this sounds like a bad deal for the seller, who collects less than the winning bid. However, the rule changes how people behave. Since your own bid never determines what you pay, there is no reason to bid less than your true valuation, and no benefit in bidding more. Honest bidding becomes the best strategy. In practice, the seller often earns about as much as in a conventional auction, where bidders cautiously bid below their true value. This is why the design is now used for selling advertising space online, where millions of such auctions take place every day, and where nobody could negotiate individually."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the lecture?",
+    "opts": [
+     "A certain auction design encourages buyers to bid honestly",
+     "Auctions always bring higher prices than fixed prices",
+     "Sellers should never reveal what an item is worth",
+     "Online advertising has replaced traditional auctions"
+    ]
+   },
+   {
+    "stem": "According to the professor, what is the problem with a fixed price?",
+    "opts": [
+     "The seller cannot tell what buyers will pay",
+     "Buyers rarely agree to pay a fixed price",
+     "Fixed prices are illegal for rare paintings",
+     "It takes too long to negotiate each sale"
+    ]
+   },
+   {
+    "stem": "In a second-price auction, why is there no benefit in bidding below your true valuation?",
+    "opts": [
+     "The winner is chosen by lottery in the end",
+     "Your bid does not affect the price you pay",
+     "Other bidders can see your bid in the end",
+     "The seller sets a minimum price in the end"
+    ]
+   },
+   {
+    "stem": "What does the professor say about the seller's income in a second-price auction?",
+    "opts": [
+     "It is often similar to that of a conventional auction",
+     "It is usually much lower than the first bid by itself",
+     "It depends entirely on the number of bidders",
+     "It is higher only for online sales in most cases"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0,
+   1,
+   0
+  ],
+  "explain": [
+   "*Honest bidding becomes the best strategy.* B — «всегда выше» в лекции не утверждается; C — про раскрытие стоимости продавцом не говорится; D — реклама лишь пример применения",
+   "*has no idea what buyers are willing to pay*; a price that is too high or too low is risky. B — согласие покупателей не обсуждается; C — законность цен не обсуждается; D — долгие переговоры связаны с рекламой",
+   "*your own bid never determines what you pay*, so *there is no reason to bid less than your true valuation*. A — лотереи нет, выигрывает наибольшая ставка; C — ставки тайные; D — минимальная цена не упоминается",
+   "*the seller often earns about as much as in a conventional auction*. B — «намного ниже» не говорится; C — зависимость только от числа участников не названа; D — только онлайн не утверждается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Inference",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-C-124",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-124",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-124.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M",
+  "words": 196,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a political science class."
+   },
+   {
+    "who": "Man",
+    "text": "Most people assume that democracy means elections, but the ancient Athenians saw it differently. For them, voting was actually thought to favor the wealthy and well known, because they could afford to campaign. Instead, many public offices were filled by lot. Citizens' names were drawn at random, and the person chosen served for a year. The idea was that any citizen was capable of governing, and that rotating positions quickly prevented anyone from building lasting power. Today, a similar method has returned in a modest form, in what are called citizens' assemblies. A group of a hundred or so people, selected randomly to reflect the population by age, income, and region, is invited to study a difficult issue, hear from experts, and then recommend a policy. Supporters argue that, unlike elected politicians, the members have no need to please voters in order to keep their jobs, so they can consider long-term consequences. Critics respond that members are not accountable to anyone and that a small group cannot represent millions. Yet some governments have used assemblies for sensitive questions, such as changes to the constitution, and the early evidence suggests participants become more thoughtful as they learn."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the lecture mainly about?",
+    "opts": [
+     "Why elections have always been fair for most people",
+     "How ancient Athens was defeated at that time",
+     "The use of random selection in democratic government",
+     "The best way to campaign for office in the end"
+    ]
+   },
+   {
+    "stem": "Why did the Athenians distrust voting?",
+    "opts": [
+     "It took too much time each year by itself",
+     "It excluded the people from the cities",
+     "It tended to benefit people with money and fame",
+     "It allowed foreigners to hold power in the end"
+    ]
+   },
+   {
+    "stem": "What do supporters of citizens' assemblies say about the members?",
+    "opts": [
+     "They have more expert knowledge than politicians",
+     "They are paid more than elected officials",
+     "They are free to think about long-term effects",
+     "They are chosen because of their strong opinions"
+    ]
+   },
+   {
+    "stem": "What can be inferred about the critics' main concern?",
+    "opts": [
+     "A small random group may not speak for the population",
+     "Assemblies are too expensive to organize at that time",
+     "Politicians will refuse to listen to experts",
+     "Citizens do not want to take part in them by itself"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2,
+   2,
+   0
+  ],
+  "explain": [
+   "*many public offices were filled by lot*, and *a similar method has returned*. A — выборы названы выгодными богатым; B — поражение Афин не обсуждается; D — кампании упомянуты лишь как преимущество богатых",
+   "*voting was actually thought to favor the wealthy and well known*. A — затраты времени не упоминаются; B — исключение жителей городов не упоминается; D — иностранцы не упоминаются",
+   "*they have no need to please voters in order to keep their jobs, so they can consider long-term consequences*. A — знания специалистов дают эксперты; B — оплата не упоминается; D — выбор случайный, а не по мнениям",
+   "*members are not accountable to anyone and a small group cannot represent millions*. B — стоимость не обсуждается; C — эксперты выступают перед собранием; D — нежелание граждан не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-125",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-125",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-125.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F",
+  "words": 195,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an environmental science class."
+   },
+   {
+    "who": "Woman",
+    "text": "Tundra is a cold, treeless landscape found in the far north, and beneath its surface lies one of the most important features of our climate system: permafrost. Permafrost is ground that stays frozen for at least two years in a row, and in some regions it is hundreds of meters thick. It holds a great deal of organic matter, such as the remains of plants and animals that froze before they could decompose. Scientists estimate that the amount of carbon stored in it is roughly double what is currently in the atmosphere. The concern, of course, is that the Arctic is warming much faster than the global average. As the ground thaws, microbes begin to break down the ancient material, and they release carbon dioxide and methane, a gas that traps heat even more effectively. That extra warming, in turn, thaws more permafrost, which is an example of a feedback loop. There are also direct effects on people. In some Arctic towns, roads and buildings are cracking because the soil under them is losing its solidity. Researchers are not certain how fast the thaw will proceed, which is why long-term monitoring stations are so valuable."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main purpose of the lecture?",
+    "opts": [
+     "To describe the animals that live in the tundra",
+     "To argue that the Arctic is not changing quickly",
+     "To compare tundra with other types of landscape",
+     "To explain why thawing permafrost matters for the climate"
+    ]
+   },
+   {
+    "stem": "According to the professor, why does permafrost contain so much carbon?",
+    "opts": [
+     "Microbes in the soil store carbon for centuries",
+     "Frozen ground absorbs carbon from the air",
+     "Dead plants and animals froze before they decayed",
+     "Volcanoes in the Arctic release carbon into it"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention methane?",
+    "opts": [
+     "It is produced only by Arctic animals in most cases",
+     "It makes the permafrost freeze again for most people",
+     "It is easier to measure than carbon dioxide at that time",
+     "It holds heat in the air more strongly than carbon dioxide"
+    ]
+   },
+   {
+    "stem": "What does the professor say about monitoring stations?",
+    "opts": [
+     "They can stop the ground from thawing",
+     "They help because the speed of thawing is unclear",
+     "They are used mainly to repair buildings",
+     "They have shown that the thaw will be slow"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2,
+   3,
+   1
+  ],
+  "explain": [
+   "*beneath its surface lies one of the most important features of our climate system: permafrost*. A — животные не описываются; B — Арктика теплеет быстрее среднего; C — сравнения ландшафтов нет",
+   "*the remains of plants and animals that froze before they could decompose*. A — микробы, наоборот, разлагают материал; B — мёрзлый грунт не поглощает воздух; D — вулканы не упоминаются",
+   "*methane, a gas that traps heat even more effectively*. A — производят его микробы; B — замерзание не вызывает; C — измерение не обсуждается",
+   "*Researchers are not certain how fast the thaw will proceed, which is why long-term monitoring stations are so valuable.* A — остановить таяние станции не могут; C — ремонт зданий не их цель; D — медленное таяние не доказано"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-126",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-126",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-126.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M3",
+  "words": 195,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a music history class."
+   },
+   {
+    "who": "Man",
+    "text": "Today, I'd like to look at the role of improvisation in early jazz, because it is often misunderstood. People imagine that jazz musicians simply play whatever comes into their heads. In reality, improvisation takes place within a structure. A typical tune has a repeating chord pattern, and the musicians, having memorized it, create new melodies over it, in a way that is similar to how a speaker can say new sentences using the same grammar. This is why serious players spend years studying the work of earlier musicians. A famous example is the trumpet player Louis Armstrong. In the nineteen twenties, his recorded solos showed that an individual could be as important as the whole band. Before that, New Orleans groups often played together, with all the instruments improvising at once. Armstrong's solos shifted attention to a single voice, and later bands copied the idea, giving each player a turn. Interestingly, recordings had a strange effect on this art form. A solo that was meant to exist only in the moment could now be heard repeatedly, and young players studied and imitated them, so improvisation gradually became something that could be learned from a record."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the lecture mainly about?",
+    "opts": [
+     "Why jazz became popular around the world",
+     "How to learn to play the trumpet",
+     "The history of the recording industry",
+     "How improvisation works in early jazz"
+    ]
+   },
+   {
+    "stem": "Why does the professor compare improvisation to grammar?",
+    "opts": [
+     "To prove that jazz is a kind of language in the end",
+     "To explain why musicians study writing by itself",
+     "To show that new music is built within a fixed structure",
+     "To show that jazz cannot be written down in most cases"
+    ]
+   },
+   {
+    "stem": "What did Louis Armstrong's recordings demonstrate?",
+    "opts": [
+     "Jazz should be played more quietly for most people",
+     "All instruments must improvise together at that time",
+     "Trumpets are better than other instruments in the end",
+     "One performer could matter as much as the entire group"
+    ]
+   },
+   {
+    "stem": "What effect did recordings have on improvisation?",
+    "opts": [
+     "They stopped musicians from improvising by itself",
+     "A moment-only solo could be studied again and again",
+     "They made jazz tunes much shorter in most cases",
+     "They helped groups stay together longer in the end"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2,
+   3,
+   1
+  ],
+  "explain": [
+   "*the role of improvisation in early jazz, because it is often misunderstood*. A — мировая популярность не обсуждается; B — уроки игры на трубе не даются; C — история звукозаписи лишь деталь",
+   "*in a way that is similar to how a speaker can say new sentences using the same grammar*. A — «джаз — язык» не доказывается; B — изучение письма не упоминается; D — запись нот не обсуждается",
+   "*his recorded solos showed that an individual could be as important as the whole band*. A — громкость не обсуждается; B — совместная импровизация была раньше; C — превосходство трубы не утверждается",
+   "*A solo that was meant to exist only in the moment could now be heard repeatedly*. A — импровизация не прекратилась; C — длина мелодий не обсуждается; D — судьба групп не обсуждается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Purpose",
+   "Factual",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-127",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-127",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-127.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2",
+  "words": 205,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a linguistics class."
+   },
+   {
+    "who": "Woman",
+    "text": "Why do people in different regions speak the same language differently? Linguists use the word dialect for a variety of a language that has its own pronunciation, vocabulary, and grammar, and one thing they stress is that no dialect is inherently better than another. A standard form of a language is usually just the dialect of the people with the most political and economic power, which then became the one taught in schools. Dialects arise mainly because of separation. When groups are isolated by mountains, rivers, or simply by distance, small changes in speech accumulate, and nobody corrects them. Over centuries, the differences can become so large that the varieties turn into distinct languages, which is how Latin gave rise to French, Spanish, and Italian. Now, you might expect that modern media would erase dialects, since people everywhere hear the same broadcasts. Surprisingly, studies show that many regional features are not disappearing. Speakers often use their local forms as a sign of identity, and they may even strengthen them to signal that they belong to a particular community. What the media does change, however, is vocabulary, as new words spread rapidly, while pronunciation, which is learned from the people around us, tends to resist change."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Dialects form through separation and serve social purposes",
+     "Standard languages are more accurate than dialects",
+     "Media is rapidly removing regional differences",
+     "Latin is the source of all modern dialects"
+    ]
+   },
+   {
+    "stem": "According to the professor, why is one dialect usually treated as the standard?",
+    "opts": [
+     "It has the simplest grammar of all dialects in the end",
+     "It is the oldest form of the language in the end",
+     "It is easier for foreigners to learn by itself",
+     "Its speakers had the most political and economic power"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention Latin?",
+    "opts": [
+     "To explain why Latin is no longer spoken in most cases",
+     "To prove that Romance languages are alike for most people",
+     "To show that isolation can eventually create new languages",
+     "To show how grammar is taught in schools at that time"
+    ]
+   },
+   {
+    "stem": "What does the professor say about the effect of media?",
+    "opts": [
+     "New words spread quickly but pronunciation changes slowly",
+     "Pronunciation changes faster than vocabulary in the end",
+     "Media encourages people to hide their accents by itself",
+     "Only young people are influenced by broadcasts in the end"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3,
+   2,
+   0
+  ],
+  "explain": [
+   "*Dialects arise mainly because of separation*, and local forms are *a sign of identity*. B — ни один диалект не лучше другого; C — медиа не стирает акценты полностью; D — латынь лишь пример, а не источник всех",
+   "*the dialect of the people with the most political and economic power*. A — простая грамматика не упоминается; B — возраст формы не упоминается; C — удобство для иностранцев не упоминается",
+   "*the differences can become so large that the varieties turn into distinct languages, which is how Latin gave rise to French, Spanish, and Italian*. A — причина исчезновения латыни не обсуждается; B — схожесть языков не доказывается; D — школьное обучение лишь про стандарт",
+   "*the media does change vocabulary, as new words spread rapidly, while pronunciation... tends to resist change*. B — всё наоборот: произношение устойчиво; C — скрывать акцент не упоминается; D — молодёжь не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Factual"
+  ]
  }
 ]

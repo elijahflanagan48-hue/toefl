@@ -1003,5 +1003,50 @@
    "If a student wants to borrow the book again, check if anyone is waiting for it.",
    "Before you leave, push the full cart to the back room for the library workers."
   ]
+ },
+ {
+  "id": "S-LRP-B-068",
+  "level": "B",
+  "title": "Science museum guide",
+  "scenario": "You are a volunteer guide at a science museum. The museum director is explaining how to lead a school group.",
+  "sentences": [
+   "Welcome the group at the main door.",
+   "Ask the teacher how many children came.",
+   "Lead the students first to the planet room on the second floor.",
+   "Let each child touch the models, but remind them to be gentle.",
+   "If you cannot answer a question, write it down for later.",
+   "Please stay with the group at all times and count the students before every move.",
+   "At the end, hand out the short quiz and collect the pencils before the class leaves."
+  ]
+ },
+ {
+  "id": "S-LRP-B-069",
+  "level": "B",
+  "title": "Dormitory welcome assistant",
+  "scenario": "You are a student assistant in a dormitory. The housing manager is telling you how to welcome new residents.",
+  "sentences": [
+   "Check each name on the arrival list.",
+   "Give each person a key and a map.",
+   "Explain the quiet hours and the rules for guests clearly.",
+   "Show them where the laundry room and the kitchen are located.",
+   "Tell them to report any broken furniture within the first three days.",
+   "Remind them that the front door locks by itself at midnight every single night.",
+   "When the line is gone, put the extra keys back into the safe in my office."
+  ]
+ },
+ {
+  "id": "S-LRP-B-070",
+  "level": "B",
+  "title": "Orientation volunteer",
+  "scenario": "You are a volunteer at the university orientation day. The coordinator is giving you instructions.",
+  "sentences": [
+   "Wear your blue shirt and name badge today.",
+   "Stand near the entrance of the main hall.",
+   "Hand a welcome folder to each new student you meet.",
+   "Point out the registration desk and the coffee stand politely.",
+   "If a student looks lost, walk with them to the right building.",
+   "Please do not leave your post until another volunteer comes to take your place.",
+   "After the last session, help us stack the chairs and collect any signs from the walls."
+  ]
  }
 ]

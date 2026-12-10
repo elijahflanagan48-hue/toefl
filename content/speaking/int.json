@@ -922,5 +922,41 @@
    "What is the best part of your day?",
    "How do you relax after a busy day?"
   ]
+ },
+ {
+  "id": "S-INT-C-078",
+  "level": "C",
+  "title": "Technology and daily life",
+  "scenario": "A university research team is studying how technology affects students. You will answer four questions from a researcher.",
+  "questions": [
+   "How has technology changed the way you study compared with ten years ago, in your opinion?",
+   "Some people say that smartphones make us less able to concentrate. To what extent do you agree?",
+   "What responsibilities do technology companies have toward their young users?",
+   "Do you think artificial intelligence will make education more or less equal in the future? Why?"
+  ]
+ },
+ {
+  "id": "S-INT-C-079",
+  "level": "C",
+  "title": "Cities and the environment",
+  "scenario": "A city planning office is gathering opinions from students. You will answer four questions from an official.",
+  "questions": [
+   "What do you think is the biggest environmental challenge facing large cities today?",
+   "Should governments limit the use of private cars in city centers? Explain your position.",
+   "How can ordinary residents contribute to a cleaner city, apart from recycling?",
+   "Is it fair to ask people to pay higher taxes for projects that protect the environment? Why or why not?"
+  ]
+ },
+ {
+  "id": "S-INT-C-080",
+  "level": "C",
+  "title": "Work and careers",
+  "scenario": "A career research center is interviewing students about the future of work. You will answer four questions from a researcher.",
+  "questions": [
+   "What qualities do you think will matter most for success in the careers of the future?",
+   "Some people prefer a stable job, while others like taking risks. Which approach do you favor, and why?",
+   "How important is it for a person to find meaning in their work, rather than simply a high salary?",
+   "Do you think remote work will become the norm, or will most people return to offices? Explain."
+  ]
  }
 ]
