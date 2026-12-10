@@ -1030,5 +1030,41 @@
    "Is it better to work in an office or outside? Why?",
    "What is the most important thing in a good job?"
   ]
+ },
+ {
+  "id": "S-INT-C-087",
+  "level": "C",
+  "title": "Education and technology",
+  "scenario": "A university education journal is collecting students' views on learning. You will answer four questions from a researcher.",
+  "questions": [
+   "In what ways has technology changed the way students learn?",
+   "Some people believe that classroom teaching can never be replaced by online tools. Do you agree? Why or why not?",
+   "What skills should universities teach to prepare students for a world of fast technological change?",
+   "Describe a time when a digital tool helped you understand a difficult subject."
+  ]
+ },
+ {
+  "id": "S-INT-C-088",
+  "level": "C",
+  "title": "Sports and society",
+  "scenario": "A university sports department is conducting a survey on the role of sports. You will answer four questions from an interviewer.",
+  "questions": [
+   "What benefits can playing team sports bring to a person beyond physical health?",
+   "Some people think that professional athletes are paid too much. What is your opinion?",
+   "Should universities give special support to students who are talented athletes? Why or why not?",
+   "How do major sporting events affect the cities that host them?"
+  ]
+ },
+ {
+  "id": "S-INT-C-089",
+  "level": "C",
+  "title": "Public spaces and community",
+  "scenario": "A city planning office is asking residents about shared spaces. You will answer four questions from a planner.",
+  "questions": [
+   "Why are parks and public squares important for a city?",
+   "How can a neighborhood encourage people to spend time together?",
+   "Some people think that cities should spend less on public spaces and more on housing. What do you think?",
+   "Describe a public place in your community that you value, and explain why."
+  ]
  }
 ]

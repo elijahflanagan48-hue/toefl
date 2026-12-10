@@ -38600,5 +38600,729 @@
    "Factual",
    "Purpose"
   ]
+ },
+ {
+  "id": "L-CONV-A-146",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-146",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-146.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M, Woman = TOEFL UK-F2",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "Hi, Nora. My phone is almost dead. Do you have a charger I can use?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, I have one in my bag. But it may be for a different phone. What kind do you have?"
+   },
+   {
+    "who": "Man",
+    "text": "Mine is the long, thin kind. Let me see. Yes, this one fits."
+   },
+   {
+    "who": "Woman",
+    "text": "Great. Plug it in near the window. I need it back before my class at two, though."
+   },
+   {
+    "who": "Man",
+    "text": "No problem. I will bring it to you in the library at one thirty."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the man need?",
+    "opts": [
+     "A cable for his laptop",
+     "A place to study quietly",
+     "A ride to the library",
+     "A charger for his phone"
+    ]
+   },
+   {
+    "stem": "Where will the man give the charger back?",
+    "opts": [
+     "In the classroom",
+     "In the library",
+     "At the woman's room",
+     "Outside the cafeteria"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*My phone is almost dead. Do you have a charger I can use?* A — ноутбук не упоминается; B — место для учёбы не нужно; C — поездка не обсуждается",
+   "*I will bring it to you in the library at one thirty.* A — класс — у неё занятие, но возврат не там; C — комната не упоминается; D — кафетерий не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-147",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-147",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-147.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2, Man = TOEFL US-M",
+  "words": 69,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a campus visitor and a student guide."
+   },
+   {
+    "who": "Woman",
+    "text": "Excuse me. I am looking for the science building. Is it near here?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, it is close. Go straight past the fountain, and you will see a tall glass building on the left."
+   },
+   {
+    "who": "Woman",
+    "text": "Is the front door open on Saturday?"
+   },
+   {
+    "who": "Man",
+    "text": "Not on weekends, I am afraid. But you can use the side door next to the parking lot until four o'clock."
+   },
+   {
+    "who": "Woman",
+    "text": "Thank you so much. That helps a lot."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the woman trying to find?",
+    "opts": [
+     "The parking lot",
+     "The student cafeteria",
+     "The science building",
+     "The main library"
+    ]
+   },
+   {
+    "stem": "How can the woman enter the building on Saturday?",
+    "opts": [
+     "Through the side door",
+     "Through the front door",
+     "With a student guide",
+     "By calling the office"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*I am looking for the science building.* A — стоянка — лишь ориентир для двери; B — кафетерий не упоминается; D — библиотека не упоминается",
+   "*you can use the side door next to the parking lot until four o'clock*. B — главная дверь по выходным закрыта; C — сопровождение не предлагается; D — звонок не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-148",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-148",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-148.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2, Woman = TOEFL UK-F3",
+  "words": 74,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a phone conversation between a student and a dormitory office worker."
+   },
+   {
+    "who": "Man",
+    "text": "Hello. This is Ben in room two fourteen. The lamp on my desk is broken."
+   },
+   {
+    "who": "Woman",
+    "text": "Thanks for calling, Ben. Does it turn on at all?"
+   },
+   {
+    "who": "Man",
+    "text": "No. I changed the light bulb, but it still does not work."
+   },
+   {
+    "who": "Woman",
+    "text": "Then it may be the plug. I will send someone tomorrow morning. Will you be in your room?"
+   },
+   {
+    "who": "Man",
+    "text": "I have class until ten, but my roommate will be there."
+   },
+   {
+    "who": "Woman",
+    "text": "That is fine. The worker will knock first."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the problem?",
+    "opts": [
+     "His roommate broke a window",
+     "His desk is too small",
+     "His desk lamp does not work",
+     "His room has no light bulb"
+    ]
+   },
+   {
+    "stem": "Who will be in the room when the worker comes?",
+    "opts": [
+     "The student himself",
+     "The student's roommate",
+     "A dormitory guard",
+     "The woman from the office"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*The lamp on my desk is broken.* A — окно не упоминается; B — размер стола не упоминается; D — лампочку он уже заменил",
+   "*I have class until ten, but my roommate will be there.* A — у студента занятия до десяти; C — охранник не упоминается; D — сотрудница остаётся в офисе"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-149",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-149",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-149.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL AU-M",
+  "words": 72,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Woman",
+    "text": "I am so hungry. Do you want to eat lunch together?"
+   },
+   {
+    "who": "Man",
+    "text": "Sure. The cafeteria is always crowded at noon, though. Where do you want to go?"
+   },
+   {
+    "who": "Woman",
+    "text": "Let's try the new sandwich shop near the library. I heard the soup is really good."
+   },
+   {
+    "who": "Man",
+    "text": "Hmm, I do not have much cash today. Do they take cards?"
+   },
+   {
+    "who": "Woman",
+    "text": "I think so. If not, I can pay, and you can pay me back tomorrow."
+   },
+   {
+    "who": "Man",
+    "text": "Thanks. Let's go."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the woman suggest?",
+    "opts": [
+     "Eating at a new sandwich shop",
+     "Buying food from a truck",
+     "Waiting until the cafeteria is empty",
+     "Cooking lunch in the dormitory"
+    ]
+   },
+   {
+    "stem": "What is the man's concern?",
+    "opts": [
+     "He does not like soup",
+     "He has a class soon",
+     "He may not have enough cash",
+     "He forgot his student card"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2
+  ],
+  "explain": [
+   "*Let's try the new sandwich shop near the library.* B — фургон не упоминается; C — ждать пустого кафетерия не предлагают; D — готовить не предлагают",
+   "*I do not have much cash today. Do they take cards?* A — суп не критикуется; B — занятия не упоминаются; D — студенческий билет не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-150",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-150",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-150.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M, Woman = TOEFL AU-F3",
+  "words": 63,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and an art room assistant."
+   },
+   {
+    "who": "Man",
+    "text": "Hi. I need some paint for my class project. Can I borrow some from here?"
+   },
+   {
+    "who": "Woman",
+    "text": "Of course. Do you have your student card? You need to leave it with me."
+   },
+   {
+    "who": "Man",
+    "text": "Yes, here it is. I need blue and yellow, and one large brush."
+   },
+   {
+    "who": "Woman",
+    "text": "Okay. Please bring everything back before we close at five. And wash the brush first."
+   },
+   {
+    "who": "Man",
+    "text": "I will. Thanks a lot."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the student want to do?",
+    "opts": [
+     "Buy a new brush",
+     "Join an art class",
+     "Borrow paint for a project",
+     "Learn how to wash a brush"
+    ]
+   },
+   {
+    "stem": "What must the student leave with the assistant?",
+    "opts": [
+     "His blue paint",
+     "A short note",
+     "Some money",
+     "His student card"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3
+  ],
+  "explain": [
+   "*I need some paint for my class project. Can I borrow some from here?* A — покупка не обсуждается; B — запись на курс не обсуждается; D — мытьё кисти — просьба помощницы",
+   "*Do you have your student card? You need to leave it with me.* A — краска берётся, а не оставляется; B — записка не упоминается; C — деньги не упоминаются"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-151",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-151",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-151.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL US-M2",
+  "words": 91,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Hall, do you have a minute? I would like to change the topic of my presentation."
+   },
+   {
+    "who": "Man",
+    "text": "Of course. You originally chose urban gardening, didn't you? What changed?"
+   },
+   {
+    "who": "Woman",
+    "text": "Most of the sources I found are opinion pieces. I could not find enough research to support a real argument."
+   },
+   {
+    "who": "Man",
+    "text": "That is a fair concern. Have you thought about a replacement?"
+   },
+   {
+    "who": "Woman",
+    "text": "Maybe the effect of green spaces on stress. There are plenty of studies on that."
+   },
+   {
+    "who": "Man",
+    "text": "Good, but narrow it down. Bring me an outline on Friday, and I will approve it then."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the student want to change her topic?",
+    "opts": [
+     "She finds the first topic too common",
+     "She cannot find enough solid research",
+     "She wants to work with a friend",
+     "She lacks time to prepare the slides"
+    ]
+   },
+   {
+    "stem": "What does the professor ask the student to do?",
+    "opts": [
+     "Bring an outline of the new topic",
+     "Read a study on stress this week",
+     "Find a partner for the presentation",
+     "Explain her reasons in writing"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0
+  ],
+  "explain": [
+   "*I could not find enough research to support a real argument.* A — «слишком обычная» тема не названа; C — партнёр не упоминается; D — время на слайды не упоминается",
+   "*Bring me an outline on Friday, and I will approve it then.* B — чтение исследования не требуется; C — партнёра искать не просят; D — письменных объяснений не требуют"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-152",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-152",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-152.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M3, Woman = TOEFL UK-F",
+  "words": 86,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students working on a project."
+   },
+   {
+    "who": "Man",
+    "text": "I think our survey should be anonymous. People will answer more honestly."
+   },
+   {
+    "who": "Woman",
+    "text": "I agree, but there is a problem. If it is anonymous, we cannot follow up with participants who give unclear answers."
+   },
+   {
+    "who": "Man",
+    "text": "True. But does that matter for a short questionnaire?"
+   },
+   {
+    "who": "Woman",
+    "text": "It does if we want to explain unexpected results later. Maybe we could collect email addresses separately and keep them apart from the answers."
+   },
+   {
+    "who": "Man",
+    "text": "That sounds reasonable. It protects privacy and still lets us ask questions."
+   },
+   {
+    "who": "Woman",
+    "text": "Then let's propose that to Dr. Wong tomorrow."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the woman see with an anonymous survey?",
+    "opts": [
+     "Participants would give shorter answers",
+     "They could not ask follow-up questions",
+     "Fewer students would agree to take part",
+     "The results would be harder to analyze"
+    ]
+   },
+   {
+    "stem": "What solution do the students settle on?",
+    "opts": [
+     "Making the questionnaire much shorter",
+     "Asking Dr. Wong to choose the method",
+     "Interviewing a few participants in person",
+     "Keeping contact details apart from the answers"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*we cannot follow up with participants who give unclear answers*. A — длина ответов не обсуждается; C — число участников не обсуждается; D — сложность анализа не обсуждается",
+   "*collect email addresses separately and keep them apart from the answers*. A — сокращение анкеты не обсуждается; B — выбор метода доктору не отдают, идею предлагают ей; C — очные интервью не обсуждаются"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-153",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-153",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-153.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F, Man = TOEFL CA-M",
+  "words": 85,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and an internship coordinator."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi, I am here about the reflection report for my internship. The guidelines say five pages, but my supervisor said the company only wants a summary."
+   },
+   {
+    "who": "Man",
+    "text": "The company's request is separate. The university requires the full report for credit."
+   },
+   {
+    "who": "Woman",
+    "text": "Understood. Can I use the same material for both?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, but the report should discuss what you learned, not only what you did. Many students forget that."
+   },
+   {
+    "who": "Woman",
+    "text": "That makes sense. When is it due?"
+   },
+   {
+    "who": "Man",
+    "text": "By the end of the month, and you can submit it online."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the student confused about?",
+    "opts": [
+     "How to find a different internship",
+     "When her supervisor will visit",
+     "Which report she is supposed to write",
+     "Who must receive the report first"
+    ]
+   },
+   {
+    "stem": "What does the coordinator say the report should include?",
+    "opts": [
+     "A list of the company's weaknesses",
+     "The names of her co-workers",
+     "A copy of her work schedule",
+     "A discussion of what she learned"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3
+  ],
+  "explain": [
+   "*the guidelines say five pages, but my supervisor said the company only wants a summary*. A — новая стажировка не обсуждается; B — визит руководителя не упоминается; D — получатель отчёта не обсуждается",
+   "*the report should discuss what you learned, not only what you did*. A — слабые стороны компании не нужны; B — имена коллег не нужны; C — график работы не нужен"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-154",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-154",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-154.mp3",
+  "voices": "Narrator, Man = TOEFL AU-M2, Woman = TOEFL UK-F2",
+  "words": 93,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and an archivist."
+   },
+   {
+    "who": "Man",
+    "text": "I am researching letters written by local farmers in the 1920s. The catalog says your archive has some, but I cannot find them online."
+   },
+   {
+    "who": "Woman",
+    "text": "Those collections have not been scanned yet. You would need to see them in person, and you must make an appointment."
+   },
+   {
+    "who": "Man",
+    "text": "Can I take photographs of the pages?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, without a flash. However, some letters are fragile, so we may only show you copies."
+   },
+   {
+    "who": "Man",
+    "text": "That is fine. I mostly need the dates and the names."
+   },
+   {
+    "who": "Woman",
+    "text": "Then I suggest starting with the finding aid. It lists every box and folder."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why can't the student find the letters online?",
+    "opts": [
+     "They have not been scanned",
+     "They are stored in another city",
+     "They belong to a private owner",
+     "They were damaged in a fire"
+    ]
+   },
+   {
+    "stem": "What does the archivist suggest the student do first?",
+    "opts": [
+     "Read the list of the collection's contents",
+     "Make photocopies of the letters",
+     "Ask a professor for permission",
+     "Visit the archive without an appointment"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*Those collections have not been scanned yet.* B — хранятся в этом архиве; C — владелец не частный; D — пожар не упоминается",
+   "*I suggest starting with the finding aid. It lists every box and folder.* B — ксерокопии не предлагаются; C — разрешение профессора не нужно; D — нужна запись заранее"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-155",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-155",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-155.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL US-M",
+  "words": 91,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students in a laboratory course."
+   },
+   {
+    "who": "Woman",
+    "text": "Look at this data point. It is far higher than the rest. I think we should remove it."
+   },
+   {
+    "who": "Man",
+    "text": "I am not sure. If we delete it just because it does not fit, our results will look better than they really are."
+   },
+   {
+    "who": "Woman",
+    "text": "But it could be a measurement error. The scale was not calibrated that day."
+   },
+   {
+    "who": "Man",
+    "text": "Then we should check the lab notes. If the error is documented, we can justify removing it. Otherwise, we keep it and mention it in the report."
+   },
+   {
+    "who": "Woman",
+    "text": "Fair enough. I will look through the notebook tonight."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man hesitate to remove the data point?",
+    "opts": [
+     "It was measured by a different lab group",
+     "It is too close to the average value",
+     "It was never written down in the notebook",
+     "It would make the results look too good"
+    ]
+   },
+   {
+    "stem": "What will the woman do next?",
+    "opts": [
+     "Repeat the experiment tomorrow",
+     "Look for a record of the error in the notes",
+     "Ask the professor to fix the scale",
+     "Delete the point and mention it later"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*our results will look better than they really are*. A — другая группа не упоминается; B — точка далека от среднего; C — запись в тетради как раз проверят",
+   "*I will look through the notebook tonight.* A — повторять опыт не собираются; C — просить профессора не планируют; D — удалять до проверки нельзя"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
  }
 ]

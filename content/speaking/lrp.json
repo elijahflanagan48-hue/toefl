@@ -1138,5 +1138,50 @@
    "If you hear a strange noise, please tell me right away before the show starts.",
    "After the show, save the sound file and write the date on the program list."
   ]
+ },
+ {
+  "id": "S-LRP-B-077",
+  "level": "B",
+  "title": "Study abroad fair volunteer",
+  "scenario": "You are a volunteer at the study abroad fair. The organizer is explaining how to help visitors.",
+  "sentences": [
+   "Welcome every student at the entrance.",
+   "Give each visitor a program brochure.",
+   "Direct people to the tables for the countries they like.",
+   "Explain that the application deadlines are printed inside the brochure.",
+   "Remind students to leave their email address on the sign-up sheet.",
+   "If someone asks about scholarships, please send them to the financial aid table.",
+   "After the fair ends, collect the leftover brochures and stack the chairs against the wall."
+  ]
+ },
+ {
+  "id": "S-LRP-B-078",
+  "level": "B",
+  "title": "Bike repair station helper",
+  "scenario": "You are a student helper at the campus bike repair station. The mechanic is explaining your duties.",
+  "sentences": [
+   "Greet each customer with a smile.",
+   "Write down the owner's name and phone number.",
+   "Check the tires and the brakes before you touch anything else.",
+   "Tell customers that small repairs take about twenty minutes.",
+   "Put the broken bikes on the left side of the garage.",
+   "If a repair will cost more than twenty dollars, please call the owner for approval.",
+   "When the shift ends, put the tools back on the wall and sweep the floor carefully."
+  ]
+ },
+ {
+  "id": "S-LRP-B-079",
+  "level": "B",
+  "title": "Student housing tour guide",
+  "scenario": "You are a student guide showing new students around the residence halls. The housing coordinator is explaining the tour.",
+  "sentences": [
+   "Meet the visitors in front of the main hall.",
+   "Hand out the maps of the campus.",
+   "Show the group a typical room, the kitchen, and the laundry area.",
+   "Explain that quiet hours begin at ten o'clock every night.",
+   "Point out where students can lock their bicycles safely.",
+   "Please answer meal plan questions, but send billing questions to the housing office.",
+   "At the end, thank everyone for coming and invite them to the welcome dinner."
+  ]
  }
 ]
