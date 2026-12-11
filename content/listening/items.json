@@ -46988,5 +46988,829 @@
    "Factual",
    "Factual"
   ]
+ },
+ {
+  "id": "L-ANN-B-142",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-142",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-142.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, student club leaders. The Student Government is now accepting funding requests for next semester. Each club may ask for up to five hundred dollars for events, equipment, or travel. To apply, fill out the form on the Student Government website and attach a simple budget. The deadline is Friday, February sixth, at five o'clock, and late requests will not be accepted. Clubs that received money last year must also send a short report about how they spent it."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the purpose of the announcement?",
+    "opts": [
+     "To announce a change in the club schedule",
+     "To invite students to join a new club",
+     "To tell clubs how to ask for money",
+     "To explain how to write a budget report"
+    ]
+   },
+   {
+    "stem": "What must clubs that received money last year do?",
+    "opts": [
+     "Report how they spent the money",
+     "Ask for more than five hundred dollars",
+     "Return the money before the deadline",
+     "Hold an event in the main square"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*The Student Government is now accepting funding requests for next semester.* A — расписание клубов не меняется; B — новый клуб не создаётся; D — отчёт — лишь одно из условий",
+   "*Clubs that received money last year must also send a short report about how they spent it.* B — потолок — пятьсот долларов; C — возвращать деньги не нужно; D — мероприятие не требуется"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-B-143",
+  "type": "ANN",
+  "task": "lan",
+  "level": "B",
+  "short": "ANN-143",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-143.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement on campus."
+   },
+   {
+    "who": "Woman",
+    "text": "Good afternoon. During exam week, the recreation center will change its hours. From Monday to Thursday, the gym will open at six in the morning and close at midnight, two hours later than usual, so students can exercise after studying. The swimming pool will stay on its regular schedule. Also, because the center becomes very crowded at this time, guests will not be allowed until the week is over. Please remember to show your student card at the entrance."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the announcement?",
+    "opts": [
+     "A new program for swimming lessons",
+     "A price increase for student cards",
+     "A temporary change in the gym schedule",
+     "A plan to make the gym bigger"
+    ]
+   },
+   {
+    "stem": "What will not be allowed during exam week?",
+    "opts": [
+     "Using the swimming pool",
+     "Entering before six in the morning",
+     "Bringing guests into the center",
+     "Showing a student card"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2
+  ],
+  "explain": [
+   "*During exam week, the recreation center will change its hours.* A — уроков плавания нет; B — цены карт не меняются; D — расширение зала не планируется",
+   "*guests will not be allowed until the week is over.* A — бассейн работает как обычно; B — открытие в шесть — это нововведение, а не запрет; D — карту нужно показывать"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-144",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-144",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-144.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F",
+  "words": 83,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Students, please note some changes to the library's laptop loan program next semester. First, the loan period will be shortened from seven days to three, because the waiting list is too long. Second, a laptop can be renewed only if no one else has reserved it. Finally, late returns will no longer cost a daily fee. Instead, a student who returns a laptop late will lose borrowing rights for two weeks. We hope that more students will be able to borrow a laptop."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main purpose of the announcement?",
+    "opts": [
+     "To ask students to return laptops early",
+     "To explain new rules for borrowing laptops",
+     "To announce that more laptops were bought",
+     "To explain how to reserve a study room"
+    ]
+   },
+   {
+    "stem": "What will happen to a student who returns a laptop late?",
+    "opts": [
+     "The student will pay a larger daily fee",
+     "The student will lose the reservation only",
+     "The student will receive a warning letter",
+     "The student cannot borrow for two weeks"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*some changes to the library's laptop loan program, which begin next semester.* A — возврата раньше срока не просят; C — новых покупок не объявляют; D — комнаты для занятий не упомянуты",
+   "*a student who returns a laptop late will lose borrowing rights for two weeks.* A — дневной штраф отменяется; B — речь о праве брать на две недели, а не только о брони; C — письмо не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-C-145",
+  "type": "ANN",
+  "task": "lan",
+  "level": "C",
+  "short": "ANN-145",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-145.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M",
+  "words": 71,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Man",
+    "text": "This is a message from the Registrar's Office. Beginning in January, transcript requests will be accepted only through the online student portal. Paper request forms at the front desk will no longer be processed. Most electronic transcripts are sent within one business day. Each student's first two transcripts every year will be free. After that, the fee is eight dollars. Students who need help using the portal can visit the office."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What change is being announced?",
+    "opts": [
+     "Transcripts will be sent only by mail",
+     "Transcripts must be requested online",
+     "The front desk will close permanently",
+     "Transcripts will be free for all students"
+    ]
+   },
+   {
+    "stem": "What will happen to paper request forms at the front desk?",
+    "opts": [
+     "They will be processed within one day",
+     "They will cost eight dollars each",
+     "They will no longer be processed",
+     "They will be sent to other schools"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*transcript requests will be accepted only through the online student portal.* A — почта остаётся способом доставки, но не единственным; C — закрывается приём бумажных форм, а не стойка; D — бесплатны только первые две в год",
+   "*Paper request forms at the front desk will no longer be processed.* A — в течение дня идут электронные; B — восемь долларов — плата после двух бесплатных; D — другим школам отправляют копии"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-160",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-160",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-160.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3, Man = TOEFL CA-M",
+  "words": 98,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Moore, I have some good news and a problem. My poster was accepted at the regional psychology conference."
+   },
+   {
+    "who": "Man",
+    "text": "Congratulations! That's a real achievement for an undergraduate. What's the problem?"
+   },
+   {
+    "who": "Woman",
+    "text": "The conference is the same week as your midterm. I'm worried about missing it."
+   },
+   {
+    "who": "Man",
+    "text": "Well, I'd rather not make you choose between them. Could you take the exam early, on the Monday before you leave?"
+   },
+   {
+    "who": "Woman",
+    "text": "That would work, although I'd have less time to study. Would it be the same exam?"
+   },
+   {
+    "who": "Man",
+    "text": "No, a different version, but just as fair. Email me the dates today, and I'll arrange it."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman talk to the professor?",
+    "opts": [
+     "She needs to solve a scheduling conflict",
+     "She wants to change her poster topic",
+     "She wants to skip the midterm exam",
+     "She needs help preparing for the conference"
+    ]
+   },
+   {
+    "stem": "What does the professor suggest?",
+    "opts": [
+     "Taking the midterm before the trip",
+     "Using the same exam after the conference",
+     "Skipping the conference this year",
+     "Writing a paper in place of the exam"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*The conference is the same week as your midterm.* B — тему постера менять не собирается; C — пропускать экзамен она не хочет; D — о подготовке к конференции речи нет",
+   "*Could you take the exam early, on the Monday before you leave?* B — вариант экзамена будет другой; C — пропускать конференцию он не предлагает; D — заменять экзамен работой не предлагает"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-161",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-161",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-161.mp3",
+  "voices": "Narrator, Man = TOEFL US-M, Woman = TOEFL AU-F3",
+  "words": 91,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "Are you going to the TA's review session on Thursday, or should we just study together?"
+   },
+   {
+    "who": "Woman",
+    "text": "I'm not sure. Last time, it was crowded, and he only covered the easy questions."
+   },
+   {
+    "who": "Man",
+    "text": "True, but he sometimes gives hints about what will be on the exam."
+   },
+   {
+    "who": "Woman",
+    "text": "That's a fair point. What if we attend the first hour and then move to the library to practice problems?"
+   },
+   {
+    "who": "Man",
+    "text": "That seems like a good compromise. I'll bring my notes from the last two chapters."
+   },
+   {
+    "who": "Woman",
+    "text": "Great. I'll make a list of the questions we still can't solve."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What do the students decide?",
+    "opts": [
+     "To skip the review session and study alone",
+     "To ask the TA for private lessons",
+     "To study in the library all day",
+     "To attend the session and then study together"
+    ]
+   },
+   {
+    "stem": "Why does the man want to attend the review session?",
+    "opts": [
+     "The session is usually not crowded",
+     "The TA sometimes hints at exam content",
+     "The TA covers the hardest questions",
+     "He missed the last two chapters"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*What if we attend the first hour and then move to the library to practice problems?* A — заниматься в одиночку они не решают; B — частные уроки не обсуждаются; C — библиотека — только после первого часа",
+   "*he sometimes gives hints about what will be on the exam.* A — занятие обычно многолюдно; C — ассистент разбирает только простые вопросы; D — конспекты он принесёт, главы не пропущены"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-162",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-162",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-162.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL AU-M2",
+  "words": 96,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a writing center tutor."
+   },
+   {
+    "who": "Woman",
+    "text": "I've written the essay, but my professor said it doesn't have a clear argument. I'm not sure what she means."
+   },
+   {
+    "who": "Man",
+    "text": "Let's read your first paragraph. It describes the topic well, but I can't find your position anywhere."
+   },
+   {
+    "who": "Woman",
+    "text": "I thought the conclusion explained my position."
+   },
+   {
+    "who": "Man",
+    "text": "It does, but readers need it much earlier. Try to state it in one sentence at the end of the introduction."
+   },
+   {
+    "who": "Woman",
+    "text": "So I should move the idea from the end to the beginning?"
+   },
+   {
+    "who": "Man",
+    "text": "Exactly, and then make sure every paragraph supports it. Come back on Wednesday, and we'll check the new draft."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the woman have?",
+    "opts": [
+     "Her essay does not show her position clearly",
+     "Her essay is too long for the assignment",
+     "She has not chosen a topic yet",
+     "She did not write a conclusion"
+    ]
+   },
+   {
+    "stem": "What does the tutor advise her to do?",
+    "opts": [
+     "Delete the conclusion completely",
+     "State her position early in the essay",
+     "Describe the topic in more detail",
+     "Ask the professor to read it again"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*my professor said it doesn't have a clear argument.* B — о длине речи нет; C — тема описана хорошо; D — заключение у неё есть",
+   "*Try to state it in one sentence at the end of the introduction.* A — заключение остаётся; C — тема уже описана достаточно; D — профессора просить не предлагают"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-163",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-163",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-163.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2, Man = TOEFL UK-M2",
+  "words": 91,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a Student Government treasurer."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello, I'm the president of the Hiking Club. We requested six hundred dollars, but we were approved for only four hundred."
+   },
+   {
+    "who": "Man",
+    "text": "Yes, the committee funds up to four hundred for transportation. Equipment is usually not covered."
+   },
+   {
+    "who": "Woman",
+    "text": "But we need new tents. Without them, we can't take beginners on the overnight trip."
+   },
+   {
+    "who": "Man",
+    "text": "I understand. I can't change the decision, but you can appeal. Write a short letter explaining why the tents are essential."
+   },
+   {
+    "who": "Woman",
+    "text": "Would the committee meet again before our trip?"
+   },
+   {
+    "who": "Man",
+    "text": "They meet next Tuesday, so please send your appeal by Monday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why is the woman unhappy with the committee's decision?",
+    "opts": [
+     "The club was not approved for transportation",
+     "The club did not receive enough money for tents",
+     "The committee did not read the request",
+     "The trip was moved to another date"
+    ]
+   },
+   {
+    "stem": "What can the woman do to try to get money for the tents?",
+    "opts": [
+     "Ask for a smaller amount next semester",
+     "Take the beginners on a shorter trip",
+     "Wait for the committee's next decision",
+     "Send a letter of appeal before Monday"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*But we need new tents. Without them, we can't take beginners on the overnight trip.* A — транспорт как раз одобрен; C — о том, читали ли заявку, речи нет; D — дату поездки никто не переносит",
+   "*you can appeal. Write a short letter explaining why the tents are essential.* A — просить меньшую сумму не предлагают; B — короткий поход не упоминается; C — ждать нового решения без апелляции не нужно"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-B-138",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-138",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-138.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F3",
+  "words": 213,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a history of technology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today I want to explain how a ship can cross a mountain. This sounds impossible, but it is exactly what the Panama Canal does. The canal connects the Atlantic and Pacific oceans, but the land between them is hilly, and the middle part of the canal is about twenty-six meters above sea level. To move ships up and down, engineers built locks. A lock is a large chamber with gates at both ends. When a ship enters, the gates close behind it. Then water flows in through pipes in the floor, and the ship slowly rises, just like a toy boat in a bathtub that is filling with water. Interestingly, no pumps are used. The water flows downhill from a lake above, using only gravity. When the ship reaches the level of the next chamber, the front gates open, and the ship moves forward. This process is repeated three times on each side. A ship needs about ten hours to cross the whole canal, which is much faster than sailing around South America, a trip that takes several weeks. Of course, the system uses a great deal of fresh water, and every ship that passes sends millions of liters out to the sea. That is why engineers must plan carefully during dry years."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Locks allow ships to cross the Panama Canal",
+     "Ships use pumps to climb the hills of Panama",
+     "The Panama Canal is the shortest route in the world",
+     "Engineers built the canal to collect fresh water"
+    ]
+   },
+   {
+    "stem": "According to the professor, what moves water into the lock chambers?",
+    "opts": [
+     "Large pumps placed in the floor",
+     "Strong tides from the Pacific Ocean",
+     "Gravity pulling water down from a lake",
+     "Machines that lift the ship"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention a toy boat in a bathtub?",
+    "opts": [
+     "To explain why locks use so much fresh water",
+     "To show that ships are small compared with locks",
+     "To describe how the gates are built",
+     "To show how a ship rises as water comes in"
+    ]
+   },
+   {
+    "stem": "Why must engineers plan carefully during dry years?",
+    "opts": [
+     "Ships cannot enter the canal when the lake is full",
+     "The gates cannot close when the ground is dry",
+     "Dry weather makes the trip take several weeks",
+     "Each ship that passes uses a lot of fresh water"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2,
+   3,
+   3
+  ],
+  "explain": [
+   "*To move ships up and down, engineers built locks.* B — насосы как раз не используются; C — самым коротким путём канал не назван; D — вода расходуется, а не собирается",
+   "*no pumps are used. The water flows downhill from a lake above, using only gravity.* A — насосов нет; B — приливы не упоминаются; D — судно поднимается водой, а не машинами",
+   "*the ship slowly rises, just like a toy boat in a bathtub that is filling with water.* A — расход воды объясняется позже, без игрушки; B — размеры шлюза не сравниваются; C — про устройство ворот не говорится",
+   "*every ship that passes sends millions of liters out to the sea.* A — наоборот, воды нужно много; B — ворота от сухости не зависят; C — недели — это путь вокруг Южной Америки"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-B-139",
+  "type": "TALK",
+  "task": "lat",
+  "level": "B",
+  "short": "TALK-139",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-139.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2",
+  "words": 208,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an ecology class."
+   },
+   {
+    "who": "Man",
+    "text": "In nineteen ninety-five, scientists brought wolves back to Yellowstone National Park after almost seventy years without them. The results surprised everyone, and they teach us an important idea: the keystone species. A keystone is the stone at the top of an arch. If you remove it, the whole arch falls. In the same way, a keystone species has a much larger effect on its environment than its size or number would suggest. Before the wolves returned, the park had too many elk. The elk ate young trees along the rivers, so willows and aspens almost disappeared. When the wolves came back, they hunted elk, but they also changed the elk's behavior. The elk began to avoid open river valleys, where wolves could attack them easily. As a result, the trees began to grow again. More trees meant more food and shelter for birds and beavers, and the beavers built dams that created ponds for fish and frogs. Some scientists even say that the rivers changed their shape, because tree roots held the banks in place. However, not everyone agrees about how large the wolves' role was, since the weather and other animals also changed during this period. Still, the case shows how one species can affect many others."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the talk?",
+    "opts": [
+     "Wolves are the most numerous animals in Yellowstone",
+     "One species can have a large effect on an ecosystem",
+     "Elk are dangerous to young trees in all parks",
+     "Beavers are the most important species in rivers"
+    ]
+   },
+   {
+    "stem": "Why did willows and aspens almost disappear before the wolves returned?",
+    "opts": [
+     "The rivers changed their shape",
+     "Too many elk ate the young trees",
+     "Beavers cut down the trees for dams",
+     "The park had too little water"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention the stone at the top of an arch?",
+    "opts": [
+     "To describe how beavers build their dams",
+     "To show that wolves are strong animals",
+     "To compare two kinds of rocks in the park",
+     "To explain what the term keystone means"
+    ]
+   },
+   {
+    "stem": "What do some scientists disagree about?",
+    "opts": [
+     "Whether wolves were ever in the park",
+     "Whether elk ate any trees at all",
+     "Whether beavers build ponds",
+     "How much of the change the wolves caused"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   1,
+   3,
+   3
+  ],
+  "explain": [
+   "*a keystone species has a much larger effect on its environment than its size or number would suggest.* A — многочисленность волков не обсуждается; C — речь о Йеллоустоне, а не обо всех парках; D — бобры — лишь часть цепочки",
+   "*The elk ate young trees along the rivers, so willows and aspens almost disappeared.* A — реки менялись уже после возвращения волков; C — бобры появились благодаря деревьям; D — воды в парке хватало",
+   "*A keystone is the stone at the top of an arch. If you remove it, the whole arch falls.* A — плотины бобров упоминаются отдельно; B — сила волков не обсуждается; C — породы камней не сравниваются",
+   "*not everyone agrees about how large the wolves' role was*. A — волки в парке были до этого; B — лоси деревья ели; C — пруды бобров не оспариваются"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-140",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-140",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-140.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F3",
+  "words": 214,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an economics class."
+   },
+   {
+    "who": "Woman",
+    "text": "Suppose a lawyer is also the fastest typist in her office. Should she type her own documents, or should she hire an assistant? Common sense says she should do the typing, since she does it better. Yet economists say the opposite, and the idea behind their answer is called comparative advantage. The important word is comparative. What matters is not who is better at a task, but who gives up less in order to do it. Every hour the lawyer spends typing is an hour she cannot spend with clients, where she earns far more. The assistant types more slowly, but an hour of his time is worth much less in other work. So the total result is greater if the lawyer focuses on law and the assistant types, even though she is better at both jobs. The same logic applies to countries. A country that is efficient at producing both cars and wheat should still specialize in the product where its advantage is largest, and trade for the other. Critics point out that specialization can make a country dependent on a few industries, which is risky when prices fall. Nevertheless, most economists believe that when countries follow this principle, the total amount of goods increases, although the gains are not always shared equally."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the lecture?",
+    "opts": [
+     "The best worker in a group should do every task",
+     "Countries should avoid trade with less efficient partners",
+     "People should do the tasks that cost them the least",
+     "Assistants should be paid as much as lawyers"
+    ]
+   },
+   {
+    "stem": "Why does the professor say the lawyer should not type her own documents?",
+    "opts": [
+     "Her time is worth more when she works with clients",
+     "She types more slowly than her assistant does",
+     "Clients prefer to talk to her assistants",
+     "Typing is not part of a lawyer's normal job"
+    ]
+   },
+   {
+    "stem": "Why does the professor describe the lawyer and her assistant?",
+    "opts": [
+     "To show that lawyers earn too much money",
+     "To illustrate an idea before applying it to countries",
+     "To criticize the way that offices are organized",
+     "To prove that assistants are less efficient"
+    ]
+   },
+   {
+    "stem": "What does the professor imply about the benefits of specialization?",
+    "opts": [
+     "They may not reach every group equally",
+     "They are small compared with the risks",
+     "They disappear when prices fall",
+     "They are shared equally in most cases"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0,
+   1,
+   0
+  ],
+  "explain": [
+   "*What matters is not who is better at a task, but who gives up less in order to do it.* A — лучший работник как раз не должен делать всё; B — торговля с менее эффективными выгодна; D — об оплате помощников не говорится",
+   "*Every hour the lawyer spends typing is an hour she cannot spend with clients, where she earns far more.* B — она печатает быстрее; C — про предпочтения клиентов не говорится; D — дело в цене часа, а не в должностных обязанностях",
+   "*The same logic applies to countries.* A — размер доходов — деталь примера; C — организацию офисов она не критикует; D — эффективность помощника вторична",
+   "*the total amount of goods increases, although the gains are not always shared equally.* B — большинство экономистов считает выгоду значимой; C — при падении цен риск, но выгода не исчезает; D — именно равенства не гарантируется"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
+ },
+ {
+  "id": "L-TALK-C-141",
+  "type": "TALK",
+  "task": "lat",
+  "level": "C",
+  "short": "TALK-141",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-141.mp3",
+  "voices": "Narrator, Man = TOEFL US-M",
+  "words": 189,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an anthropology class."
+   },
+   {
+    "who": "Man",
+    "text": "For a long time, textbooks described the move from hunting and gathering to farming as a great step forward. Farming gave people more food, allowed them to settle in one place, and led to the first cities. But skeletons from about ten thousand years ago tell a more complicated story. Archaeologists who compared early farmers with the hunter-gatherers who lived before them found that the farmers were often shorter and had weaker bones and more tooth decay. Why would a larger food supply make people less healthy? One explanation is variety. Hunter-gatherers ate dozens of wild plants and animals, while early farmers depended on a few crops, such as wheat or rice, which lacked certain nutrients. Another explanation is crowding. When people lived close together and near their animals, diseases spread more easily. Finally, a harvest could fail, and when it did, entire communities faced hunger. Does this mean that farming was a mistake? Not exactly. Farming supported far larger populations, and over time, people improved their diets and developed medicine. The point is that progress has costs, and the first farmers paid some of them with their health."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main point of the lecture?",
+    "opts": [
+     "Farming brought health problems and benefits",
+     "Hunter-gatherers lived longer than modern people",
+     "Farming was a mistake that people soon stopped",
+     "Early cities were built to avoid disease"
+    ]
+   },
+   {
+    "stem": "What did archaeologists find when they compared skeletons?",
+    "opts": [
+     "Hunter-gatherers had more tooth decay",
+     "Farmers were taller than the people before them",
+     "Early farmers were often shorter and had weaker bones",
+     "Both groups had the same health"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention wheat and rice?",
+    "opts": [
+     "To prove that farming produced too little food",
+     "To explain why hunter-gatherers moved often",
+     "To describe the first cities",
+     "To show that early farmers depended on a few foods"
+    ]
+   },
+   {
+    "stem": "What does the professor imply about farming?",
+    "opts": [
+     "It was mostly harmful and should have been avoided",
+     "It had no effect on the size of early populations",
+     "It helped societies grow even though it harmed individuals",
+     "It improved the health of all of the first farmers"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   2,
+   3,
+   2
+  ],
+  "explain": [
+   "*The point is that progress has costs, and the first farmers paid some of them with their health.* B — сравнение с современными людьми не делается; C — земледелие не бросили, оно поддерживало большие группы; D — города не строили из-за болезней",
+   "*the farmers were often shorter and had weaker bones and more tooth decay.* A — кариес был у земледельцев; B — земледельцы были ниже, а не выше; D — здоровье различалось",
+   "*early farmers depended on a few crops, such as wheat or rice, which lacked certain nutrients.* A — еды стало больше, а не меньше; B — о переездах охотников речи нет; C — города упоминаются в другом контексте",
+   "*Farming supported far larger populations*; *the first farmers paid some of them with their health.* A — лектор не называет земледелие вредным; B — популяции как раз выросли; D — здоровье первых земледельцев ухудшилось"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Inference"
+  ]
  }
 ]
