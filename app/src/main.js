@@ -68,12 +68,13 @@ let current = null, seq = 0, lastPath = null;
 function renderNav(path) {
   const r = navRole(), items = NAV[r];
   const active = activeTab(path, r);
-  const u = isLive() ? session.user : null;
-  const name = u ? u.name : r === 'teacher' ? demoTeacher.name : demoMe.full;
-  const reviewCnt = r === 'teacher' ? (u ? navCache.queue || 0 : demoQueue.length) : 0;
+  const live = isLive(), u = live ? session.user : null;
+  // demo names and numbers only in real demo mode: a signed-in person whose profile has not loaded yet gets a blank, never someone else's name
+  const name = u ? u.name : live ? '' : r === 'teacher' ? demoTeacher.name : demoMe.full;
+  const reviewCnt = r === 'teacher' ? (u ? navCache.queue || 0 : live ? 0 : demoQueue.length) : 0;
   // refresh the counters in the background (at most every 30 s), then redraw the menu once
   if (u) navData(r === 'teacher').then(c => { if (c && lastPath === path) renderNav(path); });
-  const next = r === 'student' ? (u ? navCache.tasks?.[0] : demoMe.tasks?.[0]) : null;
+  const next = r === 'student' ? (u ? navCache.tasks?.[0] : live ? null : demoMe.tasks?.[0]) : null;
   const pill = document.getElementById('pill'), key = r + ':' + items.length;
   if (pill.dataset.key !== key) { // build the tabs once per role; afterwards only switch the active one so the pill animates instead of flashing
     pill.dataset.key = key;
@@ -101,13 +102,29 @@ const vcache = new Map(), scrollMem = new Map();
 const vkey = path => (session.user?.id || 'demo') + ':' + path;
 const busy = () => { const a = document.activeElement; return !!(a && a !== document.body && a.matches && a.matches('input,textarea,select,[contenteditable]') && a.closest('#app')); };
 
+function offlineScreen(my) {
+  const app = document.getElementById('app');
+  document.getElementById('pill').classList.add('hide');
+  document.getElementById('rail').innerHTML = '';
+  app.className = 'app';
+  app.innerHTML = '<div class="empty"><b>Нет связи с сервером</b>Пробуем подключиться ещё раз…<br><br><button class="btn" data-act="retry">Повторить</button></div>';
+  clearTimeout(offlineScreen.t);
+  offlineScreen.t = setTimeout(() => { if (my === seq) route(); }, 3000);
+}
+
 async function route() {
   const my = ++seq;
   let path = (location.hash.replace(/^#\/?/, '').split('?')[0] || '').replace(/\/$/, '');
 
   // auth gate: with an API configured, everything except the sign-in screens needs a session (or demo mode)
   if (hasApi() && !isDemo()) {
-    if (session.token && !session.user) { try { await loadMe(); } catch (e) { /* token expired → falls through */ } }
+    if (session.token && !session.user) {
+      try { await loadMe(); }
+      catch (e) {
+        // 401 → the token is gone and the sign-in screen follows; anything else (lag, no connection) must not render the app without knowing who this is
+        if (e.status !== 401 && session.token) { offlineScreen(my); return; }
+      }
+    }
     if (!isLive() && !PUBLIC.has(path)) { location.replace('#/login'); return; }
     if (isLive() && session.user?.must_reset && path !== 'password') { location.replace('#/password'); return; }
     if (isLive() && PUBLIC.has(path)) { location.replace('#/' + home()); return; }
