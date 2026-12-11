@@ -9325,5 +9325,683 @@
   ],
   "extra": "that",
   "ex": "Конструкция What we need is for + объект + to-инфинитив: for more students to hear. That с инфинитивом to hear не сочетается."
+ },
+ {
+  "id": "W-BAS-A-137",
+  "level": "A",
+  "focus": "Вопрос с предлогом в конце",
+  "a": "My brother studies medicine in Boston.",
+  "parts": [
+   "Which university",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "he",
+   "go",
+   "to"
+  ],
+  "extra": "goes",
+  "ex": "В вопросе с does смысловой глагол без окончания: does he go to. Окончание -s уже выражено в does, поэтому goes неверно."
+ },
+ {
+  "id": "W-BAS-A-138",
+  "level": "A",
+  "focus": "Вопрос в Past Continuous",
+  "a": "I saw you at the library yesterday evening.",
+  "parts": [
+   "Really? What",
+   null,
+   null,
+   null,
+   "there?"
+  ],
+  "slots": [
+   "were",
+   "you",
+   "doing"
+  ],
+  "extra": "did",
+  "ex": "О действии в процессе в прошлом — Past Continuous: What were you doing? Did не сочетается с формой doing."
+ },
+ {
+  "id": "W-BAS-A-139",
+  "level": "A",
+  "focus": "Повелительное наклонение с please",
+  "a": "The meeting room is very noisy today.",
+  "parts": [
+   "Please",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "close",
+   "the door",
+   "behind",
+   "you"
+  ],
+  "extra": "closing",
+  "ex": "Просьба — повелительное наклонение, глагол в начальной форме: Please close the door. Форма closing неверна."
+ },
+ {
+  "id": "W-BAS-A-140",
+  "level": "A",
+  "focus": "There are + множественное число",
+  "a": "How big is your writing class?",
+  "parts": [
+   "There",
+   null,
+   null,
+   null,
+   null,
+   "in it."
+  ],
+  "slots": [
+   "are",
+   "about",
+   "thirty",
+   "students"
+  ],
+  "extra": "is",
+  "ex": "Students — множественное число, поэтому there are. There is используется с единственным числом."
+ },
+ {
+  "id": "W-BAS-A-141",
+  "level": "A",
+  "focus": "Will для обещания",
+  "a": "Don't forget to bring my book tomorrow.",
+  "parts": [
+   "Don't worry, I",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "will",
+   "bring",
+   "it"
+  ],
+  "extra": "bringing",
+  "ex": "Обещание — will + глагол в начальной форме: I will bring it. После will форма bringing неверна."
+ },
+ {
+  "id": "W-BAS-A-142",
+  "level": "A",
+  "focus": "Some в предложении-угощении",
+  "a": "I'm really hungry after that lecture.",
+  "parts": [
+   "Would",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "you",
+   "like",
+   "some",
+   "cookies"
+  ],
+  "extra": "a",
+  "ex": "Cookies — множественное число, поэтому some cookies. Артикль a ставится только перед существительным в единственном числе."
+ },
+ {
+  "id": "W-BAS-A-143",
+  "level": "A",
+  "focus": "Отрицание в Present Simple, 3-е лицо",
+  "a": "Does your roommate play loud music?",
+  "parts": [
+   "No, he",
+   null,
+   null,
+   null,
+   null,
+   "much."
+  ],
+  "slots": [
+   "doesn't",
+   "listen",
+   "to",
+   "music"
+  ],
+  "extra": "listens",
+  "ex": "После doesn't глагол стоит в начальной форме: he doesn't listen. Окончание -s уже есть в does."
+ },
+ {
+  "id": "W-BAS-A-144",
+  "level": "A",
+  "focus": "Предлог on с днём недели",
+  "a": "When is your dentist appointment?",
+  "parts": [
+   "It's",
+   null,
+   null,
+   null,
+   "at nine."
+  ],
+  "slots": [
+   "on",
+   "Monday",
+   "morning"
+  ],
+  "extra": "in",
+  "ex": "С днями недели (и Monday morning) используется предлог on: on Monday morning. In — для месяцев, лет и частей дня без названия дня."
+ },
+ {
+  "id": "W-BAS-A-145",
+  "level": "A",
+  "focus": "Превосходная степень",
+  "a": "Which café on campus do you like?",
+  "parts": [
+   "The one by the library is",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "the",
+   "best",
+   "in",
+   "town"
+  ],
+  "extra": "better",
+  "ex": "Выделяем одно из многих — превосходная степень: the best in town. Better — сравнительная степень, она не сочетается с the … in town."
+ },
+ {
+  "id": "W-BAS-A-146",
+  "level": "A",
+  "focus": "Вопрос How long does it take",
+  "a": "I want to walk to the art museum.",
+  "parts": [
+   "How long",
+   null,
+   null,
+   null,
+   "to get there?"
+  ],
+  "slots": [
+   "does",
+   "it",
+   "take"
+  ],
+  "extra": "do",
+  "ex": "Подлежащее it — третье лицо единственного числа, поэтому does: How long does it take? Do используется с I, you, we, they."
+ },
+ {
+  "id": "W-BAS-B-139",
+  "level": "B",
+  "focus": "Косвенный вопрос с where",
+  "a": "My bike was gone this morning.",
+  "parts": [
+   "Do you remember",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "where",
+   "you",
+   "left",
+   "it"
+  ],
+  "extra": "did",
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: where you left it. Did здесь лишний."
+ },
+ {
+  "id": "W-BAS-B-140",
+  "level": "B",
+  "focus": "Present Perfect Continuous",
+  "a": "Your English has improved so much!",
+  "parts": [
+   "Thanks! I",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "have been",
+   "practicing",
+   "with",
+   "a tutor"
+  ],
+  "extra": "practice",
+  "ex": "Действие длится до настоящего — Present Perfect Continuous: have been practicing. После have been нужна форма -ing, а не practice."
+ },
+ {
+  "id": "W-BAS-B-141",
+  "level": "B",
+  "focus": "Where в определительном придаточном",
+  "a": "Do you know a good place to study off campus?",
+  "parts": [
+   "There's a café",
+   null,
+   null,
+   null,
+   null,
+   "quietly."
+  ],
+  "slots": [
+   "where",
+   "you",
+   "can",
+   "work"
+  ],
+  "extra": "which",
+  "ex": "Место, где что-то происходит, — where: a café where you can work. Which требует пропуска в придаточном (a café which you like), а здесь его нет."
+ },
+ {
+  "id": "W-BAS-B-142",
+  "level": "B",
+  "focus": "Косвенный вопрос: asked if",
+  "a": "What did the advisor want to know?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "my courses."
+  ],
+  "slots": [
+   "asked",
+   "if",
+   "I",
+   "had",
+   "chosen"
+  ],
+  "extra": "did",
+  "ex": "В косвенном вопросе после if прямой порядок слов: if I had chosen. Did не сочетается с причастием chosen."
+ },
+ {
+  "id": "W-BAS-B-143",
+  "level": "B",
+  "focus": "Much + сравнительная степень",
+  "a": "Is the new dorm far from campus?",
+  "parts": [
+   "No, it's",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "much",
+   "closer",
+   "than",
+   "the old one"
+  ],
+  "extra": "very",
+  "ex": "Сравнительную степень усиливает much: much closer. Very перед сравнительной степенью не ставится (very close, но much closer)."
+ },
+ {
+  "id": "W-BAS-B-144",
+  "level": "B",
+  "focus": "Spend time + -ing",
+  "a": "How do you usually spend your weekends?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   "with friends."
+  ],
+  "slots": [
+   "spend",
+   "most of my time",
+   "hiking"
+  ],
+  "extra": "to hike",
+  "ex": "После spend time используется форма -ing: spend most of my time hiking. Инфинитив to hike в этой конструкции неверен."
+ },
+ {
+  "id": "W-BAS-B-145",
+  "level": "B",
+  "focus": "Пассив с модальным глаголом",
+  "a": "Can I use my phone during the exam?",
+  "parts": [
+   "No, phones",
+   null,
+   null,
+   null,
+   null,
+   "the exam starts."
+  ],
+  "slots": [
+   "must",
+   "be",
+   "turned off",
+   "before"
+  ],
+  "extra": "turn off",
+  "ex": "Пассив с модальным глаголом: must be + третья форма (must be turned off). Must be turn off неверно."
+ },
+ {
+  "id": "W-BAS-B-146",
+  "level": "B",
+  "focus": "Второй тип условных в вопросе",
+  "a": "I'm thinking about studying abroad next year.",
+  "parts": [
+   "Where",
+   null,
+   null,
+   null,
+   "if you could choose any country?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "go"
+  ],
+  "extra": "will",
+  "ex": "Нереальное условие (if you could choose) требует would в главной части: Where would you go? Will не сочетается с could в условии."
+ },
+ {
+  "id": "W-BAS-B-147",
+  "level": "B",
+  "focus": "Will be able to",
+  "a": "Will you finish the report by Friday?",
+  "parts": [
+   "I'm not sure I",
+   null,
+   null,
+   null,
+   null,
+   "finish it."
+  ],
+  "slots": [
+   "will",
+   "be",
+   "able",
+   "to"
+  ],
+  "extra": "can",
+  "ex": "У can нет формы будущего времени, поэтому will be able to. Will can неверно."
+ },
+ {
+  "id": "W-BAS-B-148",
+  "level": "B",
+  "focus": "So that + can",
+  "a": "Why do you always sit in the front row?",
+  "parts": [
+   "I sit there",
+   null,
+   null,
+   null,
+   null,
+   "the professor."
+  ],
+  "slots": [
+   "so that",
+   "I",
+   "can",
+   "hear"
+  ],
+  "extra": "for",
+  "ex": "Цель с подлежащим и модальным глаголом — so that I can hear. For перед придаточным с подлежащим не ставится."
+ },
+ {
+  "id": "W-BAS-C-137",
+  "level": "C",
+  "focus": "Инверсия: Not since",
+  "a": "Has the library ever been this crowded before?",
+  "parts": [
+   "Not since",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "the new building",
+   "opened",
+   "has",
+   "it",
+   "been",
+   "so busy"
+  ],
+  "extra": "did",
+  "ex": "После Not since … в начале главная часть идёт с инверсией: has it been so busy. Did не сочетается с причастием been."
+ },
+ {
+  "id": "W-BAS-C-138",
+  "level": "C",
+  "focus": "Пассивный перфектный причастный оборот",
+  "a": "Why didn't you wait for the bus?",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   ", we",
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Having been",
+   "told",
+   "about",
+   "the delay",
+   "decided",
+   "to walk"
+  ],
+  "extra": "Have been",
+  "ex": "Предшествующее пассивное действие — Having been + третья форма: Having been told about the delay. Have been не может начинать причастный оборот."
+ },
+ {
+  "id": "W-BAS-C-139",
+  "level": "C",
+  "focus": "It's no use + -ing",
+  "a": "Should I call the registration office again?",
+  "parts": [
+   "It's",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "before nine."
+  ],
+  "slots": [
+   "no",
+   "use",
+   "calling",
+   "them",
+   "again"
+  ],
+  "extra": "call",
+  "ex": "Устойчивая конструкция It's no use + -ing: It's no use calling them. Начальная форма call после no use невозможна."
+ },
+ {
+  "id": "W-BAS-C-140",
+  "level": "C",
+  "focus": "If only + Past Perfect",
+  "a": "We missed the deadline by just one day.",
+  "parts": [
+   "If only",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "we",
+   "had",
+   "started",
+   "the project",
+   "earlier"
+  ],
+  "extra": "have",
+  "ex": "Сожаление о прошлом — If only + Past Perfect: If only we had started. Have started — настоящее время, оно не выражает нереальное прошлое."
+ },
+ {
+  "id": "W-BAS-C-141",
+  "level": "C",
+  "focus": "Расщеплённое предложение It was … that",
+  "a": "When did you finally decide on your major?",
+  "parts": [
+   "It was",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "during",
+   "my first year",
+   "that",
+   "I",
+   "made up",
+   "my mind"
+  ],
+  "extra": "which",
+  "ex": "Выделение обстоятельства: It was during my first year that I made up my mind. Which в расщеплённом предложении после обстоятельства не употребляется."
+ },
+ {
+  "id": "W-BAS-C-142",
+  "level": "C",
+  "focus": "Be bound to",
+  "a": "Do you think the professor will notice the mistake?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "eventually."
+  ],
+  "slots": [
+   "is",
+   "bound",
+   "to",
+   "notice",
+   "it"
+  ],
+  "extra": "noticing",
+  "ex": "Be bound to + инфинитив = «непременно, обязательно»: She is bound to notice it. Форма noticing после to неверна."
+ },
+ {
+  "id": "W-BAS-C-143",
+  "level": "C",
+  "focus": "Not to mention",
+  "a": "Why did you leave the restaurant so quickly?",
+  "parts": [
+   "It was very loud,",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "not",
+   "to",
+   "mention",
+   "how slow",
+   "the service was"
+  ],
+  "extra": "mentioning",
+  "ex": "Устойчивое выражение not to mention = «не говоря уже о». После to нужна начальная форма mention, а не mentioning."
+ },
+ {
+  "id": "W-BAS-C-144",
+  "level": "C",
+  "focus": "Be due to + инфинитив",
+  "a": "When does the new science library open?",
+  "parts": [
+   "It",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "is",
+   "due",
+   "to",
+   "open",
+   "in",
+   "the spring"
+  ],
+  "extra": "opening",
+  "ex": "Be due to + инфинитив = «по плану должен»: It is due to open in the spring. Форма opening после due to в этом значении неверна."
+ },
+ {
+  "id": "W-BAS-C-145",
+  "level": "C",
+  "focus": "The fact that",
+  "a": "Why is that statistics course always full?",
+  "parts": [
+   "The fact",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "makes it popular."
+  ],
+  "slots": [
+   "that",
+   "it",
+   "counts",
+   "toward",
+   "two majors"
+  ],
+  "extra": "what",
+  "ex": "The fact that + придаточное: The fact that it counts toward two majors…. What после the fact не употребляется."
+ },
+ {
+  "id": "W-BAS-C-146",
+  "level": "C",
+  "focus": "Инверсия: In no way",
+  "a": "Was the delay the students' fault?",
+  "parts": [
+   "In no way",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "were",
+   "the students",
+   "responsible",
+   "for",
+   "the delay"
+  ],
+  "extra": "was",
+  "ex": "После In no way в начале — инверсия: were the students responsible. Students — множественное число, поэтому were, а не was."
  }
 ]
