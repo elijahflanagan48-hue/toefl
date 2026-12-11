@@ -1,5 +1,6 @@
 // Integration tests against a running Worker (default: wrangler dev on :8787 with a fresh local D1).
 // Run: npm run migrate:local && npm run dev   (other terminal)   then   npm test
+import { pushTests } from './push.mjs';
 const BASE = process.env.API || 'http://127.0.0.1:8787';
 let pass = 0, fail = 0;
 const ok = (cond, name, extra = '') => { if (cond) { pass++; console.log('  ✓', name); } else { fail++; console.log('  ✗', name, extra); } };
@@ -326,6 +327,9 @@ r = await call('GET', '/items?section=R&task=rdl&level=B', { token: S5 });
 ok(r.data.items.length === 0, 'an explicit level stays strict');
 r = await call('GET', `/me/stats?section=R&user=${sid}`, { token: T });
 ok(r.data.levels && ['A', 'B', 'C'].includes(r.data.levels.rdl), 'stats carry the current level per task for the teacher');
+
+// --- push notifications
+await pushTests({ call, ok, T, code, tag });
 
 // --- CORS
 const pre = await fetch(BASE + '/me', { method: 'OPTIONS', headers: { Origin: 'https://elijahflanagan48-hue.github.io' } });

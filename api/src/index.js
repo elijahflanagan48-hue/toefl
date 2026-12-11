@@ -7,6 +7,7 @@ import {
 } from './auth.js';
 import { bandRL, bandWS, overall, route as routeOf, grade, cefr } from './scoring.js';
 import { calibrate, MIN_N } from './calibration.js';
+import { notify, pushEnabled, validEndpoint, vapidKeys } from './push.js';
 
 const DEFAULT_SETTINGS = { route_threshold: 0.6 };
 const TASKS = {
@@ -24,7 +25,9 @@ const on = (method, pattern, handler) => {
 };
 
 export default {
-  async fetch(req, env) {
+  /** hourly: remind students of deadlines within the next 24 h */
+  async scheduled(_ev, env, ctx) { ctx.waitUntil(remindDeadlines(env)); },
+  async fetch(req, env, ctx) {
     const cors = corsHeaders(req, env);
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
     const url = new URL(req.url);
@@ -35,7 +38,8 @@ export default {
         if (!m) continue;
         const params = Object.fromEntries(r.keys.map((k, i) => [k, decodeURIComponent(m[i + 1])]));
         const user = await currentUser(req, env);
-        const res = await r.handler({ req, env, url, params, user });
+        const later = p => { const q = Promise.resolve(p).catch(e => console.error('bg', e)); if (ctx?.waitUntil) ctx.waitUntil(q); };
+        const res = await r.handler({ req, env, url, params, user, later });
         const out = res instanceof Response ? res : json(res);
         for (const [k, v] of Object.entries(cors)) out.headers.set(k, v);
         return out;
@@ -240,6 +244,83 @@ on('GET', '/me/assignments', async ({ env, user }) => {
   return { assignments: rows.map(r => ({ ...r, spec: parse(r.spec), done: done.has(r.id) })) };
 });
 
+/* ------------------------------------------------------------------ push notifications */
+const TASK_NAME = { eml: 'Email', dsc: 'Academic Discussion', lrp: 'Listen and Repeat', int: 'Interview' };
+const firstName = n => String(n || '').trim().split(/\s+/)[0] || 'Ученик';
+/** Moscow time (UTC+3, no DST): «сегодня в 18:00» / «завтра в 09:30» / «12.12 в 18:00» */
+function dueText(ms) {
+  const M = 3 * 36e5, d = new Date(ms + M), n = new Date(now() + M);
+  const hm = String(d.getUTCHours()).padStart(2, '0') + ':' + String(d.getUTCMinutes()).padStart(2, '0');
+  const day = x => Math.floor(x.getTime() / 864e5), diff = day(d) - day(n);
+  const dd = diff === 0 ? 'сегодня' : diff === 1 ? 'завтра' : String(d.getUTCDate()).padStart(2, '0') + '.' + String(d.getUTCMonth() + 1).padStart(2, '0');
+  return dd + ' в ' + hm;
+}
+/** a student's event goes to his teacher; the teacher's own test runs notify nobody */
+async function notifyTeacherOf(env, student, msg) {
+  if (!student || student.role !== 'student' || !student.teacher_id) return;
+  await notify(env, [student.teacher_id], msg);
+}
+async function workSent(env, student, s) {
+  const att = s.attempt_id ? await one(env, 'SELECT kind FROM attempts WHERE id = ?', s.attempt_id) : null;
+  if (att?.kind === 'mock') return; // a whole mock is announced once, when it is finished
+  await notifyTeacherOf(env, student, { title: 'Новая работа на проверку', body: `${student.name} · ${TASK_NAME[s.task] || s.task}`, url: '#/t/review/' + s.id, tag: 'sub-' + s.id });
+}
+
+on('GET', '/push/key', async ({ env }) => ({ key: (await vapidKeys(env)).pub, enabled: true }));
+
+on('POST', '/push/subscribe', async ({ req, env, user }) => {
+  requireUser(user);
+  const b = await body(req);
+  const endpoint = str(b, 'endpoint', { min: 10, max: 1000 });
+  if (!validEndpoint(env, endpoint)) throw bad('bad_endpoint', 'Неверный адрес подписки');
+  const p256dh = str(b.keys ?? {}, 'p256dh', { min: 80, max: 100 }), auth = str(b.keys ?? {}, 'auth', { min: 16, max: 30 });
+  const ua = typeof b.ua === 'string' ? b.ua.slice(0, 120) : null;
+  // the device belongs to whoever is signed in on it now
+  await run(env, `INSERT INTO push_subs (user_id, endpoint, p256dh, auth, ua, created_at) VALUES (?, ?, ?, ?, ?, ?)
+    ON CONFLICT(endpoint) DO UPDATE SET user_id = excluded.user_id, p256dh = excluded.p256dh, auth = excluded.auth, ua = excluded.ua, fails = 0`,
+  user.id, endpoint, p256dh, auth, ua, now());
+  const c = await one(env, 'SELECT COUNT(*) AS n FROM push_subs WHERE user_id = ?', user.id);
+  return { ok: true, devices: c.n };
+});
+
+on('DELETE', '/push/subscribe', async ({ req, env, user }) => {
+  requireUser(user);
+  const b = await body(req);
+  await run(env, 'DELETE FROM push_subs WHERE endpoint = ? AND user_id = ?', String(b.endpoint || ''), user.id);
+  return { ok: true };
+});
+
+/** a test message to every device of the signed-in user */
+on('POST', '/push/test', async ({ env, user }) => {
+  requireUser(user);
+  if (!pushEnabled(env)) throw bad('push_off', 'Уведомления на сервере не настроены');
+  return notify(env, [user.id], { title: 'NOEON TOEFL', body: 'Уведомления работают', url: user.role === 'student' ? '#/today' : '#/t/home', tag: 'test' });
+});
+
+/** deadline reminders: assignments due within 24 h that the student has not done yet, once per assignment and student */
+async function remindDeadlines(env) {
+  if (!pushEnabled(env)) return { students: 0 };
+  const t = now();
+  const rows = await all(env, `SELECT a.id, a.title, a.spec, a.due_at, u.id AS uid FROM assignments a
+    JOIN users u ON u.role = 'student' AND (u.id = a.student_id OR (a.group_id IS NOT NULL AND u.group_id = a.group_id))
+    WHERE a.due_at > ? AND a.due_at <= ? AND u.id IN (SELECT user_id FROM push_subs)
+      AND NOT EXISTS (SELECT 1 FROM push_reminders r WHERE r.assignment_id = a.id AND r.user_id = u.id)
+      AND NOT EXISTS (SELECT 1 FROM attempts x WHERE x.assignment_id = a.id AND x.user_id = u.id AND x.finished_at IS NOT NULL)
+      AND NOT EXISTS (SELECT 1 FROM submissions x WHERE x.assignment_id = a.id AND x.user_id = u.id AND x.status != 'draft')
+    ORDER BY a.due_at LIMIT 500`, t, t + 864e5);
+  const per = new Map();
+  for (const r of rows) (per.get(r.uid) || per.set(r.uid, []).get(r.uid)).push(r);
+  for (const [uid, list] of per) {
+    const first = list[0], sets = new Set(list.map(x => parse(x.spec)?.set || 'a' + x.id));
+    const what = sets.size === 1 ? (parse(first.spec)?.setLabel || first.title) : `${list.length} заданий`;
+    await notify(env, [uid], { title: 'Скоро срок', body: `${what} — до ${dueText(first.due_at)}`, url: '#/today', tag: 'due' });
+    await db(env).batch(list.map(x => db(env).prepare('INSERT OR IGNORE INTO push_reminders (assignment_id, user_id, sent_at) VALUES (?, ?, ?)').bind(x.id, uid, t)));
+  }
+  return { students: per.size };
+}
+/** run the reminder pass by hand (teacher; also used by the tests) */
+on('POST', '/teacher/push/remind', async ({ env, user }) => { requireTeacher(user); return remindDeadlines(env); });
+
 /* ------------------------------------------------------------------ teacher: groups & students */
 on('GET', '/teacher/groups', async ({ env, user }) => {
   requireTeacher(user);
@@ -426,7 +507,7 @@ on('PATCH', '/teacher/assignments', async ({ req, env, user }) => {
   if (!Array.isArray(b.ids) || b.ids.length < 1 || b.ids.length > 20 || !b.ids.every(Number.isInteger)) throw bad('ids', 'Нужен список назначений (1–20)');
   return setDue(env, user, [...new Set(b.ids)], b);
 });
-on('POST', '/teacher/assignments', async ({ req, env, user }) => {
+on('POST', '/teacher/assignments', async ({ req, env, user, later }) => {
   requireTeacher(user);
   const b = await body(req);
   /* one request may carry several tasks: `items: [{title, spec}]` → one assignment row per task, all with the same
@@ -458,6 +539,9 @@ on('POST', '/teacher/assignments', async ({ req, env, user }) => {
       user.id, gid, sid, title, JSON.stringify(set ? { ...spec, set, setLabel } : spec), due, now());
     ids.push(r.meta.last_row_id);
   }
+  const studs = (await all(env, `SELECT id FROM users WHERE role = 'student' AND ${gid ? 'group_id = ?' : 'id = ?'}`, gid || sid)).map(x => x.id);
+  const what = list.length > 1 ? setLabel : list[0].title;
+  later(notify(env, studs, { title: list.length > 1 ? 'Новые задания от учителя' : 'Новое задание от учителя', body: what + (due ? ` · до ${dueText(due)}` : ''), url: '#/today', tag: 'asg-' + ids[0] }));
   return { id: ids[0], ids };
 });
 
@@ -815,7 +899,7 @@ on('POST', '/attempts/:id/route', async ({ req, env, user, params }) => {
   return { route: decision, got: r.got || 0, of: r.n, threshold: a.threshold };
 });
 
-on('POST', '/attempts/:id/finish', async ({ env, user, params }) => {
+on('POST', '/attempts/:id/finish', async ({ env, user, params, later }) => {
   requireUser(user);
   const a = await ownAttempt(env, user, params.id);
   if (a.finished_at) return { id: a.id, raw: parse(a.raw), bands: parse(a.bands) };
@@ -834,6 +918,11 @@ on('POST', '/attempts/:id/finish', async ({ env, user, params }) => {
       SELECT item_id, COUNT(*), SUM(correct), ? FROM responses WHERE attempt_id = ? AND item_id != '' AND correct IS NOT NULL GROUP BY item_id
     ON CONFLICT(item_id) DO UPDATE SET n = item_stats.n + excluded.n, correct = item_stats.correct + excluded.correct, updated_at = excluded.updated_at`,
   now(), a.id);
+  if (a.kind === 'mock') {
+    const m = a.task ? await one(env, 'SELECT title FROM mocks WHERE id = ?', a.task) : null;
+    const sc = ['R', 'L'].filter(k => bands[k] != null).map(k => `${k} ${bands[k]}`).join(' · ');
+    later(notifyTeacherOf(env, user, { title: 'Пробник пройден', body: `${user.name} · ${m?.title || 'пробник'}${sc ? ' · ' + sc : ''}`, url: '#/mock/result/' + a.id, tag: 'mock-' + a.id }));
+  }
   return { id: a.id, raw, bands };
 });
 
@@ -867,7 +956,7 @@ async function submissionsList(env, where, ...b) {
   return rows.map(r => ({ ...r, prompt: parse(r.prompt) }));
 }
 
-on('POST', '/submissions', async ({ req, env, user }) => {
+on('POST', '/submissions', async ({ req, env, user, later }) => {
   requireUser(user);
   const b = await body(req);
   const section = b.section;
@@ -883,6 +972,7 @@ on('POST', '/submissions', async ({ req, env, user }) => {
   const r = await run(env, `INSERT INTO submissions (user_id, attempt_id, section, task, item_id, prompt, text, words, parts, status, assignment_id, created_at, submitted_at)
     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, user.id, b.attempt_id ?? null, section, task, b.item_id ?? null, prompt, text, words, parts, status,
     b.assignment_id ?? null, now(), status === 'pending' ? now() : null);
+  if (status === 'pending') later(workSent(env, user, { id: r.meta.last_row_id, task, attempt_id: b.attempt_id ?? null }));
   return { id: r.meta.last_row_id, status };
 });
 
@@ -917,13 +1007,14 @@ on('PUT', '/submissions/:id/audio/:part', async ({ req, env, user, params }) => 
   return { ok: true, part, bytes: buf.byteLength };
 });
 
-on('POST', '/submissions/:id/submit', async ({ env, user, params }) => {
+on('POST', '/submissions/:id/submit', async ({ env, user, params, later }) => {
   requireUser(user);
   const s = await ownSubmission(env, user, params.id);
   if (s.status !== 'draft') return { status: s.status };
   const c = await one(env, 'SELECT COUNT(*) AS n FROM audio WHERE submission_id = ?', s.id);
   if (c.n === 0) throw bad('no_audio', 'Нет ни одной записи');
   await run(env, `UPDATE submissions SET status = 'pending', submitted_at = ? WHERE id = ?`, now(), s.id);
+  later(workSent(env, user, s));
   return { status: 'pending', parts_uploaded: c.n };
 });
 
@@ -962,7 +1053,7 @@ on('GET', '/teacher/queue', async ({ env, user, url }) => {
 });
 
 const MARK_TYPES = new Set(['hl-y', 'hl-g', 'hl-p', 'u', 'wav', 'x', 'ins', 'cm']);
-on('POST', '/teacher/submissions/:id/rating', async ({ req, env, user, params }) => {
+on('POST', '/teacher/submissions/:id/rating', async ({ req, env, user, params, later }) => {
   requireTeacher(user);
   const s = await one(env, 'SELECT * FROM submissions WHERE id = ?', Number(params.id));
   if (!s || !(await canSeeStudent(env, user, s.user_id)) || s.user_id === user.id) throw notFound();
@@ -993,5 +1084,8 @@ on('POST', '/teacher/submissions/:id/rating', async ({ req, env, user, params })
   parts ? JSON.stringify(parts) : null, b.criteria ? JSON.stringify(b.criteria).slice(0, 8000) : null, comment,
   marks ? JSON.stringify(marks) : null, now());
   await run(env, `UPDATE submissions SET status = 'graded' WHERE id = ?`, s.id);
+  // the student hears about the first grade only; later corrections are silent
+  if (s.status === 'pending' && !s.attempt_id) later(notify(env, [s.user_id], { title: 'Работа проверена', body: `${TASK_NAME[s.task] || s.task} · ${score} из 5`, url: '#/work/' + s.id, tag: 'graded-' + s.id }));
+  else if (s.status === 'pending') later(notify(env, [s.user_id], { title: 'Пробник: работа проверена', body: `${TASK_NAME[s.task] || s.task} · ${score} из 5`, url: '#/mock/result/' + s.attempt_id, tag: 'graded-' + s.id }));
   return { id: r.meta.last_row_id, score };
 });

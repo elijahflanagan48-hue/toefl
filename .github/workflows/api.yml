@@ -23,6 +23,8 @@ jobs:
         run: node ../content/build.mjs
       - name: Local database
         run: npx wrangler d1 migrations apply noeon-toefl --local
+      - name: Test-only push keys (.dev.vars)
+        run: node test/dev-vars.mjs
       - name: Integration tests
         run: |
           npx wrangler dev --local --port 8787 --ip 127.0.0.1 > /tmp/dev.log 2>&1 &

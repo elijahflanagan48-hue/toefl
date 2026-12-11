@@ -5,6 +5,8 @@ import { ic } from '../lib/icons.js';
 import { band, cefr, esc } from '../lib/util.js';
 import { hdr, on, toast, role, modal, closeModal } from '../lib/ui.js';
 import { pref, applyTheme, DAY_THEMES, NIGHT_THEMES } from '../lib/store.js';
+import { post } from '../lib/api.js';
+import { pushState, pushOn, pushOff } from '../lib/push.js';
 
 const rerender = () => window.dispatchEvent(new Event('hashchange'));
 const inviteLink = code => location.href.split('#')[0] + '#/join?code=' + encodeURIComponent(code);
@@ -55,6 +57,32 @@ on('threshold', async el => {
   try { await src.saveSettings({ route_threshold: v }); toast('Порог сохранён'); rerender(); } catch (e) { toast(e.message); }
 });
 
+/* notifications on this device */
+async function pushBlock(isT) {
+  const st = await pushState();
+  const what = isT ? 'Ученик сдал работу на проверку, пройден пробник.' : 'Новое задание от учителя, срок через сутки, работа проверена.';
+  const note = {
+    on: what + ' Нажмите «Уведомления», чтобы выключить их на этом устройстве.',
+    off: what,
+    install: 'На iPhone и iPad уведомления приходят только в приложении на экране «Домой»: в Safari «Поделиться» → «На экран “Домой”», откройте приложение оттуда и включите здесь.',
+    blocked: 'Уведомления для этого сайта запрещены в настройках браузера. Разрешите их и вернитесь сюда.',
+    unsupported: 'Этот браузер не умеет показывать уведомления. Откройте сайт в Chrome, Safari, Edge или Яндекс Браузере.'
+  }[st];
+  const btn = st === 'on' ? `<button class="rowlink" data-act="push-off">${ic('bell', 20)}Уведомления<em>включены</em></button>
+      <button class="rowlink" data-act="push-test" style="margin-top:8px">${ic('check', 20)}Прислать пробное${ic('right', 18)}</button>`
+    : st === 'off' ? `<button class="btn block" data-act="push-on">${ic('bell', 17)} Включить уведомления</button>` : '';
+  return `<div class="lbl">Уведомления</div>${btn}<p class="fade small" style="margin:8px 2px 0">${note}</p>`;
+}
+on('push-on', async el => {
+  el.disabled = true;
+  try { await pushOn(); toast('Уведомления включены'); } catch (e) { toast(e.message || 'Не получилось включить'); }
+  rerender();
+});
+on('push-off', async () => { await pushOff(); toast('Уведомления выключены на этом устройстве'); rerender(); });
+on('push-test', async () => {
+  try { const r = await post('/push/test'); toast(r.sent ? 'Отправлено — сейчас придёт' : 'Не удалось доставить, попробуйте выключить и включить снова'); } catch (e) { toast(e.message); }
+});
+
 const MONTHS = ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'];
 const ruDate = v => { if (!v) return 'указать'; const [y, m, d] = String(v).split('-').map(Number); return `${d} ${MONTHS[m - 1]} ${y}`; };
 
@@ -95,6 +123,7 @@ export default async function profile() {
       <label class="rowlink datewrap">${ic('cal', 20)}Дата экзамена<em><span class="datev" id="datev">${ruDate(live ? u.exam_date : demoMe.examDate)}</span><input type="date" class="dateinp" id="examdate" value="${live ? u.exam_date || '' : demoMe.examDate}" aria-label="Дата экзамена"></em></label>
       <button class="rowlink" data-act="mic">${ic('mic', 20)}Проверка микрофона<em>для Speaking</em>${ic('right', 18)}</button>`}
       </div><div class="pb">
+      ${live ? await pushBlock(isT) : ''}
       <div class="lbl">Оформление</div>
       <div class="seg" role="radiogroup">${[['auto', 'Авто', 'auto'], ['light', 'Светлая', 'sun'], ['dark', 'Тёмная', 'moon']].map(([v, l, i]) =>
         `<button class="${mode === v ? 'on' : ''}" data-act="theme-mode" data-v="${v}" role="radio" aria-checked="${mode === v}">${ic(i, 17)}${l}</button>`).join('')}</div>

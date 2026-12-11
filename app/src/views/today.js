@@ -1,7 +1,9 @@
 import * as src from '../data/source.js';
 import { ic } from '../lib/icons.js';
 import { band, cefr, fullBand, secCount, plural, SEC, esc } from '../lib/util.js';
-import { hdr } from '../lib/ui.js';
+import { hdr, on, toast } from '../lib/ui.js';
+import { isLive } from '../lib/api.js';
+import { pushState, pushOn } from '../lib/push.js';
 import { pref } from '../lib/store.js';
 
 /** readiness ring: four arcs (R L W S) filled by each section's forecast on the 1–6 scale; days to the exam in the centre */
@@ -48,8 +50,24 @@ export function weekCard(w, streak, mins) {
   </div>`;
 }
 
+/* one-time invitation to turn notifications on (until turned on or dismissed) */
+async function pushAsk() {
+  if (!isLive() || pref.get('pushAskHidden', false)) return '';
+  const st = await pushState();
+  const x = `<button class="ic" data-act="push-ask-hide" aria-label="Скрыть">×</button>`;
+  if (st === 'off') return `<div class="note pushask">${ic('bell', 22)}<div class="t"><div class="nm">Включите уведомления</div><div class="mt">Новые задания, напоминание о сроке, проверенные работы</div></div><button class="btn sm" data-act="push-ask">Включить</button>${x}</div>`;
+  if (st === 'install') return `<a class="note pushask" href="#/profile">${ic('bell', 22)}<div class="t"><div class="nm">Уведомления на iPhone</div><div class="mt">Добавьте сайт на экран «Домой» — подробнее в профиле</div></div>${ic('right', 20)}</a>`;
+  return '';
+}
+on('push-ask', async el => {
+  el.disabled = true;
+  try { await pushOn(); toast('Уведомления включены'); } catch (e) { toast(e.message || 'Не получилось включить'); }
+  window.dispatchEvent(new Event('hashchange'));
+});
+on('push-ask-hide', () => { pref.set('pushAskHidden', true); window.dispatchEvent(new Event('hashchange')); });
+
 export default async function today() {
-  const me = await src.today();
+  const [me, ask] = await Promise.all([src.today(), pushAsk()]);
   const f = me.forecast, ov = fullBand(f), nSec = secCount(f);
   const days = me.examDate ? Math.max(0, Math.ceil((new Date(me.examDate) - new Date(new Date().toDateString())) / 864e5)) : null;
   const left = me.plan.reduce((a, p) => a + (p.done ? 0 : p.min), 0);
@@ -87,7 +105,7 @@ export default async function today() {
     html: `${hdr('Привет, ' + me.name, { right: bell })}
       <div class="g-today">
         <div class="col-a"><div class="tb tb-hero">${hero}</div><div class="tb tb-week"><div class="lbl">Эта неделя <b>${me.weekMin} мин</b></div>${weekCard(me.week, me.streak, me.weekMin)}</div></div>
-        <div class="col-b">${mockCard ? `<div class="tb tb-mock">${mockCard}</div>` : ''}<div class="tb tb-route">${route}</div>${tasks ? `<div class="tb tb-tasks">${tasks}</div>` : ''}
+        <div class="col-b">${ask ? `<div class="tb tb-push">${ask}</div>` : ''}${mockCard ? `<div class="tb tb-mock">${mockCard}</div>` : ''}<div class="tb tb-route">${route}</div>${tasks ? `<div class="tb tb-tasks">${tasks}</div>` : ''}
           <div class="tb tb-quick"><div class="lbl">Быстрый старт</div>
           <div class="quick">${Object.values(SEC).map(s => `<a class="qk c${s.k}" href="#/train/${s.k}"><span class="sq">${ic(s.ic, 19)}</span><span>${s.name}</span></a>`).join('')}</div></div>
         </div>

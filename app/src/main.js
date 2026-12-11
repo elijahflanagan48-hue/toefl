@@ -6,6 +6,7 @@ import { me as demoMe, teacher as demoTeacher, queue as demoQueue } from './data
 import { navCache, navData } from './data/source.js';
 import { esc } from './lib/util.js';
 import { initNavGlass } from './lib/navglass.js';
+import { pushSync, pushForget } from './lib/push.js';
 
 import today from './views/today.js';
 import train from './views/train.js';
@@ -63,7 +64,7 @@ function resolve(path) {
 export const navRole = () => (isLive() && session.user ? (session.user.role === 'student' ? 'student' : 'teacher') : role());
 const home = () => (navRole() === 'teacher' ? 't/home' : 'today');
 
-let current = null, seq = 0, lastPath = null;
+let current = null, seq = 0, lastPath = null, pushSynced = null;
 
 function renderNav(path) {
   const r = navRole(), items = NAV[r];
@@ -128,6 +129,7 @@ async function route() {
     if (!isLive() && !PUBLIC.has(path)) { location.replace('#/login'); return; }
     if (isLive() && session.user?.must_reset && path !== 'password') { location.replace('#/password'); return; }
     if (isLive() && PUBLIC.has(path)) { location.replace('#/' + home()); return; }
+    if (isLive() && pushSynced !== session.token) { pushSynced = session.token; pushSync(); } // this device ↔ the signed-in account
   }
   if (!path) path = home();
   document.body.dataset.role = navRole();
@@ -236,7 +238,7 @@ document.addEventListener('click', e => {
   if (name === 'notif') { location.hash = '#/progress'; return; }
   if (name === 'logout') {
     (async () => {
-      if (isLive()) { try { await post('/auth/logout'); } catch (e) {} }
+      if (isLive()) { await pushForget(); try { await post('/auth/logout'); } catch (e) {} }
       session.set(null); session.user = null; pref.set('demo', false);
       location.hash = '#/login'; rerender();
     })();
@@ -269,4 +271,6 @@ route();
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.__installEvt = e; });
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   window.addEventListener('load', () => { try { navigator.serviceWorker.register('./sw.js').catch(() => {}); } catch (e) {} });
+  // a tapped notification asks an open window to show its screen
+  navigator.serviceWorker.addEventListener('message', e => { const n = e.data && e.data.nav; if (typeof n === 'string' && n.startsWith('#/')) location.hash = n; });
 }

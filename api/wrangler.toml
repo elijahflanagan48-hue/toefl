@@ -13,6 +13,8 @@ routes = [{ pattern = "toefl-api.noeon.org", custom_domain = true }]
 ALLOWED_ORIGINS = "https://toefl.noeon.org,https://elijahflanagan48-hue.github.io,http://localhost:5173,http://localhost:4173"
 SESSION_DAYS = "60"
 AUDIO_MAX_MB = "8"
+# Web Push: the VAPID key pair is created by the Worker itself on first use and kept in D1 (table push_keys)
+VAPID_SUBJECT = "https://toefl.noeon.org"
 
 [[d1_databases]]
 binding = "DB"
@@ -23,3 +25,7 @@ migrations_dir = "migrations"
 [[r2_buckets]]
 binding = "AUDIO"
 bucket_name = "noeon-toefl-audio"
+
+# hourly: deadline reminders (push)
+[triggers]
+crons = ["7 * * * *"]

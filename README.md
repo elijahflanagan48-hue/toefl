@@ -41,6 +41,7 @@ cd api && npm test                                                 # 72 пров
 - Попытки: `POST /attempts` → `POST /attempts/:id/responses` → `POST /attempts/:id/route` (MST: сервер решает upper/lower по порогу учителя) → `POST /attempts/:id/finish`
 - Банк: `GET /items` (без ключей) · `POST /items/:id/check` (учебный режим) · `POST /teacher/items` (импорт JSON) · `GET /teacher/items/stats`
 - Работы W/S: `POST /submissions` · `PUT /submissions/:id/audio/:part` (R2) · `POST /submissions/:id/submit` · `GET /submissions/:id` · `GET /submissions/:id/audio/:part`
+- Уведомления (Web Push): `GET /push/key` · `POST/DELETE /push/subscribe` · `POST /push/test` · `POST /teacher/push/remind` (то же делает ежечасный cron). Ключи VAPID сервер создаёт сам при первом обращении и хранит в D1 (таблица `push_keys`), ручных секретов нет. Локально `node test/dev-vars.mjs` пишет `api/.dev.vars` (PUSH_DEV=1 — для тестового push-сервера на 127.0.0.1).
 - Учитель: `GET /teacher/students(/:id)` · `POST /teacher/students/:id/reset-password` · `GET/POST/PATCH /teacher/groups` · `GET /teacher/queue` · `POST /teacher/submissions/:id/rating` · `GET/PUT /teacher/settings` · `GET/POST /teacher/assignments`
 
 Документы проекта (гайд по экзамену, план, журнал решений) — в проекте Claude «TOEFL new».
