@@ -46164,5 +46164,829 @@
   "qtypes": [
    "Choose a Response"
   ]
+ },
+ {
+  "id": "L-ANN-A-138",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-138",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-138.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Attention, students. The university swimming pool will be closed for cleaning next Monday and Tuesday. It will open again on Wednesday at six in the morning. During the closing, students can use the small pool at the sports center on Hill Street. It is free with your student card. Please remember that you must wear a swimming cap in both pools. If you forgot to buy one, you can get a cap at the front desk for two dollars."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement mostly about?",
+    "opts": [
+     "A new swimming class for students",
+     "A change in the price of swimming caps",
+     "A new pool at the sports center",
+     "A temporary closing of the pool"
+    ]
+   },
+   {
+    "stem": "What can students do while the pool is closed?",
+    "opts": [
+     "Take a cap from the pool for free",
+     "Swim at the sports center for free",
+     "Come to the pool on Wednesday evening",
+     "Pay two dollars at the front desk to swim"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*The university swimming pool will be closed for cleaning next Monday and Tuesday.* A — новых занятий не объявляют; B — цена шапочек не меняется; C — бассейн в центре уже существует",
+   "*students can use the small pool at the sports center on Hill Street. It is free with your student card.* A — шапочка стоит два доллара; C — бассейн открывается в среду утром; D — два доллара — цена шапочки, а не входа"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-139",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-139",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-139.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M",
+  "words": 82,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement on campus."
+   },
+   {
+    "who": "Man",
+    "text": "Good morning, everyone. This is a reminder that there will be a fire drill in the student housing buildings tomorrow at ten in the morning. When you hear the alarm, please leave your room and go down the stairs. Do not use the elevator. Please walk to the large parking lot behind the dining hall and wait there until a staff member tells you to return. The drill will take about fifteen minutes. You do not need to bring anything with you."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the purpose of the announcement?",
+    "opts": [
+     "To report a real fire in the building",
+     "To prepare students for a safety practice",
+     "To ask students to move out of their rooms",
+     "To explain how to use the elevator"
+    ]
+   },
+   {
+    "stem": "Where should students wait during the drill?",
+    "opts": [
+     "In the lobby of their own building",
+     "On the stairs near their rooms",
+     "In the parking lot behind the dining hall",
+     "Inside the large dining hall"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*there will be a fire drill in the student housing buildings tomorrow at ten*. A — реального пожара нет, это учения; C — выезжать из комнат не просят; D — лифтом пользоваться как раз нельзя",
+   "*walk to the large parking lot behind the dining hall and wait there*. A — в холле ждать не просят; B — на лестнице тоже нет; D — сама столовая не названа местом ожидания"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-140",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-140",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-140.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F",
+  "words": 77,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Hello, students. The Student Activities Office will hold a club fair this Thursday from noon to four o'clock in the main square. More than forty clubs will have tables, including the film club, the hiking club, and the chess club. You can talk to the members, learn about their meetings, and sign up for free. If it rains, the fair will move into the gym. Students who visit five tables will receive a free university water bottle."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is being announced?",
+    "opts": [
+     "A new film shown in the main square",
+     "A lesson about how to play chess",
+     "A sale of university water bottles",
+     "An event where students can find clubs"
+    ]
+   },
+   {
+    "stem": "What will happen if it rains on Thursday?",
+    "opts": [
+     "The fair will move to Friday",
+     "The fair will take place in the gym",
+     "The fair will be canceled",
+     "The clubs will visit the classrooms"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   1
+  ],
+  "explain": [
+   "*The Student Activities Office will hold a club fair this Thursday*. A — фильм не показывают; B — уроков шахмат нет; C — бутылки раздают, а не продают",
+   "*If it rains, the fair will move into the gym.* A — перенос на пятницу не упомянут; C — отмены нет; D — клубы по аудиториям не ходят"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-141",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-141",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-141.mp3",
+  "voices": "Narrator, Man = TOEFL US-M",
+  "words": 83,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement on campus."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, residents of Maple Hall. The internet in the building will be turned off tomorrow night from eleven o'clock until two in the morning. A technician needs to install new equipment so that the wireless connection will be faster. During this time, you will not be able to use the internet in your rooms or in the lounge. If you have homework that is due tomorrow, please finish it early or use the computers in the library, which will stay open until midnight."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why will the internet be turned off?",
+    "opts": [
+     "The building will be cleaned",
+     "Students are using it too much",
+     "A technician will install new equipment",
+     "The library needs more computers"
+    ]
+   },
+   {
+    "stem": "What does the speaker suggest students with homework do?",
+    "opts": [
+     "Ask the technician for help",
+     "Move to another building",
+     "Send it before eleven o'clock by phone",
+     "Finish it early or work in the library"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   3
+  ],
+  "explain": [
+   "*A technician needs to install new equipment*. A — уборка не упоминается; B — нагрузка студентов не названа причиной; D — компьютеры в библиотеке — лишь альтернатива",
+   "*please finish it early or use the computers in the library*. A — с техником они не связаны; B — переезжать не нужно; C — отправка по телефону не упомянута"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-156",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-156",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-156.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F, Man = TOEFL UK-M",
+  "words": 92,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi, Mark. We need to decide when to practice our group presentation. It's due next Friday."
+   },
+   {
+    "who": "Man",
+    "text": "I can meet on Tuesday or Wednesday, but only after my lab, so around five."
+   },
+   {
+    "who": "Woman",
+    "text": "Tuesday doesn't work for me. I have a part-time job until six. What about Wednesday at five thirty?"
+   },
+   {
+    "who": "Man",
+    "text": "That's fine. Should we meet in the library?"
+   },
+   {
+    "who": "Woman",
+    "text": "The study rooms there are always full. Let's use the empty classroom in the business building. I'll send Jenny a message so she can join us."
+   },
+   {
+    "who": "Man",
+    "text": "Good. I'll bring the slides I've made so far."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What are the students mainly discussing?",
+    "opts": [
+     "A topic for their presentation",
+     "A time and place to practice",
+     "A problem with their lab work",
+     "A new job for the woman"
+    ]
+   },
+   {
+    "stem": "Why will the students not meet in the library?",
+    "opts": [
+     "The library closes at five",
+     "It is too far from the business building",
+     "They need a computer lab",
+     "The study rooms are usually full"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*We need to decide when to practice our group presentation.* A — тема уже выбрана, слайды готовы; C — лаборатория лишь ограничивает время; D — работа женщины лишь мешает вторнику",
+   "*The study rooms there are always full.* A — время закрытия не названо; B — расстояние не обсуждается; C — компьютерный класс не упомянут"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-157",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-157",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-157.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2, Woman = TOEFL US-F",
+  "words": 95,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a recreation center employee."
+   },
+   {
+    "who": "Man",
+    "text": "Hello. I'd like to use the swimming pool, but I heard that new students must take a test first."
+   },
+   {
+    "who": "Woman",
+    "text": "That's right. It's a simple swim test. You swim two laps, and a lifeguard watches you for safety."
+   },
+   {
+    "who": "Man",
+    "text": "I haven't swum for a long time. Is the test difficult?"
+   },
+   {
+    "who": "Woman",
+    "text": "Not at all. Most students pass on the first try. If you don't, you can take a short lesson and try again for free."
+   },
+   {
+    "who": "Man",
+    "text": "That's good to hear. When can I do it?"
+   },
+   {
+    "who": "Woman",
+    "text": "Tests are every day at four. Just bring your student card and a towel."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the man talk to the woman?",
+    "opts": [
+     "He wants to join a swimming team",
+     "He lost his towel at the pool",
+     "He wants to learn about the swim test",
+     "He wants to become a lifeguard"
+    ]
+   },
+   {
+    "stem": "What can a student do if he fails the test?",
+    "opts": [
+     "Pay a fee for a new test",
+     "Use the pool with a lifeguard",
+     "Take a free lesson and try again",
+     "Wait for one month"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2
+  ],
+  "explain": [
+   "*new students must take a test first*. A — в команду он не вступает; B — полотенце он не терял; D — спасателем становиться не хочет",
+   "*you can take a short lesson and try again for free*. A — платить за новый тест не нужно; B — доступ с спасателем не упоминается; D — ждать месяц не нужно"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-158",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-158",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-158.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2, Man = TOEFL AU-M3",
+  "words": 100,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a career center employee."
+   },
+   {
+    "who": "Woman",
+    "text": "Hi, I'm looking for an internship for next summer, and I'd like someone to look at my resume."
+   },
+   {
+    "who": "Man",
+    "text": "Sure. Let me see it. Hmm, it's well organized, but it's two pages long. Employers usually prefer one page."
+   },
+   {
+    "who": "Woman",
+    "text": "I thought more information would be better. I included all my classes."
+   },
+   {
+    "who": "Man",
+    "text": "You don't need the classes. Instead, add the volunteer work you told me about. It shows that you can work with people."
+   },
+   {
+    "who": "Woman",
+    "text": "That makes sense. Could you read it again if I make the changes?"
+   },
+   {
+    "who": "Man",
+    "text": "Of course. Make an appointment at the front desk, and I'll look at it next week."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the man say about the woman's resume?",
+    "opts": [
+     "It does not include her classes",
+     "It is too long for most employers",
+     "It is not well organized",
+     "It has too much volunteer work"
+    ]
+   },
+   {
+    "stem": "What does the woman need to do next?",
+    "opts": [
+     "Find a volunteer job",
+     "Apply for an internship this week",
+     "Print the resume at the front desk",
+     "Make changes and book another meeting"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   3
+  ],
+  "explain": [
+   "*it's two pages long. Employers usually prefer one page.* A — классы как раз лишние; C — структура хорошая; D — волонтёрство нужно добавить",
+   "*Make an appointment at the front desk, and I'll look at it next week.* A — волонтёрство у неё уже есть; B — заявка на стажировку не обсуждается; C — печать не упоминается"
+  ],
+  "qtypes": [
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-159",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-159",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-159.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M2, Woman = TOEFL CA-F2",
+  "words": 93,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a dormitory employee."
+   },
+   {
+    "who": "Man",
+    "text": "Excuse me, the internet in my room has not worked since yesterday. I tried to restart the router, but nothing happened."
+   },
+   {
+    "who": "Woman",
+    "text": "I'm sorry about that. Which building are you in?"
+   },
+   {
+    "who": "Man",
+    "text": "Pine Hall, room two oh four."
+   },
+   {
+    "who": "Woman",
+    "text": "Oh, several rooms on your floor have the same problem. A technician is coming this afternoon around three."
+   },
+   {
+    "who": "Man",
+    "text": "Do I need to be in my room when he comes?"
+   },
+   {
+    "who": "Woman",
+    "text": "No, he will check the main cable in the hallway. But if it still doesn't work tomorrow, please call me and I will send someone to your room."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What problem does the man have?",
+    "opts": [
+     "The internet in his room does not work",
+     "His router was stolen from his room",
+     "He cannot find his building",
+     "His room number has changed"
+    ]
+   },
+   {
+    "stem": "What will the technician do this afternoon?",
+    "opts": [
+     "Check the main cable in the hallway",
+     "Replace the router in the man's room",
+     "Come into the man's room to fix it",
+     "Call the man early tomorrow morning"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*the internet in my room has not worked since yesterday*. B — роутер не украден; C — здание он знает; D — номер комнаты не менялся",
+   "*he will check the main cable in the hallway*. B — замена роутера не упомянута; C — заходить в комнату не будет; D — звонить будет студент, если не заработает"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-134",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-134",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-134.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F3",
+  "words": 186,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in an earth science class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today I want to talk about lightning. Lightning is a huge spark of electricity in the sky. It happens inside storm clouds. Inside a cloud, small pieces of ice move up and down very fast. They rub against each other, and this rubbing creates electricity. After some time, the cloud holds so much electricity that it must release it. The release is the lightning. Sometimes the spark jumps from one cloud to another, and sometimes it goes down to the ground. Lightning is extremely hot. It is about five times hotter than the surface of the sun. This heat makes the air around it grow suddenly, and the growing air makes a loud noise. That noise is thunder. Because light travels faster than sound, you always see lightning before you hear thunder. You can even use this to measure distance. Count the seconds between the flash and the sound, and divide the number by three. The answer is the distance to the storm in kilometers. If you hear thunder, you are close enough to be struck, so go inside a building or a car right away."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "Why storm clouds are so large",
+     "How thunder is used to measure heat",
+     "How lightning forms and how to stay safe",
+     "Why ice is found in summer clouds"
+    ]
+   },
+   {
+    "stem": "According to the professor, what creates electricity inside a storm cloud?",
+    "opts": [
+     "Warm air rising from the ground",
+     "Rain falling on the sun",
+     "Small pieces of ice rubbing together",
+     "Wind blowing across the sea"
+    ]
+   },
+   {
+    "stem": "Why do people see lightning before they hear thunder?",
+    "opts": [
+     "Light moves faster than sound",
+     "Thunder is made after the lightning ends",
+     "Lightning is hotter than thunder",
+     "Sound travels only on the ground"
+    ]
+   },
+   {
+    "stem": "What should a person do after hearing thunder?",
+    "opts": [
+     "Go inside a building or a car",
+     "Count the seconds before moving",
+     "Walk quickly toward the storm",
+     "Stand under a tall tree"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   2,
+   0,
+   0
+  ],
+  "explain": [
+   "*Lightning is a huge spark of electricity in the sky.* A — размер облаков не обсуждается; B — гром измеряет расстояние, а не жару; D — лёд в летних облаках не обсуждается",
+   "*small pieces of ice move up and down very fast. They rub against each other, and this rubbing creates electricity.* A — тёплый воздух с земли не упоминается; B — дождь на солнце не обсуждается; D — ветер над морем не упоминается",
+   "*light travels faster than sound*. B — гром возникает от нагретого воздуха сразу, а не после конца молнии; C — температура не объясняет порядок; D — про звук только по земле не говорится",
+   "*go inside a building or a car right away*. B — считать нужно для расстояния, но совет — сразу уйти в укрытие; C — к буре идти не советуют; D — дерево не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-135",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-135",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-135.mp3",
+  "voices": "Narrator, Man = TOEFL CA-M2",
+  "words": 186,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a zoology class."
+   },
+   {
+    "who": "Man",
+    "text": "Let's talk about camels today. Camels live in some of the hottest places on Earth, and they have several special features that help them to survive. Many people believe that a camel stores water in its hump. This is not true. The hump is made of fat. When a camel cannot find food, its body uses the fat as energy, and the hump becomes smaller and softer. What about water? A camel can drink more than one hundred liters in only a few minutes, and then it can walk for many days without drinking again. Camels also have long eyelashes and thick eyebrows that protect their eyes from the sand. They can even close their nostrils in a sandstorm. Their wide feet do not sink into the sand, just like snow shoes on snow. For thousands of years, people have used camels to carry heavy loads across deserts. A camel can carry about two hundred kilograms and walk for many hours. So camels are not only strong, but also perfectly made for their environment. That is why they are sometimes called the ships of the desert."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Camels are the strongest animals on Earth",
+     "Camels need a lot of food every day",
+     "People should not use camels for work",
+     "Camels have special features for desert life"
+    ]
+   },
+   {
+    "stem": "What is a camel's hump made of?",
+    "opts": [
+     "Water",
+     "Sand",
+     "Fat",
+     "Muscle only"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention snow shoes?",
+    "opts": [
+     "To show that camels can walk on snow",
+     "To explain how a camel's feet work on sand",
+     "To describe how people protect their feet",
+     "To compare camels with other animals"
+    ]
+   },
+   {
+    "stem": "What happens when a camel has no food for a long time?",
+    "opts": [
+     "Its eyelashes grow longer",
+     "It drinks less water",
+     "Its hump becomes smaller",
+     "Its feet become wider"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2,
+   1,
+   2
+  ],
+  "explain": [
+   "*they have several special features that help them to survive*. A — самым сильным верблюда не называют; B — ему не нужно много еды; C — работа верблюдов не осуждается",
+   "*The hump is made of fat.* A — воду там не хранят, лектор это опровергает; B — песок не упоминается; D — мышцы не упоминаются",
+   "*Their wide feet do not sink into the sand, just like snow shoes on snow.* A — по снегу верблюды не ходят в этом рассказе; C — защита ног людей не обсуждается; D — других животных не сравнивают",
+   "*the hump becomes smaller and softer*. A — ресницы не связаны с голодом; B — про меньшую воду не говорится; D — ноги не меняются"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-136",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-136",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-136.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2",
+  "words": 185,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a history of technology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Today we will talk about the telephone. Before the telephone, people sent news by letter or by telegraph. A telegraph could only send short signals, so a person had to learn a special code. In 1876, a teacher named Alexander Graham Bell showed that the human voice could travel through a wire. His first successful message was very short. He called his assistant in the next room and said, come here, I want to see you. At first, many people thought that the telephone was only a toy. Some businessmen did not want to buy it, because they already had messenger boys to carry their notes. But the invention spread quickly. Within ten years, there were more than one hundred and fifty thousand telephones in the United States. In the beginning, every call went through an operator, a person who connected two wires by hand. Later, machines did this work, and people could dial a number by themselves. Today, our phones are small computers, but they still follow the idea that Bell began, which is that people can talk to each other from far away."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "The telegraph was better than the telephone",
+     "Bell was the first teacher in America",
+     "Messenger boys were important businessmen",
+     "The telephone changed how people communicated"
+    ]
+   },
+   {
+    "stem": "Why did a person need special training to use the telegraph?",
+    "opts": [
+     "It used a code of short signals",
+     "It needed a trained operator at home",
+     "It worked only in the next room",
+     "It carried the voice of the user"
+    ]
+   },
+   {
+    "stem": "Why did some businessmen not want to buy the telephone at first?",
+    "opts": [
+     "They already had messenger boys",
+     "They thought it was too expensive",
+     "They did not know about Bell",
+     "They wanted to use letters only"
+    ]
+   },
+   {
+    "stem": "What did operators do in the early telephone system?",
+    "opts": [
+     "They taught people to dial",
+     "They connected the wires by hand",
+     "They sold telephones to businesses",
+     "They built the first machines"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0,
+   0,
+   1
+  ],
+  "explain": [
+   "*Alexander Graham Bell showed that the human voice could travel through a wire.* A — телеграф в лекции вытеснен; B — Белл упомянут как учитель, но это не тема; C — посыльные упомянуты вскользь",
+   "*A telegraph could only send short signals, so a person had to learn a special code.* B — оператор — про телефон; C — комната — про первый звонок Белла; D — голос передавал телефон",
+   "*they already had messenger boys to carry their notes*. B — цена не упоминается; C — о Белле они знали; D — письма они не предпочитали, у них были посыльные",
+   "*a person who connected two wires by hand*. A — обучать набору не нужно было; C — продажа не упоминается; D — машины пришли позже"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-137",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-137",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-137.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 182,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a marine biology class."
+   },
+   {
+    "who": "Man",
+    "text": "Today I want to introduce coral reefs. A coral reef looks like a garden of colorful rocks under the sea, but it is actually a living thing. Reefs are built by very small animals called corals. Each coral is soft and only a few millimeters wide. It makes a hard shell of stone around itself to stay safe. When corals die, their shells stay, and new corals grow on top of them. In this way, a reef slowly gets bigger over hundreds of years. Reefs are found in warm, clear, shallow water, because corals need sunlight. Tiny plants live inside the corals, and they use the sunlight to make food for them. Although reefs cover less than one percent of the ocean floor, about one quarter of all sea animals live there at some point in their lives. Unfortunately, reefs are in danger. If the water becomes too warm, corals lose their color and may die. Scientists are working with local people to protect reefs, because fish, tourism, and even coastlines depend on them. A healthy reef is a very valuable neighbor."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the talk?",
+    "opts": [
+     "How colorful rocks are made under the sea",
+     "Why fish prefer warm water",
+     "How tourists can visit a reef",
+     "How coral reefs form and why they are important"
+    ]
+   },
+   {
+    "stem": "Why do corals make a hard shell?",
+    "opts": [
+     "To protect their soft bodies",
+     "To catch small fish",
+     "To store food for the winter",
+     "To hide from the sun"
+    ]
+   },
+   {
+    "stem": "Why do reefs grow only in shallow, clear water?",
+    "opts": [
+     "Corals need sunlight",
+     "Corals cannot live near fish",
+     "Cold water breaks the shells",
+     "Plants cannot grow in deep water"
+    ]
+   },
+   {
+    "stem": "What happens when the water becomes too warm?",
+    "opts": [
+     "Reefs grow faster than before",
+     "Corals may lose their color and die",
+     "More animals come to live there",
+     "Corals make harder shells"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0,
+   0,
+   1
+  ],
+  "explain": [
+   "*Reefs are built by very small animals called corals.* A — риф — не камни, а живые существа; B — тёплая вода не главная тема; C — туристы упомянуты вскользь",
+   "*It makes a hard shell of stone around itself to stay safe.* B — рыбу они так не ловят; C — запасов на зиму нет; D — солнце им нужно",
+   "*Reefs are found in warm, clear, shallow water, because corals need sunlight.* B — рыбы живут в рифах; C — холодная вода не ломает раковины в лекции; D — растения живут внутри кораллов",
+   "*If the water becomes too warm, corals lose their color and may die.* A — рост ускоряется не говорится; C — животные не прибавляются; D — раковины не твердеют"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Factual",
+   "Factual"
+  ]
  }
 ]
