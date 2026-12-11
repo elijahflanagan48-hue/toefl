@@ -8588,5 +8588,1634 @@
     "ex": "По выходным клиника закрыта, но работает телефонная линия медсестры: «nurse phone line: 555-0170»."
    }
   ]
+ },
+ {
+  "id": "R-RDL-A-231",
+  "level": "A",
+  "src": "claude",
+  "genre": "notice",
+  "doc": {
+   "kind": "notice",
+   "head": "CAFETERIA — EARLY CLOSING",
+   "paras": [
+    "The cafeteria will close at 2 p.m. on Friday for a staff meeting. Hot meals will be served until 1:30. Sandwiches and drinks are available at the coffee cart outside the library all afternoon."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why will the cafeteria close early on Friday?",
+    "opts": [
+     "The staff have a meeting.",
+     "The kitchen is being cleaned.",
+     "It is a public holiday that day.",
+     "The building needs some repairs."
+    ],
+    "a": 0,
+    "ex": "В объявлении: «for a staff meeting» — у сотрудников собрание. Уборка, праздник и ремонт не упоминаются."
+   },
+   {
+    "type": "Inference",
+    "stem": "A student wants a sandwich at 3 p.m. on Friday. Where should he go?",
+    "opts": [
+     "To the cafeteria kitchen",
+     "To the coffee cart by the library",
+     "To the staff meeting room",
+     "To the information desk inside the library"
+    ],
+    "a": 1,
+    "ex": "Кафетерий закрывается в 14:00, а сэндвичи продаются у кофейной тележки возле библиотеки «all afternoon» — весь день после обеда."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-232",
+  "level": "A",
+  "src": "claude",
+  "genre": "chat",
+  "doc": {
+   "kind": "chat",
+   "group": "",
+   "msgs": [
+    {
+     "who": "Sam",
+     "time": "6:02 PM",
+     "text": "Are we still meeting at the gym at 7?"
+    },
+    {
+     "who": "Lily",
+     "time": "6:05 PM",
+     "text": "Can we make it 7:30? My bus is running late."
+    },
+    {
+     "who": "Sam",
+     "time": "6:06 PM",
+     "text": "No problem. See you then."
+    },
+    {
+     "who": "Lily",
+     "time": "6:06 PM",
+     "text": "Thanks! I'll text you when I get there."
+    }
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why does Lily want to change the plan?",
+    "opts": [
+     "She is still at work.",
+     "The gym is closed at 7.",
+     "Her bus is late.",
+     "She forgot her gym bag."
+    ],
+    "a": 2,
+    "ex": "Лили пишет: «My bus is running late» — автобус опаздывает. Остальные причины в чате не названы."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "What does Lily mean by \"make it 7:30\"?",
+    "opts": [
+     "Leave the gym at 7:30",
+     "Cook dinner by 7:30",
+     "Book a fitness class for 7:30",
+     "Change the meeting time to 7:30"
+    ],
+    "a": 3,
+    "ex": "Make it + время — разговорное «давай перенесём на…». Лили предлагает встретиться в 7:30 вместо 7:00.",
+    "hlw": "make it 7:30"
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-233",
+  "level": "A",
+  "src": "claude",
+  "genre": "receipt",
+  "doc": {
+   "kind": "receipt",
+   "head": "Campus Bookstore — Receipt",
+   "meta": "",
+   "rows": [
+    [
+     "Notebooks × 2",
+     "$6.00"
+    ],
+    [
+     "Pens (pack of 5)",
+     "$3.50"
+    ],
+    [
+     "Calculator",
+     "$12.00"
+    ],
+    [
+     "Subtotal",
+     "$21.50"
+    ],
+    [
+     "Student discount (10%)",
+     "–$2.15"
+    ],
+    [
+     "Total",
+     "$19.35"
+    ]
+   ],
+   "foot": "Returns accepted within 14 days with this receipt."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "How much did the calculator cost?",
+    "opts": [
+     "$12.00",
+     "$3.50",
+     "$6.00",
+     "$19.35"
+    ],
+    "a": 0,
+    "ex": "Строка Calculator — $12.00. $19.35 — итог всей покупки со скидкой."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can the customer do if the calculator does not work?",
+    "opts": [
+     "Get a free notebook instead",
+     "Return it within two weeks with the receipt",
+     "Return it at any time, even without a receipt",
+     "Ask for a second student discount"
+    ],
+    "a": 1,
+    "ex": "Возврат принимают «within 14 days with this receipt» — в течение двух недель и с чеком."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-234",
+  "level": "A",
+  "src": "claude",
+  "genre": "notice",
+  "doc": {
+   "kind": "notice",
+   "head": "BIKE PARKING",
+   "paras": [
+    "Please park bikes only in the bike racks. Bikes locked to trees or railings will be removed. You can collect removed bikes from Campus Security, Room 104."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Where should students park their bikes?",
+    "opts": [
+     "Next to the trees",
+     "Along the railings",
+     "In the bike racks",
+     "Outside Room 104"
+    ],
+    "a": 2,
+    "ex": "«Please park bikes only in the bike racks» — только на велопарковке. Велосипеды у деревьев и перил уберут."
+   },
+   {
+    "type": "Inference",
+    "stem": "A student's bike was locked to a tree and is now gone. Where should she look for it?",
+    "opts": [
+     "At the nearest bike rack",
+     "At the city police station",
+     "In the parking lot",
+     "At the Campus Security office"
+    ],
+    "a": 3,
+    "ex": "Велосипеды, пристёгнутые к деревьям, убирают, а забрать их можно в Campus Security, комната 104."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-235",
+  "level": "A",
+  "src": "claude",
+  "genre": "schedule",
+  "doc": {
+   "kind": "table",
+   "head": "University Pool — Swimming Times",
+   "rows": [
+    [
+     "Monday & Wednesday",
+     "7–9 a.m. (lap swimming)"
+    ],
+    [
+     "Tuesday & Thursday",
+     "5–7 p.m. (open swim)"
+    ],
+    [
+     "Saturday",
+     "10 a.m. – 2 p.m. (family swim)"
+    ]
+   ],
+   "foot": "The pool is closed on Fridays and Sundays."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "When can people swim on Saturday?",
+    "opts": [
+     "From 10 a.m. to 2 p.m.",
+     "From 7 to 9 a.m.",
+     "From 5 to 7 p.m.",
+     "The pool is closed."
+    ],
+    "a": 0,
+    "ex": "В строке Saturday: 10 a.m. – 2 p.m. Утренние часы 7–9 — в понедельник и среду."
+   },
+   {
+    "type": "Inference",
+    "stem": "A student wants to swim laps before her morning classes. Which day should she go?",
+    "opts": [
+     "Tuesday",
+     "Wednesday",
+     "Friday",
+     "Saturday"
+    ],
+    "a": 1,
+    "ex": "Плавание по дорожкам (lap swimming) — утром в понедельник и среду. Во вторник плавание вечером, в пятницу бассейн закрыт."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-236",
+  "level": "A",
+  "src": "claude",
+  "genre": "social",
+  "doc": {
+   "kind": "post",
+   "who": "Campus Library",
+   "handle": "@campuslib",
+   "paras": [
+    "Exam week is here! The library will be open 24 hours a day from Monday to Friday. Free coffee in the lobby after 10 p.m. Good luck, everyone!"
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What will be free after 10 p.m.?",
+    "opts": [
+     "Snacks",
+     "Printing",
+     "Coffee",
+     "Study rooms"
+    ],
+    "a": 2,
+    "ex": "«Free coffee in the lobby after 10 p.m.» — бесплатный кофе. Остальное в посте не упоминается."
+   },
+   {
+    "type": "Inference",
+    "stem": "Why is the library staying open all night this week?",
+    "opts": [
+     "The coffee shop on campus is closed.",
+     "The library is having a holiday party.",
+     "The lobby is being repaired at night.",
+     "Students are preparing for exams."
+    ],
+    "a": 3,
+    "ex": "Пост начинается словами «Exam week is here!» — библиотека работает круглосуточно, чтобы студенты могли готовиться к экзаменам."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-237",
+  "level": "A",
+  "src": "claude",
+  "genre": "email",
+  "doc": {
+   "kind": "email",
+   "from": "Ms. Park",
+   "to": "English 101 students",
+   "subject": "No class today",
+   "paras": [
+    "Hi class,",
+    "I'm sick today, so our 10 a.m. lesson is canceled. Please read Chapter 5 at home. We will discuss it on Thursday.",
+    "Ms. Park"
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why is the lesson canceled?",
+    "opts": [
+     "The teacher is ill.",
+     "The classroom is closed.",
+     "It is a holiday.",
+     "Students have an exam."
+    ],
+    "a": 0,
+    "ex": "«I'm sick today» — преподаватель заболела."
+   },
+   {
+    "type": "Factual",
+    "stem": "What should students do before Thursday?",
+    "opts": [
+     "Write an essay about Chapter 5",
+     "Read a chapter at home",
+     "Come to class at 10 a.m.",
+     "Email Ms. Park their questions"
+    ],
+    "a": 1,
+    "ex": "«Please read Chapter 5 at home» — прочитать главу дома. Обсуждение будет в четверг."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-238",
+  "level": "A",
+  "src": "claude",
+  "genre": "menu",
+  "doc": {
+   "kind": "table",
+   "head": "Smoothie Bar — Menu",
+   "rows": [
+    [
+     "Berry Blast",
+     "$4.00"
+    ],
+    [
+     "Green Power (spinach, apple)",
+     "$5.00"
+    ],
+    [
+     "Mango Sunrise",
+     "$4.50"
+    ],
+    [
+     "Add protein",
+     "+$1.00"
+    ]
+   ],
+   "foot": "Only small sizes are available before 9 a.m."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Which smoothie contains spinach?",
+    "opts": [
+     "Berry Blast",
+     "Mango Sunrise",
+     "Green Power",
+     "All of them"
+    ],
+    "a": 2,
+    "ex": "В скобках у Green Power указано: spinach, apple."
+   },
+   {
+    "type": "Inference",
+    "stem": "How much does a Mango Sunrise with protein cost?",
+    "opts": [
+     "$4.50",
+     "$5.00",
+     "$6.00",
+     "$5.50"
+    ],
+    "a": 3,
+    "ex": "Mango Sunrise стоит $4.50, протеин добавляет $1.00 — итого $5.50."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-239",
+  "level": "A",
+  "src": "claude",
+  "genre": "notice",
+  "doc": {
+   "kind": "notice",
+   "head": "LOST: BLUE BACKPACK",
+   "paras": [
+    "Lost on Tuesday near the science building. It has a laptop and a red notebook inside. If you find it, please call Mia at 555-0142. Reward!"
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What is inside the backpack?",
+    "opts": [
+     "A laptop and a notebook",
+     "A phone and a wallet",
+     "Books from the library",
+     "A red jacket and keys"
+    ],
+    "a": 0,
+    "ex": "«It has a laptop and a red notebook inside». Красный — блокнот, а не куртка."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "What does \"Reward!\" mean in the notice?",
+    "opts": [
+     "The backpack is new and was very expensive to buy.",
+     "The person who finds the bag will get something.",
+     "Mia will buy a new bag tomorrow.",
+     "The notebook contains prize money."
+    ],
+    "a": 1,
+    "ex": "Reward — вознаграждение тому, кто найдёт и вернёт вещь.",
+    "hlw": "Reward!"
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-A-240",
+  "level": "A",
+  "src": "claude",
+  "genre": "chat",
+  "doc": {
+   "kind": "chat",
+   "group": "Roommates",
+   "msgs": [
+    {
+     "who": "Ana",
+     "time": "9:00 AM",
+     "text": "Who took the last of the milk?"
+    },
+    {
+     "who": "Ben",
+     "time": "9:02 AM",
+     "text": "Sorry, that was me! I'll pick some up on my way home."
+    },
+    {
+     "who": "Ana",
+     "time": "9:03 AM",
+     "text": "Thanks. Can you get bread too?"
+    },
+    {
+     "who": "Ben",
+     "time": "9:03 AM",
+     "text": "Sure thing."
+    }
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What did Ben do?",
+    "opts": [
+     "He forgot to buy bread.",
+     "He broke a glass.",
+     "He finished the milk.",
+     "He came home late."
+    ],
+    "a": 2,
+    "ex": "Ана спрашивает, кто допил молоко, и Бен признаётся: «that was me!»"
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "What does Ben mean by \"pick some up\"?",
+    "opts": [
+     "Clean it up",
+     "Lift it",
+     "Drink some",
+     "Buy some"
+    ],
+    "a": 3,
+    "ex": "Pick up здесь — разговорное «купить, захватить по пути». Он купит молоко по дороге домой.",
+    "hlw": "pick some up"
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-229",
+  "level": "B",
+  "src": "claude",
+  "genre": "email",
+  "doc": {
+   "kind": "email",
+   "from": "Housing Office",
+   "to": "All residents of Maple Hall",
+   "subject": "Laundry room upgrade",
+   "paras": [
+    "Dear residents,",
+    "Starting Monday, all washing machines in the basement will be replaced with new energy-saving models. The work will take about three days, during which the laundry room will be closed. Until the work is finished, you may use the laundry room in Oak Hall free of charge. Please note that the new machines will accept payment through the campus app only; coins will no longer be accepted."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why will the laundry room be closed?",
+    "opts": [
+     "New machines are being installed.",
+     "The basement is being painted.",
+     "The old machines are being cleaned.",
+     "Residents have not paid their fees."
+    ],
+    "a": 0,
+    "ex": "«All washing machines… will be replaced with new energy-saving models» — устанавливают новые машины."
+   },
+   {
+    "type": "Inference",
+    "stem": "What will residents need in order to use the new machines?",
+    "opts": [
+     "A supply of coins",
+     "The campus app",
+     "A key from Oak Hall",
+     "A new laundry card"
+    ],
+    "a": 1,
+    "ex": "Новые машины принимают оплату только через приложение кампуса, монеты больше не принимаются."
+   },
+   {
+    "type": "Factual",
+    "stem": "Where can residents wash clothes during the work?",
+    "opts": [
+     "In the basement, using coins",
+     "Only after the weekend",
+     "In another building, at no cost",
+     "At a laundromat in town"
+    ],
+    "a": 2,
+    "ex": "Пока идут работы, можно бесплатно пользоваться прачечной в Oak Hall — другом общежитии."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-230",
+  "level": "B",
+  "src": "claude",
+  "genre": "schedule",
+  "doc": {
+   "kind": "table",
+   "head": "Campus Shuttle — Weekend Service",
+   "rows": [
+    [
+     "Saturday",
+     "8 a.m. – midnight, every 30 minutes"
+    ],
+    [
+     "Sunday",
+     "10 a.m. – 8 p.m., every hour"
+    ]
+   ],
+   "foot": "No service on public holidays. On Saturdays, the last bus leaves the city center at 11:30 p.m."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "How often does the shuttle run on Sunday?",
+    "opts": [
+     "Every 30 minutes",
+     "Twice a day",
+     "Every 15 minutes",
+     "Once an hour"
+    ],
+    "a": 3,
+    "ex": "В строке Sunday: «every hour». Каждые 30 минут — по субботам."
+   },
+   {
+    "type": "Inference",
+    "stem": "A student is in the city center at 11:45 p.m. on a Saturday. What is true?",
+    "opts": [
+     "She has missed the last shuttle.",
+     "She can catch the midnight bus from there.",
+     "She must wait until 8 a.m. on Sunday for the first bus.",
+     "She can take the next bus at 12:15 a.m."
+    ],
+    "a": 0,
+    "ex": "Последний автобус уходит из центра в 23:30, так что в 23:45 она на него уже опоздала. Первый воскресный автобус — в 10:00, а не в 8:00."
+   },
+   {
+    "type": "Factual",
+    "stem": "When is there no shuttle service?",
+    "opts": [
+     "On Sunday mornings before noon",
+     "On public holidays",
+     "On Saturday afternoons",
+     "During exam weeks"
+    ],
+    "a": 1,
+    "ex": "В примечании: «No service on public holidays»."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-231",
+  "level": "B",
+  "src": "claude",
+  "genre": "chat",
+  "doc": {
+   "kind": "chat",
+   "group": "Group Project — BIO 210",
+   "msgs": [
+    {
+     "who": "Omar",
+     "time": "3:10 PM",
+     "text": "The slides are almost done. Who's covering the conclusion?"
+    },
+    {
+     "who": "Grace",
+     "time": "3:12 PM",
+     "text": "I can, but I need the survey results first."
+    },
+    {
+     "who": "Omar",
+     "time": "3:13 PM",
+     "text": "Jun has them. Jun, can you share the spreadsheet?"
+    },
+    {
+     "who": "Jun",
+     "time": "3:20 PM",
+     "text": "On it! Uploading now. Sorry for the delay."
+    },
+    {
+     "who": "Grace",
+     "time": "3:21 PM",
+     "text": "Got it, thanks. I'll have the conclusion ready by tonight."
+    }
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What does Grace need before she can write the conclusion?",
+    "opts": [
+     "The finished slides",
+     "Feedback from the professor",
+     "The survey results",
+     "A new spreadsheet template"
+    ],
+    "a": 2,
+    "ex": "Грейс пишет: «I need the survey results first» — ей нужны результаты опроса."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "What does Jun mean by \"On it!\"?",
+    "opts": [
+     "He is already on the bus.",
+     "He agrees with the slides.",
+     "He has finished his part.",
+     "He is dealing with it right away."
+    ],
+    "a": 3,
+    "ex": "On it! — разговорное «уже делаю». Сразу после этого он пишет «Uploading now».",
+    "hlw": "On it!"
+   },
+   {
+    "type": "Inference",
+    "stem": "When will the conclusion probably be ready?",
+    "opts": [
+     "Later the same day",
+     "The next morning",
+     "In a week",
+     "Before Jun shares the file"
+    ],
+    "a": 0,
+    "ex": "Грейс обещает: «I'll have the conclusion ready by tonight» — к вечеру того же дня."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-232",
+  "level": "B",
+  "src": "claude",
+  "genre": "notice",
+  "doc": {
+   "kind": "notice",
+   "head": "STUDY ABROAD INFORMATION SESSION",
+   "paras": [
+    "Thinking about spending a semester overseas? Join us on March 3 at 4 p.m. in Room 210 of the International Center. Students who studied abroad last year will share their experiences, and advisors will explain scholarships and application deadlines. Light snacks will be provided. Can't attend? A recording will be posted online the following week."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Who will speak at the session?",
+    "opts": [
+     "Professors from foreign universities",
+     "Former study abroad students and advisors",
+     "Only the director of the center",
+     "Representatives of several travel companies"
+    ],
+    "a": 1,
+    "ex": "Выступят студенты, которые учились за рубежом в прошлом году, и консультанты."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can a student who is busy on March 3 do?",
+    "opts": [
+     "Attend a second session on March 10",
+     "Call an advisor for a private meeting",
+     "Watch a recording of the session later",
+     "Pick up snacks at the center"
+    ],
+    "a": 2,
+    "ex": "«Can't attend? A recording will be posted online the following week» — посмотреть запись позже."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the notice begin with a question?",
+    "opts": [
+     "To ask students for their opinions",
+     "To test what students already know about travel abroad",
+     "To explain the application deadline",
+     "To attract students who might be interested"
+    ],
+    "a": 3,
+    "ex": "Вопрос «Thinking about spending a semester overseas?» обращается к тем, кого может заинтересовать учёба за рубежом. Это приём для привлечения внимания."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-233",
+  "level": "B",
+  "src": "claude",
+  "genre": "receipt",
+  "doc": {
+   "kind": "receipt",
+   "head": "Student Health Center — Visit Summary",
+   "meta": "Patient: student ID 20481",
+   "rows": [
+    [
+     "Consultation",
+     "$0 (covered by student plan)"
+    ],
+    [
+     "Lab test",
+     "$25"
+    ],
+    [
+     "Medication",
+     "$8"
+    ],
+    [
+     "Amount due",
+     "$33"
+    ]
+   ],
+   "foot": "Payment is due within 30 days. Questions? Call the billing office."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Which service did not cost the student anything?",
+    "opts": [
+     "The consultation",
+     "The lab test",
+     "The medication",
+     "The billing call"
+    ],
+    "a": 0,
+    "ex": "У консультации стоит $0 и пометка «covered by student plan»."
+   },
+   {
+    "type": "Inference",
+    "stem": "Why was the consultation free?",
+    "opts": [
+     "The doctor did not charge new patients.",
+     "The student health plan paid for it.",
+     "The lab test included the consultation.",
+     "The student paid for it in advance."
+    ],
+    "a": 1,
+    "ex": "Пометка «covered by student plan» означает, что консультацию оплатила студенческая медицинская страховка."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-234",
+  "level": "B",
+  "src": "claude",
+  "genre": "social",
+  "doc": {
+   "kind": "post",
+   "who": "Campus Radio 88.5 FM",
+   "handle": "@CampusRadio",
+   "paras": [
+    "We're looking for new hosts for next semester! No experience? No problem — we offer free training every Saturday in February. You'll learn how to use the equipment, plan a show, and interview guests. Applications close January 31. Drop by the studio in the Student Union to pick up a form."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "When does the training take place?",
+    "opts": [
+     "Every evening in January",
+     "On January 31 only",
+     "On Saturdays in February",
+     "Every weekday in February"
+    ],
+    "a": 2,
+    "ex": "«We offer free training every Saturday in February». 31 января — крайний срок заявок."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about the people who apply?",
+    "opts": [
+     "They must already host a show on another station.",
+     "They must pay for the training.",
+     "They must have their own equipment.",
+     "They do not need any radio experience."
+    ],
+    "a": 3,
+    "ex": "«No experience? No problem» — опыт не обязателен, а обучение бесплатное."
+   },
+   {
+    "type": "Factual",
+    "stem": "How can students apply?",
+    "opts": [
+     "By getting a form at the studio",
+     "By sending an email to the station",
+     "By calling the radio station",
+     "By filling out a form online"
+    ],
+    "a": 0,
+    "ex": "«Drop by the studio in the Student Union to pick up a form» — зайти в студию за анкетой."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-235",
+  "level": "B",
+  "src": "claude",
+  "genre": "email",
+  "doc": {
+   "kind": "email",
+   "from": "Karen Liu, Library Services",
+   "to": "Daniel Ortega",
+   "subject": "Your library assistant shifts",
+   "paras": [
+    "Hi Daniel,",
+    "Thanks for applying to work at the library this term. We'd like to offer you two shifts a week: Tuesdays from 4 to 8 p.m. and Saturdays from 9 a.m. to 1 p.m. Please confirm by Friday whether these times work for you. If not, let me know which days you're available, and I'll see what I can do.",
+    "Best, Karen"
+   ]
+  },
+  "qs": [
+   {
+    "type": "Inference",
+    "stem": "How many hours a week is Daniel offered?",
+    "opts": [
+     "Four",
+     "Eight",
+     "Six",
+     "Twelve"
+    ],
+    "a": 1,
+    "ex": "Две смены по четыре часа: вторник с 16 до 20 и суббота с 9 до 13 — всего восемь часов."
+   },
+   {
+    "type": "Factual",
+    "stem": "What must Daniel do by Friday?",
+    "opts": [
+     "Start his first shift at the library",
+     "Send Karen a new application",
+     "Tell Karen whether the times suit him",
+     "Choose two other days to work"
+    ],
+    "a": 2,
+    "ex": "«Please confirm by Friday whether these times work for you» — подтвердить, подходят ли ему смены."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "What does Karen mean by \"I'll see what I can do\"?",
+    "opts": [
+     "She will promise him different shifts.",
+     "She will watch him work on Tuesday.",
+     "She will check his application form again tomorrow.",
+     "She will try to find another arrangement."
+    ],
+    "a": 3,
+    "ex": "I'll see what I can do — «посмотрю, что можно сделать»: она попробует подобрать другие дни, но ничего не обещает.",
+    "hlw": "I'll see what I can do"
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-236",
+  "level": "B",
+  "src": "claude",
+  "genre": "instructions",
+  "doc": {
+   "kind": "notice",
+   "head": "HOW TO RESET YOUR STUDENT PASSWORD",
+   "paras": [
+    "1. Go to the student portal and click \"Forgot password.\"",
+    "2. Enter your student ID number.",
+    "3. Check your university email for a reset link. The link expires after 30 minutes.",
+    "4. Choose a new password with at least 10 characters, including a number. Old passwords cannot be reused."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Where is the reset link sent?",
+    "opts": [
+     "To the student's university email",
+     "To the student's phone",
+     "To the student portal",
+     "To a personal email address"
+    ],
+    "a": 0,
+    "ex": "Пункт 3: «Check your university email for a reset link»."
+   },
+   {
+    "type": "Inference",
+    "stem": "What will happen if a student clicks the link an hour later?",
+    "opts": [
+     "It will open the student portal.",
+     "It will no longer work.",
+     "It will ask for the student ID again.",
+     "It will create a new password automatically."
+    ],
+    "a": 1,
+    "ex": "Ссылка действует 30 минут («expires after 30 minutes»), через час она уже не сработает."
+   },
+   {
+    "type": "Negative Factual",
+    "stem": "Which password would NOT be accepted?",
+    "opts": [
+     "A new 12-character password with two numbers",
+     "A new 10-character password with one number",
+     "A password the student has used before",
+     "A new password with 15 letters and one number"
+    ],
+    "a": 2,
+    "ex": "Пункт 4: «Old passwords cannot be reused». Остальные варианты — новые пароли от 10 символов с цифрой, они подходят."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-237",
+  "level": "B",
+  "src": "claude",
+  "genre": "review",
+  "doc": {
+   "kind": "notice",
+   "head": "Review: Luna Thai Kitchen ★★★★☆ — Marco D.",
+   "paras": [
+    "The green curry was excellent, and the portions are generous, so it's great value for students. Service was a bit slow on a Friday night — we waited 25 minutes for our food — but the staff apologized and gave us free spring rolls. It's quite noisy, so it's not ideal for a quiet date, but it's perfect for a group dinner."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What did Marco like about the restaurant?",
+    "opts": [
+     "The quick service on Friday night",
+     "The quiet atmosphere for couples",
+     "The special discount for students",
+     "The food and the size of the portions"
+    ],
+    "a": 3,
+    "ex": "Марко хвалит карри и большие порции. Обслуживание было медленным, а шум мешает тихому свиданию."
+   },
+   {
+    "type": "Factual",
+    "stem": "How did the staff respond to the slow service?",
+    "opts": [
+     "They gave the table free food.",
+     "They offered a discount on drinks.",
+     "They moved the group to a quieter table.",
+     "They brought the food in ten minutes."
+    ],
+    "a": 0,
+    "ex": "Персонал извинился и угостил бесплатными спринг-роллами («gave us free spring rolls»)."
+   },
+   {
+    "type": "Inference",
+    "stem": "Who would Marco most likely recommend the restaurant to?",
+    "opts": [
+     "A couple who want a quiet and romantic evening",
+     "A group of friends looking for a cheap meal",
+     "Someone who is in a hurry",
+     "A person who dislikes spicy food"
+    ],
+    "a": 1,
+    "ex": "Ресторан шумный, но «perfect for a group dinner» и «great value for students» — для компании, которой нужно недорого поесть."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-B-238",
+  "level": "B",
+  "src": "claude",
+  "genre": "news",
+  "doc": {
+   "kind": "notice",
+   "head": "CAMPUS NEWS — New Late-Night Safety Escort",
+   "paras": [
+    "Starting next week, students who feel unsafe walking across campus at night can request a free escort. Trained student volunteers will walk with them to any building, parking lot, or bus stop on campus between 8 p.m. and 2 a.m. Requests can be made by phone or through the campus app. The program was created after a student survey found that many students avoided evening classes because of safety concerns."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Who will walk with the students?",
+    "opts": [
+     "Campus police officers",
+     "Professors who teach at night",
+     "Trained student volunteers",
+     "Bus drivers on campus"
+    ],
+    "a": 2,
+    "ex": "«Trained student volunteers will walk with them» — обученные студенты-волонтёры."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the article mention the student survey?",
+    "opts": [
+     "To show that evening classes are popular",
+     "To ask students to join the program",
+     "To describe how volunteers are trained",
+     "To explain why the program was created"
+    ],
+    "a": 3,
+    "ex": "Опрос показал, что студенты избегают вечерних занятий из-за безопасности, — поэтому и запустили программу."
+   },
+   {
+    "type": "Negative Factual",
+    "stem": "According to the article, all of the following are true EXCEPT:",
+    "opts": [
+     "The escort can take students to their homes off campus.",
+     "The service is free of charge.",
+     "Requests can be made by phone or through the campus app at any time.",
+     "The service operates until 2 a.m."
+    ],
+    "a": 0,
+    "ex": "Сопровождают только до мест «on campus» — зданий, парковок и остановок на кампусе. Бесплатность, приложение и время до 2:00 названы в тексте."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-228",
+  "level": "C",
+  "src": "claude",
+  "genre": "email",
+  "doc": {
+   "kind": "email",
+   "from": "Office of the Provost",
+   "to": "All undergraduate students",
+   "subject": "Updated policy on generative AI tools",
+   "paras": [
+    "Dear students,",
+    "Beginning next term, each instructor will state in the course syllabus whether and how generative AI tools may be used for assignments. In the absence of such a statement, a default policy will apply: AI tools may be used for brainstorming and grammar checking, but not for producing substantial portions of submitted work. Students who use AI in any permitted way must acknowledge it in a brief note at the end of the assignment. Failure to do so will be treated as a violation of the academic integrity code, regardless of whether the use itself was allowed."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What happens when a syllabus says nothing about AI tools?",
+    "opts": [
+     "AI tools may not be used at all.",
+     "A general set of rules applies.",
+     "Students may use AI for any purpose.",
+     "Students must ask the provost for permission."
+    ],
+    "a": 1,
+    "ex": "«In the absence of such a statement, a default policy will apply» — действуют общие правила по умолчанию."
+   },
+   {
+    "type": "Inference",
+    "stem": "A student used AI only to check grammar but did not mention it. What is the most likely result?",
+    "opts": [
+     "The student will receive extra credit for honesty.",
+     "Nothing, because grammar checking is one of the permitted uses of AI.",
+     "The student may be considered to have broken the integrity code.",
+     "The instructor will rewrite the syllabus."
+    ],
+    "a": 2,
+    "ex": "Проверка грамматики разрешена, но о любом допустимом использовании нужно написать. Без пометки это нарушение «regardless of whether the use itself was allowed»."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "What does \"substantial\" mean in the email?",
+    "opts": [
+     "Original and creative",
+     "Final",
+     "Written",
+     "Large or important"
+    ],
+    "a": 3,
+    "ex": "Substantial portions — значительные, существенные части работы. Их нельзя создавать с помощью ИИ.",
+    "hlw": "substantial"
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-229",
+  "level": "C",
+  "src": "claude",
+  "genre": "notice",
+  "doc": {
+   "kind": "notice",
+   "head": "FACILITIES ADVISORY — Heating Upgrade in Harper Hall",
+   "paras": [
+    "From January 8 to February 2, the heating system in Harper Hall will be replaced. Although the building will remain open, temperatures in some classrooms may drop below normal, particularly on the ground floor. Instructors who find their rooms uncomfortably cold may request a temporary relocation through the scheduling office at least 48 hours in advance. Portable heaters are not permitted, as they could overload the electrical circuits, which are also being upgraded during this period. We apologize for the inconvenience and appreciate your patience."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Who can request a different classroom?",
+    "opts": [
+     "Instructors",
+     "Students on the ground floor",
+     "The scheduling office staff",
+     "Building maintenance workers"
+    ],
+    "a": 0,
+    "ex": "«Instructors who find their rooms uncomfortably cold may request a temporary relocation» — переезд запрашивают преподаватели."
+   },
+   {
+    "type": "Factual",
+    "stem": "Why are portable heaters not allowed?",
+    "opts": [
+     "They are too expensive to rent.",
+     "They might overload the electrical system.",
+     "They make the classrooms too warm for students.",
+     "They are needed in other buildings."
+    ],
+    "a": 1,
+    "ex": "Обогреватели запрещены, потому что «could overload the electrical circuits», которые тоже сейчас модернизируют."
+   },
+   {
+    "type": "Inference",
+    "stem": "An instructor finds her classroom too cold just before a Monday morning class. What is most likely true?",
+    "opts": [
+     "She may bring a portable heater for one day.",
+     "The building will be closed for the morning.",
+     "She cannot be moved to another room for that class.",
+     "The scheduling office will move her class immediately."
+    ],
+    "a": 2,
+    "ex": "Переезд нужно запрашивать минимум за 48 часов, поэтому прямо перед занятием перенести его не получится. Обогреватели запрещены."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-230",
+  "level": "C",
+  "src": "claude",
+  "genre": "syllabus",
+  "doc": {
+   "kind": "table",
+   "head": "HIST 340 — Late Work Policy",
+   "rows": [
+    [
+     "Response papers",
+     "Not accepted late; the lowest score is dropped"
+    ],
+    [
+     "Research essay",
+     "Minus 5% per day late, up to 5 days; not accepted after that"
+    ],
+    [
+     "Final exam",
+     "No make-up without a documented emergency"
+    ],
+    [
+     "Extensions",
+     "Must be requested in writing at least 72 hours before the deadline"
+    ]
+   ],
+   "foot": "Technology problems are not accepted as a reason for late submission; save your work frequently."
+  },
+  "qs": [
+   {
+    "type": "Inference",
+    "stem": "A student submits the research essay three days late. What happens?",
+    "opts": [
+     "The essay is not accepted at all.",
+     "Her lowest score is dropped instead.",
+     "She must take a make-up exam.",
+     "Her score is reduced by 15 percent."
+    ],
+    "a": 3,
+    "ex": "За каждый день опоздания минус 5%, три дня — минус 15%. Эссе принимают с опозданием до пяти дней."
+   },
+   {
+    "type": "Factual",
+    "stem": "How should a student ask for an extension?",
+    "opts": [
+     "In writing, at least three days before the deadline",
+     "In person, on the day of the deadline",
+     "By email, up to five days after the original deadline",
+     "Only with a documented emergency"
+    ],
+    "a": 0,
+    "ex": "«Must be requested in writing at least 72 hours before the deadline» — письменно и минимум за 72 часа, то есть за три дня."
+   },
+   {
+    "type": "Inference",
+    "stem": "What does the instructor suggest about computer problems?",
+    "opts": [
+     "Students may ask for an extension when a laptop breaks.",
+     "Students should protect their work by saving it often.",
+     "The instructor will accept handwritten essays.",
+     "Computer problems count as documented emergencies."
+    ],
+    "a": 1,
+    "ex": "Технические сбои не считаются уважительной причиной, поэтому совет «save your work frequently» — регулярно сохранять работу."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-231",
+  "level": "C",
+  "src": "claude",
+  "genre": "chat",
+  "doc": {
+   "kind": "chat",
+   "group": "Debate Team",
+   "msgs": [
+    {
+     "who": "Priya",
+     "time": "9:14 PM",
+     "text": "Heads up — the tournament organizers just moved our first round to 8 a.m. Saturday."
+    },
+    {
+     "who": "Leon",
+     "time": "9:15 PM",
+     "text": "You're kidding. Half of us were planning to drive up that morning."
+    },
+    {
+     "who": "Priya",
+     "time": "9:16 PM",
+     "text": "I know. I've asked whether we can swap slots with another team, but I'm not holding my breath."
+    },
+    {
+     "who": "Leon",
+     "time": "9:18 PM",
+     "text": "Then let's play it safe and book rooms for Friday night. I'll ask the department to cover it."
+    },
+    {
+     "who": "Priya",
+     "time": "9:19 PM",
+     "text": "Good idea. If they won't, we can split the cost."
+    }
+   ]
+  },
+  "qs": [
+   {
+    "type": "Vocabulary",
+    "stem": "What does Priya mean by \"I'm not holding my breath\"?",
+    "opts": [
+     "She is feeling nervous about the round.",
+     "She is not ready to speak at the tournament.",
+     "She does not expect the request to succeed.",
+     "She is waiting quietly for an answer."
+    ],
+    "a": 2,
+    "ex": "Not holding my breath — разговорное «не особо надеюсь». Она попросила поменяться, но не ждёт успеха.",
+    "hlw": "I'm not holding my breath"
+   },
+   {
+    "type": "Factual",
+    "stem": "Why does Leon suggest booking rooms?",
+    "opts": [
+     "Because the tournament hotel is free",
+     "Because the department requires it",
+     "So the team can practice together on Friday night before the round",
+     "So the team can be there in time for the early round"
+    ],
+    "a": 3,
+    "ex": "Раунд перенесли на 8 утра, а многие собирались ехать утром. Ночёвка в пятницу позволит не опоздать."
+   },
+   {
+    "type": "Inference",
+    "stem": "What will probably happen if the department refuses to pay?",
+    "opts": [
+     "Team members will share the expense.",
+     "The team will drive up on Saturday morning.",
+     "Priya will swap slots with another team.",
+     "The team will withdraw from the tournament."
+    ],
+    "a": 0,
+    "ex": "Прия отвечает: «If they won't, we can split the cost» — расходы разделят между собой."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-232",
+  "level": "C",
+  "src": "claude",
+  "genre": "news",
+  "doc": {
+   "kind": "notice",
+   "head": "CAMPUS NEWS — University to Pilot a Four-Day Class Week",
+   "paras": [
+    "Next fall, the university will test a schedule in which undergraduate classes meet Monday through Thursday, leaving Fridays free for independent study, internships, and part-time work. Administrators say the change responds to the growing number of students who hold jobs during the semester. Faculty reactions have been mixed. Some instructors welcome the chance to concentrate their teaching, while others worry that longer class periods on the remaining days will reduce attention and make laboratory work harder to schedule. The pilot will be evaluated after one year using surveys and academic performance data."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why is the university testing the new schedule?",
+    "opts": [
+     "Fridays are the least popular day for classes.",
+     "Many students work during the semester.",
+     "The university wants to save on electricity.",
+     "Faculty asked for longer weekends."
+    ],
+    "a": 1,
+    "ex": "Администрация объясняет: изменение — ответ на рост числа студентов, которые работают во время семестра."
+   },
+   {
+    "type": "Negative Factual",
+    "stem": "Which of the following concerns is NOT mentioned in the article?",
+    "opts": [
+     "Students may pay less attention in longer classes.",
+     "Laboratory work may be harder to schedule.",
+     "Instructors may receive lower salaries.",
+     "Class periods may become longer."
+    ],
+    "a": 2,
+    "ex": "Опасения преподавателей: длинные занятия снижают внимание, лабораторные сложнее планировать. О зарплатах в статье ничего нет."
+   },
+   {
+    "type": "Factual",
+    "stem": "How will the pilot be evaluated?",
+    "opts": [
+     "By a vote of the faculty",
+     "By comparing it with other universities",
+     "Through interviews with local employers and alumni",
+     "With surveys and data on academic results"
+    ],
+    "a": 3,
+    "ex": "«The pilot will be evaluated after one year using surveys and academic performance data»."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-233",
+  "level": "C",
+  "src": "claude",
+  "genre": "email",
+  "doc": {
+   "kind": "email",
+   "from": "Department of Psychology",
+   "to": "All students",
+   "subject": "Participants needed for a sleep study",
+   "paras": [
+    "Dear students,",
+    "The Department of Psychology is recruiting healthy adults aged 18 to 30 for a two-week study on sleep and memory. Participants will wear a wrist monitor at night and complete brief online memory tasks each morning. The study does not require any overnight stays in the laboratory. Those who complete all sessions will receive $60 in gift cards; partial completion will be compensated proportionally. Please note that people who regularly work night shifts are not eligible, as irregular schedules would affect the results."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What will participants do each morning?",
+    "opts": [
+     "Complete short memory tasks online",
+     "Visit the laboratory for a test",
+     "Return the wrist monitor",
+     "Write a report about their sleep"
+    ],
+    "a": 0,
+    "ex": "«Complete brief online memory tasks each morning». Ночевать в лаборатории не нужно."
+   },
+   {
+    "type": "Inference",
+    "stem": "A student completes half of the sessions. How much will she probably receive?",
+    "opts": [
+     "$60 in gift cards",
+     "$30 in gift cards",
+     "Nothing at all",
+     "$15 in gift cards"
+    ],
+    "a": 1,
+    "ex": "За все сессии — $60, за частичное участие платят пропорционально («proportionally»), половина — $30."
+   },
+   {
+    "type": "Factual",
+    "stem": "Why are people who work night shifts excluded?",
+    "opts": [
+     "They are usually older than the age limit for the study.",
+     "They cannot use the online tasks.",
+     "Their sleep patterns would distort the results.",
+     "They already know about sleep research."
+    ],
+    "a": 2,
+    "ex": "«Irregular schedules would affect the results» — неравномерный график исказит данные."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-234",
+  "level": "C",
+  "src": "claude",
+  "genre": "review",
+  "doc": {
+   "kind": "notice",
+   "head": "Review: The Commons Study Space ★★★☆☆ — Aisha K.",
+   "paras": [
+    "The space itself is beautifully designed, with plenty of natural light and comfortable seating, and the high-speed internet lives up to its promise. That said, the \"quiet zone\" is anything but quiet during peak hours, as people take calls there despite the posted rules. The membership fee is also steep for students, though the student discount softens the blow somewhat. I'd recommend it for occasional use, but I wouldn't commit to a monthly plan."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Vocabulary",
+    "stem": "What does \"softens the blow\" mean in the review?",
+    "opts": [
+     "Hides the real cost",
+     "Removes the membership fee completely",
+     "Delays the payment",
+     "Makes the problem less severe"
+    ],
+    "a": 3,
+    "ex": "Soften the blow — «смягчить удар». Студенческая скидка немного уменьшает высокую цену, но не отменяет её.",
+    "hlw": "softens the blow"
+   },
+   {
+    "type": "Negative Factual",
+    "stem": "Which of the following does Aisha NOT criticize?",
+    "opts": [
+     "The speed of the internet",
+     "The noise in the quiet zone",
+     "The cost of membership",
+     "People ignoring the rules"
+    ],
+    "a": 0,
+    "ex": "Интернет она хвалит («lives up to its promise»). Критикует шум в «тихой зоне», нарушение правил и высокую цену."
+   },
+   {
+    "type": "Inference",
+    "stem": "What does Aisha suggest?",
+    "opts": [
+     "Taking phone calls only in the quiet zone",
+     "Visiting from time to time instead of paying monthly",
+     "Asking the owners for a larger discount for all students",
+     "Using the space only during peak hours"
+    ],
+    "a": 1,
+    "ex": "«I'd recommend it for occasional use, but I wouldn't commit to a monthly plan» — иногда приходить, но не брать месячный абонемент."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-235",
+  "level": "C",
+  "src": "claude",
+  "genre": "instructions",
+  "doc": {
+   "kind": "notice",
+   "head": "Requesting Exam Accommodations",
+   "paras": [
+    "Students who require exam accommodations, such as extended time or a separate room, must register with Accessibility Services before submitting any request. Once registered, students should submit a request for each exam through the online portal no later than ten business days before the exam date. Requests received after this deadline will be considered only if space and staff are available. Approved students will receive an email confirming the location and start time, which may differ from those of the rest of the class."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What must students do before submitting any request?",
+    "opts": [
+     "Ask their instructor for permission",
+     "Book a separate room themselves",
+     "Register with Accessibility Services",
+     "Wait for a confirmation email"
+    ],
+    "a": 2,
+    "ex": "Первое предложение: сначала нужно зарегистрироваться в Accessibility Services."
+   },
+   {
+    "type": "Inference",
+    "stem": "A registered student submits a request five business days before an exam. What is most likely?",
+    "opts": [
+     "It will be approved automatically.",
+     "It will be moved to the next exam.",
+     "It must be sent to the course instructor instead.",
+     "It may be refused if no space is available."
+    ],
+    "a": 3,
+    "ex": "Срок — за десять рабочих дней. Поздние заявки рассматривают, только если есть место и персонал, так что могут и отказать."
+   },
+   {
+    "type": "Reference",
+    "stem": "What does \"those\" refer to in \"those of the rest of the class\"?",
+    "opts": [
+     "The location and start time",
+     "The approved students",
+     "The emails sent to students",
+     "The ten business days"
+    ],
+    "a": 0,
+    "ex": "«…the location and start time, which may differ from those of the rest of the class» — those заменяет место и время начала экзамена.",
+    "hlw": "those"
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-236",
+  "level": "C",
+  "src": "claude",
+  "genre": "form",
+  "doc": {
+   "kind": "table",
+   "head": "Graduate Teaching Assistant — Application Information",
+   "rows": [
+    [
+     "Eligibility",
+     "Full-time graduate students in good academic standing"
+    ],
+    [
+     "Hours",
+     "Up to 20 per week; no other campus employment permitted"
+    ],
+    [
+     "Pay",
+     "Tuition waiver plus a monthly stipend"
+    ],
+    [
+     "Required documents",
+     "CV, one faculty reference, statement of teaching interests"
+    ],
+    [
+     "Deadline",
+     "March 15; late applications reviewed only if positions remain"
+    ]
+   ],
+   "foot": "International students should confirm their work-hour limits with the International Office before applying."
+  },
+  "qs": [
+   {
+    "type": "Negative Factual",
+    "stem": "Which document is NOT required for the application?",
+    "opts": [
+     "A CV",
+     "A writing sample",
+     "A faculty reference",
+     "A statement of teaching interests"
+    ],
+    "a": 1,
+    "ex": "Нужны CV, одна рекомендация преподавателя и заявление об интересах в преподавании. Образец письменной работы не требуется."
+   },
+   {
+    "type": "Inference",
+    "stem": "A part-time graduate student wants to apply. What is true?",
+    "opts": [
+     "She may work only ten hours a week.",
+     "She must apply before March 1.",
+     "She is not eligible for the position.",
+     "She will receive a smaller stipend."
+    ],
+    "a": 2,
+    "ex": "Подавать могут только «full-time graduate students», поэтому студентка на неполной программе не подходит."
+   },
+   {
+    "type": "Inference",
+    "stem": "Why should international students contact the International Office first?",
+    "opts": [
+     "They need to fill in a different application form first.",
+     "They are paid through the International Office.",
+     "They must have their documents translated.",
+     "Their visas may limit how many hours they can work."
+    ],
+    "a": 3,
+    "ex": "Им советуют уточнить «work-hour limits» — обычно ограничения по часам работы связаны с визой."
+   }
+  ]
+ },
+ {
+  "id": "R-RDL-C-237",
+  "level": "C",
+  "src": "claude",
+  "genre": "notice",
+  "doc": {
+   "kind": "notice",
+   "head": "LIBRARY NOTICE — Changes to Journal Subscriptions",
+   "paras": [
+    "Because of rising subscription costs, the library will cancel access to approximately 150 academic journals at the end of the calendar year. Titles were selected on the basis of usage data from the past three years, with input from each department. Articles from canceled journals will remain available through interlibrary loan, typically within two business days. Faculty who believe that a canceled title is essential to their teaching or research may submit an appeal, which will be reviewed by the collections committee in January."
+   ]
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why is the library canceling some subscriptions?",
+    "opts": [
+     "The subscriptions have become more expensive.",
+     "Students rarely visit the library.",
+     "Most of the journals have stopped publishing new issues.",
+     "Departments asked for new titles."
+    ],
+    "a": 0,
+    "ex": "«Because of rising subscription costs» — подписки подорожали."
+   },
+   {
+    "type": "Factual",
+    "stem": "How were the journals chosen for cancellation?",
+    "opts": [
+     "By the price of each journal, without any other factors",
+     "By how often they were used and by department input",
+     "By a vote of library users",
+     "By the age of each journal"
+    ],
+    "a": 1,
+    "ex": "«On the basis of usage data from the past three years, with input from each department»."
+   },
+   {
+    "type": "Inference",
+    "stem": "A student needs an article from a canceled journal. What is true?",
+    "opts": [
+     "She cannot get the article at all.",
+     "She must submit an appeal to the committee.",
+     "She can still get it, though not immediately.",
+     "She must buy the article herself."
+    ],
+    "a": 2,
+    "ex": "Статьи останутся доступны по межбиблиотечному абонементу, обычно в течение двух рабочих дней, — то есть с небольшой задержкой."
+   }
+  ]
  }
 ]
