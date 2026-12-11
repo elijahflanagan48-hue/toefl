@@ -47812,5 +47812,861 @@
    "Purpose",
    "Inference"
   ]
+ },
+ {
+  "id": "L-ANN-A-146",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-146",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-146.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F2",
+  "words": 78,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement at a university."
+   },
+   {
+    "who": "Woman",
+    "text": "Good evening, residents of Cedar Hall. This Thursday, the Residence Council will hold a study break in the main lounge from nine to eleven at night. There will be free hot chocolate, cookies, and fruit. You can also play board games with other students or just relax before your exams. Please bring your own cup, because we want to reduce paper waste. If you want to help set up the room, come to the lounge at eight o'clock."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the announcement about?",
+    "opts": [
+     "A relaxing event for students in the dorm",
+     "A meeting about studying for the exams",
+     "A sale of cups and board games",
+     "A cleaning day for the lounge"
+    ]
+   },
+   {
+    "stem": "Why should students bring their own cup?",
+    "opts": [
+     "The council has no cups at all",
+     "The council wants to reduce paper waste",
+     "The drinks are too hot for paper",
+     "The cups are used for the board games"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   1
+  ],
+  "explain": [
+   "*the Residence Council will hold a study break in the main lounge*. B — это отдых, а не занятие; C — кружки и игры не продают; D — уборки нет, помощь нужна только с подготовкой",
+   "*Please bring your own cup, because we want to reduce paper waste.* A — причина не в отсутствии, а в отходах; C — температура не упоминается; D — игры с кружками не связаны"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-ANN-A-147",
+  "type": "ANN",
+  "task": "lan",
+  "level": "A",
+  "short": "ANN-147",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/ANN-147.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M",
+  "words": 79,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to an announcement on campus."
+   },
+   {
+    "who": "Man",
+    "text": "Attention, students. The computer labs have a new printing system starting Monday. Each student will get two hundred free pages every semester. When you use up the free pages, you can add money to your student card at the machines in the library. Black and white pages cost five cents, and color pages cost twenty-five cents. Remember to log out of the computer after you print. Your free pages will not be lost, because they stay on your account."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main topic of the announcement?",
+    "opts": [
+     "A new way to pay for printing",
+     "A change in the hours of the library",
+     "A sale of computers for students",
+     "A new rule about using student cards"
+    ]
+   },
+   {
+    "stem": "What can a student do after using all the free pages?",
+    "opts": [
+     "Wait for the next semester only",
+     "Print at the library for free",
+     "Ask the lab for more free pages",
+     "Put money on the student card"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   3
+  ],
+  "explain": [
+   "*The computer labs have a new printing system starting Monday.* B — часы библиотеки не меняются; C — компьютеры не продают; D — правило о карте — только способ оплаты",
+   "*you can add money to your student card at the machines in the library.* A — ждать семестра не обязательно; B — в библиотеке печать платная; C — дополнительных бесплатных страниц нет"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-164",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-164",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-164.mp3",
+  "voices": "Narrator, Man = TOEFL US-M, Woman = TOEFL CA-F",
+  "words": 73,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "Hi, I saw your note about a bike for sale on the board. Is it still available?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, it is. It's a blue bike, and I only used it for one year."
+   },
+   {
+    "who": "Man",
+    "text": "How much do you want for it?"
+   },
+   {
+    "who": "Woman",
+    "text": "Sixty dollars. It comes with a lock and a light."
+   },
+   {
+    "who": "Man",
+    "text": "That sounds fair. Can I try it before I buy it?"
+   },
+   {
+    "who": "Woman",
+    "text": "Sure. Let's go outside, and you can ride it around the parking lot."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What does the man want to do?",
+    "opts": [
+     "Sell his old bike",
+     "Repair a bike",
+     "Buy a used bike",
+     "Borrow a bike for a week"
+    ]
+   },
+   {
+    "stem": "What will the students do next?",
+    "opts": [
+     "Put a note on the board",
+     "Go outside to try the bike",
+     "Take the bike to a repair shop",
+     "Go to the bank for money"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*I saw your note about a bike for sale on the board.* A — продавать он не хочет; B — ремонт не обсуждается; D — брать на неделю он не просит",
+   "*Let's go outside, and you can ride it around the parking lot.* A — записка уже висит; C — мастерская не упоминается; D — банк не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-165",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-165",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-165.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F, Man = TOEFL AU-M3",
+  "words": 62,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two friends."
+   },
+   {
+    "who": "Woman",
+    "text": "Are you going home for winter break, Ben?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, I'm taking a bus to Chicago on December twentieth. Why?"
+   },
+   {
+    "who": "Woman",
+    "text": "I'm going to Chicago, too. I'm driving, and I have two empty seats."
+   },
+   {
+    "who": "Man",
+    "text": "Really? That would be great. How much would you like for gas?"
+   },
+   {
+    "who": "Woman",
+    "text": "Just twenty dollars. We can leave at nine in the morning."
+   },
+   {
+    "who": "Man",
+    "text": "Perfect. I'll cancel my bus ticket today."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman talk to the man?",
+    "opts": [
+     "She wants to buy a bus ticket",
+     "She needs help with her car",
+     "She wants to offer him a ride",
+     "She wants to plan a party"
+    ]
+   },
+   {
+    "stem": "What will the man do?",
+    "opts": [
+     "Pay forty dollars for gas",
+     "Cancel his bus ticket",
+     "Drive the woman's car",
+     "Leave at noon"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   1
+  ],
+  "explain": [
+   "*I'm driving, and I have two empty seats.* A — билет она не покупает; B — машина исправна; D — вечеринки нет",
+   "*I'll cancel my bus ticket today.* A — бензин стоит двадцать долларов; C — за рулём будет она; D — отъезд в девять утра"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-A-166",
+  "type": "CONV",
+  "task": "lco",
+  "level": "A",
+  "short": "CONV-166",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-166.mp3",
+  "voices": "Narrator, Woman = TOEFL UK-F2, Man = TOEFL CA-M",
+  "words": 71,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a mail room worker."
+   },
+   {
+    "who": "Woman",
+    "text": "Excuse me, I got an email saying a package came for me."
+   },
+   {
+    "who": "Man",
+    "text": "Yes, let me check. What is your last name?"
+   },
+   {
+    "who": "Woman",
+    "text": "My last name is Parker."
+   },
+   {
+    "who": "Man",
+    "text": "Here it is. Please show me your student card and sign here."
+   },
+   {
+    "who": "Woman",
+    "text": "I forgot my card in my room. Can I show you my phone with my picture instead?"
+   },
+   {
+    "who": "Man",
+    "text": "I'm sorry, we need the card. You can come back later today. We close at five."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman come to the mail room?",
+    "opts": [
+     "She wants to send a package",
+     "She wants to buy a student card",
+     "She wants to check her email",
+     "She wants to pick up a package"
+    ]
+   },
+   {
+    "stem": "Why can't the woman get her package now?",
+    "opts": [
+     "She left her student card in her room",
+     "The worker cannot find the package",
+     "The mail room is already closed",
+     "She did not sign the form"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   0
+  ],
+  "explain": [
+   "*I got an email saying a package came for me.* A — отправлять она не собирается; B — карту не покупает; C — письмо уже получила",
+   "*I forgot my card in my room.* *I'm sorry, we need the card.* B — посылка найдена; C — почта закрывается в пять; D — подписать форму она не успела — карта нужна раньше"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-167",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-167",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-167.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2, Man = TOEFL AU-M",
+  "words": 86,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Evans, I missed two classes last week because I was sick. I'm worried about my attendance grade."
+   },
+   {
+    "who": "Man",
+    "text": "I'm sorry to hear that. Do you have a note from a doctor?"
+   },
+   {
+    "who": "Woman",
+    "text": "Yes, I can bring it tomorrow. Will the absences count against me?"
+   },
+   {
+    "who": "Man",
+    "text": "If the note covers those days, they will be excused. Excused absences don't affect your grade."
+   },
+   {
+    "who": "Woman",
+    "text": "That's a relief. Do I need to make up the work I missed?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes. Get the notes from a classmate, and send me the homework by Friday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the woman worried about?",
+    "opts": [
+     "Her doctor may not give her a note",
+     "She may fail the homework this week",
+     "Her absences may lower her grade",
+     "Her classmates may not share notes"
+    ]
+   },
+   {
+    "stem": "What must the woman do to have her absences excused?",
+    "opts": [
+     "Give the professor a doctor's note",
+     "Send the homework by email today",
+     "Ask a classmate to talk to him",
+     "Come to every class this week"
+    ]
+   }
+  ],
+  "key": [
+   2,
+   0
+  ],
+  "explain": [
+   "*I'm worried about my attendance grade.* A — справку выдадут, речь о её принесении; B — домашнюю работу нужно сдать, но это не тревога; D — о конспектах речи как о проблеме нет",
+   "*If the note covers those days, they will be excused.* B — домашняя работа нужна до пятницы, но для оправдания нужна справка; C — одногруппник не посредник; D — посещать каждое занятие не требуется"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-168",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-168",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-168.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2, Woman = TOEFL AU-F3",
+  "words": 71,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Man",
+    "text": "The International Club is having a potluck dinner on Saturday. Are you coming?"
+   },
+   {
+    "who": "Woman",
+    "text": "I'd love to. Do we have to bring something?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, everyone brings a dish from their home country. I'm making a Mexican rice dish."
+   },
+   {
+    "who": "Woman",
+    "text": "I'm not a good cook. Can I bring something simple, like bread or fruit?"
+   },
+   {
+    "who": "Man",
+    "text": "Of course. Fruit is a good idea, because many guests don't eat meat."
+   },
+   {
+    "who": "Woman",
+    "text": "Great. I'll bring enough for ten people."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What are the students mainly discussing?",
+    "opts": [
+     "A cooking class at the club",
+     "A trip to a Mexican restaurant",
+     "A list of club members",
+     "Food for a club dinner"
+    ]
+   },
+   {
+    "stem": "Why does the man like the idea of bringing fruit?",
+    "opts": [
+     "Fruit is easy for the woman to cook",
+     "He is already making rice",
+     "Fruit is cheaper than bread",
+     "Many guests do not eat meat"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3
+  ],
+  "explain": [
+   "*The International Club is having a potluck dinner on Saturday.* A — кулинарного урока нет; B — в ресторан не идут; C — списка членов нет",
+   "*Fruit is a good idea, because many guests don't eat meat.* A — фрукты не готовят, но причина не в этом; B — рис — его блюдо, но причина другая; C — о цене не говорится"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-B-169",
+  "type": "CONV",
+  "task": "lco",
+  "level": "B",
+  "short": "CONV-169",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-169.mp3",
+  "voices": "Narrator, Man = TOEFL UK-M, Woman = TOEFL CA-F2",
+  "words": 93,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a registrar employee."
+   },
+   {
+    "who": "Man",
+    "text": "Hello. I tried to register for spring classes, but the system says there is a hold on my account."
+   },
+   {
+    "who": "Woman",
+    "text": "Let me look. Yes, there's a hold from the library. You have an unpaid fine of fifteen dollars."
+   },
+   {
+    "who": "Man",
+    "text": "Oh, I returned that book a month ago. I thought I had paid."
+   },
+   {
+    "who": "Woman",
+    "text": "The record shows it was returned late. You can pay the fine at the library desk, and the hold will be removed within an hour."
+   },
+   {
+    "who": "Man",
+    "text": "I'll go there now. Is it too late to register for classes?"
+   },
+   {
+    "who": "Woman",
+    "text": "No, registration is open until Friday."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why can't the man register for classes?",
+    "opts": [
+     "Registration closed last week",
+     "A hold was placed for an unpaid fine",
+     "He did not return a library book",
+     "The system is not working today"
+    ]
+   },
+   {
+    "stem": "What should the man do first?",
+    "opts": [
+     "Return to the registrar tomorrow",
+     "Wait one hour at the registrar",
+     "Pay the fine at the library desk",
+     "Ask the library to remove the book"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   2
+  ],
+  "explain": [
+   "*there's a hold from the library. You have an unpaid fine of fifteen dollars.* A — регистрация открыта до пятницы; C — книгу он вернул, но поздно; D — сбой системы не упоминается",
+   "*You can pay the fine at the library desk, and the hold will be removed within an hour.* A — возвращаться к регистратору не нужно; B — ждать нужно после оплаты, не у регистратора; D — книга уже возвращена"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-170",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-170",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-170.mp3",
+  "voices": "Narrator, Woman = TOEFL US-F2, Man = TOEFL CA-M2",
+  "words": 84,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between two students."
+   },
+   {
+    "who": "Woman",
+    "text": "I finished the reading for tomorrow. Honestly, I think the author is wrong about public parks."
+   },
+   {
+    "who": "Man",
+    "text": "Really? I thought her argument was convincing. She uses a lot of data."
+   },
+   {
+    "who": "Woman",
+    "text": "But the data only comes from three big cities. Small towns may be very different."
+   },
+   {
+    "who": "Man",
+    "text": "That's a fair criticism, although she does admit that limitation in the conclusion."
+   },
+   {
+    "who": "Woman",
+    "text": "She mentions it, but then she ignores it. Her recommendations apply to everyone."
+   },
+   {
+    "who": "Man",
+    "text": "Good point. Let's raise it in class tomorrow and see what the professor says."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What do the students disagree about?",
+    "opts": [
+     "How strong the author's evidence is",
+     "Whether the reading was assigned",
+     "Whether parks are good for cities",
+     "How long the conclusion should be"
+    ]
+   },
+   {
+    "stem": "What does the woman criticize about the author's data?",
+    "opts": [
+     "It comes from only three large cities",
+     "It is too old to be useful",
+     "It was collected without permission",
+     "It leaves out the biggest cities"
+    ]
+   }
+  ],
+  "key": [
+   0,
+   0
+  ],
+  "explain": [
+   "*I thought her argument was convincing.* *But the data only comes from three big cities.* B — чтение задано обоим; C — ценность парков они не оспаривают; D — длина вывода не обсуждается",
+   "*the data only comes from three big cities.* B — возраст данных не упоминается; C — разрешения не упоминаются; D — наоборот, данные взяты именно из больших городов"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-CONV-C-171",
+  "type": "CONV",
+  "task": "lco",
+  "level": "C",
+  "short": "CONV-171",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/CONV-171.mp3",
+  "voices": "Narrator, Woman = TOEFL AU-F, Man = TOEFL UK-M2",
+  "words": 94,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a conversation between a student and a professor."
+   },
+   {
+    "who": "Woman",
+    "text": "Professor Kim, you said my paper on urban gardens was one of the best this semester. Could I submit it to the undergraduate research journal?"
+   },
+   {
+    "who": "Man",
+    "text": "Yes, I think so. But it needs some revision. The literature review is too long, and the conclusion repeats the introduction."
+   },
+   {
+    "who": "Woman",
+    "text": "I can shorten the review. What should I add to the conclusion?"
+   },
+   {
+    "who": "Man",
+    "text": "Discuss what your findings mean for city planners. That would make it more original."
+   },
+   {
+    "who": "Woman",
+    "text": "That makes sense. When is the deadline?"
+   },
+   {
+    "who": "Man",
+    "text": "March first. If you send me a new draft by February, I'll give you comments."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Why does the woman talk to the professor?",
+    "opts": [
+     "She wants a higher grade for her paper",
+     "She wants to submit her paper to a journal",
+     "She wants to change her research topic",
+     "She wants help finding a journal"
+    ]
+   },
+   {
+    "stem": "What does the professor suggest adding to the conclusion?",
+    "opts": [
+     "What the findings mean for city planners",
+     "A shorter version of the literature review",
+     "A repeat of the introduction",
+     "A list of questions for further study"
+    ]
+   }
+  ],
+  "key": [
+   1,
+   0
+  ],
+  "explain": [
+   "*Could I submit it to the undergraduate research journal?* A — об оценке не спрашивает; C — тему менять не собирается; D — журнал она уже знает",
+   "*Discuss what your findings mean for city planners.* B — обзор литературы нужно сократить, а не добавлять; C — повтор введения — проблема; D — список вопросов не предлагают"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-142",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-142",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-142.mp3",
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 195,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a science class."
+   },
+   {
+    "who": "Man",
+    "text": "Today we will talk about fire. Fire is not a thing; it is a process. For a fire to start and continue, three things are needed. We call them the fire triangle. The first is fuel, which is anything that can burn, such as wood, paper, or gas. The second is oxygen, which comes from the air around us. The third is heat. Without enough heat, the fuel cannot start to burn. If you remove any one side of the triangle, the fire goes out. This idea helps firefighters. Sometimes they use water to take away heat. Sometimes they cover the fire with a thick blanket or foam, which keeps the oxygen away. And sometimes they remove the fuel by cutting down trees in front of a forest fire. At home, the same idea is important. A small fire in a cooking pan can be stopped by covering the pan with a lid. This takes away the oxygen. However, you should never put water on a fire made of oil, because the oil can jump out of the pan and spread the fire. Remember: fuel, oxygen, and heat. Take away one, and the fire stops."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Fire is a thing that firefighters can move",
+     "Water is the best way to stop any fire",
+     "Forest fires start in cooking pans",
+     "A fire needs three things to continue"
+    ]
+   },
+   {
+    "stem": "What can a person do to stop a small fire in a cooking pan?",
+    "opts": [
+     "Pour water into the pan",
+     "Move the pan outside",
+     "Cover the pan with a lid",
+     "Add more oil to the pan"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention cutting down trees?",
+    "opts": [
+     "To explain how forests grow back",
+     "To show how firefighters take away fuel",
+     "To show that trees make oxygen",
+     "To describe a cause of forest fires"
+    ]
+   },
+   {
+    "stem": "Why should a person never put water on an oil fire?",
+    "opts": [
+     "Water takes away the oxygen too fast",
+     "Water makes the oil burn longer",
+     "The oil can jump out and spread the fire",
+     "Water makes the pan too hot"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   2,
+   1,
+   2
+  ],
+  "explain": [
+   "*For a fire to start and continue, three things are needed.* A — лектор называет огонь процессом, а не предметом; B — воду нельзя лить на масляный огонь; C — лесные пожары и сковорода — разные примеры",
+   "*A small fire in a cooking pan can be stopped by covering the pan with a lid.* A — воду на масло лить нельзя; B — вынос на улицу не упоминается; D — масло — это топливо",
+   "*sometimes they remove the fuel by cutting down trees in front of a forest fire.* A — восстановление леса не обсуждается; C — кислород от деревьев не упоминается; D — это способ борьбы, а не причина",
+   "*you should never put water on a fire made of oil, because the oil can jump out of the pan and spread the fire.* A — кислород забирает крышка; B — длительность горения не упоминается; D — нагрев сковороды не упоминается"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Factual"
+  ]
+ },
+ {
+  "id": "L-TALK-A-143",
+  "type": "TALK",
+  "task": "lat",
+  "level": "A",
+  "short": "TALK-143",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/TALK-143.mp3",
+  "voices": "Narrator, Woman = TOEFL CA-F2",
+  "words": 181,
+  "transcript": [
+   {
+    "who": "Narrator",
+    "text": "Listen to a talk in a zoology class."
+   },
+   {
+    "who": "Woman",
+    "text": "Let's talk about giraffes, the tallest animals in the world. An adult giraffe can be more than five meters tall, which is about the height of a two-story house. Its neck alone is about two meters long, but it has the same number of neck bones as a human, only seven. Each bone is just much longer. Because giraffes are so tall, they can eat leaves from high trees that other animals cannot reach. Their long, dark tongues, which can be fifty centimeters long, help them to pull leaves from thorny branches. Their heart is also special. It is very strong, because it must push blood up to the head, which is more than two meters above it. When a giraffe lowers its head to drink water, special valves in the neck stop the blood from rushing to the brain. Drinking is actually difficult for giraffes. They must spread their front legs wide, and during this time, they are not safe from lions. For this reason, they drink only once every few days and get most of their water from leaves."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "What is the main idea of the talk?",
+    "opts": [
+     "Giraffes are afraid of the lions that hunt them",
+     "Giraffes eat only thorny plants and leaves",
+     "Giraffes are taller than any house in town",
+     "Giraffes are built for their great height"
+    ]
+   },
+   {
+    "stem": "How many neck bones does a giraffe have?",
+    "opts": [
+     "Twice as many as a human",
+     "Fifty, because the neck is long",
+     "Two, one for each meter",
+     "Seven, the same as a human"
+    ]
+   },
+   {
+    "stem": "Why does the professor mention lions?",
+    "opts": [
+     "To explain why giraffes have long tongues",
+     "To show that drinking is dangerous for giraffes",
+     "To describe what giraffes eat",
+     "To show how giraffes sleep"
+    ]
+   },
+   {
+    "stem": "How do giraffes get most of their water?",
+    "opts": [
+     "From drinking every day",
+     "From the valves in their necks",
+     "From the leaves they eat",
+     "From the heart"
+    ]
+   }
+  ],
+  "key": [
+   3,
+   3,
+   1,
+   2
+  ],
+  "explain": [
+   "*the tallest animals in the world*; *Their heart is also special.* A — лев — лишь деталь про питьё; B — шипастые ветки — пример, а не вся диета; C — высота сравнивается с двухэтажным домом, а не со всеми домами",
+   "*it has the same number of neck bones as a human, only seven.* A — число то же, что у человека; B — пятьдесят сантиметров — это язык; C — метры шеи не равны костям",
+   "*during this time, they are not safe from lions.* A — язык нужен для листьев; C — львы не еда жирафов; D — сон не обсуждается",
+   "*they drink only once every few days and get most of their water from leaves.* A — пьют раз в несколько дней; B — клапаны защищают мозг, воду не дают; D — сердце качает кровь"
+  ],
+  "qtypes": [
+   "Main Idea",
+   "Factual",
+   "Purpose",
+   "Factual"
+  ]
  }
 ]
