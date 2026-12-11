@@ -10673,5 +10673,693 @@
   ],
   "extra": "emailed",
   "ex": "Rather than + начальная форма глагола: Rather than email her again…. Форма emailed здесь неверна."
+ },
+ {
+  "id": "W-BAS-A-157",
+  "level": "A",
+  "focus": "How much с неисчисляемым",
+  "a": "I'm making tea for everyone.",
+  "parts": [
+   "How",
+   null,
+   null,
+   null,
+   null,
+   "want?"
+  ],
+  "slots": [
+   "much",
+   "sugar",
+   "do",
+   "you"
+  ],
+  "extra": "many",
+  "ex": "Sugar — неисчисляемое существительное: how much sugar. How many используют только с исчисляемыми."
+ },
+ {
+  "id": "W-BAS-A-158",
+  "level": "A",
+  "focus": "Present Simple для привычки",
+  "a": "What time do you get up on weekdays?",
+  "parts": [
+   "I usually",
+   null,
+   null,
+   null,
+   "on weekdays."
+  ],
+  "slots": [
+   "get up",
+   "at",
+   "seven"
+  ],
+  "extra": "gets up",
+  "ex": "С подлежащим I глагол в Present Simple без окончания: I usually get up. Gets up — форма для he, she, it."
+ },
+ {
+  "id": "W-BAS-A-159",
+  "level": "A",
+  "focus": "Вопрос с When в Past Simple",
+  "a": "I finally got my exam results.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   "them?"
+  ],
+  "slots": [
+   "When",
+   "did",
+   "you",
+   "get"
+  ],
+  "extra": "got",
+  "ex": "После did глагол стоит в начальной форме: When did you get them? Got после did неверно."
+ },
+ {
+  "id": "W-BAS-A-160",
+  "level": "A",
+  "focus": "Предлог on с этажом",
+  "a": "Where's the lost-and-found office?",
+  "parts": [
+   "It's",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "on",
+   "the second",
+   "floor"
+  ],
+  "extra": "in",
+  "ex": "С этажами используется предлог on: on the second floor. In the floor так не говорят."
+ },
+ {
+  "id": "W-BAS-A-161",
+  "level": "A",
+  "focus": "Артикль an перед гласным звуком",
+  "a": "What do you need for the chemistry lab?",
+  "parts": [
+   "I need",
+   null,
+   null,
+   null,
+   "and gloves."
+  ],
+  "slots": [
+   "an",
+   "old",
+   "T-shirt"
+  ],
+  "extra": "a",
+  "ex": "Old начинается с гласного звука, поэтому an old T-shirt. A ставится перед согласным звуком."
+ },
+ {
+  "id": "W-BAS-A-162",
+  "level": "A",
+  "focus": "Can't для неумения",
+  "a": "Do you want to join the swimming club?",
+  "parts": [
+   "No, I",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "can't",
+   "swim",
+   "very",
+   "well"
+  ],
+  "extra": "to swim",
+  "ex": "После can't глагол без to: I can't swim. Can't to swim неверно."
+ },
+ {
+  "id": "W-BAS-A-163",
+  "level": "A",
+  "focus": "Неправильный глагол give",
+  "a": "You look really happy today!",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   "a concert ticket."
+  ],
+  "slots": [
+   "My",
+   "friend",
+   "gave",
+   "me"
+  ],
+  "extra": "gived",
+  "ex": "Give — неправильный глагол: give – gave – given. Формы gived не существует."
+ },
+ {
+  "id": "W-BAS-A-164",
+  "level": "A",
+  "focus": "Present Continuous в отрицании",
+  "a": "Are you coming to lunch with us?",
+  "parts": [
+   "No, I",
+   null,
+   null,
+   null,
+   null,
+   "today."
+  ],
+  "slots": [
+   "am",
+   "not",
+   "feeling",
+   "well"
+  ],
+  "extra": "don't",
+  "ex": "Отрицание в Present Continuous — am not + -ing: I am not feeling well. Don't не сочетается с формой feeling."
+ },
+ {
+  "id": "W-BAS-A-165",
+  "level": "A",
+  "focus": "Don't forget + to-инфинитив",
+  "a": "I have an exam early tomorrow morning.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Don't",
+   "forget",
+   "to set",
+   "your alarm"
+  ],
+  "extra": "Not",
+  "ex": "Отрицательный совет в повелительном наклонении — Don't + глагол: Don't forget. Одного Not перед глаголом недостаточно."
+ },
+ {
+  "id": "W-BAS-A-166",
+  "level": "A",
+  "focus": "Better than",
+  "a": "How is your new laptop?",
+  "parts": [
+   "It's much",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "better",
+   "than",
+   "my old one"
+  ],
+  "extra": "more good",
+  "ex": "Good в сравнительной степени — better: much better than. Формы more good в английском нет."
+ },
+ {
+  "id": "W-BAS-B-159",
+  "level": "B",
+  "focus": "Косвенный вопрос с how far",
+  "a": "I want to walk to the stadium.",
+  "parts": [
+   "Do you know",
+   null,
+   null,
+   null,
+   "from here?"
+  ],
+  "slots": [
+   "how far",
+   "it",
+   "is"
+  ],
+  "extra": "is it",
+  "ex": "В косвенном вопросе прямой порядок слов: how far it is. Is it — порядок прямого вопроса."
+ },
+ {
+  "id": "W-BAS-B-160",
+  "level": "B",
+  "focus": "Which для предметов",
+  "a": "Which book did you choose for your report?",
+  "parts": [
+   "The one",
+   null,
+   null,
+   null,
+   "in class."
+  ],
+  "slots": [
+   "which",
+   "the professor",
+   "recommended"
+  ],
+  "extra": "who",
+  "ex": "О предмете — which (или that): the one which the professor recommended. Who используется для людей."
+ },
+ {
+  "id": "W-BAS-B-161",
+  "level": "B",
+  "focus": "Past Perfect с by the time",
+  "a": "Did you catch the start of the meeting?",
+  "parts": [
+   "No, the meeting",
+   null,
+   null,
+   null,
+   null,
+   "arrived."
+  ],
+  "slots": [
+   "had",
+   "begun",
+   "by the time",
+   "I"
+  ],
+  "extra": "has",
+  "ex": "Действие завершилось раньше другого прошедшего — Past Perfect: had begun by the time I arrived. Has begun не сочетается с arrived."
+ },
+ {
+  "id": "W-BAS-B-162",
+  "level": "B",
+  "focus": "Would you mind if + Past Simple",
+  "a": "It's really hot in this room.",
+  "parts": [
+   "Would you mind",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "if",
+   "I",
+   "opened",
+   "the window"
+  ],
+  "extra": "to open",
+  "ex": "Вежливая просьба разрешения: Would you mind if I opened…? После mind инфинитив to open не употребляется."
+ },
+ {
+  "id": "W-BAS-B-163",
+  "level": "B",
+  "focus": "Пассив с get",
+  "a": "Why is your phone screen cracked?",
+  "parts": [
+   "It",
+   null,
+   null,
+   null,
+   null,
+   "dropped it."
+  ],
+  "slots": [
+   "got",
+   "damaged",
+   "when",
+   "I"
+  ],
+  "extra": "gets",
+  "ex": "О событии в прошлом — got damaged (пассив с get). Gets — настоящее время и не согласуется с dropped."
+ },
+ {
+  "id": "W-BAS-B-164",
+  "level": "B",
+  "focus": "Prefer + -ing",
+  "a": "Do you like studying in the library?",
+  "parts": [
+   "No, I",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "prefer",
+   "studying",
+   "at",
+   "home"
+  ],
+  "extra": "study",
+  "ex": "После prefer в значении «предпочитать что-то делать» — форма -ing (или to-инфинитив): prefer studying. Начальная форма study неверна."
+ },
+ {
+  "id": "W-BAS-B-165",
+  "level": "B",
+  "focus": "Условное 1-го типа с повелительным",
+  "a": "I'm going to the store after class.",
+  "parts": [
+   "If",
+   null,
+   null,
+   null,
+   null,
+   ", please buy some."
+  ],
+  "slots": [
+   "you",
+   "see",
+   "any",
+   "milk"
+  ],
+  "extra": "will see",
+  "ex": "В придаточном условия после if — настоящее время: If you see any milk. Will see после if неверно."
+ },
+ {
+  "id": "W-BAS-B-166",
+  "level": "B",
+  "focus": "It's + прилагательное + to-инфинитив",
+  "a": "Is the online placement test hard?",
+  "parts": [
+   "No, it's",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "easy",
+   "to",
+   "finish",
+   "in an hour"
+  ],
+  "extra": "finishing",
+  "ex": "Конструкция it's easy to + инфинитив: easy to finish. Форма finishing после to неверна."
+ },
+ {
+  "id": "W-BAS-B-167",
+  "level": "B",
+  "focus": "Should have + третья форма",
+  "a": "I failed the quiz because I didn't read the chapter.",
+  "parts": [
+   "You",
+   null,
+   null,
+   null,
+   null,
+   "first."
+  ],
+  "slots": [
+   "should",
+   "have",
+   "read",
+   "it"
+  ],
+  "extra": "has",
+  "ex": "Упрёк о прошлом — should have + третья форма: You should have read it. После модального глагола has не используется."
+ },
+ {
+  "id": "W-BAS-B-168",
+  "level": "B",
+  "focus": "Told + объект + that",
+  "a": "What did your roommate say about the party?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "canceled."
+  ],
+  "slots": [
+   "told",
+   "me",
+   "that",
+   "it",
+   "was"
+  ],
+  "extra": "said",
+  "ex": "Told требует объекта без предлога: told me that…. Said me неверно (только said to me)."
+ },
+ {
+  "id": "W-BAS-C-157",
+  "level": "C",
+  "focus": "Инверсия: Only if",
+  "a": "Can I get a refund if I drop the course?",
+  "parts": [
+   "Only if",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "get your money back."
+  ],
+  "slots": [
+   "you",
+   "withdraw",
+   "within",
+   "the first week",
+   "will",
+   "you"
+  ],
+  "extra": "withdrew",
+  "ex": "Only if + настоящее время в придаточном, а в главной части инверсия: will you get. Прошедшее withdrew не сочетается с will."
+ },
+ {
+  "id": "W-BAS-C-158",
+  "level": "C",
+  "focus": "Not having + третья форма",
+  "a": "Why did you have trouble with the test?",
+  "parts": [
+   null,
+   null,
+   null,
+   ", I",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Not",
+   "having",
+   "read the chapter",
+   "couldn't",
+   "answer",
+   "the essay question"
+  ],
+  "extra": "Didn't",
+  "ex": "Отрицательный перфектный причастный оборот: Not having read the chapter (= because I hadn't read it). Didn't с формой having не сочетается."
+ },
+ {
+  "id": "W-BAS-C-159",
+  "level": "C",
+  "focus": "Supposing",
+  "a": "What if the guest speaker doesn't show up?",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   ", who",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "Supposing",
+   "the speaker",
+   "does not",
+   "come",
+   "will",
+   "lead",
+   "the session"
+  ],
+  "extra": "Supposed",
+  "ex": "Supposing = «предположим, что» вводит условие. Форма Supposed в этом значении не употребляется."
+ },
+ {
+  "id": "W-BAS-C-160",
+  "level": "C",
+  "focus": "Инверсия: Should вместо if",
+  "a": "What should I do if my laptop breaks during the exam?",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   ",",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Should",
+   "your laptop",
+   "stop",
+   "working",
+   "raise",
+   "your hand",
+   "immediately"
+  ],
+  "extra": "If",
+  "ex": "Условие без if: Should your laptop stop working = If your laptop stops working. Если поставить If, глагол stop останется без окончания -s."
+ },
+ {
+  "id": "W-BAS-C-161",
+  "level": "C",
+  "focus": "Пассивный герундий",
+  "a": "Why didn't Tom enjoy the new seminar?",
+  "parts": [
+   "He",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "everyone."
+  ],
+  "slots": [
+   "disliked",
+   "being",
+   "asked",
+   "to speak",
+   "in front of"
+  ],
+  "extra": "to be",
+  "ex": "После dislike используется герундий, в пассиве — being asked. Disliked to be asked неверно."
+ },
+ {
+  "id": "W-BAS-C-162",
+  "level": "C",
+  "focus": "Try as I might",
+  "a": "Did you solve the last puzzle in the competition?",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   ", I",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Try",
+   "as",
+   "I",
+   "might",
+   "couldn't",
+   "find",
+   "the answer"
+  ],
+  "extra": "Trying",
+  "ex": "Устойчивая уступительная конструкция Try as I might = «как я ни старался». Форма Trying в ней не употребляется."
+ },
+ {
+  "id": "W-BAS-C-163",
+  "level": "C",
+  "focus": "Judging by",
+  "a": "Is the new café on campus popular?",
+  "parts": [
+   null,
+   null,
+   null,
+   ", it",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Judging",
+   "by",
+   "the long line",
+   "must",
+   "be",
+   "very popular"
+  ],
+  "extra": "Judged",
+  "ex": "Устойчивый оборот Judging by = «судя по». Judged by означает «оценённый кем-то» и здесь не подходит."
+ },
+ {
+  "id": "W-BAS-C-164",
+  "level": "C",
+  "focus": "None of which",
+  "a": "Did you read the articles your advisor recommended?",
+  "parts": [
+   "I found three,",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "none",
+   "of",
+   "which",
+   "were",
+   "useful"
+  ],
+  "extra": "them",
+  "ex": "Относительное придаточное после запятой — none of which were useful. С them получится два предложения, соединённых только запятой, что неверно."
+ },
+ {
+  "id": "W-BAS-C-165",
+  "level": "C",
+  "focus": "Прилагательное + as + подлежащее",
+  "a": "Did Maria stop studying when she got tired?",
+  "parts": [
+   "No.",
+   null,
+   null,
+   null,
+   null,
+   ", she",
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Tired",
+   "as",
+   "she",
+   "was",
+   "kept",
+   "working"
+  ],
+  "extra": "Though",
+  "ex": "Уступительная конструкция Tired as she was = «хотя она и устала». Though не ставится после прилагательного в этой конструкции."
+ },
+ {
+  "id": "W-BAS-C-166",
+  "level": "C",
+  "focus": "Инверсия: Rarely",
+  "a": "Was the guest lecture well attended?",
+  "parts": [
+   "Rarely",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "lecture hall."
+  ],
+  "slots": [
+   "have",
+   "I",
+   "seen",
+   "such",
+   "a crowded"
+  ],
+  "extra": "did",
+  "ex": "После Rarely в начале — инверсия: have I seen. Did не сочетается с причастием seen."
  }
 ]
