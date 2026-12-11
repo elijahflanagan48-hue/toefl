@@ -42290,44 +42290,6 @@
   ]
  },
  {
-  "id": "L-LCR-A-381",
-  "type": "LCR",
-  "task": "lcr",
-  "level": "A",
-  "short": "LCR-381",
-  "status": "active",
-  "test": null,
-  "audio": "audio/L/LCR-381.mp3",
-  "voices": "Man = TOEFL UK-M",
-  "words": 6,
-  "transcript": [
-   {
-    "who": "Man",
-    "text": "Do you like your new apartment?"
-   }
-  ],
-  "qs": [
-   {
-    "stem": "Choose the best response.",
-    "opts": [
-     "The rent is due on Friday.",
-     "Yes, it is bright and quiet.",
-     "I moved in last month.",
-     "It is near the river."
-    ]
-   }
-  ],
-  "key": [
-   1
-  ],
-  "explain": [
-   "- A — не отвечает на вопрос\n- C — время не то\n- D — не отвечает на вопрос"
-  ],
-  "qtypes": [
-   "Choose a Response"
-  ]
- },
- {
   "id": "L-LCR-A-383",
   "type": "LCR",
   "task": "lcr",
@@ -43880,6 +43842,44 @@
   ],
   "explain": [
    "- A — путает «make up»\n- B — не реакция на проблему\n- D — время не то"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-381",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-381",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-381.mp3",
+  "voices": "Man = TOEFL UK-M",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Is your new apartment far from campus?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The rent is due on Friday morning.",
+     "No, it is only a ten-minute walk.",
+     "I moved in during the last month.",
+     "It is next to the river bridge."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не отвечает на вопрос\n- C — время не то\n- D — это «where»"
   ],
   "qtypes": [
    "Choose a Response"
