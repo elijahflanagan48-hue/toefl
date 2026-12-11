@@ -11361,5 +11361,690 @@
   ],
   "extra": "did",
   "ex": "После Rarely в начале — инверсия: have I seen. Did не сочетается с причастием seen."
+ },
+ {
+  "id": "W-BAS-A-167",
+  "level": "A",
+  "focus": "Вопрос к дополнению с Who",
+  "a": "I had lunch with someone famous today!",
+  "parts": [
+   "Really? Who",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "you",
+   "meet"
+  ],
+  "extra": "met",
+  "ex": "Who здесь дополнение, поэтому нужен did, а после него начальная форма: Who did you meet? Met после did неверно."
+ },
+ {
+  "id": "W-BAS-A-168",
+  "level": "A",
+  "focus": "Вопрос в Present Continuous с предлогом",
+  "a": "You look really busy right now.",
+  "parts": [
+   "What",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "are",
+   "you",
+   "working",
+   "on"
+  ],
+  "extra": "do",
+  "ex": "Действие сейчас — Present Continuous: What are you working on? Do не сочетается с формой working."
+ },
+ {
+  "id": "W-BAS-A-169",
+  "level": "A",
+  "focus": "There were + множественное",
+  "a": "Was the concert last night crowded?",
+  "parts": [
+   "Yes,",
+   null,
+   null,
+   null,
+   null,
+   "in the hall."
+  ],
+  "slots": [
+   "there",
+   "were",
+   "so many",
+   "people"
+  ],
+  "extra": "was",
+  "ex": "People — множественное число, поэтому there were. There was используется с единственным числом."
+ },
+ {
+  "id": "W-BAS-A-170",
+  "level": "A",
+  "focus": "Наречие always после be",
+  "a": "Why do you always wait for Tom?",
+  "parts": [
+   "He is",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "always",
+   "late",
+   "for",
+   "class"
+  ],
+  "extra": "ever",
+  "ex": "Always стоит после глагола be: He is always late. Ever в утвердительном предложении так не употребляется."
+ },
+ {
+  "id": "W-BAS-A-171",
+  "level": "A",
+  "focus": "Вопрос с can и where",
+  "a": "I need to buy a notebook before class.",
+  "parts": [
+   "Where",
+   null,
+   null,
+   null,
+   null,
+   "on campus?"
+  ],
+  "slots": [
+   "can",
+   "I",
+   "buy",
+   "one"
+  ],
+  "extra": "to buy",
+  "ex": "После can глагол без to: Where can I buy one? Can I to buy неверно."
+ },
+ {
+  "id": "W-BAS-A-172",
+  "level": "A",
+  "focus": "Повелительное наклонение: указание дороги",
+  "a": "How do I get to the library from here?",
+  "parts": [
+   "Go straight and",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "turn",
+   "left",
+   "at",
+   "the café"
+  ],
+  "extra": "turning",
+  "ex": "В указаниях — повелительное наклонение: turn left. Форма turning после and в этой фразе неверна."
+ },
+ {
+  "id": "W-BAS-A-173",
+  "level": "A",
+  "focus": "Was born",
+  "a": "Where did you grow up?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   null,
+   "near the sea."
+  ],
+  "slots": [
+   "was",
+   "born",
+   "in",
+   "a small town"
+  ],
+  "extra": "were",
+  "ex": "С подлежащим I в прошедшем времени — was: I was born. Were используется с you, we, they."
+ },
+ {
+  "id": "W-BAS-A-174",
+  "level": "A",
+  "focus": "Want + to-инфинитив",
+  "a": "Do you have any plans for the summer?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "want",
+   "to",
+   "learn",
+   "to drive"
+  ],
+  "extra": "learning",
+  "ex": "После want нужен инфинитив с to: I want to learn. Форма learning после to неверна."
+ },
+ {
+  "id": "W-BAS-A-175",
+  "level": "A",
+  "focus": "A few + исчисляемое",
+  "a": "Do you have any friends in this class?",
+  "parts": [
+   "Yes, I",
+   null,
+   null,
+   null,
+   "here."
+  ],
+  "slots": [
+   "know",
+   "a few",
+   "people"
+  ],
+  "extra": "a little",
+  "ex": "People — исчисляемое существительное, поэтому a few people. A little используется с неисчисляемыми."
+ },
+ {
+  "id": "W-BAS-A-176",
+  "level": "A",
+  "focus": "Present Perfect: результат сейчас",
+  "a": "Why are you looking under the desk?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "have",
+   "lost",
+   "my keys"
+  ],
+  "extra": "lose",
+  "ex": "Результат важен сейчас — Present Perfect: I have lost my keys. После have нужна третья форма lost, а не lose."
+ },
+ {
+  "id": "W-BAS-B-169",
+  "level": "B",
+  "focus": "Косвенный вопрос с how many",
+  "a": "The seminar room looks very small.",
+  "parts": [
+   "Do you know",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how many",
+   "students",
+   "the room",
+   "holds"
+  ],
+  "extra": "does",
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: how many students the room holds. Does здесь лишний."
+ },
+ {
+  "id": "W-BAS-B-170",
+  "level": "B",
+  "focus": "That в роли подлежащего придаточного",
+  "a": "Which bus goes to the airport?",
+  "parts": [
+   "Take the one",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "that",
+   "leaves",
+   "from",
+   "Gate 3"
+  ],
+  "extra": "who",
+  "ex": "О предмете (автобусе) — that или which: the one that leaves. Who используется только для людей."
+ },
+ {
+  "id": "W-BAS-B-171",
+  "level": "B",
+  "focus": "Вопрос в Present Perfect с How long",
+  "a": "I've lived in this dorm for two years.",
+  "parts": [
+   "Really? How long",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "has",
+   "your roommate",
+   "lived",
+   "here"
+  ],
+  "extra": "did",
+  "ex": "Период до настоящего момента — Present Perfect: How long has your roommate lived here? Did не сочетается с причастием lived."
+ },
+ {
+  "id": "W-BAS-B-172",
+  "level": "B",
+  "focus": "Be used to + -ing",
+  "a": "Do the early morning classes bother you?",
+  "parts": [
+   "Not really. I",
+   null,
+   null,
+   null,
+   null,
+   "early."
+  ],
+  "slots": [
+   "am",
+   "used",
+   "to",
+   "getting up"
+  ],
+  "extra": "get up",
+  "ex": "Be used to (= привык) требует формы -ing: I am used to getting up early. Am used to get up неверно."
+ },
+ {
+  "id": "W-BAS-B-173",
+  "level": "B",
+  "focus": "Пассив в Present Perfect с by",
+  "a": "Has your essay been graded yet?",
+  "parts": [
+   "Yes, it",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "has",
+   "been",
+   "graded",
+   "by",
+   "the teaching assistant"
+  ],
+  "extra": "was",
+  "ex": "Пассив в Present Perfect — has been graded. Was been graded неверно."
+ },
+ {
+  "id": "W-BAS-B-174",
+  "level": "B",
+  "focus": "Второй тип условных",
+  "a": "Will you buy a car this year?",
+  "parts": [
+   "No, but I",
+   null,
+   null,
+   null,
+   null,
+   "more money."
+  ],
+  "slots": [
+   "would",
+   "buy",
+   "one",
+   "if I had"
+  ],
+  "extra": "will",
+  "ex": "Нереальное условие в настоящем: would buy one if I had more money. Will не сочетается с had в придаточном."
+ },
+ {
+  "id": "W-BAS-B-175",
+  "level": "B",
+  "focus": "Tired of + -ing",
+  "a": "You look really frustrated.",
+  "parts": [
+   "I'm",
+   null,
+   null,
+   null,
+   null,
+   "the bus."
+  ],
+  "slots": [
+   "tired",
+   "of",
+   "waiting",
+   "for"
+  ],
+  "extra": "wait",
+  "ex": "После предлога of нужна форма -ing: tired of waiting. Начальная форма wait после предлога невозможна."
+ },
+ {
+  "id": "W-BAS-B-176",
+  "level": "B",
+  "focus": "So + прилагательное + that",
+  "a": "Why didn't you go running this morning?",
+  "parts": [
+   "It was",
+   null,
+   null,
+   null,
+   null,
+   "inside."
+  ],
+  "slots": [
+   "so",
+   "hot",
+   "that",
+   "I stayed"
+  ],
+  "extra": "such",
+  "ex": "Перед прилагательным без существительного — so: so hot that…. Such ставится перед существительным (such a hot day)."
+ },
+ {
+  "id": "W-BAS-B-177",
+  "level": "B",
+  "focus": "Might для предположения",
+  "a": "Is Dr. Lee in her office now?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   "right now."
+  ],
+  "slots": [
+   "might",
+   "be",
+   "in",
+   "the lab"
+  ],
+  "extra": "to be",
+  "ex": "После might глагол без to: She might be in the lab. Might to be неверно."
+ },
+ {
+  "id": "W-BAS-B-178",
+  "level": "B",
+  "focus": "Косвенная речь с said",
+  "a": "Is Anna coming to the party tonight?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   "later."
+  ],
+  "slots": [
+   "said",
+   "she",
+   "would",
+   "come"
+  ],
+  "extra": "told",
+  "ex": "Told требует объекта: told me (that)…. Без объекта нужно said: She said she would come later."
+ },
+ {
+  "id": "W-BAS-C-167",
+  "level": "C",
+  "focus": "Инверсия: Only later",
+  "a": "Did the team notice the error right away?",
+  "parts": [
+   "No. Only later",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "did",
+   "they",
+   "realize",
+   "how serious",
+   "the error",
+   "was"
+  ],
+  "extra": "realized",
+  "ex": "После Only later в начале — инверсия с did: did they realize. Внутри косвенного вопроса порядок прямой: how serious the error was. После did нужна начальная форма, поэтому realized неверно."
+ },
+ {
+  "id": "W-BAS-C-168",
+  "level": "C",
+  "focus": "Псевдорасщеплённое предложение What … was",
+  "a": "How did you find the conference?",
+  "parts": [
+   "What",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "attended."
+  ],
+  "slots": [
+   "surprised",
+   "me",
+   "most",
+   "was",
+   "how few students"
+  ],
+  "extra": "were",
+  "ex": "Придаточное What surprised me most — подлежащее в единственном числе, поэтому was. Were не согласуется с ним."
+ },
+ {
+  "id": "W-BAS-C-169",
+  "level": "C",
+  "focus": "Причастный оборот с Being",
+  "a": "Why did Dr. Ross lead the session?",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   ", she",
+   null,
+   null,
+   null,
+   "it."
+  ],
+  "slots": [
+   "Being",
+   "the only",
+   "expert",
+   "on the topic",
+   "was",
+   "asked",
+   "to chair"
+  ],
+  "extra": "Been",
+  "ex": "Причина в причастном обороте — Being + существительное: Being the only expert…. Been без having не может начинать оборот."
+ },
+ {
+  "id": "W-BAS-C-170",
+  "level": "C",
+  "focus": "Suggest that + сослагательное",
+  "a": "What did your advisor recommend?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "suggested",
+   "that",
+   "I",
+   "take",
+   "a lighter course load"
+  ],
+  "extra": "to take",
+  "ex": "После suggest that — придаточное с глаголом в начальной форме: that I take. To take после подлежащего I неверно."
+ },
+ {
+  "id": "W-BAS-C-171",
+  "level": "C",
+  "focus": "Инверсия: Little did",
+  "a": "Did you know the lecture would be filmed?",
+  "parts": [
+   "Little",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "would be broadcast online."
+  ],
+  "slots": [
+   "did",
+   "I",
+   "know",
+   "that",
+   "it"
+  ],
+  "extra": "knew",
+  "ex": "После Little в начале (= совсем не) — инверсия с did: did I know. Knew после did неверно."
+ },
+ {
+  "id": "W-BAS-C-172",
+  "level": "C",
+  "focus": "Смешанное условное",
+  "a": "Do you understand the statistics in this paper?",
+  "parts": [
+   "Not really. If I",
+   null,
+   null,
+   null,
+   ", I",
+   null,
+   null,
+   null,
+   "now."
+  ],
+  "slots": [
+   "had",
+   "taken",
+   "the course",
+   "would",
+   "understand",
+   "it"
+  ],
+  "extra": "will",
+  "ex": "Прошлое условие с результатом в настоящем: If I had taken…, I would understand it now. Will не сочетается с had taken."
+ },
+ {
+  "id": "W-BAS-C-173",
+  "level": "C",
+  "focus": "Whose в определительном придаточном",
+  "a": "Who is giving tomorrow's keynote speech?",
+  "parts": [
+   "A biologist",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "whose",
+   "research",
+   "on bees",
+   "has won",
+   "several awards"
+  ],
+  "extra": "who's",
+  "ex": "Принадлежность — whose + существительное: whose research. Who's = who is/has и с research не сочетается."
+ },
+ {
+  "id": "W-BAS-C-174",
+  "level": "C",
+  "focus": "Have no choice but to",
+  "a": "What did you do when the train was canceled?",
+  "parts": [
+   "We",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "had",
+   "no choice",
+   "but",
+   "to wait",
+   "for the next one"
+  ],
+  "extra": "than",
+  "ex": "Устойчивое выражение have no choice but to = «не оставалось ничего, кроме как». Than в этой конструкции не употребляется."
+ },
+ {
+  "id": "W-BAS-C-175",
+  "level": "C",
+  "focus": "Пассивный инфинитив после be expected",
+  "a": "When will we know the research results?",
+  "parts": [
+   "They",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "are",
+   "expected",
+   "to be",
+   "published",
+   "next month"
+  ],
+  "extra": "being",
+  "ex": "После be expected — инфинитив, в пассиве to be published. Being после expected неверно."
+ },
+ {
+  "id": "W-BAS-C-176",
+  "level": "C",
+  "focus": "Инверсия: Gone are the days",
+  "a": "Do students still wait in line to register for classes?",
+  "parts": [
+   "No. Gone",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "in long lines."
+  ],
+  "slots": [
+   "are",
+   "the days",
+   "when",
+   "students",
+   "waited"
+  ],
+  "extra": "is",
+  "ex": "Инверсия с вынесенным вперёд Gone: Gone are the days. Days — множественное число, поэтому are, а не is."
  }
 ]
