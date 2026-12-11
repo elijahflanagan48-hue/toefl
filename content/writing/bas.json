@@ -12046,5 +12046,681 @@
   ],
   "extra": "is",
   "ex": "Инверсия с вынесенным вперёд Gone: Gone are the days. Days — множественное число, поэтому are, а не is."
+ },
+ {
+  "id": "W-BAS-A-177",
+  "level": "A",
+  "focus": "Вопрос с Which",
+  "a": "We have both tea and coffee.",
+  "parts": [
+   "Which",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "prefer"
+  ],
+  "extra": "does",
+  "ex": "С подлежащим you вспомогательный глагол do: Which do you prefer? Does — только для he, she, it."
+ },
+ {
+  "id": "W-BAS-A-178",
+  "level": "A",
+  "focus": "Отрицание в Past Simple",
+  "a": "Did you go to the party on Saturday?",
+  "parts": [
+   "No, I",
+   null,
+   null,
+   null,
+   null,
+   "sick."
+  ],
+  "slots": [
+   "didn't",
+   "go",
+   "because",
+   "I was"
+  ],
+  "extra": "went",
+  "ex": "После didn't глагол стоит в начальной форме: I didn't go. Went после didn't неверно."
+ },
+ {
+  "id": "W-BAS-A-179",
+  "level": "A",
+  "focus": "Any в отрицании",
+  "a": "Can I borrow some paper for my notes?",
+  "parts": [
+   "Sorry, I",
+   null,
+   null,
+   null,
+   null,
+   "left."
+  ],
+  "slots": [
+   "don't",
+   "have",
+   "any",
+   "paper"
+  ],
+  "extra": "some",
+  "ex": "В отрицательном предложении используется any: I don't have any paper. Some обычно ставят в утвердительных предложениях."
+ },
+ {
+  "id": "W-BAS-A-180",
+  "level": "A",
+  "focus": "Present Continuous: сейчас",
+  "a": "Do you want to walk to the café?",
+  "parts": [
+   "Not now. It",
+   null,
+   null,
+   null,
+   "outside."
+  ],
+  "slots": [
+   "is",
+   "raining",
+   "hard"
+  ],
+  "extra": "rains",
+  "ex": "Действие происходит в момент речи — Present Continuous: It is raining. Rains — Present Simple и не сочетается с is."
+ },
+ {
+  "id": "W-BAS-A-181",
+  "level": "A",
+  "focus": "Too + прилагательное",
+  "a": "Why didn't you buy that jacket?",
+  "parts": [
+   "It was",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "too",
+   "expensive",
+   "for",
+   "me"
+  ],
+  "extra": "enough",
+  "ex": "«Слишком дорогой для меня» — too expensive for me. Enough ставится после прилагательного и с for me даёт другой смысл."
+ },
+ {
+  "id": "W-BAS-A-182",
+  "level": "A",
+  "focus": "Объектное местоимение them",
+  "a": "Where are my headphones?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "put",
+   "them",
+   "on",
+   "your desk"
+  ],
+  "extra": "they",
+  "ex": "После глагола нужно объектное местоимение: I put them on your desk. They — форма подлежащего."
+ },
+ {
+  "id": "W-BAS-A-183",
+  "level": "A",
+  "focus": "Вопрос с Will",
+  "a": "I'm going to the post office now.",
+  "parts": [
+   "Will",
+   null,
+   null,
+   null,
+   "before lunch?"
+  ],
+  "slots": [
+   "you",
+   "be",
+   "back"
+  ],
+  "extra": "are",
+  "ex": "После will глагол стоит в начальной форме: Will you be back? Are после will неверно."
+ },
+ {
+  "id": "W-BAS-A-184",
+  "level": "A",
+  "focus": "Belong to",
+  "a": "Whose laptop is this on the table?",
+  "parts": [
+   "It",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "belongs",
+   "to",
+   "my roommate"
+  ],
+  "extra": "for",
+  "ex": "Глагол belong требует предлога to: belongs to my roommate. Belongs for неверно."
+ },
+ {
+  "id": "W-BAS-A-185",
+  "level": "A",
+  "focus": "Вопрос What … mean",
+  "a": "The teacher wrote ASAP on my essay.",
+  "parts": [
+   "What",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "ASAP",
+   "mean"
+  ],
+  "extra": "means",
+  "ex": "В вопросе с does глагол стоит в начальной форме: What does ASAP mean? Окончание -s уже выражено в does."
+ },
+ {
+  "id": "W-BAS-A-186",
+  "level": "A",
+  "focus": "Предлог in the evening",
+  "a": "When do you usually go to the gym?",
+  "parts": [
+   "I usually go",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "in",
+   "the",
+   "evening"
+  ],
+  "extra": "at",
+  "ex": "С частями дня — in the morning / in the evening. At используется с at night и с точным временем."
+ },
+ {
+  "id": "W-BAS-B-179",
+  "level": "B",
+  "focus": "Косвенный вопрос с Do you happen to know",
+  "a": "I need to return this library book.",
+  "parts": [
+   "Do you happen to know",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "where",
+   "the return box",
+   "is"
+  ],
+  "extra": "does",
+  "ex": "В косвенном вопросе прямой порядок слов: where the return box is. Does здесь лишний."
+ },
+ {
+  "id": "W-BAS-B-180",
+  "level": "B",
+  "focus": "Нулевой тип условных",
+  "a": "What happens if you miss the campus shuttle?",
+  "parts": [
+   "If you",
+   null,
+   null,
+   ", you",
+   null,
+   null,
+   "to campus."
+  ],
+  "slots": [
+   "miss",
+   "the shuttle",
+   "have to",
+   "walk"
+  ],
+  "extra": "will miss",
+  "ex": "Общее правило — нулевой тип: If you miss…, you have to…. Will miss после if неверно."
+ },
+ {
+  "id": "W-BAS-B-181",
+  "level": "B",
+  "focus": "Превосходная степень + Present Perfect с ever",
+  "a": "How was the jazz concert last night?",
+  "parts": [
+   "It was",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "the best",
+   "concert",
+   "I've",
+   "ever",
+   "been to"
+  ],
+  "extra": "went",
+  "ex": "После превосходной степени — Present Perfect с ever: the best concert I've ever been to. Went после I've неверно."
+ },
+ {
+  "id": "W-BAS-B-182",
+  "level": "B",
+  "focus": "Пассив в Present Simple",
+  "a": "How are the exam results announced?",
+  "parts": [
+   "They",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "are",
+   "posted",
+   "on",
+   "the department website"
+  ],
+  "extra": "post",
+  "ex": "Результаты публикуют — пассив: are posted. Are post неверно."
+ },
+ {
+  "id": "W-BAS-B-183",
+  "level": "B",
+  "focus": "Finish + -ing",
+  "a": "Can you come to the café with us now?",
+  "parts": [
+   "Sorry, I haven't",
+   null,
+   null,
+   null,
+   "yet."
+  ],
+  "slots": [
+   "finished",
+   "writing",
+   "my essay"
+  ],
+  "extra": "to write",
+  "ex": "После finish используется форма -ing: finished writing. Finished to write неверно."
+ },
+ {
+  "id": "W-BAS-B-184",
+  "level": "B",
+  "focus": "Should для совета",
+  "a": "I have a terrible headache.",
+  "parts": [
+   "You",
+   null,
+   null,
+   null,
+   "from the screen."
+  ],
+  "slots": [
+   "should",
+   "take",
+   "a break"
+  ],
+  "extra": "to take",
+  "ex": "После should глагол без to: You should take a break. Should to take неверно."
+ },
+ {
+  "id": "W-BAS-B-185",
+  "level": "B",
+  "focus": "Косвенный вопрос: wanted to know",
+  "a": "What did the interviewer ask you?",
+  "parts": [
+   "She",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "this university."
+  ],
+  "slots": [
+   "wanted",
+   "to know",
+   "why",
+   "I",
+   "had chosen"
+  ],
+  "extra": "did",
+  "ex": "В косвенном вопросе прямой порядок слов: why I had chosen. Did не сочетается с had chosen."
+ },
+ {
+  "id": "W-BAS-B-186",
+  "level": "B",
+  "focus": "Less … than",
+  "a": "Is your new phone plan cheaper?",
+  "parts": [
+   "Yes, it's",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "less",
+   "expensive",
+   "than",
+   "my old one"
+  ],
+  "extra": "fewer",
+  "ex": "С прилагательным — less expensive than. Fewer используется только с исчисляемыми существительными (fewer calls)."
+ },
+ {
+  "id": "W-BAS-B-187",
+  "level": "B",
+  "focus": "Пассив в Present Perfect",
+  "a": "Why is the lecture hall empty this morning?",
+  "parts": [
+   "The lecture",
+   null,
+   null,
+   null,
+   null,
+   "the snow."
+  ],
+  "slots": [
+   "has",
+   "been",
+   "canceled",
+   "because of"
+  ],
+  "extra": "is",
+  "ex": "Пассив в Present Perfect — has been canceled. Is been canceled неверно."
+ },
+ {
+  "id": "W-BAS-B-188",
+  "level": "B",
+  "focus": "Must have + третья форма",
+  "a": "My umbrella isn't where I left it.",
+  "parts": [
+   "Someone",
+   null,
+   null,
+   null,
+   null,
+   "by mistake."
+  ],
+  "slots": [
+   "must",
+   "have",
+   "taken",
+   "it"
+  ],
+  "extra": "has",
+  "ex": "Уверенное предположение о прошлом — must have + третья форма: must have taken. После модального must нельзя ставить has."
+ },
+ {
+  "id": "W-BAS-C-177",
+  "level": "C",
+  "focus": "Инверсия: Never before had",
+  "a": "Had you ever seen such a big audience at a debate?",
+  "parts": [
+   "No. Never before",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "here."
+  ],
+  "slots": [
+   "had",
+   "so many",
+   "students",
+   "attended",
+   "a debate"
+  ],
+  "extra": "did",
+  "ex": "После Never before в начале — инверсия: had so many students attended. Did не сочетается с причастием attended."
+ },
+ {
+  "id": "W-BAS-C-178",
+  "level": "C",
+  "focus": "Самостоятельный причастный оборот",
+  "a": "Did the outdoor graduation ceremony go ahead?",
+  "parts": [
+   null,
+   null,
+   null,
+   ", the ceremony",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "The weather",
+   "being",
+   "so bad",
+   "was",
+   "moved",
+   "indoors"
+  ],
+  "extra": "been",
+  "ex": "Самостоятельный оборот с причастием: The weather being so bad, … (= Because the weather was so bad). Форма been без having не может образовать такой оборот."
+ },
+ {
+  "id": "W-BAS-C-179",
+  "level": "C",
+  "focus": "Demand that + сослагательное",
+  "a": "Why were students protesting outside the office?",
+  "parts": [
+   "They",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "demanded",
+   "that",
+   "the fee",
+   "be",
+   "reduced"
+  ],
+  "extra": "to be",
+  "ex": "После demand that — сослагательное наклонение: that the fee be reduced. To be после подлежащего the fee неверно."
+ },
+ {
+  "id": "W-BAS-C-180",
+  "level": "C",
+  "focus": "Безличный пассив: It has been suggested that",
+  "a": "Has anyone proposed changing the library hours?",
+  "parts": [
+   "Yes. It",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "open earlier."
+  ],
+  "slots": [
+   "has",
+   "been",
+   "suggested",
+   "that",
+   "the library"
+  ],
+  "extra": "is",
+  "ex": "Безличный пассив в Present Perfect — It has been suggested that…. Is не сочетается ни с been, ни с has."
+ },
+ {
+  "id": "W-BAS-C-181",
+  "level": "C",
+  "focus": "All I did was + инфинитив",
+  "a": "Why is the professor annoyed with you?",
+  "parts": [
+   "All",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "the deadline."
+  ],
+  "slots": [
+   "I",
+   "did",
+   "was",
+   "ask a question",
+   "about"
+  ],
+  "extra": "asked",
+  "ex": "В конструкции All I did was … после was идёт инфинитив без to: was ask. Форма asked здесь неверна."
+ },
+ {
+  "id": "W-BAS-C-182",
+  "level": "C",
+  "focus": "Инверсия: Had I known",
+  "a": "Did you know the exam had been moved?",
+  "parts": [
+   "No.",
+   null,
+   null,
+   null,
+   "earlier, I",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "Had",
+   "I",
+   "known",
+   "would have",
+   "prepared",
+   "differently"
+  ],
+  "extra": "If",
+  "ex": "Условие третьего типа без if: Had I known earlier = If I had known earlier. Если поставить If, пропадёт had, и форма known останется без вспомогательного глагола."
+ },
+ {
+  "id": "W-BAS-C-183",
+  "level": "C",
+  "focus": "By which time",
+  "a": "When will the new library open?",
+  "parts": [
+   "In May,",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "for the summer."
+  ],
+  "slots": [
+   "by which",
+   "time",
+   "most students",
+   "will have",
+   "left"
+  ],
+  "extra": "when",
+  "ex": "By which time = «к тому времени». When не сочетается с time в этой конструкции."
+ },
+ {
+  "id": "W-BAS-C-184",
+  "level": "C",
+  "focus": "Future Perfect",
+  "a": "Will the renovation be done by September?",
+  "parts": [
+   "Yes, the builders",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "will",
+   "have",
+   "finished",
+   "by",
+   "the end of August"
+  ],
+  "extra": "has",
+  "ex": "Действие завершится к моменту в будущем — Future Perfect: will have finished. После will нельзя ставить has."
+ },
+ {
+  "id": "W-BAS-C-185",
+  "level": "C",
+  "focus": "Прилагательное + as + it may seem",
+  "a": "Does the old paper-based method really work better?",
+  "parts": [
+   "Yes.",
+   null,
+   null,
+   null,
+   null,
+   null,
+   ", students remember more that way."
+  ],
+  "slots": [
+   "Strange",
+   "as",
+   "it",
+   "may",
+   "seem"
+  ],
+  "extra": "so",
+  "ex": "Уступительная конструкция Strange as it may seem = «как ни странно». So в этой конструкции не употребляется."
+ },
+ {
+  "id": "W-BAS-C-186",
+  "level": "C",
+  "focus": "However much",
+  "a": "Should I buy the most expensive laptop?",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   ", make sure",
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "However",
+   "much",
+   "it",
+   "costs",
+   "it",
+   "has",
+   "a good battery"
+  ],
+  "extra": "Whatever",
+  "ex": "«Сколько бы ни стоил» — However much it costs. Whatever не сочетается с much."
  }
 ]
