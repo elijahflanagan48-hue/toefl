@@ -41604,5 +41604,2285 @@
   "qtypes": [
    "Choose a Response"
   ]
+ },
+ {
+  "id": "L-LCR-A-327",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-327",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-327.mp3",
+  "voices": "Woman = TOEFL UK-F2",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "What do you usually do on weekends?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, weekends are fun.",
+     "I visit my grandparents.",
+     "At the end of the month.",
+     "The park is open now."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — *Yes* не к «what»\n- C — время не то\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-328",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-328",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-328.mp3",
+  "voices": "Man = TOEFL CA-M2",
+  "words": 5,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Are you free on Saturday?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I freed the bird yesterday.",
+     "Saturday is after Friday.",
+     "The free tickets are gone.",
+     "Yes, what do you have in mind?"
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — путает «free»\n- B — не отвечает на вопрос\n- C — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-329",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-329",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-329.mp3",
+  "voices": "Man = TOEFL AU-M2",
+  "words": 4,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Do you speak Spanish?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "A little. I am still learning.",
+     "I spoke to him this morning.",
+     "It is spoken in Mexico.",
+     "Spanish food is very good."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — путает «speak»\n- C — не отвечает на вопрос\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-331",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-331",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-331.mp3",
+  "voices": "Man = TOEFL UK-M",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "How do you get to work?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I take the subway every morning.",
+     "It takes about forty minutes.",
+     "Yes, I work in an office.",
+     "At the corner of Main Street."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — это «how long»\n- C — *Yes* не к «how»\n- D — это «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-333",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-333",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-333.mp3",
+  "voices": "Woman = TOEFL US-F2",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Is this your first visit here?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The first bus is at six.",
+     "Here is a very nice city.",
+     "I visited my aunt there.",
+     "No, I came here last summer."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — не отвечает на вопрос\n- B — не по смыслу\n- C — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-334",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-334",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-334.mp3",
+  "voices": "Man = TOEFL CA-M",
+  "words": 5,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "How old is your brother?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "He is very tall and strong.",
+     "He is fifteen years old.",
+     "Yes, he is my brother.",
+     "He was born in the summer."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — описание, а не возраст\n- C — *Yes* не к «how old»\n- D — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-336",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-336",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-336.mp3",
+  "voices": "Man = TOEFL CA-M2",
+  "words": 5,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Is the soup hot enough?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I made it this morning.",
+     "Yes, it is perfect, thanks.",
+     "It has carrots and onions.",
+     "The bowl is on the shelf."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не отвечает на вопрос\n- C — описание, а не ответ\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-339",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-339",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-339.mp3",
+  "voices": "Woman = TOEFL UK-F2",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "How do you spell your last name?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It is a very old name.",
+     "It is S-M-I-T-H.",
+     "Yes, I know that word.",
+     "I wrote it on the form."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не про написание\n- C — *Yes* не к «how»\n- D — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-340",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-340",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-340.mp3",
+  "voices": "Woman = TOEFL CA-F",
+  "words": 4,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "When is your birthday?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I am twenty years old.",
+     "Yes, it is a nice cake.",
+     "In March, on the tenth.",
+     "At my house, with friends."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — это «how old»\n- B — *Yes* не к «when»\n- D — это «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-341",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-341",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-341.mp3",
+  "voices": "Woman = TOEFL US-F",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Where did you put my umbrella?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It is blue and very big.",
+     "I bought it last Monday.",
+     "Yes, I need an umbrella.",
+     "It is behind the door."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — описание, а не место\n- B — время не то\n- C — *Yes* не к «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-348",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-348",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-348.mp3",
+  "voices": "Woman = TOEFL CA-F2",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Who called you a minute ago?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I called her back.",
+     "At about four o'clock.",
+     "It was a long minute.",
+     "It was my mother."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — *Yes* не к «who»\n- B — это «when»\n- C — путает «minute»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-349",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-349",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-349.mp3",
+  "voices": "Man = TOEFL US-M",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Can I use your computer for a minute?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It is a very new computer.",
+     "Of course. Just log in here.",
+     "Yes, I used it yesterday.",
+     "A minute has sixty seconds."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не реакция на просьбу\n- C — время не то\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-353",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-353",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-353.mp3",
+  "voices": "Man = TOEFL AU-M3",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "How much sugar do you want?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I like it sweet.",
+     "It is in the cupboard.",
+     "Just one spoon, please.",
+     "I bought it at the store."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — *Yes* не к «how much»\n- B — это «where»\n- D — время и действие не те"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-356",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-356",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-356.mp3",
+  "voices": "Woman = TOEFL UK-F2",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "What is the weather like today?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It is cloudy, but not cold.",
+     "I like it in the summer.",
+     "Yes, today is Tuesday.",
+     "About three hours from here."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — не отвечает на вопрос\n- C — *Yes* не к «what»\n- D — это «how far»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-358",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-358",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-358.mp3",
+  "voices": "Woman = TOEFL AU-F2",
+  "words": 5,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Which pizza do you want?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I want to eat it now.",
+     "I ate pizza here last night.",
+     "It costs about ten dollars.",
+     "The one with mushrooms, please."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — *Yes* не к «which»\n- B — время не то\n- C — это «how much»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-363",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-363",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-363.mp3",
+  "voices": "Woman = TOEFL UK-F3",
+  "words": 5,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Why is the store closed?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It closes at nine tonight.",
+     "Yes, the store is big.",
+     "Because today is a holiday.",
+     "At the end of Main Street."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — это «when»\n- B — *Yes* не к «why»\n- D — это «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-364",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-364",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-364.mp3",
+  "voices": "Man = TOEFL CA-M",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Could you open the window, please?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The window is made of glass.",
+     "Yes, I opened it before.",
+     "It is on the left wall.",
+     "Sure. It is a bit warm in here."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — не реакция на просьбу\n- B — время не то\n- C — это «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-366",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-366",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-366.mp3",
+  "voices": "Woman = TOEFL US-F2",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Do you have any plans for tonight?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Not really. Maybe watch a movie.",
+     "Yes, the plan is very long.",
+     "I planned it last year.",
+     "Tonight is a big night."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — не по смыслу\n- C — время не то\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-381",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-381",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-381.mp3",
+  "voices": "Man = TOEFL UK-M",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Do you like your new apartment?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The rent is due on Friday.",
+     "Yes, it is bright and quiet.",
+     "I moved in last month.",
+     "It is near the river."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не отвечает на вопрос\n- C — время не то\n- D — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-A-383",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "A",
+  "short": "LCR-383",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-383.mp3",
+  "voices": "Man = TOEFL US-M",
+  "words": 4,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "What are you reading?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I read it at night.",
+     "A book about space travel.",
+     "Yes, I read every day.",
+     "The library is closed."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — время не то\n- C — *Yes* не к «what»\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-332",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-332",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-332.mp3",
+  "voices": "Man = TOEFL AU-M3",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "What did you think of the lecture?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It starts at ten in the large hall.",
+     "Yes, I thought about it on the way home.",
+     "Interesting, but a bit too fast for me.",
+     "The lecture hall has seats for two hundred."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — это «when»\n- B — *Yes* не к «what»\n- D — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-342",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-342",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-342.mp3",
+  "voices": "Man = TOEFL AU-M3",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Could you tell me where room 204 is?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It's on the second floor, past the stairs.",
+     "Yes, the room is very large and bright.",
+     "I will be in room 204 at noon today.",
+     "It was open until four o'clock yesterday."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — *Yes* не к «where»\n- C — не отвечает на вопрос\n- D — время не то"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-344",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-344",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-344.mp3",
+  "voices": "Woman = TOEFL UK-F",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I forgot to submit my form on time."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "You should email the office right away.",
+     "Yes, the form was on the desk there.",
+     "The time on the clock was very late.",
+     "I submitted two forms last week for him."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — не реакция на проблему\n- C — не по смыслу\n- D — время не то"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-345",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-345",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-345.mp3",
+  "voices": "Woman = TOEFL AU-F",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Is this cafe always so crowded at lunchtime?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the lunch was very good yesterday.",
+     "Pretty much. Let me find us a table.",
+     "This cafe sells coffee, tea, and cake.",
+     "I eat lunch at noon every single day."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не по смыслу\n- C — не отвечает на вопрос\n- D — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-346",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-346",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-346.mp3",
+  "voices": "Woman = TOEFL CA-F",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I'm thinking about joining the swim team."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I swam in the lake with my cousins.",
+     "The pool opens at seven on weekdays.",
+     "Yes, the team thinks about it a lot.",
+     "That sounds fun. Have you tried out yet?"
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — время не то\n- B — это «when»\n- C — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-350",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-350",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-350.mp3",
+  "voices": "Woman = TOEFL AU-F2",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "How did you like the museum?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It was great. The paintings were amazing.",
+     "It is open from nine until five daily.",
+     "Yes, we liked going there by train.",
+     "The museum is on the other side of town."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — это «when»\n- C — *Yes* не к «how»\n- D — это «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-351",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-351",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-351.mp3",
+  "voices": "Man = TOEFL CA-M2",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Do you know who is giving the talk tonight?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I talked to him this afternoon.",
+     "The talk starts at seven in the main hall.",
+     "I gave my notes to him last week.",
+     "I think it's a visiting professor."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — *Yes* не к «who»\n- B — это «when»\n- C — время не то"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-354",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-354",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-354.mp3",
+  "voices": "Woman = TOEFL US-F2",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Do you want me to wait for you?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I waited for the train this morning.",
+     "No, go ahead. I'll catch up in a minute.",
+     "The wait was about twenty minutes yesterday.",
+     "I wanted a window seat on the train."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — время не то\n- C — время не то\n- D — путает «want»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-355",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-355",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-355.mp3",
+  "voices": "Man = TOEFL US-M",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "I'd like to change my seat, if that's possible."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the seat is possible to change.",
+     "I changed my shirt after the game today.",
+     "Sure. There's an empty one by the window.",
+     "The window is open because it is warm."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — не по смыслу\n- B — путает «change»\n- D — не реакция на просьбу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-357",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-357",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-357.mp3",
+  "voices": "Woman = TOEFL CA-F2",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Where should we meet before the concert?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The concert starts at eight tonight, I think.",
+     "How about in front of the main entrance?",
+     "Yes, we met them at the concert before.",
+     "We should buy tickets as soon as possible."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — это «when»\n- C — *Yes* не к «where»\n- D — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-360",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-360",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-360.mp3",
+  "voices": "Man = TOEFL AU-M3",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Have you decided which class to drop?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I dropped my phone in class today.",
+     "The classes begin at eight every morning.",
+     "Not yet. I'm still comparing the schedules.",
+     "I decided to stay home yesterday afternoon."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — путает «drop»\n- B — это «when»\n- D — время не то"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-361",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-361",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-361.mp3",
+  "voices": "Man = TOEFL CA-M2",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "I haven't heard back from the landlord yet."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I heard the landlord on the phone.",
+     "The landlord lives in a house downtown.",
+     "I have not heard that story before today.",
+     "Maybe you should call him again tomorrow."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — не по смыслу\n- B — не отвечает на реплику\n- C — путает «heard»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-369",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-369",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-369.mp3",
+  "voices": "Man = TOEFL US-M2",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Would you like to split an appetizer?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The restaurant opens at noon.",
+     "Sure. What do you feel like having?",
+     "I like the appetizer menu a lot.",
+     "I shared my lunch yesterday."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не реакция на предложение\n- C — не отвечает на вопрос\n- D — время не то"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-370",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-370",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-370.mp3",
+  "voices": "Man = TOEFL CA-M",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Would you mind turning down the music?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Oh, sorry. I didn't realize it was loud.",
+     "The music class meets on Tuesdays and Thursdays.",
+     "I minded the store while he was away.",
+     "The concert is downtown on Friday night."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — не реакция на просьбу\n- C — путает «mind»\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-372",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-372",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-372.mp3",
+  "voices": "Woman = TOEFL CA-F",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Why did you move to this neighborhood?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I moved my furniture there on Saturday.",
+     "Yes, the neighborhood has many nice shops.",
+     "It's close to campus, and the rent is low.",
+     "It takes me about ten minutes to get home."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — время не то\n- B — *Yes* не к «why»\n- D — это «how long»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-378",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-378",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-378.mp3",
+  "voices": "Woman = TOEFL UK-F",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I'm sorry I'm late. My alarm didn't go off."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the alarm was very loud this morning.",
+     "No worries. We've only just started.",
+     "I was late to the meeting yesterday.",
+     "The alarm clock is on the table."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не реакция на извинение\n- C — время не то\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-379",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-379",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-379.mp3",
+  "voices": "Woman = TOEFL US-F",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Did the professor return our essays yet?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Not yet. She said maybe on Thursday.",
+     "Yes, the essays are very long.",
+     "I returned the book on Monday.",
+     "The professor teaches in room six."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — *Yes* не к смыслу\n- C — время не то\n- D — это «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-382",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-382",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-382.mp3",
+  "voices": "Woman = TOEFL CA-F",
+  "words": 6,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "The bus was packed this morning."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "I packed my bag before breakfast today.",
+     "Yes, the morning was very early for me.",
+     "The bus stop is behind the bank downtown.",
+     "Tell me about it. I had to stand the whole way."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — путает «packed»\n- B — не по смыслу\n- C — это «where»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-385",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-385",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-385.mp3",
+  "voices": "Man = TOEFL CA-M",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "I can't hear the speaker in the back."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The back door is open now.",
+     "I heard that talk last year.",
+     "Yes, speakers are very loud.",
+     "Let's move closer to the front."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — не реакция на проблему\n- B — время не то\n- C — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-B-386",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "B",
+  "short": "LCR-386",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-386.mp3",
+  "voices": "Man = TOEFL AU-M2",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "I'm having trouble logging in to the system."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Try resetting your password. That usually works.",
+     "Yes, the system works every day for me.",
+     "I logged my hours into the book yesterday.",
+     "The trouble started when I arrived at school."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — не реакция на проблему\n- C — время не то\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-330",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-330",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-330.mp3",
+  "voices": "Man = TOEFL US-M2",
+  "words": 10,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Just so you know, the instructor is strict about attendance."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the instructor knows me just so well.",
+     "I attended the first lecture of the strict course.",
+     "Thanks for the warning. I'll make sure to be there.",
+     "The attendance sheet is on the table by the door."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — не по смыслу\n- B — время не то\n- D — не реакция на реплику"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-335",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-335",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-335.mp3",
+  "voices": "Man = TOEFL AU-M",
+  "words": 8,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "I could use a hand moving this desk."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Sure. Let's lift it together on three.",
+     "Yes, the hand on the desk is very big.",
+     "I used a desk in the study room last week.",
+     "The desk is by the window in my small room."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — путает «hand»\n- C — время не то\n- D — не реакция на просьбу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-337",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-337",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-337.mp3",
+  "voices": "Woman = TOEFL UK-F",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Do you reckon the professor will curve the grades?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the curve in the road was sharp.",
+     "The grades are posted on the website this afternoon.",
+     "I doubt it. She never has in the past.",
+     "The professor reckons that the lecture was short."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — путает «curve»\n- B — не отвечает на вопрос\n- D — путает «reckon»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-338",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-338",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-338.mp3",
+  "voices": "Man = TOEFL US-M",
+  "words": 12,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Do you think I should take the early or the late shift?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I think the shift key is broken.",
+     "I took the early train to work on Monday.",
+     "The late shift begins after the evening news.",
+     "It depends on whether you're a morning person."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — *Yes* не к «or»\n- B — время не то\n- C — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-343",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-343",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-343.mp3",
+  "voices": "Man = TOEFL US-M2",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "I hear the registrar's office is understaffed this week."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I heard the office was a staff.",
+     "The registrar will see you at noon on Friday.",
+     "That explains why the line went out the door.",
+     "The office has moved to the building next door."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — не по смыслу\n- B — не отвечает на реплику\n- D — не отвечает на реплику"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-347",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-347",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-347.mp3",
+  "voices": "Woman = TOEFL UK-F2",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I'm not sure this essay makes sense."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the essay was sensible and quite short.",
+     "I made sense of the numbers last week.",
+     "Let me read it. I'll tell you what I think.",
+     "The essay is due after the winter break."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — не по смыслу\n- B — время не то\n- D — не реакция на реплику"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-352",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-352",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-352.mp3",
+  "voices": "Man = TOEFL UK-M",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "He said he'd call, but I haven't heard anything."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Maybe his phone died. Give it a little more time.",
+     "Yes, he calls me every day after the class.",
+     "I have not heard that song on the radio.",
+     "He said the call center opens at eight in the morning."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — не по смыслу\n- C — путает «heard»\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-359",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-359",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-359.mp3",
+  "voices": "Man = TOEFL UK-M2",
+  "words": 10,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "I'd appreciate it if you could keep the noise down."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I appreciate the noise very much today.",
+     "Of course. We'll be quieter from now on.",
+     "The noise from the street is very loud at night.",
+     "I kept my notes down in the basement."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не по смыслу\n- C — не реакция на просьбу\n- D — путает «keep down»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-362",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-362",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-362.mp3",
+  "voices": "Woman = TOEFL US-F",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I was supposed to meet my advisor at three."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "It's almost four. Maybe you should call her.",
+     "Yes, the advisor supposed it was necessary.",
+     "My three classes meet on Monday and Friday.",
+     "I advise you to meet her in the afternoon."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — путает «supposed»\n- C — путает «three»\n- D — не реакция на реплику"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-365",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-365",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-365.mp3",
+  "voices": "Woman = TOEFL AU-F",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "Could you point me toward the financial aid office?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I pointed at the sign for you yesterday.",
+     "It's down the hall, on the right side.",
+     "The financial report is due on the fifteenth.",
+     "The aid workers are very kind and helpful there."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — путает «point»\n- C — не отвечает на вопрос\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-367",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-367",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-367.mp3",
+  "voices": "Woman = TOEFL UK-F2",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I'm worried that I won't pass the chemistry final."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the chemistry lab passes through that room.",
+     "I passed the final building on my way here.",
+     "The final exam starts at nine on December tenth.",
+     "Have you thought about joining a study group?"
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — путает «pass»\n- B — путает «final»\n- C — не реакция на проблему"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-368",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-368",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-368.mp3",
+  "voices": "Man = TOEFL AU-M3",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Doesn't the library close early on Fridays?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "The library has a new reading room upstairs.",
+     "It was a Friday when I borrowed that book.",
+     "Yes, at five. I'd better hurry then.",
+     "Early birds usually catch the first bus downtown."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — не отвечает на вопрос\n- B — время не то\n- D — путает «early»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-371",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-371",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-371.mp3",
+  "voices": "Woman = TOEFL UK-F",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "What are the odds of getting a single room?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the rooms are very odd and small.",
+     "I got a letter from the housing office.",
+     "The single bed is next to the window there.",
+     "Pretty slim, unless you apply early."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — путает «odds»\n- B — не отвечает на вопрос\n- C — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-373",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-373",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-373.mp3",
+  "voices": "Woman = TOEFL US-F2",
+  "words": 10,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "How did you manage to finish the whole report overnight?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Lots of coffee and a very quiet room.",
+     "The report was finished in the evening yesterday.",
+     "Yes, I managed to find the report this morning.",
+     "It took the whole night to arrive on time."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — время не то\n- C — *Yes* не к «how»\n- D — путает «overnight»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-374",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-374",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-374.mp3",
+  "voices": "Woman = TOEFL AU-F",
+  "words": 7,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "It's a shame the workshop got canceled."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the shame was on the workshop table.",
+     "I know. I was really looking forward to it.",
+     "The workshop starts on Tuesday at noon again.",
+     "I canceled my cable subscription last month, too."
+    ]
+   }
+  ],
+  "key": [
+   1
+  ],
+  "explain": [
+   "- A — не по смыслу\n- C — время и смысл не те\n- D — путает «cancel»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-375",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-375",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-375.mp3",
+  "voices": "Man = TOEFL US-M2",
+  "words": 11,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Would you happen to know if the bookstore sells used textbooks?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I sold my old books for a fair price.",
+     "The textbooks in my bag are very heavy today.",
+     "I believe so. Check the section near the back.",
+     "The bookstore opens on Monday at nine sharp."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — путает «sells»\n- B — не отвечает на вопрос\n- D — это «when»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-376",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-376",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-376.mp3",
+  "voices": "Woman = TOEFL AU-F2",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I wasn't aware that parking was free after six."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Neither was I. That's good to know.",
+     "I parked near the gym after six o'clock.",
+     "The free parking sign is on the east side.",
+     "Awareness of rules is important in a city."
+    ]
+   }
+  ],
+  "key": [
+   0
+  ],
+  "explain": [
+   "- B — время и смысл не те\n- C — это «where»\n- D — не по смыслу"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-377",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-377",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-377.mp3",
+  "voices": "Man = TOEFL CA-M2",
+  "words": 9,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Were you aware that the deadline had been extended?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, the extension cord is in the drawer.",
+     "The extended family arrives on Friday evening.",
+     "The deadline for rent is the first of the month.",
+     "No, nobody told me. That's a relief."
+    ]
+   }
+  ],
+  "key": [
+   3
+  ],
+  "explain": [
+   "- A — путает «extend»\n- B — путает «extended»\n- C — не отвечает на вопрос"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-380",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-380",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-380.mp3",
+  "voices": "Man = TOEFL AU-M3",
+  "words": 11,
+  "transcript": [
+   {
+    "who": "Man",
+    "text": "Why on earth would they schedule the exam on a Sunday?"
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, they scheduled it on Monday last week.",
+     "The exam hall is on the first floor of the building.",
+     "Maybe it was the only day the hall was free.",
+     "On earth there are many days, including Sunday."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — *Yes* не к «why»\n- B — это «where»\n- D — путает «earth»"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
+ },
+ {
+  "id": "L-LCR-C-384",
+  "type": "LCR",
+  "task": "lcr",
+  "level": "C",
+  "short": "LCR-384",
+  "status": "active",
+  "test": null,
+  "audio": "audio/L/LCR-384.mp3",
+  "voices": "Woman = TOEFL UK-F2",
+  "words": 11,
+  "transcript": [
+   {
+    "who": "Woman",
+    "text": "I can't make up my mind about which dorm to choose."
+   }
+  ],
+  "qs": [
+   {
+    "stem": "Choose the best response.",
+    "opts": [
+     "Yes, I made up a story about the dorm.",
+     "The dorms are on opposite sides of the campus.",
+     "Why not visit both before you decide?",
+     "I chose the cheaper one for my cousin last year."
+    ]
+   }
+  ],
+  "key": [
+   2
+  ],
+  "explain": [
+   "- A — путает «make up»\n- B — не реакция на проблему\n- D — время не то"
+  ],
+  "qtypes": [
+   "Choose a Response"
+  ]
  }
 ]
