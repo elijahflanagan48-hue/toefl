@@ -3,6 +3,8 @@ import * as src from '../data/source.js';
 import { isLive } from '../lib/api.js';
 import { SEC, esc, plural } from '../lib/util.js';
 import { hdr, on } from '../lib/ui.js';
+import { ic } from '../lib/icons.js';
+import { band } from '../lib/util.js';
 import { docHtml } from './practice.js';
 
 const NAMES = { lcr: 'Listen and Choose a Response', lco: 'Listen to a Conversation', lan: 'Listen to an Announcement', lat: 'Listen to an Academic Talk' };
@@ -110,6 +112,82 @@ on('log-more', async el => {
     const d = await src.studentLog(el.dataset.sid, { ...JSON.parse(el.dataset.f), offset: el.dataset.off });
     document.getElementById('lglist').insertAdjacentHTML('beforeend', d.groups.map(group).join(''));
     el.dataset.off = Number(el.dataset.off) + d.groups.length;
+    if (d.more) el.disabled = false; else el.closest('.row-btns').remove();
+  } catch { el.disabled = false; }
+});
+
+
+/* ---------------- history: everything the student has done, with the teacher's checks, searchable ---------------- */
+const HTABS = [['all', 'Все'], ['graded', 'Проверено'], ['pending', 'Ждут проверки'], ['auto', 'Тренировки и пробники']];
+const monthOf = ms => new Date(ms).toLocaleDateString('ru-RU', { month: 'long', year: 'numeric' }).replace(/\s*г\.?$/, '');
+const dayOf = ms => new Date(ms).toLocaleString('ru-RU', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+
+function histRow(r, sid) {
+  const sec = SEC[r.section];
+  const sq = `<span class="sq">${sec ? ic(sec.ic, 19) : ic('trend', 19)}</span>`;
+  if (r.type === 'sub') {
+    const done = r.status === 'graded';
+    const who = done ? (r.mine ? 'проверено вами' : r.rater ? 'проверил(а) ' + esc(r.rater) : 'проверено') : '';
+    return `<a class="row c${r.section}" href="#/t/review/${r.id}">${sq}
+      <div class="t"><div class="nm">${esc(src.TASK_NAMES[r.task] || r.task)}${r.title ? ` <span class="mut">· ${esc(r.title)}</span>` : ''}</div>
+        <div class="mt">${dayOf(r.sent_at)}${r.words ? ` · ${r.words} ${plural(r.words, 'слово', 'слова', 'слов')}` : ''}${r.assignment ? ` · «${esc(r.assignment)}»` : ''}${done ? ` · ${who}${r.rated_at ? ', ' + dayOf(r.rated_at) : ''}` : ''}</div>
+        ${done && r.comment ? `<div class="mt hcm">«${esc(r.comment)}»</div>` : ''}</div>
+      <div class="end">${done ? `<b class="serif">${band(r.score)}</b>` : '<span class="chip warn">ждёт проверки</span>'}${ic('right', 18)}</div></a>`;
+  }
+  const what = r.kind === 'mock' ? `Пробник ${esc(String(r.task || '').replace(/^T/, ''))}` : `${KIND[r.kind] || r.kind}${r.section ? ' · ' + (SEC[r.section]?.name || '') : ''}${r.task ? ' · ' + esc(src.TASK_NAMES[r.task] || NAMES[r.task] || r.task) : ''}`;
+  const bands = ['R', 'L', 'W', 'S'].filter(k => r.bands?.[k] != null).map(k => `${k} ${band(r.bands[k])}`).join(' · ');
+  return `<a class="row c${r.section || ''}" href="#/t/student/${sid}/attempt/${r.id}">${sq}
+    <div class="t"><div class="nm">${what}</div><div class="mt">${dayOf(r.at)}${r.mode ? ' · ' + (MODE[r.mode] || r.mode) : ''}${r.assignment ? ` · «${esc(r.assignment)}»` : ''}</div></div>
+    <div class="end">${r.n ? `<span class="chip ${r.got === r.n ? 'ok' : r.got === 0 ? 'bad' : 'warn'}">${r.got} из ${r.n}</span>` : bands ? `<span class="mut sm">${bands}</span>` : ''}${ic('right', 18)}</div></a>`;
+}
+/** rows + month headings; `last` is the month already on screen (for "show more") */
+function histRows(rows, sid, last = '') {
+  let m = last;
+  return rows.map(r => { const h = monthOf(r.at); const head = h !== m ? `<div class="lbl hmon">${esc(h)}</div>` : ''; m = h; return head + histRow(r, sid); }).join('');
+}
+const hlink = (sid, f, sec) => `#/t/student/${sid}/history/${f}${sec && sec !== 'all' ? '/' + sec : ''}`;
+
+/** params: [studentId, 'history', filter?, section?] */
+export async function studentHistory(params) {
+  if (!isLive()) return { title: 'История', html: '<div class="card empty"><b>В демо-режиме история недоступна</b></div>' };
+  const [sid, , f0, s0] = params;
+  const filter = HTABS.some(([k]) => k === f0) ? f0 : 'all', section = ['R', 'L', 'W', 'S'].includes(s0) ? s0 : '';
+  const d = await src.studentHistory(sid, { filter, section });
+  const tabs = HTABS.map(([k, l]) => `<a class="${filter === k ? 'on' : ''}" href="${hlink(sid, k, section)}">${l}${d.counts[k] != null ? ` <span class="hn">${d.counts[k]}</span>` : ''}</a>`).join('');
+  const secs = [['all', 'Все секции'], ...['R', 'L', 'W', 'S'].map(k => [k, SEC[k].name])].map(([k, l]) => `<a class="${(section || 'all') === k ? 'on' : ''}" href="${hlink(sid, filter, k)}">${l}</a>`).join('');
+  const f = JSON.stringify({ filter, section }).replace(/"/g, '&quot;');
+  return {
+    title: 'История заданий', wide: true,
+    html: `${hdr('Все задания', { back: '#/t/student/' + sid, sub: d.student?.name || '' })}
+    <div class="lgtabs">${tabs}</div>
+    <div class="lgtabs sec">${secs}</div>
+    <div class="hsearch"><input id="hq" type="search" placeholder="Поиск по тексту ученика и по заданию" autocomplete="off" data-sid="${sid}" data-f="${f}"></div>
+    <div id="hlist">${histBody(d, sid, '')}</div>`
+  };
+}
+function histBody(d, sid, last) {
+  if (!d.rows.length) return `<div class="card empty"><b>${d.q ? 'Ничего не найдено' : 'Здесь пока пусто'}</b></div>`;
+  return `<div class="card rows hrows">${histRows(d.rows, sid, last)}</div>${d.more ? `<div class="row-btns" style="justify-content:center;margin-top:12px"><button class="btn" data-act="hist-more" data-off="${d.rows.length}">Показать ещё</button></div>` : ''}`;
+}
+let hT = 0;
+async function hLoad(box, off) {
+  const input = document.getElementById('hq'), f = JSON.parse(input.dataset.f), sid = input.dataset.sid;
+  return { d: await src.studentHistory(sid, { ...f, q: input.value.trim(), offset: off }), sid };
+}
+document.addEventListener('input', e => {
+  if (e.target.id !== 'hq') return;
+  clearTimeout(hT);
+  hT = setTimeout(async () => {
+    try { const { d, sid } = await hLoad(null, 0); const box = document.getElementById('hlist'); if (box) box.innerHTML = histBody(d, sid, ''); } catch (err) { /* keep what is shown */ }
+  }, 300);
+});
+on('hist-more', async el => {
+  el.disabled = true;
+  try {
+    const { d, sid } = await hLoad(null, Number(el.dataset.off));
+    const rows = document.querySelector('#hlist .hrows'), lastHead = [...rows.querySelectorAll('.hmon')].pop()?.textContent || '';
+    rows.insertAdjacentHTML('beforeend', histRows(d.rows, sid, lastHead));
+    el.dataset.off = Number(el.dataset.off) + d.rows.length;
     if (d.more) el.disabled = false; else el.closest('.row-btns').remove();
   } catch { el.disabled = false; }
 });

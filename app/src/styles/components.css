@@ -254,3 +254,12 @@ a.qb svg{color:var(--mut,#8a93a6)}
 .note.resume .mt{color:inherit;opacity:.85}
 .note.resume .go{flex:none;font-weight:650;font-size:14px;background:rgba(255,255,255,.2);border-radius:999px;padding:7px 13px}
 .note.resume .ic{flex:none;width:36px;height:36px;margin-right:6px;font-size:22px;line-height:1;color:inherit;opacity:.7;background:none;border:0}
+
+/* student history */
+.lgtabs a .hn{opacity:.6;font-weight:500;margin-left:3px}
+.lgtabs a.on .hn{opacity:.85}
+.lgtabs.sec{margin-top:-6px}.lgtabs.sec a{font-weight:500;font-size:12.5px;padding:4px 11px}
+.hsearch{margin:0 0 14px}.hsearch input{width:100%;box-sizing:border-box;padding:11px 14px;border-radius:12px;border:1px solid var(--line,rgba(0,0,0,.14));background:var(--card,#fff);color:inherit;font:inherit}
+.hmon{margin:16px 4px 6px;text-transform:capitalize}.hrows .hmon:first-child{margin-top:4px}
+.hcm{font-style:italic;opacity:.8;margin-top:2px}
+.histbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}

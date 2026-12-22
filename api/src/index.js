@@ -415,6 +415,59 @@ on('GET', '/teacher/students/:id/log', async ({ env, user, params, url }) => {
   return { student: st, filter: { attempt: attempt ? Number(attempt) : null, section, task, qtype }, groups, subs, more: pairs.length === limit };
 });
 
+/** one list with everything the student has done, newest first: Writing / Speaking works (with the teacher's check) and finished trainings (checked automatically).
+ *  ?filter=all|graded|pending|auto  ?section=R|L|W|S  ?q=text (searches the student's text and the task prompt)  ?limit=&offset= */
+on('GET', '/teacher/students/:id/history', async ({ env, user, params, url }) => {
+  requireTeacher(user);
+  const sid = Number(params.id);
+  if (!(await canSeeStudent(env, user, sid))) throw notFound();
+  const q = url.searchParams;
+  const filter = ['graded', 'pending', 'auto'].includes(q.get('filter')) ? q.get('filter') : 'all';
+  const section = ['R', 'L', 'W', 'S'].includes(q.get('section')) ? q.get('section') : null;
+  const text = (q.get('q') || '').trim().slice(0, 80);
+  const limit = Math.min(60, Math.max(1, Number(q.get('limit')) || 30)), offset = Math.max(0, Number(q.get('offset')) || 0);
+  const need = offset + limit + 1;
+
+  const subSql = (extra, ...b) => `SELECT s.id, s.section, s.task, s.prompt, s.words, s.status, s.assignment_id, COALESCE(s.submitted_at, s.created_at) AS sent_at,
+      r.score, r.comment, r.created_at AS rated_at, r.rater_id, ru.name AS rater, ag.title AS assignment
+    FROM submissions s
+    LEFT JOIN ratings r ON r.id = (SELECT id FROM ratings WHERE submission_id = s.id AND is_final = 1 ORDER BY created_at DESC LIMIT 1)
+    LEFT JOIN users ru ON ru.id = r.rater_id LEFT JOIN assignments ag ON ag.id = s.assignment_id
+    WHERE s.user_id = ? AND s.status != 'draft'${extra}`;
+  const subWhere = [], sb = [];
+  if (section) { subWhere.push('s.section = ?'); sb.push(section); }
+  if (text) { subWhere.push('(s.text LIKE ? OR s.prompt LIKE ? OR s.task LIKE ?)'); sb.push(`%${text}%`, `%${text}%`, `%${text}%`); }
+  const subStatus = filter === 'graded' ? ` AND s.status = 'graded'` : filter === 'pending' ? ` AND s.status = 'pending'` : '';
+  const wantSubs = filter !== 'auto' && (!section || section === 'W' || section === 'S');
+  const wantAtt = (filter === 'all' || filter === 'auto') && !text;
+
+  const subs = wantSubs ? await all(env, subSql(subStatus + (subWhere.length ? ' AND ' + subWhere.join(' AND ') : '')) + ` ORDER BY ${filter === 'graded' ? 'COALESCE(r.created_at, 0)' : 'sent_at'} DESC LIMIT ?`, sid, ...sb, need) : [];
+  let atts = [];
+  if (wantAtt) {
+    atts = await all(env, `SELECT a.id, a.kind, a.mode, a.section, a.task, a.bands, a.finished_at AS sent_at, ag.title AS assignment
+      FROM attempts a LEFT JOIN assignments ag ON ag.id = a.assignment_id
+      WHERE a.user_id = ? AND a.finished_at IS NOT NULL${section ? ' AND a.section = ?' : ''} ORDER BY a.finished_at DESC LIMIT ?`, ...(section ? [sid, section, need] : [sid, need]));
+    if (atts.length) {
+      const ids = atts.map(a => a.id);
+      const cnt = await all(env, `SELECT attempt_id, COUNT(*) AS n, SUM(correct) AS c FROM responses WHERE attempt_id IN (${ids.map(() => '?').join(',')}) AND correct IS NOT NULL GROUP BY attempt_id`, ...ids);
+      const by = Object.fromEntries(cnt.map(c => [c.attempt_id, c]));
+      atts = atts.filter(a => a.kind === 'mock' || by[a.id]?.n).map(a => ({ ...a, bands: parse(a.bands), n: by[a.id]?.n || 0, got: by[a.id]?.c || 0 }));
+    }
+  }
+  const rows = [
+    ...subs.map(r => ({ type: 'sub', id: r.id, section: r.section, task: r.task, title: parse(r.prompt)?.title || parse(r.prompt)?.subject || parse(r.prompt)?.course || '', words: r.words,
+      at: filter === 'graded' && r.rated_at ? r.rated_at : r.sent_at, sent_at: r.sent_at, status: r.status, score: r.score, comment: (r.comment || '').slice(0, 160), rated_at: r.rated_at,
+      rater: r.rater, mine: r.rater_id === user.id, assignment: r.assignment })),
+    ...atts.map(a => ({ type: 'att', id: a.id, kind: a.kind, mode: a.mode, section: a.section, task: a.task, at: a.sent_at, n: a.n, got: a.got, bands: a.bands, assignment: a.assignment }))
+  ].sort((x, y) => y.at - x.at);
+  // tab counters ignore the tab itself but respect the section
+  const cs = await all(env, `SELECT s.status, COUNT(*) AS n FROM submissions s WHERE s.user_id = ? AND s.status != 'draft'${section ? ' AND s.section = ?' : ''} GROUP BY s.status`, ...(section ? [sid, section] : [sid]));
+  const ca = await one(env, `SELECT COUNT(*) AS n FROM attempts a WHERE a.user_id = ? AND a.finished_at IS NOT NULL${section ? ' AND a.section = ?' : ''}`, ...(section ? [sid, section] : [sid]));
+  const cnt = { graded: cs.find(x => x.status === 'graded')?.n || 0, pending: cs.find(x => x.status === 'pending')?.n || 0, auto: ca?.n || 0 };
+  const st = await one(env, 'SELECT id, name FROM users WHERE id = ?', sid);
+  return { student: st, filter, section, q: text, counts: { ...cnt, all: cnt.graded + cnt.pending + cnt.auto }, rows: rows.slice(offset, offset + limit), more: rows.length > offset + limit };
+});
+
 on('POST', '/teacher/students/:id/reset-password', async ({ env, user, params }) => {
   requireTeacher(user);
   const sid = Number(params.id);

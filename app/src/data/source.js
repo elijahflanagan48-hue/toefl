@@ -247,6 +247,10 @@ export async function studentLog(id, f = {}) {
   const q = Object.entries(f).filter(([, v]) => v != null && v !== '').map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
   return get(`/teacher/students/${id}/log${q ? '?' + q : ''}`);
 }
+export async function studentHistory(id, f = {}) {
+  const q = Object.entries(f).filter(([, v]) => v != null && v !== '').map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join('&');
+  return get(`/teacher/students/${id}/history${q ? '?' + q : ''}`);
+}
 export async function assignments() { return isLive() ? (await get('/teacher/assignments')).assignments : []; }
 export const createAssignment = d => post('/teacher/assignments', d);
 export const deleteAssignment = id => api('DELETE', '/teacher/assignments/' + id);

@@ -36,6 +36,7 @@ export async function studentCard(params) {
   const lvlLine = LV.map(([sec, t, nm]) => { const lv = d.stats[sec]?.levels?.[t], n = d.stats[sec]?.tasks?.[t]?.n; return n ? `<span class="lvrow"><span>${nm}</span><b class="chip lvl">${lv}</b></span>` : ''; }).join('');
   const att = d.attempts.filter(a => a.finished_at).slice(0, 8);
   const subs = d.submissions.slice(0, 8);
+  const nGraded = d.submissions.filter(x => x.status === 'graded').length, nPending = d.submissions.filter(x => x.status === 'pending').length;
   return {
     title: st.name, wide: true,
     html: `${hdr(st.name, { back: '#/t/students', sub: [st.group_name, st.email].filter(Boolean).join(' · '), right: `<button class="btn sm pri" data-act="assign" data-sid="${st.id}" aria-label="Назначить">${ic('plus', 16)}<span class="bl"> Назначить</span></button>` })}
@@ -43,6 +44,10 @@ export async function studentCard(params) {
         <span>${f[k] == null ? 'нет данных' : f[k] >= tgt ? '<em class="oktx">цель есть</em>' : `до цели +${band(tgt - f[k])}`}</span></div>`).join('')}
       <div class="kpi hot skpi">${ic('trend', 18)}<b class="serif">${band(ov)}</b><span>${ov == null ? `общий: ${secCount(f)} из 4 секций` : `общий · ${cefr(ov)} · цель ${band(tgt)}`}</span></div></div>
     ${assignedBlock(d.assignments || [], st.id)}
+    <div class="card pad histbar"><div><b>История заданий</b><div class="mut sm">Всё, что ученик выполнил: ваши проверки, работы на проверке, тренировки и пробники. Есть поиск.</div></div>
+      <div class="row-btns"><a class="btn sm pri" href="#/t/student/${st.id}/history/graded">${ic('check', 16)} Проверено${nGraded ? ` · ${nGraded}` : ''}</a>
+        ${nPending ? `<a class="btn sm" href="#/t/student/${st.id}/history/pending">Ждут проверки · ${nPending}</a>` : ''}
+        <a class="btn sm" href="#/t/student/${st.id}/history/all">Все задания</a></div></div>
     <div class="g-two">
       <section><div class="lbl">Слабые типы вопросов</div>
         <div class="card pad weak">${weakR.length || weakW.length ? `${wrows(weakR, 'R')}${wrows(weakW, 'W')}` : '<p class="mut">Пока мало ответов: нужно хотя бы 3 вопроса каждого типа.</p>'}
@@ -50,7 +55,7 @@ export async function studentCard(params) {
             </div></div>
         ${lvlLine ? `<div class="lbl">Текущий уровень заданий</div><div class="card pad lvls">${lvlLine}</div>` : ''}
         <div class="lbl">Последние попытки</div>
-        <a class="btn sm" href="#/t/student/${st.id}/log/all" style="margin-bottom:10px">Все выполненные задания ученика</a>
+        <a class="btn sm" href="#/t/student/${st.id}/log/all" style="margin-bottom:10px">Журнал ответов по вопросам</a>
         ${att.length ? `<div class="card tblwrap"><table class="tbl"><thead><tr><th>Дата</th><th>Что</th><th>Баллы</th></tr></thead><tbody>${att.map(a => `<tr><td>${dateLabel(a.finished_at)}</td>
           <td>${a.kind === 'mock' ? `<a href="#/mock/result/${a.id}"><b>Пробник ${esc((a.task || '').replace(/^T/, ''))}</b></a> · <a href="#/t/student/${st.id}/attempt/${a.id}">ответы</a>` : `<a href="#/t/student/${st.id}/attempt/${a.id}"><b>${KIND[a.kind] || a.kind}</b></a>`}${a.section ? ' · ' + SEC[a.section].name : ''}${a.route?.R ? ` · ${a.route.R === 'upper' ? 'трудный' : 'лёгкий'} модуль 2` : ''}</td>
           <td class="num">${['R', 'L', 'W', 'S'].filter(k => a.bands?.[k] != null).map(k => `${k} ${band(a.bands[k])}`).join(' · ') || '—'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="card empty"><b>Попыток пока нет</b></div>'}
