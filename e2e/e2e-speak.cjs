@@ -88,8 +88,10 @@ const until = async (p, fn, ms = 30000) => { const t = Date.now(); while (Date.n
   await t.goto(APP + '#/t/review/' + intId); await t.waitForTimeout(1500);
   ok((await t.$$('.audio-row')).length === 4, 'teacher sees 4 audio rows');
   ok((await t.textContent('.audios')).includes('?'), 'teacher sees the questions');
-  await t.click('.audio-row audio'); // loads blob on play
-  await t.waitForTimeout(800);
+  // a real press on the play button (Chromium on a computer fires no `play` for a player without a source)
+  const bb = await (await t.$('.audio-row audio')).boundingBox();
+  await t.mouse.click(bb.x + 27, bb.y + bb.height / 2); await t.waitForTimeout(1200);
+  ok(await t.$eval('.audio-row audio', a => a.src.startsWith('blob:') && !a.paused), 'teacher: play button loads and plays the recording');
   for (let i = 0; i < 4; i++) await t.click(`[data-act="mini"][data-i="${i}"][data-n="4"]`);
   await t.click('[data-act="save-score"]'); await t.waitForTimeout(1200);
   await t.goto(APP + '#/t/review/' + lrpId); await t.waitForTimeout(1500);
@@ -107,7 +109,9 @@ const until = async (p, fn, ms = 30000) => { const t = Date.now(); while (Date.n
   await s.goto(APP + intHref); await s.waitForTimeout(1500);
   ok((await s.textContent('.wres')).includes('4'), 'student sees the interview score', await s.textContent('.g-review'));
   ok((await s.$$('audio[data-sub]')).length === 4, 'student has 4 players');
-  await s.click('audio[data-sub]'); await s.waitForTimeout(600);
+  const sb = await (await s.$('audio[data-sub]')).boundingBox();
+  await s.mouse.click(sb.x + 27, sb.y + sb.height / 2); await s.waitForTimeout(1200);
+  ok(await s.$eval('audio[data-sub]', a => a.src.startsWith('blob:')), 'student: play button loads the recording');
   await s.goto(APP + lrpHref); await s.waitForTimeout(1500);
   ok((await s.textContent('.wres')).includes('Хорошо слышно'), 'student sees the teacher comment');
   ok((await s.textContent('.wscore')).includes('4,0'), 'student sees the computed total 4,0');

@@ -1,7 +1,7 @@
 import { RUBRIC, CRIT, PHRASES, critFlat, critHint, markedHtml, notesHtml, selectionOffsets, promptBlock, MK, mkType, applyMark, eraseMarks, trimRange, markQuote } from '../lib/writing.js';
 import { bank, emailWork } from '../data/mock.js';
 import * as src from '../data/source.js';
-import { isLive, audioUrl } from '../lib/api.js';
+import { isLive, lazyAudio } from '../lib/api.js';
 import { ic } from '../lib/icons.js';
 import { band, cefr, overallBand, fullBand, heat, SEC, esc, plural } from '../lib/util.js';
 import { hdr, on, toast, modal } from '../lib/ui.js';
@@ -206,13 +206,7 @@ export async function reviewItem(params) {
       const mb = root.querySelector('#mbody');
       if (mb) bindPaper(root, mb);
       if (!live) return;
-      root.querySelectorAll('audio[data-sub]').forEach(a => {
-        a.addEventListener('play', async function load() {
-          if (a.src) return;
-          a.removeEventListener('play', load);
-          try { a.src = await audioUrl(a.dataset.sub, a.dataset.part); a.play(); } catch (e) { toast(e.message); }
-        });
-      });
+      lazyAudio(root, e => toast(e.message || 'Не удалось загрузить запись'));
     },
     keys(e) {
       if (e.target.closest('textarea,input')) { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) document.querySelector('[data-act="save-score"]').click(); return; }

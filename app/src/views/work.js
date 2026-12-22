@@ -1,7 +1,7 @@
 // Student's view of one submitted Writing task: prompt, own text with the teacher's fragment comments,
 // score on the 0–5 scale with its description, checklist criteria and the overall comment.
 import * as src from '../data/source.js';
-import { isLive, audioUrl } from '../lib/api.js';
+import { isLive, lazyAudio } from '../lib/api.js';
 import { ic } from '../lib/icons.js';
 import { band, esc } from '../lib/util.js';
 import { hdr } from '../lib/ui.js';
@@ -58,13 +58,7 @@ export default async function work(params) {
       <div class="g-review"><div class="work"><div class="card pad prompt">${s.section === 'W' ? promptBlock(s.task, p, { compact: true }) : `<div class="pr-k">${ic('mic', 16)} ${esc(name)}${p?.title ? ' · ' + esc(p.title) : ''}</div>${p?.scenario ? `<p>${esc(p.scenario)}</p>` : ''}`}</div>${paper}</div>${side}</div>
       <div class="row-btns" style="margin-top:16px">${s.section === 'W' ? `<a class="btn pri" href="#/write/${s.task}?mode=timed">${ic('repeat', 16)} Новое задание</a>` : `<a class="btn pri" href="#/speak/${s.task}?mode=timed">${ic('repeat', 16)} Новое задание</a>`}</div>`,
     mount(root) {
-      root.querySelectorAll('audio[data-sub]').forEach(a => {
-        a.addEventListener('play', async function load() {
-          if (a.src) return;
-          a.removeEventListener('play', load);
-          try { a.src = await audioUrl(a.dataset.sub, a.dataset.part); a.play(); } catch (e) { /* no audio */ }
-        });
-      });
+      lazyAudio(root);
     }
   };
 }

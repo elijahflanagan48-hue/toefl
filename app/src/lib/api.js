@@ -117,3 +117,20 @@ export async function audioUrl(subId, part) {
   const r = await api('GET', `/submissions/${subId}/audio/${part}`);
   return URL.createObjectURL(await r.blob());
 }
+
+/* Recordings load on the first press of play. Chromium on a computer fires no `play` event for an <audio controls> that has no source at all
+   (Safari and phones do), so the player starts with a silent placeholder: the press is seen, the real file is fetched with the sign-in and played. */
+const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+export function lazyAudio(root, onError) {
+  root.querySelectorAll('audio[data-sub]').forEach(a => {
+    let ready = false, loading = false;
+    a.src = SILENT;
+    a.addEventListener('play', async () => {
+      if (ready || loading) return;
+      loading = true; a.pause();
+      try { a.src = await audioUrl(a.dataset.sub, a.dataset.part); ready = true; await a.play(); }
+      catch (e) { if (!ready) { a.src = SILENT; onError?.(e); } }
+      finally { loading = false; }
+    });
+  });
+}
