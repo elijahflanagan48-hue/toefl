@@ -2,6 +2,7 @@
 // The session token lives in localStorage (guarded): the API is on another site, so no cookies.
 
 import { pref } from './store.js';
+import { setResumeUser } from './resume.js';
 
 export const API_URL = (import.meta.env && import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
 export const hasApi = () => !!API_URL;
@@ -10,7 +11,7 @@ let token = null;
 try { token = localStorage.getItem('nt.token'); } catch (e) {}
 export const session = {
   get token() { return token; },
-  set(t) { token = t; try { t ? localStorage.setItem('nt.token', t) : localStorage.removeItem('nt.token'); } catch (e) {} if (!t) dropStore(); },
+  set(t) { token = t; try { t ? localStorage.setItem('nt.token', t) : localStorage.removeItem('nt.token'); } catch (e) {} if (!t) { dropStore(); setResumeUser(null); } },
   user: null
 };
 
@@ -107,6 +108,7 @@ export async function loadMe(force = false) {
   if (session.user && !force) return session.user;
   const r = await get('/me');
   session.user = { ...r.user, teacher: r.teacher, group: r.group };
+  setResumeUser(session.user.id);
   return session.user;
 }
 

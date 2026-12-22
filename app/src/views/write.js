@@ -11,13 +11,24 @@ import { isLive } from '../lib/api.js';
 import { WTASK, countWords, promptBlock } from '../lib/writing.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
+import { saveRun, clearRun, takeRun, onLeave, currentHash } from '../lib/resume.js';
 
 const TIPS = {
   eml: ['Первая фраза — зачем вы пишете.', 'По 1–3 предложения на каждый из трёх пунктов, в том же порядке.', 'Вежливые формулы по ситуации: Could you…?, I would appreciate it if…, I was wondering whether…', 'Завершение и подпись: Thank you for your help. Best regards, …', 'Ориентир — 100–150 слов. Последнюю минуту оставьте на проверку ошибок.'],
   dsc: ['В первом предложении — ваша позиция.', 'Добавьте новый довод: не пересказывайте посты студентов.', 'Поддержите мысль причиной и примером из жизни или учёбы.', 'Можно сослаться на однокурсника: I see Kelly\'s point, but…', 'Не меньше 100 слов, лучше 120–150. Без заученных вступлений «In today\'s world…».']
 };
 
-let W = null, timer = null;
+let W = null, timer = null, offLeave = null;
+
+/* Unfinished text is kept on the device: reopen from «Сегодня → Продолжить» (or simply reopen the app) and the work and the timer continue where they stopped. */
+function persist() {
+  if (!W || W.done || !W.item || W.loading || activeFlow()) return; // mock parts follow exam rules: no pausing
+  const n = countWords(W.text);
+  saveRun({
+    kind: 'write', hash: currentHash(), title: WTASK[W.task].name, sub: n ? `${n} слов написано` : 'ещё не начато', section: 'W',
+    snap: { task: W.task, mode: W.mode, item: W.item, text: W.text, used: W.used, left: W.left, hideTime: W.hideTime, hideWords: W.hideWords, mock: activeFlow()?.attempt ?? null }
+  });
+}
 const draftKey = () => 'wdraft.' + W.item.id;
 
 async function load(task, exclude) {
@@ -27,8 +38,14 @@ async function load(task, exclude) {
   return r.items[0] || null;
 }
 
-async function start(task, mode) {
+async function start(task, mode, snap = null) {
   clearInterval(timer);
+  if (snap && snap.task === task && snap.mode === mode && snap.item && snap.mock === (activeFlow()?.attempt ?? null)) {
+    W = { task, mode, item: snap.item, text: snap.text || '', left: snap.left, used: snap.used || 0, hideTime: !!snap.hideTime, hideWords: !!snap.hideWords, done: null, loading: false };
+    render();
+    timer = setInterval(tick, 1000);
+    return;
+  }
   W = { task, mode, item: null, text: '', left: WTASK[task].min * 60, used: 0, hideTime: false, hideWords: false, done: null, loading: true };
   render();
   try {
@@ -44,6 +61,7 @@ async function start(task, mode) {
 function tick() {
   if (!W || W.done || !W.item) return;
   W.used++;
+  if (W.used % 5 === 0) persist();
   if (W.mode === 'timed') {
     W.left--;
     if (W.left <= 0) { clearInterval(timer); submit(true); return; }
@@ -98,6 +116,7 @@ function render() {
         ${W.text || activeFlow() ? '' : `<button class="lnk sm wother" data-act="w-other">${ic('repeat', 14)} Другое задание</button>`}</div>
       <div class="xpane right weditor">${editor()}</div>
     </div></div>`;
+  persist();
 }
 
 function renderDone(root) {
@@ -121,7 +140,7 @@ async function submit(auto = false) {
   clearInterval(timer);
   try {
     const r = text ? await src.submitWriting({ task: W.task, item_id: W.item.id, prompt: W.item.body, text, seconds: W.used }) : null;
-    pref.set(draftKey(), null);
+    pref.set(draftKey(), null); clearRun('write');
     W.done = { id: r?.id || null, words: countWords(text), text: text || '(пусто)', auto };
     closeModal();
     if (activeFlow()) { mockflow.advance(); return; }
@@ -151,16 +170,17 @@ on('w-submit', () => {
     <div class="row-btns"><button class="btn" data-act="modal-close">Продолжить писать</button><button class="btn pri" data-act="w-confirm">Отправить</button></div>`);
 });
 on('w-confirm', () => submit(false));
-on('w-leave', () => { mockflow.quit(); closeModal(); });
+on('w-leave', el => { mockflow.quit(); clearRun('write'); closeModal(); location.hash = el.getAttribute('href'); });
 on('w-again', () => start(W.task, W.mode));
 on('w-exit', () => activeFlow() ? modal(`<h2>Выйти из пробника?</h2><p class="mut" style="margin-bottom:14px">Пройденные части сохранены, но пробник придётся начать заново.</p>
-  <div class="row-btns"><button class="btn" data-act="modal-close">Остаться</button><a class="btn pri" href="#/mock" data-act="w-leave">Выйти</a></div>`) : modal(`<h2>Выйти?</h2><p class="mut" style="margin-bottom:14px">Черновик сохранится на этом устройстве, но таймер начнётся заново.</p>
+  <div class="row-btns"><button class="btn" data-act="modal-close">Остаться</button><a class="btn pri" href="#/mock" data-act="w-leave">Выйти</a></div>`) : modal(`<h2>Выйти?</h2><p class="mut" style="margin-bottom:14px">Черновик сохранится на этом устройстве. Вернуться к нему можно с главной: «Продолжить».</p>
   <div class="row-btns"><button class="btn" data-act="modal-close">Остаться</button><a class="btn pri" href="#/train/W">Выйти</a></div>`));
 
 function onInput(e) {
   if (!W || e.target.id !== 'wtext') return;
   W.text = e.target.value;
   try { pref.set(draftKey(), W.text); } catch (err) { /* storage full or blocked */ }
+  persist();
   const n = countWords(W.text);
   const wc = document.getElementById('wc'); if (wc) wc.textContent = n;
   const wm = document.getElementById('wmin'); if (wm) { wm.textContent = n >= 100 ? 'Есть 100 слов' : `До 100 слов: ${100 - n}`; wm.classList.toggle('ok', n >= 100); }
@@ -173,8 +193,8 @@ export default function write(params) {
   const mode = qs.get('mode') === 'learn' ? 'learn' : 'timed';
   return {
     exam: true, title: WTASK[task].name,
-    mount() { start(task, mode); document.addEventListener('input', onInput); },
-    unmount() { clearInterval(timer); document.removeEventListener('input', onInput); W = null; },
+    mount() { start(task, mode, takeRun('write')); offLeave = onLeave(persist); document.addEventListener('input', onInput); },
+    unmount() { offLeave?.(); clearInterval(timer); document.removeEventListener('input', onInput); W = null; },
     keys(e) { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && W && !W.done) { e.preventDefault(); document.querySelector('[data-act="w-submit"]')?.click(); } }
   };
 }

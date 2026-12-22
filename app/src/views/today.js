@@ -5,6 +5,7 @@ import { hdr, on, toast } from '../lib/ui.js';
 import { isLive } from '../lib/api.js';
 import { pushState, pushOn } from '../lib/push.js';
 import { pref } from '../lib/store.js';
+import { getRun, clearRun, resumeLink } from '../lib/resume.js';
 
 /** readiness ring: four arcs (R L W S) filled by each section's forecast on the 1–6 scale; days to the exam in the centre */
 function ring(f, days) {
@@ -64,6 +65,15 @@ on('push-ask', async el => {
   try { await pushOn(); toast('Уведомления включены'); } catch (e) { toast(e.message || 'Не получилось включить'); }
   window.dispatchEvent(new Event('hashchange'));
 });
+/* an unfinished task: one tap returns to the exact place */
+function resumeCard() {
+  const r = getRun();
+  if (!r) return '';
+  const m = Math.round((Date.now() - r.t) / 6e4), when = m < 2 ? 'только что' : m < 60 ? `${m} мин назад` : m < 60 * 24 ? `${Math.round(m / 60)} ч назад` : 'вчера и раньше';
+  return `<div class="note resume c${r.section || ''}"><a class="rl" href="${esc(resumeLink(r))}">${ic('play', 22)}<div class="t"><div class="k">Незаконченное задание</div><div class="nm">${esc(r.title)}</div><div class="mt">${esc(r.sub)} · ${when}</div></div><span class="go">Продолжить</span></a>
+    <button class="ic" data-act="resume-drop" aria-label="Не продолжать">×</button></div>`;
+}
+on('resume-drop', () => { clearRun(); window.dispatchEvent(new Event('hashchange')); });
 on('push-ask-hide', () => { pref.set('pushAskHidden', true); window.dispatchEvent(new Event('hashchange')); });
 
 export default async function today() {
@@ -105,7 +115,7 @@ export default async function today() {
     html: `${hdr('Привет, ' + me.name, { right: bell })}
       <div class="g-today">
         <div class="col-a"><div class="tb tb-hero">${hero}</div><div class="tb tb-week"><div class="lbl">Эта неделя <b>${me.weekMin} мин</b></div>${weekCard(me.week, me.streak, me.weekMin)}</div></div>
-        <div class="col-b">${ask ? `<div class="tb tb-push">${ask}</div>` : ''}${mockCard ? `<div class="tb tb-mock">${mockCard}</div>` : ''}<div class="tb tb-route">${route}</div>${tasks ? `<div class="tb tb-tasks">${tasks}</div>` : ''}
+        <div class="col-b">${resumeCard() ? `<div class="tb tb-resume">${resumeCard()}</div>` : ''}${ask ? `<div class="tb tb-push">${ask}</div>` : ''}${mockCard ? `<div class="tb tb-mock">${mockCard}</div>` : ''}<div class="tb tb-route">${route}</div>${tasks ? `<div class="tb tb-tasks">${tasks}</div>` : ''}
           <div class="tb tb-quick"><div class="lbl">Быстрый старт</div>
           <div class="quick">${Object.values(SEC).map(s => `<a class="qk c${s.k}" href="#/train/${s.k}"><span class="sq">${ic(s.ic, 19)}</span><span>${s.name}</span></a>`).join('')}</div></div>
         </div>

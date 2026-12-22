@@ -10,6 +10,7 @@ import { esc } from '../lib/util.js';
 import { on, modal, closeModal, toast } from '../lib/ui.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
+import { saveRun, clearRun, takeRun, onLeave, currentHash } from '../lib/resume.js';
 
 const TASK = {
   lcr: { name: 'Listen and Choose a Response', limit: 8, sec: 20 },
@@ -22,7 +23,22 @@ const TASK = {
 };
 const MODE = { learn: 'Учиться', timed: 'На время', mistakes: 'Мои ошибки' };
 const LETTERS = 'ABCD';
-let P = null, timer = null, audio = null;
+let P = null, timer = null, audio = null, offLeave = null;
+
+/* Unfinished training is kept on the device. Exam-style runs (the recording plays once, no pauses) and mock parts are not resumable. */
+function persist() {
+  if (!P || P.results || P.mode === 'timed' || P.mock || !P.screens.length || !P.attemptId) return;
+  saveRun({
+    kind: 'listen', hash: currentHash(), title: P.title, sub: `вопрос ${Math.min(P.at + 1, P.screens.length)} из ${P.screens.length}`, section: 'L',
+    snap: { task: P.task, mode: P.mode, qtype: P.qtype, bank: P.bank, title: P.title, items: P.items, at: P.at, ans: P.ans, fb: P.fb, log: P.log, attemptId: P.attemptId,
+      screens: P.screens.map(s => ({ kind: s.kind, id: s.it.id, i: s.i })) }
+  });
+}
+function restore(sn) {
+  const byId = Object.fromEntries(sn.items.map(it => [it.id, it]));
+  const screens = sn.screens.map(d => { const it = byId[d.id]; return d.kind === 'q' ? { kind: 'q', it, q: { ...it.body.qs[d.i], type: (it.qtypes || [])[d.i] || 'Question' }, i: d.i } : { kind: 'a', it }; });
+  P = { task: sn.task, mode: sn.mode, qtype: sn.qtype, bank: sn.bank, mock: null, title: sn.title, section: 'L', items: sn.items, screens, at: Math.min(sn.at, screens.length - 1), ans: sn.ans, fb: sn.fb, log: sn.log, results: null, busy: false, played: {}, playing: false, left: 0, attemptId: sn.attemptId };
+}
 
 /* ---------------- session ---------------- */
 async function load(task, mode, qtype, exclude, bank, mock = null) {
@@ -126,7 +142,7 @@ function bar() {
 function render() {
   const root = document.getElementById('app');
   if (!P) return;
-  if (P.results) return renderResults(root);
+  if (P.results) { clearRun('listen'); return renderResults(root); }
   if (!P.screens.length) {
     const m = P.task === 'mistakes' || P.mode === 'mistakes';
     root.innerHTML = `<div class="exam"><div class="xbar"><div class="xb-l"><a class="xexit" href="#/train/L">${ic('x', 18)}</a><span class="xsec">${esc(P.title)}</span></div></div>
@@ -140,6 +156,7 @@ function render() {
   root.innerHTML = `<div class="exam practice listen ${P.mode}">${bar()}<div class="xprogress"><i style="width:${progress}%"></i></div>
     <div class="xbody one"><div class="xpane">${isQ(s) ? questionScreen(s) : audioScreen(s)}</div></div>
     <div class="xkeys fade">${P.mode === 'timed' ? '1–4 вариант · Enter — дальше' : '1–4 вариант · Enter — проверить / дальше'}</div></div>`;
+  persist();
 }
 
 function renderResults(root) {
@@ -196,7 +213,7 @@ async function check() {
 
 async function finish() {
   if (P.results || P.busy) return;
-  clearInterval(timer); stopAudio();
+  clearInterval(timer); stopAudio(); clearRun('listen');
   P.busy = true; closeModal();
   try {
     if (P.mock) {
@@ -240,16 +257,18 @@ on('ls-check', check);
 on('ls-next', () => { if (P.mode === 'timed') { go(P.at + 1); return; } if (P.at < P.screens.length - 1) go(P.at + 1); else finish(); });
 on('ls-exit', () => P.mock ? modal(`<h2>Выйти из пробника?</h2><p class="mut" style="margin-bottom:14px">Пройденные части сохранены, но пробник придётся начать заново.</p>
   <a class="btn pri block" href="#/mock" data-act="ls-leave">Выйти</a><button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Продолжить</button>`) : modal(`<h2>Выйти из тренировки?</h2><p class="mut" style="margin-bottom:14px">${P.mode === 'timed' ? 'Ответы этого подхода не сохранятся.' : 'Проверенные ответы уже сохранены.'}</p>
-  <a class="btn pri block" href="#/train/L" data-act="modal-close">Выйти</a><button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Продолжить</button>`));
-on('ls-leave', () => { mockflow.quit(); closeModal(); });
+  <a class="btn pri block" href="#/train/L" data-act="ls-quit">Выйти</a><button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Продолжить</button>`));
+on('ls-leave', el => { mockflow.quit(); clearRun('listen'); closeModal(); location.hash = el.getAttribute('href'); });
+on('ls-quit', el => { clearRun('listen'); closeModal(); location.hash = el.getAttribute('href'); });
 on('ls-again', () => { start(P.task, P.mode, P.qtype, P.items.map(i => i.id), P.bank); });
 
-async function start(task, mode, qtype, exclude = [], bank) {
+async function start(task, mode, qtype, exclude = [], bank, snap = null) {
   clearInterval(timer); stopAudio();
   const fl = task === 'mock' ? activeFlow() : null;
   const mock = fl ? { mock: fl.mock, part: new URLSearchParams(location.hash.split('?')[1] || '').get('part'), attempt: fl.attempt } : null;
   if (task === 'mock') mode = 'timed';
   const title = mock ? 'Listening · Module ' + (mock.part === 'L:M1' ? 1 : 2) : task === 'types' ? qtype : TASK[task].name;
+  if (snap && snap.task === task && snap.mode === mode && !mock) { restore(snap); render(); return; }
   P = { task, mode, qtype, bank, mock, title, section: 'L', items: [], screens: [], at: 0, ans: {}, fb: {}, log: [], results: null, busy: false, played: {}, playing: false, left: 0 };
   document.getElementById('app').innerHTML = `<div class="exam"><div class="xbar"><div class="xb-l"><span class="xsec">${esc(title)}</span></div></div><div class="xres-in"><div class="skel"></div></div></div>`;
   try {
@@ -272,8 +291,8 @@ export default function listen(params) {
   const mode = task === 'mistakes' ? 'mistakes' : ['learn', 'timed', 'mistakes'].includes(qs.get('mode')) ? qs.get('mode') : 'learn';
   return {
     exam: true, title: TASK[task].name,
-    mount() { start(task, mode, qs.get('type'), [], qs.get('bank') === 'test' ? 'test' : undefined); },
-    unmount() { clearInterval(timer); stopAudio(); P = null; },
+    mount() { start(task, mode, qs.get('type'), [], qs.get('bank') === 'test' ? 'test' : undefined, takeRun('listen')); offLeave = onLeave(persist); },
+    unmount() { offLeave?.(); clearInterval(timer); stopAudio(); P = null; },
     keys(e) {
       if (!P || P.results || document.querySelector('.scrim')) return;
       const s = P.screens[P.at];

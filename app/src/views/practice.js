@@ -8,6 +8,7 @@ import { esc, mmss } from '../lib/util.js';
 import { on, modal, closeModal, toast } from '../lib/ui.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
+import { saveRun, clearRun, takeRun, onLeave, currentHash } from '../lib/resume.js';
 
 const TASK = {
   ctw: { name: 'Complete the Words', per: 1, limit: 2, sec: 150 },
@@ -22,7 +23,22 @@ const MOCK_TIME = { 'R:M1': 20 * 60, 'R:lower': 9 * 60, 'R:upper': 9 * 60, 'W:ba
 const MOCK_TITLE = { 'R:M1': 'Reading · Module 1', 'R:lower': 'Reading · Module 2', 'R:upper': 'Reading · Module 2', 'W:bas': 'Writing · Build a Sentence' };
 const MODE = { learn: 'Учиться', timed: 'На время', mistakes: 'Мои ошибки' };
 const LETTERS = 'ABCD';
-let P = null, timer = null;
+let P = null, timer = null, offLeave = null;
+
+/* ---------------- unfinished work: kept on the device, restored from «Сегодня» or after the app was closed ---------------- */
+function persist() {
+  if (!P || P.results || P.mock || !P.screens.length || !P.attemptId) return; // mock parts follow exam rules: no pausing
+  saveRun({
+    kind: 'practice', hash: currentHash(), title: P.title, sub: `шаг ${P.at + 1} из ${P.screens.length}`, section: P.section,
+    snap: { task: P.task, mode: P.mode, qtype: P.qtype, section: P.section, mock: P.mock, title: P.title, items: P.items, at: P.at, ans: P.ans, fb: P.fb, log: P.log, left: P.left, attemptId: P.attemptId,
+      screens: P.screens.map(s => ({ kind: s.kind, id: s.it.id, i: s.i, qs: s.qs })) }
+  });
+}
+function restore(sn) {
+  const byId = Object.fromEntries(sn.items.map(it => [it.id, it]));
+  const screens = sn.screens.map(d => { const it = byId[d.id]; return d.kind === 'bas' ? { kind: 'bas', it, i: 0 } : d.kind === 'ctw' ? { kind: 'ctw', it, qs: d.qs } : { kind: 'q', it, q: it.body.qs[d.i], i: d.i }; });
+  P = { task: sn.task, mode: sn.mode, qtype: sn.qtype, title: sn.title, section: sn.section, mock: sn.mock, items: sn.items, screens, at: Math.min(sn.at, screens.length - 1), ans: sn.ans, fb: sn.fb, log: sn.log, results: null, busy: false, attemptId: sn.attemptId, left: sn.left };
+}
 
 /* ---------------- session ---------------- */
 async function load(task, mode, qtype, exclude = [], section = 'R', mock = null) {
@@ -264,7 +280,7 @@ function bar() {
 function render() {
   const root = document.getElementById('app');
   if (!P) return;
-  if (P.results) return renderResults(root);
+  if (P.results) { clearRun('practice'); return renderResults(root); }
   if (!P.screens.length) {
     root.innerHTML = `<div class="exam"><div class="xbar"><div class="xb-l"><a class="xexit" href="#/train/${P.section}">${ic('x', 18)}</a><span class="xsec">${esc(P.title)}</span></div></div>
       <div class="xres-in"><div class="xres-hero"><div class="k">${P.mode === 'mistakes' || P.task === 'mistakes' ? 'Ошибок для повтора нет' : 'Задания закончились'}</div>
@@ -284,6 +300,7 @@ function render() {
            <div class="xpane right">${questionHtml(s)}</div>`}
     </div>
     <div class="xkeys fade">${P.mode === 'timed' ? '←/→ Back/Next · 1–4 вариант' : '1–4 вариант · Enter — проверить / дальше'}</div></div>`;
+  persist();
 }
 
 function renderResults(root) {
@@ -331,7 +348,7 @@ const labelGap = (it, i, key) => { const p = it.body.parts.filter(x => x.n)[i]; 
 
 async function finish() {
   if (P.results || P.busy) return;
-  clearInterval(timer);
+  clearInterval(timer); clearRun('practice');
   P.busy = true; closeModal();
   try {
     if (P.mock) {
@@ -386,8 +403,9 @@ on('pr-review', () => modal(`<h2>Review</h2><div class="xrev">${P.screens.map((s
 on('pr-goto', el => { closeModal(); go(+el.dataset.k); });
 on('pr-exit', () => P.mock ? modal(`<h2>Выйти из пробника?</h2><p class="mut" style="margin-bottom:14px">Пройденные части сохранены, но пробник придётся начать заново.</p>
   <a class="btn pri block" href="#/mock" data-act="pr-leave">Выйти</a><button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Продолжить</button>`) : modal(`<h2>Выйти из тренировки?</h2><p class="mut" style="margin-bottom:14px">${P.mode === 'timed' ? 'Ответы этого подхода не сохранятся.' : 'Проверенные ответы уже сохранены.'}</p>
-  <a class="btn pri block" href="#/train/${P.section}" data-act="modal-close">Выйти</a><button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Продолжить</button>`));
-on('pr-leave', () => { mockflow.quit(); closeModal(); });
+  <a class="btn pri block" href="#/train/${P.section}" data-act="pr-quit">Выйти</a><button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Продолжить</button>`));
+on('pr-leave', el => { mockflow.quit(); clearRun('practice'); closeModal(); location.hash = el.getAttribute('href'); });
+on('pr-quit', el => { clearRun('practice'); closeModal(); location.hash = el.getAttribute('href'); });
 on('pr-again', () => { const seen = P.items.map(i => i.id); start(P.task, P.mode, P.qtype, seen, P.section); });
 
 function onInput(e) {
@@ -400,22 +418,31 @@ function onInput(e) {
   if (el.value) { const all = [...document.querySelectorAll('.lb:not([readonly])')]; all[all.indexOf(el) + 1]?.focus(); }
   const btn = document.querySelector('[data-act="pr-check"]');
   if (btn) btn.disabled = !canCheck(s);
+  persist();
 }
 
 function tick() {
   if (!P || P.results) return;
   P.left--;
   if (P.left <= 0) { finish(); return; }
+  if (P.left % 5 === 0) persist();
   const t = document.querySelector('.xtime');
   if (t) { t.textContent = mmss(P.left); t.classList.toggle('warn', P.left <= 60); }
 }
 
-async function start(task, mode, qtype, exclude = [], section = 'R') {
+async function start(task, mode, qtype, exclude = [], section = 'R', snap = null) {
   clearInterval(timer);
   const fl = task === 'mock' ? activeFlow() : null;
   const mock = fl ? { mock: fl.mock, part: new URLSearchParams(location.hash.split('?')[1] || '').get('part'), attempt: fl.attempt } : null;
   if (task === 'mock') { mode = 'timed'; if (mock) section = mock.part[0]; }
   const title = mock ? MOCK_TITLE[mock.part] || 'Пробник' : task === 'types' ? qtype : TASK[task].name;
+  const flow = activeFlow();
+  if (snap && snap.task === task && (!snap.mock || (flow && flow.attempt === snap.mock.attempt))) {
+    restore(snap);
+    if (P.mode === 'timed' && P.left > 0) timer = setInterval(tick, 1000);
+    render();
+    return;
+  }
   P = { task, mode, qtype, title, section, mock, items: [], screens: [], at: 0, ans: {}, fb: {}, log: [], results: null, busy: false };
   document.getElementById('app').innerHTML = `<div class="exam"><div class="xbar"><div class="xb-l"><span class="xsec">${esc(title)}</span></div></div><div class="xres-in"><div class="skel"></div></div></div>`;
   try {
@@ -441,8 +468,8 @@ export default function practice(params) {
   const section = TASK[task].section || (['R', 'W', 'S', 'L'].includes(qs.get('sec')) ? qs.get('sec') : 'R');
   return {
     exam: true, title: TASK[task].name,
-    mount() { start(task, mode, qtype, [], section); document.addEventListener('input', onInput); document.addEventListener('pointerdown', onDown); document.addEventListener('pointermove', onMove, { passive: false }); document.addEventListener('pointerup', onUp); },
-    unmount() { clearInterval(timer); document.removeEventListener('input', onInput); document.removeEventListener('pointerdown', onDown); document.removeEventListener('pointermove', onMove); document.removeEventListener('pointerup', onUp); drag.ghost?.remove(); P = null; },
+    mount() { start(task, mode, qtype, [], section, takeRun('practice')); offLeave = onLeave(persist); document.addEventListener('input', onInput); document.addEventListener('pointerdown', onDown); document.addEventListener('pointermove', onMove, { passive: false }); document.addEventListener('pointerup', onUp); },
+    unmount() { offLeave?.(); clearInterval(timer); document.removeEventListener('input', onInput); document.removeEventListener('pointerdown', onDown); document.removeEventListener('pointermove', onMove); document.removeEventListener('pointerup', onUp); drag.ghost?.remove(); P = null; },
     keys(e) {
       if (!P || P.results || document.querySelector('.scrim')) return;
       const t = e.target, s = P.screens[P.at];
