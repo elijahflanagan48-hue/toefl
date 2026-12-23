@@ -27,10 +27,10 @@ export async function home() {
   const table = students.length ? `<div class="card tblwrap"><table class="tbl heatmap">
       <thead><tr><th>Ученик</th>${Object.values(SEC).map(s => `<th class="c${s.k}"><i class="dot"></i> ${s.k}</th>`).join('')}<th>Общий</th><th>Цель</th></tr></thead>
       <tbody>${students.map(s => `<tr data-act="open-student" data-id="${s.id}"><td><div class="who-s"><span class="av sm">${esc(initials(s.name))}</span><div><b>${esc(s.name)}</b><span>${s.last}${s.overdue ? ' · <em class="badtx">просрочка</em>' : ''}</span></div></div></td>
-        ${['R', 'L', 'W', 'S'].map(k => `<td class="num"><span class="sc ${heat(s[k], s.target)}">${s[k] == null ? 'нет' : band(s[k])}</span></td>`).join('')}
+        ${['R', 'L', 'W', 'S'].map(k => `<td class="num"><span class="sc ${heat(s[k], s.target)}">${s[k] == null ? 'нет' : (s.prelim?.includes(k) ? '≈' : '') + band(s[k])}</span></td>`).join('')}
         <td class="num"><b class="serif">${ovOf(s) == null ? '—' : band(ovOf(s))}</b></td><td class="num fade">${band(s.target)}</td></tr>`).join('')}</tbody></table></div>
     <div class="card rows hmlist">${students.map(s => `<a class="row" href="#/t/student/${s.id}"><span class="av sm">${esc(initials(s.name))}</span>
-      <div class="t"><div class="nm">${esc(s.name)}</div><div class="hm4">${['R', 'L', 'W', 'S'].map(k => `<span class="sc ${heat(s[k], s.target)}"><i>${k}</i>${s[k] == null ? '—' : band(s[k])}</span>`).join('')}</div>
+      <div class="t"><div class="nm">${esc(s.name)}</div><div class="hm4">${['R', 'L', 'W', 'S'].map(k => `<span class="sc ${heat(s[k], s.target)}"><i>${k}</i>${s[k] == null ? '—' : (s.prelim?.includes(k) ? '≈' : '') + band(s[k])}</span>`).join('')}</div>
         <div class="mt">${s.last}${s.overdue ? ' · <em class="badtx">просрочка</em>' : ''} · цель ${band(s.target)}${ovOf(s) != null ? ` · общий <b>${band(ovOf(s))}</b>` : ''}</div></div>${ic('right', 18)}</a>`).join('')}</div>`
     : `<div class="card empty"><b>Учеников пока нет</b>Отправьте код приглашения из профиля — ученик появится здесь сразу после регистрации.<br><br><a class="btn sm" href="#/profile">${ic('link', 16)} Коды приглашения</a></div>`;
 

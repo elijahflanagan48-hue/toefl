@@ -5,6 +5,7 @@ import {
   hashPassword, verifyPassword, createSession, currentUser, requireUser, requireTeacher,
   publicUser, inviteCode, tempPassword, sha256
 } from './auth.js';
+import { readinessRL, readinessWS } from './readiness.js';
 import { bandRL, bandWS, overall, route as routeOf, grade, cefr } from './scoring.js';
 import { calibrate, MIN_N } from './calibration.js';
 import { notify, pushEnabled, validEndpoint, vapidKeys } from './push.js';
@@ -184,21 +185,37 @@ on('PATCH', '/me', async ({ req, env, user }) => {
 
 /** minutes a sent Writing / Speaking work counts in the week chart (exam timing) */
 const TASK_MIN = { eml: 7, dsc: 10, int: 4, lrp: 3 };
-/** forecast per section = latest band per section from finished attempts (R/L) and graded work (W/S) */
+/** Evidence about a student's level: answers from the FIRST attempt in which each task was met. «Работа над ошибками», repeated tasks and
+ *  repeated mocks (same tasks) never count. Built-in content (empty item_id) counts once, from its first attempt. Bind: user id. */
+const FIRST = `(SELECT * FROM (SELECT r.id, r.attempt_id, r.item_id, r.section, r.q, r.qtype, r.answer, r.correct, r.scored, r.created_at, a.kind, a.mode,
+    MIN(r.attempt_id) OVER (PARTITION BY r.item_id, r.section) AS first_attempt
+  FROM responses r JOIN attempts a ON a.id = r.attempt_id WHERE a.user_id = ? AND r.correct IS NOT NULL) WHERE attempt_id = first_attempt AND mode != 'mistakes')`;
+
+/** readiness per section: see readiness.js */
+async function readinessFor(env, uid) {
+  const rows = await all(env, `SELECT * FROM (SELECT f.section, f.qtype, f.correct, f.kind, f.mode, f.created_at AS at, i.task, COALESCE(i.cal_b, i.b, CASE i.level WHEN 'A' THEN -1 WHEN 'C' THEN 1 ELSE 0 END) AS b,
+      ROW_NUMBER() OVER (PARTITION BY f.section ORDER BY f.created_at DESC, f.id DESC) AS rn
+    FROM ${FIRST} f LEFT JOIN items i ON i.id = f.item_id WHERE f.item_id != '' OR (f.kind = 'module' AND f.scored = 1)) WHERE rn <= 500`, uid);
+  const ev = { R: [], L: [], W: [] };
+  for (const r of rows) {
+    const task = r.task || (r.section === 'R' ? (/^(ctw|complete the words)$/i.test(r.qtype || '') ? 'ctw' : 'rap') : null);
+    if (task && ev[r.section]) ev[r.section].push({ task, b: r.b ?? 0, correct: r.correct, at: r.at, mode: r.kind === 'mock' ? 'mock' : r.mode === 'learn' ? 'learn' : 'timed' });
+  }
+  // teacher-scored work: the first submission of each task, with its latest final rating
+  const works = (await all(env, `SELECT * FROM (SELECT s.section, s.task, s.mode, a.kind, COALESCE(s.submitted_at, s.created_at) AS at,
+        (SELECT score FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY r.created_at DESC, r.id DESC LIMIT 1) AS score,
+        ROW_NUMBER() OVER (PARTITION BY COALESCE(s.item_id, 's' || s.id) ORDER BY s.id) AS nth
+      FROM submissions s LEFT JOIN attempts a ON a.id = s.attempt_id WHERE s.user_id = ? AND s.status != 'draft')
+    WHERE nth = 1 AND score IS NOT NULL`, uid)).map(w => ({ ...w, mode: w.kind === 'mock' ? 'mock' : w.mode }));
+  return {
+    R: readinessRL('R', ev.R), L: readinessRL('L', ev.L),
+    W: readinessWS('W', works.filter(w => w.section === 'W'), ev.W), S: readinessWS('S', works.filter(w => w.section === 'S'))
+  };
+}
+
 async function summaryFor(env, uid) {
-  const atts = await all(env, `SELECT id, kind, section, bands, route, started_at, finished_at FROM attempts
-    WHERE user_id = ? AND finished_at IS NOT NULL ORDER BY finished_at DESC LIMIT 60`, uid);
-  const forecast = { R: null, L: null, W: null, S: null };
-  for (const a of atts) {
-    const b = parse(a.bands) || {};
-    for (const k of ['R', 'L']) if (forecast[k] == null && b[k] != null) forecast[k] = b[k];
-  }
-  // W/S: mean of the last 3 final teacher ratings per section, converted with the provisional table
-  for (const sec of ['W', 'S']) {
-    const rs = await all(env, `SELECT r.score FROM ratings r JOIN submissions s ON s.id = r.submission_id
-      WHERE s.user_id = ? AND s.section = ? AND r.is_final = 1 ORDER BY r.created_at DESC LIMIT 3`, uid, sec);
-    if (rs.length) forecast[sec] = bandWS(rs.reduce((a, r) => a + r.score, 0) / rs.length, 5);
-  }
+  const readiness = await readinessFor(env, uid);
+  const forecast = Object.fromEntries(['R', 'L', 'W', 'S'].map(k => [k, readiness[k].band]));
   // week activity: minutes per day per section from attempts (capped at 90 min each) and sent Writing/Speaking works
   const since = now() - 7 * 864e5;
   const recent = await all(env, `SELECT section, started_at, COALESCE(finished_at, started_at) AS f FROM attempts WHERE user_id = ? AND started_at > ?`, uid, since);
@@ -218,7 +235,7 @@ async function summaryFor(env, uid) {
   // overall score only when all four sections have a forecast (one section is not a TOEFL score)
   const vals = Object.values(forecast), sections = vals.filter(v => v != null).length;
   const ov = sections === 4 ? overall(vals) : null;
-  return { forecast, overall: ov, cefr: cefr(ov), sections, week: days, streak };
+  return { forecast, readiness, overall: ov, cefr: cefr(ov), sections, week: days, streak };
 }
 
 on('GET', '/me/summary', async ({ env, user }) => { requireUser(user); return summaryFor(env, user.id); });
@@ -356,7 +373,7 @@ on('GET', '/teacher/students', async ({ env, user }) => {
   for (const r of rows) {
     const s = await summaryFor(env, r.id);
     const pending = await one(env, `SELECT COUNT(*) AS n FROM submissions WHERE user_id = ? AND status = 'pending'`, r.id);
-    out.push({ ...r, forecast: s.forecast, overall: s.overall, streak: s.streak, pending: pending.n });
+    out.push({ ...r, forecast: s.forecast, prelim: Object.keys(s.readiness).filter(k => s.readiness[k].status === 'prelim'), overall: s.overall, streak: s.streak, pending: pending.n });
   }
   return { students: out };
 });
@@ -366,7 +383,7 @@ on('GET', '/teacher/students/:id', async ({ env, user, params }) => {
   const sid = Number(params.id);
   if (!(await canSeeStudent(env, user, sid))) throw notFound();
   const s = await one(env, 'SELECT * FROM users WHERE id = ?', sid);
-  const attempts = await all(env, 'SELECT id, kind, mode, section, task, route, bands, started_at, finished_at FROM attempts WHERE user_id = ? ORDER BY started_at DESC LIMIT 100', sid);
+  const attempts = await all(env, 'SELECT id, kind, mode, section, task, route, raw, bands, started_at, finished_at FROM attempts WHERE user_id = ? ORDER BY started_at DESC LIMIT 100', sid);
   // everything assigned to this student (personally or through his group) and where he stands: new / in progress / done
   const asg = await all(env, `SELECT a.id, a.title, a.spec, a.due_at, a.created_at, a.group_id, a.student_id FROM assignments a
     WHERE (a.student_id = ? OR (a.group_id IS NOT NULL AND a.group_id = ?))${user.role === 'admin' ? '' : ' AND a.teacher_id = ?'}
@@ -377,7 +394,7 @@ on('GET', '/teacher/students/:id', async ({ env, user, params }) => {
     UNION SELECT assignment_id FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL`, sid, sid)).map(r => r.id));
   return {
     student: publicUser(s), summary: await summaryFor(env, sid),
-    attempts: attempts.map(a => ({ ...a, route: parse(a.route), bands: parse(a.bands) })),
+    attempts: attempts.map(a => ({ ...a, route: parse(a.route), raw: parse(a.raw), bands: parse(a.bands) })),
     submissions: await submissionsList(env, 'WHERE s.user_id = ?', sid),
     assignments: asg.map(a => ({ ...a, spec: parse(a.spec), status: doneIds.has(a.id) ? 'done' : startedIds.has(a.id) ? 'progress' : 'new' }))
   };
@@ -603,9 +620,9 @@ on('POST', '/teacher/assignments', async ({ req, env, user, later }) => {
  *  accuracy <55% → A, <80% → B, else C. Fewer than 3 answers so far → B. Re-evaluated on every new item, so it moves quickly. */
 async function autoLevel(env, uid, section, task) {
   const r = await one(env, `SELECT COUNT(*) AS n, SUM(r.correct) AS got FROM responses r JOIN attempts a ON a.id = r.attempt_id
-    WHERE a.user_id = ? AND r.correct IS NOT NULL AND (r.attempt_id, r.item_id) IN (
+    WHERE a.user_id = ? AND a.mode != 'mistakes' AND r.correct IS NOT NULL AND (r.attempt_id, r.item_id) IN (
       SELECT r2.attempt_id, r2.item_id FROM responses r2 JOIN attempts a2 ON a2.id = r2.attempt_id JOIN items i ON i.id = r2.item_id
-      WHERE a2.user_id = ? AND r2.correct IS NOT NULL AND (? IS NULL OR i.section = ?) AND (? IS NULL OR i.task = ?)
+      WHERE a2.user_id = ? AND a2.mode != 'mistakes' AND r2.correct IS NOT NULL AND (? IS NULL OR i.section = ?) AND (? IS NULL OR i.task = ?)
       GROUP BY r2.attempt_id, r2.item_id ORDER BY MAX(r2.created_at) DESC, MAX(r2.id) DESC LIMIT 3)`, uid, uid, section, section, task, task);
   if (!r.n || r.n < 3) return 'B';
   const acc = r.got / r.n;
@@ -617,10 +634,10 @@ on('GET', '/me/stats', async ({ env, user, url }) => {
   const uid = url.searchParams.get('user') ? Number(url.searchParams.get('user')) : user.id;
   if (!(await canSeeStudent(env, user, uid))) throw notFound();
   const section = url.searchParams.get('section') || 'R';
-  const byTask = await all(env, `SELECT i.task, COUNT(*) AS n, SUM(r.correct) AS got FROM responses r JOIN attempts a ON a.id = r.attempt_id
-    JOIN items i ON i.id = r.item_id WHERE a.user_id = ? AND i.section = ? AND r.correct IS NOT NULL GROUP BY i.task`, uid, section);
-  const byType = await all(env, `SELECT r.qtype, COUNT(*) AS n, SUM(r.correct) AS got FROM responses r JOIN attempts a ON a.id = r.attempt_id
-    WHERE a.user_id = ? AND r.section = ? AND r.correct IS NOT NULL AND r.qtype IS NOT NULL GROUP BY r.qtype`, uid, section);
+  const byTask = await all(env, `SELECT i.task, COUNT(*) AS n, SUM(r.correct) AS got FROM ${FIRST} r
+    JOIN items i ON i.id = r.item_id WHERE i.section = ? GROUP BY i.task`, uid, section);
+  const byType = await all(env, `SELECT r.qtype, COUNT(*) AS n, SUM(r.correct) AS got FROM ${FIRST} r
+    WHERE r.section = ? AND r.qtype IS NOT NULL GROUP BY r.qtype`, uid, section);
   const items = await all(env, `SELECT i.task, COUNT(DISTINCT r.item_id) AS done FROM responses r JOIN attempts a ON a.id = r.attempt_id
     JOIN items i ON i.id = r.item_id WHERE a.user_id = ? AND i.section = ? GROUP BY i.task`, uid, section);
   const bank = await all(env, `SELECT task, COUNT(*) AS n FROM items WHERE section = ? AND status = 'active' GROUP BY task`, section);
@@ -928,7 +945,7 @@ on('POST', '/attempts/:id/responses', async ({ req, env, user, params }) => {
     if (correct != null) graded++;
     stmts.push(db(env).prepare(`INSERT INTO responses (attempt_id, item_id, section, q, module, qtype, answer, correct, scored, ms, created_at)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-      ON CONFLICT(attempt_id, section, item_id, q, module) DO UPDATE SET answer = excluded.answer, correct = excluded.correct, ms = excluded.ms`)
+      ON CONFLICT(attempt_id, section, item_id, q, module) ${a.mode === 'learn' ? 'DO NOTHING' /* the key was already shown: the first answer stays */ : 'DO UPDATE SET answer = excluded.answer, correct = excluded.correct, ms = excluded.ms'}`)
       .bind(a.id, itemId, section, q, module, qtype, JSON.stringify(x.answer ?? null), correct, x.scored === false ? 0 : 1,
         Number.isFinite(x.ms) ? Math.round(x.ms) : null, now()));
   }
@@ -961,13 +978,13 @@ on('POST', '/attempts/:id/finish', async ({ env, user, params, later }) => {
   const raw = {}, bands = {};
   for (const r of rows) {
     raw[r.section] = { got: r.got || 0, of: r.n };
-    if (r.section === 'R' || r.section === 'L') bands[r.section] = bandRL(r.section, r.got || 0, r.n);
+    if (a.mode !== 'mistakes' && (r.section === 'R' || r.section === 'L')) bands[r.section] = bandRL(r.section, r.got || 0, r.n);
   }
   const ov = overall(Object.values(bands));
   if (ov != null) bands.overall = ov;
   await run(env, 'UPDATE attempts SET raw = ?, bands = ?, finished_at = ? WHERE id = ?', JSON.stringify(raw), JSON.stringify(bands), now(), a.id);
-  // calibration counters for bank items
-  await run(env, `INSERT INTO item_stats (item_id, n, correct, updated_at)
+  // calibration counters for bank items (repeating mistakes says nothing about difficulty)
+  if (a.mode !== 'mistakes') await run(env, `INSERT INTO item_stats (item_id, n, correct, updated_at)
       SELECT item_id, COUNT(*), SUM(correct), ? FROM responses WHERE attempt_id = ? AND item_id != '' AND correct IS NOT NULL GROUP BY item_id
     ON CONFLICT(item_id) DO UPDATE SET n = item_stats.n + excluded.n, correct = item_stats.correct + excluded.correct, updated_at = excluded.updated_at`,
   now(), a.id);
@@ -1022,9 +1039,9 @@ on('POST', '/submissions', async ({ req, env, user, later }) => {
   if (b.attempt_id != null) await ownAttempt(env, user, b.attempt_id);
   const status = section === 'W' ? 'pending' : 'draft';
   const prompt = b.prompt && typeof b.prompt === 'object' ? JSON.stringify(b.prompt).slice(0, 20000) : null;
-  const r = await run(env, `INSERT INTO submissions (user_id, attempt_id, section, task, item_id, prompt, text, words, parts, status, assignment_id, created_at, submitted_at)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, user.id, b.attempt_id ?? null, section, task, b.item_id ?? null, prompt, text, words, parts, status,
-    b.assignment_id ?? null, now(), status === 'pending' ? now() : null);
+  const r = await run(env, `INSERT INTO submissions (user_id, attempt_id, section, task, item_id, prompt, text, words, parts, status, assignment_id, created_at, submitted_at, mode)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`, user.id, b.attempt_id ?? null, section, task, b.item_id ?? null, prompt, text, words, parts, status,
+    b.assignment_id ?? null, now(), status === 'pending' ? now() : null, ['learn', 'timed'].includes(b.mode) ? b.mode : null);
   if (status === 'pending') later(workSent(env, user, { id: r.meta.last_row_id, task, attempt_id: b.attempt_id ?? null }));
   return { id: r.meta.last_row_id, status };
 });

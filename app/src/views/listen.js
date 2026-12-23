@@ -174,7 +174,7 @@ function renderResults(root) {
   };
   root.innerHTML = `<div class="exam xres practice-res"><div class="xbar"><div class="xb-l"><a class="xexit" href="#/train/L" aria-label="Закрыть">${ic('x', 18)}</a><span class="xsec">${esc(P.title)}<span> · итоги</span></span></div></div>
     <div class="xres-in">
-      ${resultHero({ k: 'L', mode: MODE[P.mode], got, total: R.length, fc: P.fc, byType })}
+      ${resultHero({ k: 'L', mode: MODE[P.mode], got, total: R.length, fc: P.fc, byType, review: P.mode === 'mistakes' })}
       <div class="xr-grid">
         <div class="card pad"><div class="nm">По типам вопросов</div>${Object.entries(byType).map(([t, [a, b]]) => `<div class="qb cL"><span class="qn">${esc(t)}</span><div class="bar"><i style="width:${a / b * 100}%;${a / b < .6 ? 'background:var(--sS)' : ''}"></i></div><b>${a}/${b}</b></div>`).join('')}</div>
         <div class="card pad"><div class="nm">Разбор вопросов</div>${R.map(row).join('')}</div>

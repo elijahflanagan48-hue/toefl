@@ -139,7 +139,7 @@ async function submit(auto = false) {
   W.text = text;
   clearInterval(timer);
   try {
-    const r = text ? await src.submitWriting({ task: W.task, item_id: W.item.id, prompt: W.item.body, text, seconds: W.used }) : null;
+    const r = text ? await src.submitWriting({ task: W.task, item_id: W.item.id, prompt: W.item.body, text, mode: W.mode, seconds: W.used }) : null;
     pref.set(draftKey(), null); clearRun('write');
     W.done = { id: r?.id || null, words: countWords(text), text: text || '(пусто)', auto };
     closeModal();

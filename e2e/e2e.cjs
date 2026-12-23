@@ -66,7 +66,7 @@ const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : ' 
 
   await s.goto(APP + '#/today'); await s.waitForTimeout(1000);
   const hf = await s.textContent('.today-hero');
-  ok(hf.includes('1 из 4 секций') && !hf.includes('Общий прогноз') && (await s.textContent('.rchips')).includes('6,0'), 'Today: ring shows Reading 6,0, one section is not an overall score (1 of 4)', hf);
+  ok(hf.includes('1 из 4 секций') && !hf.includes('Общий прогноз') && /≈[45],[05]/.test(await s.textContent('.rchips')), 'Today: a perfect short module gives a high but preliminary Reading score; one section is not an overall score (1 of 4)', hf);
   await s.screenshot({ path: OUT + '/7-student-today.png', fullPage: true });
 
   // teacher sees student + queue, grades

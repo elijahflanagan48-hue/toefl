@@ -187,7 +187,7 @@ on('s-stop', () => S?.stop?.());
 const linesOf = s => (s.task === 'lrp' ? s.item.body.sentences : s.item.body.questions);
 function ensureSub(s) {
   if (s.subId || !isLive()) return Promise.resolve(s.subId);
-  s.subP ||= src.createSpeaking({ task: s.task, item_id: s.item.id, prompt: { title: s.item.body.title, scenario: s.item.body.scenario, questions: linesOf(s) }, parts: linesOf(s).length })
+  s.subP ||= src.createSpeaking({ task: s.task, item_id: s.item.id, prompt: { title: s.item.body.title, scenario: s.item.body.scenario, questions: linesOf(s) }, parts: linesOf(s).length, mode: s.mode })
     .then(r => (s.subId = r.id)).catch(e => { s.subP = null; throw e; });
   return s.subP;
 }

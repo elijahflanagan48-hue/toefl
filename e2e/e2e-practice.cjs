@@ -2,7 +2,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const APP = 'http://localhost:4173/', OUT = process.argv[2] || '/tmp/e2ep';
-const C = '/home/claude/noeon-toefl/content/reading/';
+const C = '/home/claude/toefl/content/reading/';
 let pass = 0, fail = 0;
 const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : '  ✗', n, c ? '' : x); };
 const rap = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'rap.json')).map(i => [i.id, i]));
@@ -10,7 +10,7 @@ const rdl = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'rdl.json')).map(i
 
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
-  const { makeCtw } = await import('/home/claude/noeon-toefl/app/src/lib/ctw.js');
+  const { makeCtw } = await import('/home/claude/toefl/app/src/lib/ctw.js');
   const ctw = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'ctw.json')).map(i => [i.id, makeCtw(i.text).parts.filter(p => p.miss).map(p => p.miss)]));
   const b = await chromium.launch();
   const errs = [];

@@ -3,6 +3,7 @@ import * as src from '../data/source.js';
 import { isLive } from '../lib/api.js';
 import { ic } from '../lib/icons.js';
 import { band, SEC } from '../lib/util.js';
+import { readyCard } from '../lib/ready.js';
 import { hdr } from '../lib/ui.js';
 
 function chart(mocks, target) {
@@ -27,7 +28,8 @@ function chart(mocks, target) {
 
 export default async function progress() {
   const live = isLive();
-  const [mocks, works, me, pst] = await Promise.all([src.mocks(), src.works(), src.today(), live ? src.stats('R').catch(() => null) : null]);
+  const [allMocks, works, me, pst] = await Promise.all([src.mocks(), src.works(), src.today(), live ? src.stats('R').catch(() => null) : null]);
+  const mocks = allMocks.filter(m => !m.repeat);
   const types = live ? Object.entries(pst?.types || {}).filter(([t]) => t !== 'Complete the Words' && t !== 'ctw').map(([t, v]) => [t, v.acc, v.n]).sort((a, b) => a[1] - b[1]) : [...catalog.R.types].sort((a, b) => a[1] - b[1]);
   const st = { review: '<span class="chip warn">на проверке</span>', draft: '<span class="chip">черновик</span>' };
   const used = ['R', 'L', 'W', 'S'].filter(k => mocks.some(m => m[k] != null));
@@ -35,6 +37,7 @@ export default async function progress() {
   return {
     title: 'Прогресс', wide: true,
     html: `${hdr('Прогресс')}
+    ${live && me.readiness ? `<div class="lbl">Готовность к экзамену</div>${readyCard(me.readiness, me.target)}` : ''}
     <div class="g-prog">
       <section class="card pad pchart">
         <div class="pc-hd"><div><div class="nm">Баллы по пробникам</div><div class="mt">Шкала 1–6, как в отчёте ETS</div></div>

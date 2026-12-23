@@ -42,6 +42,7 @@ export function grade(task, key, q, answer) {
   if (key == null) return null;
   const k = Array.isArray(key) ? key[q] : key;
   if (k == null) return null;
+  if (answer == null || answer === '') return 0; // skipped (Number(null) is 0 = option A)
   if (task === 'ctw') return String(answer ?? '').trim().toLowerCase() === String(k).toLowerCase() ? 1 : 0;
   if (task === 'bas') return JSON.stringify(answer) === JSON.stringify(k) ? 1 : 0;
   return Number(answer) === Number(k) ? 1 : 0;

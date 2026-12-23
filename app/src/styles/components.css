@@ -263,3 +263,14 @@ a.qb svg{color:var(--mut,#8a93a6)}
 .hmon{margin:16px 4px 6px;text-transform:capitalize}.hrows .hmon:first-child{margin-top:4px}
 .hcm{font-style:italic;opacity:.8;margin-top:2px}
 .histbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}
+
+/* readiness: score, likely range, what it rests on */
+.ready{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px 32px;margin-bottom:16px}
+.ry-h{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.ry-n{display:flex;align-items:center;gap:6px;font-weight:600;margin-right:auto}
+.ry-h b.serif{font-size:22px}.ry-h b.na{opacity:.4}
+.ry-bar{position:relative;height:8px;border-radius:99px;background:var(--line,rgba(0,0,0,.1));margin:9px 0 7px}
+.ry-bar i{position:absolute;top:0;bottom:0;border-radius:99px;background:var(--sc);opacity:.35}
+.ry-bar u{position:absolute;top:-2px;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--sc)}
+.ry-bar em{position:absolute;top:-4px;height:16px;width:2px;margin-left:-1px;background:currentColor;opacity:.55}
+.ready .sm{font-size:13px;line-height:1.45}
+.ry-how{grid-column:1/-1}.ry-how summary{cursor:pointer;font-weight:600;font-size:13.5px}.ry-how ul{margin:8px 0 0;padding-left:18px;font-size:13.5px;line-height:1.55}

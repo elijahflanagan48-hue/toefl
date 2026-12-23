@@ -276,7 +276,7 @@ await call('POST', `/attempts/${lat}/responses`, { token: S3, json: { responses:
 r = await call('GET', '/me/mistakes?section=R', { token: S3 });
 ok(r.data.count === 1, 'a correct retry removes the mistake');
 r = await call('GET', '/me/stats?section=R', { token: S3 });
-ok(r.data.types.Factual && r.data.types.Inference && r.data.tasks.rdl.n >= 4 && r.data.bank.rdl === 1, 'stats by task and question type', JSON.stringify(r.data));
+ok(r.data.types.Factual && r.data.types.Inference && r.data.tasks.rdl.n === 2 && r.data.bank.rdl === 1, 'stats by task and question type: first tries only', JSON.stringify(r.data));
 r = await call('GET', `/me/stats?section=R&user=${sid}`, { token: T });
 ok(r.status === 200, 'teacher can read student stats');
 r = await call('GET', `/teacher/students/${sid}/log?section=R&qtype=Factual`, { token: T });
@@ -336,6 +336,34 @@ const pre = await fetch(BASE + '/me', { method: 'OPTIONS', headers: { Origin: 'h
 ok(pre.status === 204 && pre.headers.get('Access-Control-Allow-Origin') === 'https://elijahflanagan48-hue.github.io', 'CORS preflight for Pages origin');
 const pre2 = await fetch(BASE + '/me', { method: 'OPTIONS', headers: { Origin: 'https://evil.example' } });
 ok(!pre2.headers.get('Access-Control-Allow-Origin'), 'other origins get no CORS header');
+
+// --- readiness: only first tries count; mistakes, repeats and skipped answers cannot raise it
+{
+  const opts = ['a', 'b', 'c', 'd'], mk = (id, section, task, n) => ({ id, section, task, level: 'B', body: { qs: Array.from({ length: n }, () => ({ stem: 'Q', opts })) }, key: Array(n).fill(0), explain: Array(n).fill('x'), qtypes: Array(n).fill('Factual') });
+  await call('POST', '/teacher/items', { token: T, json: { items: [...[1, 2, 3, 4].map(i => mk('T-LAT-' + i, 'L', 'lat', 4)), mk('T-RAP-9', 'R', 'rap', 5)] } });
+  const run = async (mode, section, ids, n, answer) => {
+    const at = (await call('POST', '/attempts', { token: S3, json: { kind: 'practice', mode, section } })).data.id;
+    await call('POST', `/attempts/${at}/responses`, { token: S3, json: { responses: ids.flatMap(id => Array.from({ length: n }, (_, q) => ({ item_id: id, q, answer }))) } });
+    return (await call('POST', `/attempts/${at}/finish`, { token: S3 })).data;
+  };
+  const rd = async () => (await call('GET', '/me/summary', { token: S3 })).data;
+  const lats = [1, 2, 3, 4].map(i => 'T-LAT-' + i);
+  let f = await run('timed', 'L', lats, 4, null);
+  ok(f.raw.L.got === 0, 'a skipped question is wrong even when the key is option A', JSON.stringify(f.raw));
+  const a = await rd();
+  ok(a.forecast.L != null && a.forecast.L <= 3 && a.readiness.L.status === 'prelim' && a.readiness.L.missing.length === 3 && a.readiness.L.lo <= a.readiness.L.band && a.readiness.L.band <= a.readiness.L.hi, 'Listening forecast is low, preliminary, with a range and the missing tasks', JSON.stringify(a.readiness.L));
+  f = await run('mistakes', 'L', lats, 4, 0);
+  ok(f.raw.L.got === 16 && f.bands.L == null, 'repeating mistakes gives no band', JSON.stringify(f));
+  let b = await rd();
+  ok(JSON.stringify(b.readiness.L) === JSON.stringify(a.readiness.L), 'repeating mistakes does not change the forecast');
+  await run('timed', 'L', lats, 4, 0);
+  b = await rd();
+  ok(JSON.stringify(b.readiness.L) === JSON.stringify(a.readiness.L), 'repeating the same tasks in any mode does not change the forecast');
+  ok((await call('GET', '/me/stats?section=L', { token: S3 })).data.tasks.lat.acc === 0, 'accuracy statistics keep the first tries');
+  const at = (await call('POST', '/attempts', { token: S3, json: { kind: 'practice', mode: 'learn', section: 'R' } })).data.id;
+  for (const answer of [3, 0]) await call('POST', `/attempts/${at}/responses`, { token: S3, json: { responses: [{ item_id: 'T-RAP-9', q: 0, answer }] } });
+  ok((await call('GET', `/attempts/${at}`, { token: S3 })).data.responses[0].correct === 0, 'learning mode: an answer given after the key was shown does not replace the first one');
+}
 
 r = await call('POST', '/auth/logout', { token: S3 });
 r = await call('GET', '/me', { token: S3 });

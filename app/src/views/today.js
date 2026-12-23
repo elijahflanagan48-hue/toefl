@@ -2,6 +2,7 @@ import * as src from '../data/source.js';
 import { ic } from '../lib/icons.js';
 import { band, cefr, fullBand, secCount, plural, SEC, esc } from '../lib/util.js';
 import { hdr, on, toast } from '../lib/ui.js';
+import { isPrelim } from '../lib/ready.js';
 import { isLive } from '../lib/api.js';
 import { pushState, pushOn } from '../lib/push.js';
 import { pref } from '../lib/store.js';
@@ -83,13 +84,14 @@ export default async function today() {
   const left = me.plan.reduce((a, p) => a + (p.done ? 0 : p.min), 0);
 
   const missing = ['R', 'L', 'W', 'S'].filter(k => f[k] == null).map(k => SEC[k].name);
+  const soft = ['R', 'L', 'W', 'S'].filter(k => isPrelim(me.readiness?.[k]));
   const status = ov != null
-    ? `<b class="rt">Общий прогноз <span class="serif">${band(ov)}</span> · ${cefr(ov)}</b><span class="rs">${ov >= me.target ? `Цель <b>${band(me.target)}</b> достигнута — держим уровень.` : `До цели <b>${band(me.target)}</b> осталось <b>+${band(me.target - ov)}</b>.`}</span>`
+    ? `<b class="rt">${soft.length ? 'Предварительный прогноз' : 'Общий прогноз'} <span class="serif">${band(ov)}</span> · ${cefr(ov)}</b><span class="rs">${ov >= me.target ? `Цель <b>${band(me.target)}</b> достигнута — держим уровень.` : `До цели <b>${band(me.target)}</b> осталось <b>+${band(me.target - ov)}</b>.`}${soft.length ? ` <a href="#/progress">Как сделать точнее</a>` : ''}</span>`
     : nSec ? `<b class="rt">${nSec} из 4 секций</b><span class="rs">Нет прогноза: ${missing.join(', ')} — пройдите ${missing.length > 1 ? 'их' : 'её'}, и появится общий балл. Цель <b>${band(me.target)}</b></span>`
-    : `<b class="rt">Пока без прогноза</b><span class="rs">Он появится после первого модуля или проверенной работы. Цель <b>${band(me.target)}</b></span>`;
+    : `<b class="rt">Пока без прогноза</b><span class="rs">Он появится после нескольких новых заданий или проверенной работы. Цель <b>${band(me.target)}</b></span>`;
   const hero = `<section class="hero today-hero on-hero">
     <div class="rd">${ring(f, days)}<div class="rtx"><div class="k">Готовность${days != null && me.examLabel ? ` · экзамен ${me.examLabel}` : ''}</div>${status}</div></div>
-    <div class="rchips">${['R', 'L', 'W', 'S'].map(k => `<div class="c${k}"><span><i class="dot"></i>${SEC[k].name}</span><b class="serif ${f[k] == null ? 'na' : ''}">${f[k] == null ? '—' : band(f[k])}</b></div>`).join('')}</div>
+    <div class="rchips">${['R', 'L', 'W', 'S'].map(k => `<div class="c${k}"><span><i class="dot"></i>${SEC[k].name}</span><b class="serif ${f[k] == null ? 'na' : ''}">${f[k] == null ? '—' : (soft.includes(k) ? '≈' : '') + band(f[k])}</b></div>`).join('')}</div>
   </section>`;
 
   const route = `<div class="lbl">Маршрут на сегодня <b>${me.plan.length} шага · осталось ${left} мин</b></div>

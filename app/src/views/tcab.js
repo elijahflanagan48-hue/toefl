@@ -4,6 +4,7 @@ import { isLive } from '../lib/api.js';
 import { ic } from '../lib/icons.js';
 import { band, cefr, fullBand, secCount, heat, SEC, esc, plural } from '../lib/util.js';
 import { hdr, on, toast, modal, closeModal } from '../lib/ui.js';
+import { readyCard } from '../lib/ready.js';
 import { ASSIGN_TASKS, MODE_NAMES, SECTION_NAMES, buildAssignments } from '../lib/assign.js';
 
 const rerender = () => window.dispatchEvent(new Event('hashchange'));
@@ -29,6 +30,7 @@ export async function studentCard(params) {
   if (!isLive()) return { title: 'Ученик', html: needLive('В демо-режиме карточки учеников недоступны.') };
   const d = await src.studentDetail(params[0]);
   const st = d.student, f = d.summary.forecast, ov = fullBand(f), tgt = st.target ?? 4.5;
+  const pre = k => d.summary.readiness?.[k]?.status === 'prelim';
   const weak = sec => Object.entries(d.stats[sec]?.types || {}).filter(([, v]) => v.n >= 3).sort((a, b) => a[1].acc - b[1].acc).slice(0, 5);
   const weakR = weak('R'), weakW = weak('W');
   const wrows = (list, k) => list.map(([n, v]) => `<a class="qb c${k}" href="#/t/student/${st.id}/log/${k}/${encodeURIComponent(n)}" title="Показать ответы ученика"><span class="qn">${esc(n)}</span><div class="bar"><i style="width:${v.acc}%;background:${v.acc < 60 ? 'var(--sS)' : 'var(--ok)'}"></i></div><b>${v.acc}%</b>${ic('right', 16)}</a>`).join('');
@@ -40,9 +42,10 @@ export async function studentCard(params) {
   return {
     title: st.name, wide: true,
     html: `${hdr(st.name, { back: '#/t/students', sub: [st.group_name, st.email].filter(Boolean).join(' · '), right: `<button class="btn sm pri" data-act="assign" data-sid="${st.id}" aria-label="Назначить">${ic('plus', 16)}<span class="bl"> Назначить</span></button>` })}
-    <div class="kpis k5">${['R', 'L', 'W', 'S'].map(k => `<div class="kpi skpi c${k}"><span class="sk-n"><i class="dot"></i>${SEC[k].name}</span><b class="serif ${f[k] == null ? 'fade' : ''}">${band(f[k])}</b>
-        <span>${f[k] == null ? 'нет данных' : f[k] >= tgt ? '<em class="oktx">цель есть</em>' : `до цели +${band(tgt - f[k])}`}</span></div>`).join('')}
+    <div class="kpis k5">${['R', 'L', 'W', 'S'].map(k => `<div class="kpi skpi c${k}"><span class="sk-n"><i class="dot"></i>${SEC[k].name}</span><b class="serif ${f[k] == null ? 'fade' : ''}">${pre(k) ? '≈' : ''}${band(f[k])}</b>
+        <span>${f[k] == null ? 'нет данных' : pre(k) ? 'предварительно' : f[k] >= tgt ? '<em class="oktx">цель есть</em>' : `до цели +${band(tgt - f[k])}`}</span></div>`).join('')}
       <div class="kpi hot skpi">${ic('trend', 18)}<b class="serif">${band(ov)}</b><span>${ov == null ? `общий: ${secCount(f)} из 4 секций` : `общий · ${cefr(ov)} · цель ${band(tgt)}`}</span></div></div>
+    <div class="lbl">Готовность к экзамену</div>${readyCard(d.summary.readiness, tgt)}
     ${assignedBlock(d.assignments || [], st.id)}
     <div class="card pad histbar"><div><b>История заданий</b><div class="mut sm">Всё, что ученик выполнил: ваши проверки, работы на проверке, тренировки и пробники. Есть поиск.</div></div>
       <div class="row-btns"><a class="btn sm pri" href="#/t/student/${st.id}/history/graded">${ic('check', 16)} Проверено${nGraded ? ` · ${nGraded}` : ''}</a>
@@ -56,9 +59,9 @@ export async function studentCard(params) {
         ${lvlLine ? `<div class="lbl">Текущий уровень заданий</div><div class="card pad lvls">${lvlLine}</div>` : ''}
         <div class="lbl">Последние попытки</div>
         <a class="btn sm" href="#/t/student/${st.id}/log/all" style="margin-bottom:10px">Журнал ответов по вопросам</a>
-        ${att.length ? `<div class="card tblwrap"><table class="tbl"><thead><tr><th>Дата</th><th>Что</th><th>Баллы</th></tr></thead><tbody>${att.map(a => `<tr><td>${dateLabel(a.finished_at)}</td>
+        ${att.length ? `<div class="card tblwrap"><table class="tbl"><thead><tr><th>Дата</th><th>Что</th><th>Результат</th></tr></thead><tbody>${att.map(a => `<tr><td>${dateLabel(a.finished_at)}</td>
           <td>${a.kind === 'mock' ? `<a href="#/mock/result/${a.id}"><b>Пробник ${esc((a.task || '').replace(/^T/, ''))}</b></a> · <a href="#/t/student/${st.id}/attempt/${a.id}">ответы</a>` : `<a href="#/t/student/${st.id}/attempt/${a.id}"><b>${KIND[a.kind] || a.kind}</b></a>`}${a.section ? ' · ' + SEC[a.section].name : ''}${a.route?.R ? ` · ${a.route.R === 'upper' ? 'трудный' : 'лёгкий'} модуль 2` : ''}</td>
-          <td class="num">${['R', 'L', 'W', 'S'].filter(k => a.bands?.[k] != null).map(k => `${k} ${band(a.bands[k])}`).join(' · ') || '—'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="card empty"><b>Попыток пока нет</b></div>'}
+          <td class="num">${['R', 'L', 'W', 'S'].filter(k => a.kind !== 'practice' && a.bands?.[k] != null).map(k => `${k} ${band(a.bands[k])}`).join(' · ') || Object.values(a.raw || {}).map(x => `${x.got} из ${x.of}`).join(' · ') || '—'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="card empty"><b>Попыток пока нет</b></div>'}
       </section>
       <section><div class="lbl">Работы Writing и Speaking</div>
         ${subs.length ? `<div class="card rows">${subs.map(s => `<a class="row c${s.section}" href="#/t/review/${s.id}"><span class="sq">${ic(SEC[s.section].ic, 19)}</span>

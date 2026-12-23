@@ -43,7 +43,7 @@ export async function forecastNow() {
   if (!isLive()) return { forecast: M.me.forecast, target: M.me.target };
   const [u, s] = await Promise.all([loadMe(), get('/me/summary')]);
   lastForecast = s.forecast;
-  return { forecast: s.forecast, target: u.target ?? 4.5 };
+  return { forecast: s.forecast, readiness: s.readiness, target: u.target ?? 4.5 };
 }
 export const navCache = { at: 0, queue: null, tasks: null };
 const taskOf = x => ({ nm: x.title, mock: x.spec?.section === 'M', dueAt: x.due_at || null, due: dueLabel(x.due_at), to: assignLink(x.spec, x.id),
@@ -80,7 +80,7 @@ export async function today() {
   return {
     name: u.name.split(' ')[0], full: u.name, teacher: u.teacher?.name || '', target: u.target ?? 4.5,
     examDate: u.exam_date, examLabel: u.exam_date ? dayLabel(u.exam_date) : '',
-    forecast: s.forecast, streak: s.streak, weekMin, week, plan: planFor(s.forecast),
+    forecast: s.forecast, readiness: s.readiness, streak: s.streak, weekMin, week, plan: planFor(s.forecast),
     tasks: (navCache.tasks = openTasks(a.assignments)),
     graded: w.submissions.filter(x => x.status === 'graded').map(x => ({ id: x.id, nm: TASK_NAMES[x.task] || x.task }))
   };
@@ -89,7 +89,11 @@ export async function today() {
 export async function mocks() {
   if (!isLive()) return M.mocks;
   const r = await get('/me/attempts');
+  // a repeated mock or demo module has familiar tasks: marked, and left out of the score chart
+  const met = new Set(), rep = new Set();
+  for (const a of [...r.attempts].reverse()) { if (a.kind === 'practice' || !a.finished_at) continue; const key = a.kind + a.section + a.task; if (met.has(key)) rep.add(a.id); met.add(key); }
   return r.attempts.filter(a => a.finished_at && a.kind !== 'practice').reverse().map(a => ({
+    repeat: rep.has(a.id),
     id: a.id, isMock: a.kind === 'mock', date: dayLabel(a.finished_at), kind: (a.kind === 'mock' ? 'Пробник ' + String(a.task || '').replace(/^T/, '') : KIND[a.kind]) + (a.section ? ' · ' + ({ R: 'Reading', L: 'Listening', W: 'Writing', S: 'Speaking' })[a.section] : ''),
     R: a.bands?.R ?? null, L: a.bands?.L ?? null, W: a.bands?.W ?? null, S: a.bands?.S ?? null, route: a.route?.R || null
   }));
@@ -109,7 +113,7 @@ export async function students() {
   if (!isLive()) return M.students;
   const r = await get('/teacher/students');
   return r.students.map(s => ({
-    id: s.id, name: s.name, email: s.email, group: s.group_name || '—', ...s.forecast, target: s.target ?? 4.5,
+    id: s.id, name: s.name, email: s.email, group: s.group_name || '—', ...s.forecast, prelim: s.prelim || [], target: s.target ?? 4.5,
     exam: s.exam_date ? dayLabel(s.exam_date) : 'не назначен', last: ago(s.last_seen_at), streak: s.streak, pending: s.pending
   }));
 }
@@ -136,18 +140,18 @@ export async function mySpeakingItems() {
   const r = await get('/me/submissions');
   return [...new Set(r.submissions.filter(s => s.section === 'S' && s.item_id).map(s => s.item_id))].slice(0, 50);
 }
-export async function createSpeaking({ task, item_id, prompt, parts }) {
+export async function createSpeaking({ task, item_id, prompt, parts, mode }) {
   if (!isLive()) return { id: null };
-  return post('/submissions', { section: 'S', task, item_id, prompt, parts, assignment_id: aid(), attempt_id: mockAttemptId() });
+  return post('/submissions', { section: 'S', task, item_id, prompt, parts, mode, assignment_id: aid(), attempt_id: mockAttemptId() });
 }
 export async function uploadAudio(subId, part, blob, ms) {
   if (!isLive() || !subId) return null;
   return api('PUT', `/submissions/${subId}/audio/${part}`, undefined, { raw: blob, type: String(blob.type || 'audio/webm').split(';')[0], headers: { 'X-Duration-Ms': String(ms || 0) } });
 }
 export const submitSpeaking = subId => (isLive() && subId ? post(`/submissions/${subId}/submit`) : null);
-export async function submitWriting({ task, item_id, prompt, text }) {
+export async function submitWriting({ task, item_id, prompt, text, mode }) {
   if (!isLive()) return { id: null, status: 'demo' };
-  return post('/submissions', { section: 'W', task, item_id, prompt, text, assignment_id: aid(), attempt_id: mockAttemptId() });
+  return post('/submissions', { section: 'W', task, item_id, prompt, text, mode, assignment_id: aid(), attempt_id: mockAttemptId() });
 }
 
 export async function submission(id) {
