@@ -121,7 +121,7 @@ function questionScreen(s) {
   const nq = s.it.body.qs.length;
   return `<div class="xq">
     ${timed ? '' : `<div class="ls-replay">${player(s.it)}</div>`}
-    <div class="qt-chip">${esc(q.type)}${nq > 1 ? ` · вопрос ${s.i + 1} из ${nq}` : ''}</div>
+    ${P.mock ? '' : `<div class="qt-chip">${esc(q.type)}${nq > 1 ? ` · вопрос ${s.i + 1} из ${nq}` : ''}</div>`}
     <p class="stem">${esc(q.stem)}</p>
     <div class="opts" role="radiogroup">${opts}</div>
     ${fb ? fbHtml(fb) : ''}</div>`;

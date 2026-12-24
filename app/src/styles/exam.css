@@ -172,11 +172,12 @@ mark.xhl{background:#ffe9a8;color:inherit;padding:0 2px}
 .xdoc tr.tot td{font-weight:700;border-bottom:0}
 .xdoc .foot{font-size:14px;color:#5b6271;margin:12px 0 0}
 .rc-m{text-align:center;font-size:13px;color:#5b6271;margin:-6px 0 10px}
-.xdoc.post{max-width:480px;margin:4px auto;border:1px solid #d7dbe2;border-radius:12px;padding:14px 16px;background:#fff;font-size:15.5px;line-height:1.5}
+.xdoc.post{display:block;max-width:480px;margin:4px auto;border:1px solid #d7dbe2;border-radius:12px;padding:14px 16px;background:#fff;font-size:15.5px;line-height:1.5}
 .ps-h{display:flex;gap:10px;align-items:center;margin-bottom:10px}
 .ps-h b{display:block;font-size:15px}.ps-h span{display:block;font-size:13px;color:#7d8aa5}
 .ps-av{width:38px;height:38px;border-radius:50%;background:#1b7a4d;color:#fff;display:flex!important;align-items:center;justify-content:center;font-weight:700}
 .xdoc.post p{margin:0 0 8px}
+.xdoc.post .ps-h .ps-av{color:#fff}
 .wr{padding:10px 0;border-top:1px solid #e3e6eb;font-size:14.5px}
 .wr:first-of-type{border-top:0}
 .wr b{display:block;margin:6px 0 2px;font-weight:650}

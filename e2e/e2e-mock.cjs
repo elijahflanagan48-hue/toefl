@@ -58,7 +58,9 @@ const hash = p => p.evaluate(() => location.hash);
   ok(await s.evaluate(() => !!document.querySelector('.xtime')), 'module timer is shown');
 
   // Reading M1: page through all screens without answering (→ lower route)
-  let n = 0; for (; n < 40; n++) { const nxt = await s.$('[data-act="pr-next"]'); if (!nxt) break; const txt = (await nxt.textContent()).trim(); await nxt.click(); await s.waitForTimeout(120); if (txt === 'Finish') break; }
+  let labels = 0, squeezed = 0;
+  let n = 0; for (; n < 40; n++) { const nxt = await s.$('[data-act="pr-next"]'); if (!nxt) break; const lay = await s.evaluate(() => [document.querySelectorAll('.qt-chip').length, [...document.querySelectorAll('.xdoc p')].some(p => p.offsetWidth < p.parentElement.clientWidth * 0.7)]); labels += lay[0]; squeezed += lay[1]; const txt = (await nxt.textContent()).trim(); await nxt.click(); await s.waitForTimeout(120); if (txt === 'Finish') break; }
+  ok(labels === 0, 'question type is not shown during the mock', String(labels)); ok(squeezed === 0, 'texts use the full width of the card', String(squeezed));
   ok(n >= 15, 'Reading module 1 has the expected number of screens', String(n));
   await s.waitForTimeout(300); await s.click('[data-act="pr-finish"]'); await s.waitForTimeout(1500);
   ok((await hash(s)).includes('R:lower'), 'low score → easier Reading module 2', await hash(s));

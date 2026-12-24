@@ -252,7 +252,7 @@ function questionHtml(s) {
     const st = fb ? (k === fb.key ? 'ok' : k === a ? 'bad' : 'dim') : (a === k ? 'on' : '');
     return `<button class="opt ${st}" role="radio" aria-checked="${a === k}" data-act="pr-opt" data-k="${k}" ${fb ? 'disabled' : ''}><span class="rad">${LETTERS[k]}</span><span>${esc(o)}</span></button>`;
   }).join('')}</div>`;
-  return `<div class="xq"><div class="qt-chip">${esc(q.type)}</div><p class="stem">${esc(q.stem)}</p>${ctl}${fb ? feedbackHtml([fb]) : ''}</div>`;
+  return `<div class="xq">${P.mock ? '' : `<div class="qt-chip">${esc(q.type)}</div>`}<p class="stem">${esc(q.stem)}</p>${ctl}${fb ? feedbackHtml([fb]) : ''}</div>`;
 }
 
 function feedbackHtml(list) {
