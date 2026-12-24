@@ -5,6 +5,7 @@ import {
   hashPassword, verifyPassword, createSession, currentUser, requireUser, requireTeacher,
   publicUser, inviteCode, tempPassword, sha256
 } from './auth.js';
+import { derive } from './evidence.js';
 import { readinessRL, readinessWS } from './readiness.js';
 import { bandRL, bandWS, overall, route as routeOf, grade, cefr } from './scoring.js';
 import { calibrate, MIN_N } from './calibration.js';
@@ -41,6 +42,10 @@ export default {
         const user = await currentUser(req, env);
         const later = p => { const q = Promise.resolve(p).catch(e => console.error('bg', e)); if (ctx?.waitUntil) ctx.waitUntil(q); };
         const res = await r.handler({ req, env, url, params, user, later });
+        if (user && req.method !== 'GET') {
+          if (CHANGES.test(url.pathname)) await touchUser(env, user.id);
+          else if (/^\/teacher\/(items|calibration)/.test(url.pathname)) await touchBank(env);
+        }
         const out = res instanceof Response ? res : json(res);
         for (const [k, v] of Object.entries(cors)) out.headers.set(k, v);
         return out;
@@ -185,22 +190,36 @@ on('PATCH', '/me', async ({ req, env, user }) => {
 
 /** minutes a sent Writing / Speaking work counts in the week chart (exam timing) */
 const TASK_MIN = { eml: 7, dsc: 10, int: 4, lrp: 3 };
-/** Evidence about a student's level: answers from the FIRST attempt in which each task was met. «Работа над ошибками», repeated tasks and
- *  repeated mocks (same tasks) never count. Built-in content (empty item_id) counts once, from its first attempt. Bind: user id. */
-const FIRST = `(SELECT * FROM (SELECT r.id, r.attempt_id, r.item_id, r.section, r.q, r.qtype, r.answer, r.correct, r.scored, r.created_at, a.kind, a.mode,
-    MIN(r.attempt_id) OVER (PARTITION BY r.item_id, r.section) AS first_attempt
-  FROM responses r JOIN attempts a ON a.id = r.attempt_id WHERE a.user_id = ? AND r.correct IS NOT NULL) WHERE attempt_id = first_attempt AND mode != 'mistakes')`;
+/** What follows from the student's answers and works: forecast, statistics, adaptive levels, mistakes. One read of his answers, then the result is
+ *  kept until something changes (touchUser / touchBank). Rules (first tries only etc.) live in evidence.js. */
+const DERIVED_TTL = 864e5;
+async function derivedFor(env, uid) {
+  let row = null, stamp = null;
+  try {
+    const rs = await all(env, 'SELECT user_id, rev, stamp, at, data FROM user_cache WHERE user_id IN (?, 0)', uid);
+    row = rs.find(r => r.user_id === uid);
+    stamp = `${row?.rev || 0}.${rs.find(r => r.user_id === 0)?.rev || 0}`;
+    if (row?.data && row.stamp === stamp && now() - row.at < DERIVED_TTL) return JSON.parse(row.data);
+  } catch (e) { console.error('cache read', e); }
+  const rows = await all(env, `SELECT r.id, r.attempt_id, r.item_id, r.section, r.q, r.qtype, r.correct, r.scored, r.created_at AS at, a.kind, a.mode, i.task, i.section AS isec,
+      COALESCE(i.cal_b, i.b, CASE i.level WHEN 'A' THEN -1 WHEN 'C' THEN 1 ELSE 0 END) AS b
+    FROM attempts a JOIN responses r ON r.attempt_id = a.id LEFT JOIN items i ON i.id = r.item_id WHERE a.user_id = ?`, uid);
+  const { evidence, ...rest } = derive(rows);
+  const data = { readiness: await readinessFor(env, uid, evidence), ...rest };
+  // the stamp was read before the answers: if one arrived meanwhile, rev has moved on and this result is not used again
+  if (stamp) try {
+    await run(env, `INSERT INTO user_cache (user_id, rev, stamp, at, data) VALUES (?, 0, ?, ?, ?)
+      ON CONFLICT(user_id) DO UPDATE SET stamp = excluded.stamp, at = excluded.at, data = excluded.data`, uid, stamp, now(), JSON.stringify(data));
+  } catch (e) { console.error('cache write', e); }
+  return data;
+}
+const touchUser = async (env, uid) => { try { await run(env, 'INSERT INTO user_cache (user_id, rev) VALUES (?, 1) ON CONFLICT(user_id) DO UPDATE SET rev = rev + 1', uid); } catch (e) { console.error('cache touch', e); } };
+const touchBank = env => touchUser(env, 0);
+/** requests of a student after which his results may differ */
+const CHANGES = /^\/(attempts\/\d+\/(responses|finish)|submissions(\/\d+\/submit)?)$/;
 
 /** readiness per section: see readiness.js */
-async function readinessFor(env, uid) {
-  const rows = await all(env, `SELECT * FROM (SELECT f.section, f.qtype, f.correct, f.kind, f.mode, f.created_at AS at, i.task, COALESCE(i.cal_b, i.b, CASE i.level WHEN 'A' THEN -1 WHEN 'C' THEN 1 ELSE 0 END) AS b,
-      ROW_NUMBER() OVER (PARTITION BY f.section ORDER BY f.created_at DESC, f.id DESC) AS rn
-    FROM ${FIRST} f LEFT JOIN items i ON i.id = f.item_id WHERE f.item_id != '' OR (f.kind = 'module' AND f.scored = 1)) WHERE rn <= 500`, uid);
-  const ev = { R: [], L: [], W: [] };
-  for (const r of rows) {
-    const task = r.task || (r.section === 'R' ? (/^(ctw|complete the words)$/i.test(r.qtype || '') ? 'ctw' : 'rap') : null);
-    if (task && ev[r.section]) ev[r.section].push({ task, b: r.b ?? 0, correct: r.correct, at: r.at, mode: r.kind === 'mock' ? 'mock' : r.mode === 'learn' ? 'learn' : 'timed' });
-  }
+async function readinessFor(env, uid, ev) {
   // teacher-scored work: the first submission of each task, with its latest final rating
   const works = (await all(env, `SELECT * FROM (SELECT s.section, s.task, s.mode, a.kind, COALESCE(s.submitted_at, s.created_at) AS at,
         (SELECT score FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY r.created_at DESC, r.id DESC LIMIT 1) AS score,
@@ -214,7 +233,7 @@ async function readinessFor(env, uid) {
 }
 
 async function summaryFor(env, uid) {
-  const readiness = await readinessFor(env, uid);
+  const { readiness } = await derivedFor(env, uid);
   const forecast = Object.fromEntries(['R', 'L', 'W', 'S'].map(k => [k, readiness[k].band]));
   // week activity: minutes per day per section from attempts (capped at 90 min each) and sent Writing/Speaking works
   const since = now() - 7 * 864e5;
@@ -621,47 +640,27 @@ on('POST', '/teacher/assignments', async ({ req, env, user, later }) => {
 });
 
 /* ------------------------------------------------------------------ practice stats */
-/** level for adaptive practice, from the student's LAST THREE completed items of this task (no calendar window):
- *  accuracy <55% → A, <80% → B, else C. Fewer than 3 answers so far → B. Re-evaluated on every new item, so it moves quickly. */
-async function autoLevel(env, uid, section, task) {
-  const r = await one(env, `SELECT COUNT(*) AS n, SUM(r.correct) AS got FROM responses r JOIN attempts a ON a.id = r.attempt_id
-    WHERE a.user_id = ? AND a.mode != 'mistakes' AND r.correct IS NOT NULL AND (r.attempt_id, r.item_id) IN (
-      SELECT r2.attempt_id, r2.item_id FROM responses r2 JOIN attempts a2 ON a2.id = r2.attempt_id JOIN items i ON i.id = r2.item_id
-      WHERE a2.user_id = ? AND a2.mode != 'mistakes' AND r2.correct IS NOT NULL AND (? IS NULL OR i.section = ?) AND (? IS NULL OR i.task = ?)
-      GROUP BY r2.attempt_id, r2.item_id ORDER BY MAX(r2.created_at) DESC, MAX(r2.id) DESC LIMIT 3)`, uid, uid, section, section, task, task);
-  if (!r.n || r.n < 3) return 'B';
-  const acc = r.got / r.n;
-  return acc < 0.55 ? 'A' : acc < 0.8 ? 'B' : 'C';
-}
+/** level for adaptive practice, from the student's LAST THREE completed items of this task (evidence.js); no history → B */
+const autoLevel = async (env, uid, task) => (await derivedFor(env, uid)).levels[task] || 'B';
 
 on('GET', '/me/stats', async ({ env, user, url }) => {
   requireUser(user);
   const uid = url.searchParams.get('user') ? Number(url.searchParams.get('user')) : user.id;
   if (!(await canSeeStudent(env, user, uid))) throw notFound();
   const section = url.searchParams.get('section') || 'R';
-  const byTask = await all(env, `SELECT i.task, COUNT(*) AS n, SUM(r.correct) AS got FROM ${FIRST} r
-    JOIN items i ON i.id = r.item_id WHERE i.section = ? GROUP BY i.task`, uid, section);
-  const byType = await all(env, `SELECT r.qtype, COUNT(*) AS n, SUM(r.correct) AS got FROM ${FIRST} r
-    WHERE r.section = ? AND r.qtype IS NOT NULL GROUP BY r.qtype`, uid, section);
-  const items = await all(env, `SELECT i.task, COUNT(DISTINCT r.item_id) AS done FROM responses r JOIN attempts a ON a.id = r.attempt_id
-    JOIN items i ON i.id = r.item_id WHERE a.user_id = ? AND i.section = ? GROUP BY i.task`, uid, section);
+  const d = await derivedFor(env, uid), st = d.stats[section] || { tasks: {}, types: {}, done: {} };
   const bank = await all(env, `SELECT task, COUNT(*) AS n FROM items WHERE section = ? AND status = 'active' GROUP BY task`, section);
-  const mk = rows => Object.fromEntries(rows.map(r => [r.task ?? r.qtype, { n: r.n, got: r.got || 0, acc: r.n ? Math.round((r.got || 0) / r.n * 100) : null }]));
   const levels = {};
-  for (const t of TASKS[section] || []) if (!LINEAR.has(t)) levels[t] = await autoLevel(env, uid, section, t);
-  return { tasks: mk(byTask), types: mk(byType), levels, done: Object.fromEntries(items.map(r => [r.task, r.done])), bank: Object.fromEntries(bank.map(r => [r.task, r.n])) };
+  for (const t of TASKS[section] || []) if (!LINEAR.has(t)) levels[t] = d.levels[t] || 'B';
+  return { ...st, levels, bank: Object.fromEntries(bank.map(r => [r.task, r.n])) };
 });
 
 /** mistakes to repeat: (item, question) pairs whose latest answer was wrong */
 on('GET', '/me/mistakes', async ({ env, user, url }) => {
   requireUser(user);
   const section = url.searchParams.get('section') || 'R', task = url.searchParams.get('task');
-  const rows = await all(env, `WITH last AS (
-      SELECT r.item_id, r.q, r.correct, r.qtype, i.task,
-        ROW_NUMBER() OVER (PARTITION BY r.item_id, r.q ORDER BY r.created_at DESC, r.id DESC) AS rn
-      FROM responses r JOIN attempts a ON a.id = r.attempt_id JOIN items i ON i.id = r.item_id
-      WHERE a.user_id = ? AND i.section = ? AND r.correct IS NOT NULL AND (? IS NULL OR i.task = ?))
-    SELECT item_id, task, q, qtype FROM last WHERE rn = 1 AND correct = 0 ORDER BY item_id, q LIMIT 300`, user.id, section, task, task);
+  const rows = ((await derivedFor(env, user.id)).mistakes[section] || []).filter(m => !task || m[1] === task).slice(0, 300)
+    .map(([item_id, t, q, qtype]) => ({ item_id, task: t, q, qtype }));
   const byItem = {};
   for (const r of rows) (byItem[r.item_id] ||= { item_id: r.item_id, task: r.task, qs: [], types: [] }).qs.push(r.q), byItem[r.item_id].types.push(r.qtype);
   return { count: rows.length, items: Object.values(byItem) };
@@ -711,7 +710,7 @@ on('GET', '/items', async ({ env, user, url }) => {
     await take(null, limit - rows.length); // a level has run out of new sentences: the others fill the set
     return { items: shuffled(rows).map(publicItem), level: null };
   }
-  if (lv === 'auto') { lv = await autoLevel(env, user.id, section, task); order = LEVEL_ORDER[lv]; } // own level first; when its fresh tasks run out, the nearest level
+  if (lv === 'auto') { lv = await autoLevel(env, user.id, task); order = LEVEL_ORDER[lv]; } // own level first; when its fresh tasks run out, the nearest level
   const rows = [];
   for (const l of order) {
     if (rows.length >= limit) break;
@@ -1200,6 +1199,7 @@ on('DELETE', '/teacher/submissions/:id', async ({ env, user, params }) => {
     env.DB.prepare('DELETE FROM audio WHERE submission_id = ?').bind(s.id),
     env.DB.prepare('DELETE FROM submissions WHERE id = ?').bind(s.id)
   ]);
+  await touchUser(env, s.user_id);
   if (keys.length) { try { await env.AUDIO.delete(keys); } catch (e) { console.error('orphan audio', keys, e); } } // the work is gone either way
   return { ok: true };
 });
@@ -1236,6 +1236,7 @@ on('POST', '/teacher/submissions/:id/rating', async ({ req, env, user, params, l
   parts ? JSON.stringify(parts) : null, b.criteria ? JSON.stringify(b.criteria).slice(0, 8000) : null, comment,
   marks ? JSON.stringify(marks) : null, now());
   await run(env, `UPDATE submissions SET status = 'graded' WHERE id = ?`, s.id);
+  await touchUser(env, s.user_id);
   // the student hears about the first grade only; later corrections are silent
   if (s.status === 'pending' && !s.attempt_id) later(notify(env, [s.user_id], { title: 'Работа проверена', body: `${TASK_NAME[s.task] || s.task} · ${score} из 5`, url: '#/work/' + s.id, tag: 'graded-' + s.id }));
   else if (s.status === 'pending') later(notify(env, [s.user_id], { title: 'Пробник: работа проверена', body: `${TASK_NAME[s.task] || s.task} · ${score} из 5`, url: '#/mock/result/' + s.attempt_id, tag: 'graded-' + s.id }));
