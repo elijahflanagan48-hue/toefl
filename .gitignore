@@ -6,3 +6,6 @@ dist/
 qa/
 design/
 *.log
+
+# closed mocks: plaintext never goes to the public repo
+content/private/src/
