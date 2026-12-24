@@ -1008,5 +1008,215 @@
   "topic": "Social sciences",
   "src": "claude",
   "text": "Conventional economic thinking assumes that additional options can only benefit consumers, since anyone uninterested in them can simply ignore them. Some psychological research challenges this assumption. In one widely cited study, shoppers who saw a large display of jam flavors were more likely to stop and look but considerably less likely to make a purchase than those offered a small selection. Excessive choice, researchers argue, can increase anxiety and regret. However, later attempts to replicate such findings have produced mixed results, suggesting that the effect depends heavily on context."
+ },
+ {
+  "id": "R-CTW-A-148",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Rainforests are thick forests that grow in warm places with a lot of rain. They cover only a small part of the land on our planet, but more than half of all kinds of plants and animals live in them. The tallest trees form a roof of leaves high above the ground. Below this roof, the air is dark and wet. Many animals never come down from the trees, because they can find all the food they need there."
+ },
+ {
+  "id": "R-CTW-A-149",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "The first paper money was used in China about one thousand years ago. Before that, people paid with coins made of metal. Coins were heavy, and it was hard to carry many of them on long trips. Paper notes were much lighter and easier to use. Later, the idea of paper money spread to other countries. Today, many people pay with cards and phones, but paper money is still common in most of the world."
+ },
+ {
+  "id": "R-CTW-A-150",
+  "level": "A",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "A rainbow appears when sunlight shines through drops of water in the air. Sunlight looks white, but it is really a mix of many colors. When the light enters a drop of water, it bends, and the colors separate from each other. Each color bends a little differently, so they spread out into a curved band. You can only see a rainbow when the sun is behind you and the rain is in front of you."
+ },
+ {
+  "id": "R-CTW-A-151",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Every autumn, millions of monarch butterflies fly south to spend the winter in warm forests. Some of them travel more than four thousand kilometers. This is a very long trip for such a small insect. The butterflies rest on trees in large groups to stay warm. In spring, they start to fly north again. No single butterfly makes the whole trip, so their young and grandchildren finish it for them."
+ },
+ {
+  "id": "R-CTW-A-152",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "Coffee was first used as a drink about six hundred years ago. At that time, people made a hot drink from roasted coffee beans. It helped them stay awake during long nights of prayer. Soon, coffee houses opened in many cities, and people met there to talk, read, and play games. Later, traders brought coffee to Europe. Today, it is one of the most popular drinks all over the world."
+ },
+ {
+  "id": "R-CTW-A-153",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Bats are the only mammals that can really fly. Most bats sleep during the day and look for food at night. To find their way in the dark, many bats make high sounds and listen for the echoes. The echoes tell them where objects are and how far away they are. In this way, a bat can catch a small insect in the air. Bats also help plants, because some of them carry pollen from flower to flower."
+ },
+ {
+  "id": "R-CTW-A-154",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "People have made glass for more than four thousand years. To make glass, they heated sand until it became a hot liquid. When the liquid cooled, it turned hard and clear. At first, glass was used only for beads and small cups, and it was very expensive. Later, workers learned to blow air into hot glass to make bottles and bowls quickly. Much later, large flat pieces of glass were used for windows."
+ },
+ {
+  "id": "R-CTW-A-155",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Frogs begin their lives in water. A young frog has a tail and breathes through gills like a fish. As it grows, it slowly changes shape. It loses its tail, grows legs, and develops lungs so it can breathe air. Adult frogs can live both on land and in water. They can also take in water through their skin, so they need to stay in wet places in order to stay healthy."
+ },
+ {
+  "id": "R-CTW-A-156",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "Windmills were used for hundreds of years to turn the power of the wind into useful work. The wind moved large sails, and the sails turned a wheel inside the building. In many places, this wheel moved heavy stones that made flour from grain. In other places, windmills pumped water out of low, wet land so that farmers could use it. Today, modern wind turbines use the same idea to make electricity."
+ },
+ {
+  "id": "R-CTW-A-157",
+  "level": "A",
+  "topic": "Earth science",
+  "src": "claude",
+  "text": "Caves are large holes under the ground or inside hills. Many caves form in a kind of soft rock. Rainwater takes in a small amount of gas from the air and the soil, which makes it a weak acid. Over thousands of years, this water slowly breaks down the rock and makes empty spaces. Inside some caves, dripping water leaves tiny bits of stone that grow into long shapes on the ceiling."
+ },
+ {
+  "id": "R-CTW-B-146",
+  "level": "B",
+  "topic": "Earth science",
+  "src": "claude",
+  "text": "A tsunami is a series of powerful ocean waves usually caused by an earthquake under the sea. When the sea floor suddenly moves, it pushes a huge amount of water upward. In the open ocean, the waves may be less than a meter high and can travel as fast as a jet plane. As they approach the coast, however, the water becomes shallow, the waves slow down, and they grow much taller. Warning systems now give coastal communities time to move to higher ground."
+ },
+ {
+  "id": "R-CTW-B-147",
+  "level": "B",
+  "topic": "Art and music",
+  "src": "claude",
+  "text": "Impressionism was an art movement that began in France in the late nineteenth century. Instead of painting carefully detailed scenes in their studios, these artists often worked outdoors to capture the changing effects of light. They used quick, visible brushstrokes and bright colors, which made their paintings look unfinished to many critics of the time. The artists were less interested in exact shapes than in the general impression a scene created. Today, their works are among the most popular in museums."
+ },
+ {
+  "id": "R-CTW-B-148",
+  "level": "B",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Inflation is a general rise in prices over time, which means that money gradually buys less. A small amount of inflation is considered normal in a growing economy. However, when prices rise very quickly, families find it harder to plan their spending, and savings lose value. Central banks try to control inflation mainly by changing interest rates. Higher rates make borrowing more expensive, so people and businesses tend to spend less, which can slow the increase in prices."
+ },
+ {
+  "id": "R-CTW-B-149",
+  "level": "B",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "The placebo effect occurs when a person's condition improves after receiving a treatment that has no active ingredient. For example, patients given a simple sugar pill sometimes report less pain simply because they believe the pill will help. Researchers think that expectations can influence how the brain processes signals from the body. For this reason, new medicines are usually tested against a placebo. A drug is considered effective only if it produces better results than the fake treatment."
+ },
+ {
+  "id": "R-CTW-B-150",
+  "level": "B",
+  "topic": "History",
+  "src": "claude",
+  "text": "Ancient Roman engineers built aqueducts to carry fresh water into their cities from distant sources. These structures relied entirely on gravity, so each one had to slope gently downward along its entire length. Most of an aqueduct actually ran underground, but where it crossed a valley, builders constructed tall stone bridges with rows of arches. The water supplied public baths, fountains, and private homes. Some of these channels were so well made that parts of them are still used today."
+ },
+ {
+  "id": "R-CTW-B-151",
+  "level": "B",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Antibiotics are medicines that kill bacteria or stop them from growing. Since their introduction in the twentieth century, they have saved millions of lives. However, when antibiotics are used too often or incorrectly, some bacteria survive because of small genetic differences. These survivors then multiply and pass on their resistance. Over time, infections that were once easy to treat can become dangerous again. Doctors therefore encourage patients to take antibiotics only when necessary and to finish the full course."
+ },
+ {
+  "id": "R-CTW-B-152",
+  "level": "B",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Researchers have long been interested in how speaking two languages affects the mind. Bilingual people constantly manage two language systems, even when they are using only one of them. Some studies suggest that this practice strengthens the ability to focus attention and switch between tasks. Other researchers, however, have failed to find such advantages and argue that the effects may be smaller than once believed. Despite this debate, there is wide agreement that learning another language brings important social and cultural benefits."
+ },
+ {
+  "id": "R-CTW-B-153",
+  "level": "B",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Microfinance refers to small loans and other financial services offered to people who cannot use traditional banks. Many of these borrowers live in rural areas and have no property to offer as security. Instead, some programs lend to small groups whose members support each other and share responsibility for repayment. The loans are often used to start or expand a small business, such as a shop or a farm. Critics note, however, that high interest rates can leave some borrowers deeper in debt."
+ },
+ {
+  "id": "R-CTW-B-154",
+  "level": "B",
+  "topic": "Earth science",
+  "src": "claude",
+  "text": "Groundwater is water that fills the tiny spaces between grains of sand, soil, and rock below the surface. It comes mainly from rain and melting snow that slowly soak into the ground. Layers of rock that hold large amounts of usable water are called aquifers. In many dry regions, wells that reach these layers provide most of the water for drinking and farming. When water is pumped out faster than it is replaced, however, the level drops and wells may eventually run dry."
+ },
+ {
+  "id": "R-CTW-B-155",
+  "level": "B",
+  "topic": "Art and music",
+  "src": "claude",
+  "text": "Jazz developed in the southern United States in the early twentieth century, drawing on blues, church music, and marching bands. One of its most important features is that musicians create new melodies while they are performing. A typical performance begins with a familiar tune played by the whole group. Then individual players take turns inventing variations on it, while the others continue the rhythm. Because of this freedom, no two performances of the same piece are ever exactly alike."
+ },
+ {
+  "id": "R-CTW-C-146",
+  "level": "C",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Opportunity cost is the value of the best alternative that is given up when a choice is made. A student who spends an evening working at a part-time job, for instance, sacrifices not only leisure but also time that could have been devoted to study. Economists emphasize this concept because the most significant costs of a decision are often invisible: they do not appear as payments but as benefits that never materialize. Recognizing them can lead individuals and governments to allocate limited resources more wisely."
+ },
+ {
+  "id": "R-CTW-C-147",
+  "level": "C",
+  "topic": "Earth science",
+  "src": "claude",
+  "text": "Early in the twentieth century, a German scientist proposed that the continents had once formed a single landmass and had slowly drifted apart. His evidence included the matching outlines of coastlines on opposite sides of the ocean and identical fossils found on widely separated continents. Most geologists rejected the idea, largely because he could not explain what force would move such enormous masses of rock. Only decades later, when studies of the ocean floor revealed spreading ridges, did his hypothesis gain wide acceptance."
+ },
+ {
+  "id": "R-CTW-C-148",
+  "level": "C",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "The bystander effect describes the finding that individuals are less likely to help a person in need when other people are present. Researchers have proposed two main explanations for this pattern. First, responsibility appears to be divided among everyone present, so each person feels less personally obliged to act. Second, people often look to others to judge whether a situation is truly an emergency, and if no one else reacts, they may conclude that help is unnecessary. Awareness of the effect may reduce its influence."
+ },
+ {
+  "id": "R-CTW-C-149",
+  "level": "C",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "A keystone species is one whose influence on its ecosystem is far greater than its abundance would suggest. The term comes from architecture, where a keystone is the central stone that holds an arch together. Sea otters provide a frequently cited example. By feeding on sea urchins, they prevent these animals from destroying kelp forests, which in turn shelter numerous fish and invertebrates. When otter populations declined, urchins multiplied and many kelp forests disappeared, demonstrating how the loss of a single species can transform an entire community."
+ },
+ {
+  "id": "R-CTW-C-150",
+  "level": "C",
+  "topic": "Art and music",
+  "src": "claude",
+  "text": "Linear perspective, developed by Italian artists and architects in the fifteenth century, transformed the representation of space in painting. The technique relies on the observation that parallel lines appear to converge toward a single point on the horizon as they recede from the viewer. By organizing a composition around this vanishing point, painters could create a convincing illusion of depth on a flat surface. The method also reflected a broader intellectual shift, as artists increasingly sought to combine artistic expression with mathematical precision."
+ },
+ {
+  "id": "R-CTW-C-151",
+  "level": "C",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "Superconductivity is a state in which certain materials conduct electricity with no resistance at all. In ordinary wires, some electrical energy is always lost as heat, but a superconductor can carry a current indefinitely without any loss. The difficulty is that this behavior generally appears only at extremely low temperatures, which makes cooling systems expensive. Nevertheless, superconducting magnets are already essential in medical scanners and particle accelerators, and researchers continue to search for materials that remain superconducting under less extreme conditions."
+ },
+ {
+  "id": "R-CTW-C-152",
+  "level": "C",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "A network effect occurs when a product becomes more valuable as more people use it. A telephone, for instance, is of little use if only a handful of people own one, but its usefulness grows with each new subscriber. Digital platforms such as social media sites and online marketplaces depend heavily on this dynamic. Once a platform attracts a large user base, newcomers find it difficult to compete, since users are reluctant to leave a service where their contacts are already active. Consequently, such markets tend to be dominated by a few firms."
+ },
+ {
+  "id": "R-CTW-C-153",
+  "level": "C",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "When groups of people who share no common language come into regular contact, they sometimes develop a simplified means of communication known as a pidgin. Pidgins typically have a limited vocabulary and few grammatical rules, and nobody speaks them as a first language. If children grow up hearing a pidgin, however, they tend to expand it into a fully developed language called a creole. Linguists study this process closely because it offers rare insight into how grammatical complexity emerges within just a few generations."
+ },
+ {
+  "id": "R-CTW-C-154",
+  "level": "C",
+  "topic": "History",
+  "src": "claude",
+  "text": "The Industrial Revolution triggered an unprecedented movement of people from the countryside to cities. As new factories were built in the towns, workers arrived far faster than housing and sanitation could be provided. Crowded neighborhoods lacked clean water and proper drainage, and diseases spread rapidly. These conditions eventually prompted significant reforms, including the construction of sewer systems and the introduction of public health regulations. In this sense, the problems created by rapid urbanization also laid the foundations of the modern city."
+ },
+ {
+  "id": "R-CTW-C-155",
+  "level": "C",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "For much of the twentieth century, scientists believed that the adult brain was essentially fixed and that lost nerve cells could not be replaced. Research over recent decades has overturned this view. The brain is now understood to possess considerable plasticity, meaning that it can reorganize its connections in response to experience, learning, or injury. Patients recovering from a stroke, for example, may regain abilities as undamaged regions gradually take over functions previously performed by the affected areas."
  }
 ]
