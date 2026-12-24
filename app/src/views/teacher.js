@@ -99,14 +99,14 @@ on('reset-pw-go', async el => {
 export async function reviewList() {
   const f = pref.get('qf', 'all');
   const all = await src.queue();
-  const list = all.filter(q => f === 'all' || q.k === f);
+  const list = all.filter(q => f === 'all' || (f === 'M' ? q.mock : q.k === f));
   return {
     title: 'Проверка', wide: true,
     html: `${hdr('Проверка', { sub: all.length ? `${all.length} ${plural(all.length, 'работа ждёт', 'работы ждут', 'работ ждут')} оценки` : 'Очередь пуста' })}
-    <div class="seg qseg">${[['all', 'Все'], ['W', 'Writing'], ['S', 'Speaking']].map(([v, l]) => `<button class="${f === v ? 'on' : ''}" data-act="qf" data-v="${v}">${l}</button>`).join('')}</div>
+    <div class="seg qseg">${[['all', 'Все'], ['W', 'Writing'], ['S', 'Speaking'], ['M', 'Пробники']].map(([v, l]) => `<button class="${f === v ? 'on' : ''}" data-act="qf" data-v="${v}">${l}</button>`).join('')}</div>
     ${list.length ? `<div class="card rows qlist">${list.map(q => `<a class="row c${q.k}" href="#/t/review/${q.id}"><span class="sq">${ic(SEC[q.k].ic, 19)}</span>
       <div class="t"><div class="nm">${esc(q.task)} <span class="fade">· ${esc(q.student)}</span></div><div class="mt">${esc(q.title)}</div></div>
-      <div class="end"><span class="hide-sm">${q.when}</span>${q.late ? '<span class="chip bad">поздно</span>' : ''}<span class="chip">${q.words ? q.words + ' слов' : q.dur || ''}</span>${ic('right', 18)}</div></a>`).join('')}</div>`
+      <div class="end"><span class="hide-sm">${q.when}</span>${q.mock ? `<span class="chip">${esc(q.mock)}</span>` : ''}${q.late ? '<span class="chip bad">поздно</span>' : ''}<span class="chip">${q.words ? q.words + ' слов' : q.dur || ''}</span>${ic('right', 18)}</div></a>`).join('')}</div>`
       : `<div class="card empty"><b>Нечего проверять</b>Когда ученик отправит письмо или запись, она появится здесь</div>`}
     <p class="fade small" style="margin:12px 2px">${ic('spark', 14)} AI-предоценку можно будет включить позже — сейчас всё оценивает учитель.</p>`
   };

@@ -104,7 +104,7 @@ export async function works() {
   const r = await get('/me/submissions');
   return r.submissions.map(s => ({
     id: s.id, task: s.task, k: s.section, nm: TASK_NAMES[s.task] || s.task, mt: s.prompt?.title || s.prompt?.subject || s.prompt?.course || '', when: dayLabel(s.submitted_at || s.created_at),
-    status: s.status === 'pending' ? 'review' : s.status === 'draft' ? 'draft' : null, score: s.score
+    status: s.status === 'pending' ? 'review' : s.status === 'draft' ? 'draft' : null, score: s.score, mock: !!s.mock
   }));
 }
 
@@ -124,7 +124,7 @@ export async function queue(section) {
   if (!section) navCache.queue = r.queue.length;
   return r.queue.map(q => ({
     id: q.id, student: q.student, k: q.section, task: TASK_NAMES[q.task] || q.task, taskCode: q.task,
-    title: q.prompt?.title || q.prompt?.subject || '', when: ago(q.submitted_at), words: q.words, dur: q.parts ? q.parts + ' отв.' : null, late: q.late
+    title: q.prompt?.title || q.prompt?.subject || '', when: ago(q.submitted_at), words: q.words, dur: q.parts ? q.parts + ' отв.' : null, late: q.late, mock: q.mock
   }));
 }
 
@@ -185,6 +185,9 @@ export { overallBand };
 /* ---------------- full mock tests ---------------- */
 export async function mockList() { if (!isLive()) return []; return (await get('/mocks')).mocks; }
 export async function mockPart(mockId, part) { return (await get(`/mocks/${mockId}/part?part=${encodeURIComponent(part)}`)).items; }
+/** full mock tests with all four bands: own ones, or a student's (teacher) */
+export async function mockResults() { return isLive() ? (await get('/me/mocks')).mocks : []; }
+export async function studentMocks(id) { return get(`/teacher/students/${id}/mocks`); }
 export async function mockSummary(attemptId) { return get(`/attempts/${attemptId}/summary`); }
 
 /* ---------------- practice (item bank) ---------------- */

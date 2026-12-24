@@ -276,3 +276,11 @@ a.qb svg{color:var(--mut,#8a93a6)}
 .ry-how{grid-column:1/-1}.ry-how summary{cursor:pointer;font-weight:600;font-size:13.5px}.ry-how ul{margin:8px 0 0;padding-left:18px;font-size:13.5px;line-height:1.55}
 
 .rv-del{display:block;margin:14px auto 0;padding:8px 12px;background:none;border:0;cursor:pointer;font:inherit;font-size:13.5px;color:var(--bad)}
+
+/* mock tests list */
+.mocklist .nm{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+.mocklist .hsec .dot{background:var(--sc)}
+.rs-card a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.mocklist{margin-bottom:16px}
+.rs-grid{margin-top:16px}.rs-card .rs-b{display:block;width:auto;text-align:left;font-size:30px;line-height:1.15;margin:4px 0 6px}.rs-card .small{line-height:1.9}
+.row-btns{display:flex;flex-wrap:wrap;align-items:center;gap:8px}

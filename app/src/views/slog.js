@@ -5,6 +5,7 @@ import { SEC, esc, plural } from '../lib/util.js';
 import { hdr, on } from '../lib/ui.js';
 import { ic } from '../lib/icons.js';
 import { band } from '../lib/util.js';
+import { mockCards } from '../lib/mocklist.js';
 import { docHtml } from './practice.js';
 
 const NAMES = { lcr: 'Listen and Choose a Response', lco: 'Listen to a Conversation', lan: 'Listen to an Announcement', lat: 'Listen to an Academic Talk' };
@@ -118,7 +119,7 @@ on('log-more', async el => {
 
 
 /* ---------------- history: everything the student has done, with the teacher's checks, searchable ---------------- */
-const HTABS = [['all', 'Все'], ['graded', 'Проверено'], ['pending', 'Ждут проверки'], ['auto', 'Тренировки и пробники']];
+const HTABS = [['all', 'Все'], ['graded', 'Проверено'], ['pending', 'Ждут проверки'], ['auto', 'Тренировки']];
 const monthOf = ms => new Date(ms).toLocaleDateString('ru-RU', { month: 'long', year: 'numeric' }).replace(/\s*г\.?$/, '');
 const dayOf = ms => new Date(ms).toLocaleString('ru-RU', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
 
@@ -159,10 +160,20 @@ export async function studentHistory(params) {
   return {
     title: 'История заданий', wide: true,
     html: `${hdr('Все задания', { back: '#/t/student/' + sid, sub: d.student?.name || '' })}
-    <div class="lgtabs">${tabs}</div>
+    <div class="lgtabs">${tabs}<a href="#/t/student/${sid}/mocks">Пробники${d.mocks ? ` <span class="hn">${d.mocks}</span>` : ''} ›</a></div>
     <div class="lgtabs sec">${secs}</div>
     <div class="hsearch"><input id="hq" type="search" placeholder="Поиск по тексту ученика и по заданию" autocomplete="off" data-sid="${sid}" data-f="${f}"></div>
     <div id="hlist">${histBody(d, sid, '')}</div>`
+  };
+}
+/** every mock test of one student, apart from trainings */
+export async function studentMocks(params) {
+  if (!isLive()) return { title: 'Пробники', html: '<div class="card empty"><b>В демо-режиме недоступно</b></div>' };
+  const sid = params[0], d = await src.studentMocks(sid);
+  return {
+    title: 'Пробники', wide: true,
+    html: `${hdr('Пробники', { back: '#/t/student/' + sid, sub: d.student?.name || '' })}
+    ${d.mocks.length ? mockCards(d.mocks) : '<div class="card empty"><b>Пройденных пробников пока нет</b>Назначьте пробник — результат появится здесь</div>'}`
   };
 }
 function histBody(d, sid, last) {

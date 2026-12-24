@@ -4,6 +4,7 @@ import { band, cefr, overallBand, SEC } from '../lib/util.js';
 import { hdr, on, modal, closeModal, toast } from '../lib/ui.js';
 import { isLive, session } from '../lib/api.js';
 import * as mockflow from '../lib/mockflow.js';
+import { mockCards } from '../lib/mocklist.js';
 
 const FLOW = [
   { k: 'R', min: 30, q: 50, note: 'адаптивная' },
@@ -60,15 +61,16 @@ export async function mockResult(params) {
   try { r = await src.mockSummary(id); } catch (e) { return { title: 'Пробник', html: `${hdr('Пробник', { back: '#/mock' })}<div class="card empty"><b>Результат недоступен</b>${e.message}</div>` }; }
   const b = r.bands || {}, lab = { lower: 'лёгкий', upper: 'трудный' };
   const wait = '<span class="chip warn">проверяет учитель</span>';
-  const sub = (x, href) => !x ? '<span class="fade">нет</span>' : x.score != null ? `<b>${band(x.score)}</b> / 5` : wait;
+  const st = r.student, back = st ? `#/t/student/${st.id}/mocks` : '#/mock'; // st: the teacher is looking at a student's mock
+  const sub = x => !x ? '<span class="fade">нет</span>' : `<a href="${st ? '#/t/review/' : '#/work/'}${x.id}">${x.score != null ? `<b>${band(x.score)}</b> / 5` : st ? '<span class="chip warn">проверить</span>' : wait}</a>`;
   const mod = k => { const m = r.modules?.[k]; return m ? Object.entries(m).map(([n, v]) => `М${n}: ${v.got}/${v.of}`).join(' · ') : ''; };
   const card = (k, main, sub2) => `<div class="card pad rs-card c${k}"><div class="nm">${SEC[k].name}</div><div class="rs-b serif">${main}</div><p class="mut small">${sub2 || ''}</p></div>`;
   const ov = b.overall;
   return {
     title: 'Результат пробника', wide: true,
-    html: `${hdr('Результат пробника', { back: '#/mock', sub: r.attempt.task || '' })}
+    html: `${hdr(r.title || 'Результат пробника', { back, sub: [st?.name, new Date(r.attempt.finished_at || r.attempt.started_at).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })].filter(Boolean).join(' · ') })}
     <section class="hero mock-hero on-hero"><div class="k">Итоговый балл</div><h2 class="serif" style="font-size:52px">${ov != null ? band(ov) : '—'}</h2>
-      <div class="mh-ft"><span>${ov != null ? `Уровень ${cefr(ov)}` : 'Итог появится, когда учитель проверит Writing и Speaking'}</span></div></section>
+      <div class="mh-ft"><span>${ov != null ? `Уровень ${cefr(ov)}` : !r.attempt.finished_at ? 'Пробник не закончен, поэтому общего балла нет' : st ? 'Итог появится, когда вы проверите Writing и Speaking' : 'Итог появится, когда учитель проверит Writing и Speaking'}</span></div></section>
     <div class="secgrid rs-grid">
       ${card('R', b.R != null ? band(b.R) : '—', `${mod('R')}${r.route?.R ? ` · дальше: ${lab[r.route.R]} модуль` : ''}`)}
       ${card('L', b.L != null ? band(b.L) : '—', `${mod('L')}${r.route?.L ? ` · дальше: ${lab[r.route.L]} модуль` : ''}`)}
@@ -76,15 +78,16 @@ export async function mockResult(params) {
       ${card('S', b.S != null ? band(b.S) : '—', `Listen and Repeat: ${sub(r.S.lrp)} · Interview: ${sub(r.S.int)}`)}
     </div>
     <p class="mut small" style="margin-top:12px">Reading и Listening оцениваются сразу. Баллы за Writing и Speaking появятся после проверки учителем; шкала приблизительная (у ETS она не публикуется).</p>
-    <div class="row-btns" style="margin-top:14px"><a class="btn" href="#/mock">К пробникам</a><a class="btn pri" href="#/progress">Прогресс</a></div>`
+    <div class="row-btns" style="margin-top:14px">${st ? `<a class="btn" href="${back}">Все пробники ученика</a><a class="btn pri" href="#/t/student/${st.id}/attempt/${r.attempt.id}">Ответы по вопросам</a>` : '<a class="btn" href="#/mock">К пробникам</a><a class="btn pri" href="#/progress">Прогресс</a>'}</div>`
   };
 }
 
 export default async function mock() {
-  const mocks = await src.mocks();
+  const [mocks, passed] = await Promise.all([src.mocks(), src.mockResults()]);
+  const other = isLive() ? mocks.filter(m => !m.isMock) : mocks; // separate exam modules (demo mode: sample history)
   let locked = false;
   if (isLive() && session.user?.role === 'student') { try { locked = !(await src.mockList()).some(m => !m.done); } catch { locked = true; } }
-    const last = mocks[mocks.length - 1] || {};
+  const last = { route: passed.find(m => m.route?.R)?.route.R || mocks[mocks.length - 1]?.route };
 
   const hero = `<section class="hero mock-hero on-hero">
     <div class="k">Полный пробник</div>
@@ -105,7 +108,9 @@ export default async function mock() {
     <p class="mut small">Точность в первом модуле определяет потолок балла. ${last.route ? `Твой последний маршрут: <b>${last.route === 'upper' ? 'трудный модуль' : 'лёгкий модуль'}</b>.` : 'Пройди модуль Reading, чтобы увидеть свой маршрут.'}</p>
   </div>`;
 
-  const hist = !mocks.length ? `<div class="lbl">История</div><div class="card empty"><b>Пока пусто</b>Здесь появятся результаты пробников и модулей</div>` : `<div class="lbl">История <b>${mocks.length}</b></div><div class="card rows hist">${[...mocks].reverse().map(m => {
+  const results = !isLive() ? '' : `<div class="lbl">Пройденные пробники${passed.length ? ` <b>${passed.length}</b>` : ''}</div>${passed.length ? mockCards(passed)
+    : '<div class="card empty"><b>Пройденных пробников пока нет</b>Результаты появятся здесь, отдельно от тренировок</div>'}`;
+  const hist = !other.length ? '' : `<div class="lbl">${isLive() ? 'Отдельные модули' : 'История'} <b>${other.length}</b></div><div class="card rows hist">${[...other].reverse().map(m => {
     const ov = overallBand([m.R, m.W, m.S]);
     return `<${m.isMock ? `a href="#/mock/result/${m.id}"` : 'div'} class="row"><div class="hdate"><b>${m.date.split(' ')[0]}</b><span>${m.date.split(' ')[1]}</span></div>
       <div class="t"><div class="nm">${m.kind}</div><div class="mt hsec">${['R', 'W', 'S'].map(k => m[k] != null ? `<span class="c${k}"><i class="dot"></i>${band(m[k])}</span>` : '').join('')}
@@ -114,8 +119,8 @@ export default async function mock() {
   }).join('')}</div>`;
 
   return {
-    title: 'Пробник', wide: true,
-    html: `${hdr('Пробник')}
-      <div class="g-mock"><div class="col-a">${hero}</div><div class="col-b">${mst}${hist}</div></div>`
+    title: 'Пробники', wide: true,
+    html: `${hdr('Пробники')}
+      <div class="g-mock"><div class="col-a">${locked ? results + hero : hero + results}</div><div class="col-b">${mst}${hist}</div></div>`
   };
 }

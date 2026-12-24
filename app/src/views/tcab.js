@@ -4,6 +4,7 @@ import { isLive, audioTag } from '../lib/api.js';
 import { ic } from '../lib/icons.js';
 import { band, cefr, fullBand, secCount, heat, SEC, esc, plural } from '../lib/util.js';
 import { hdr, on, toast, modal, closeModal } from '../lib/ui.js';
+import { mockCards } from '../lib/mocklist.js';
 import { readyCard } from '../lib/ready.js';
 import { ASSIGN_TASKS, MODE_NAMES, SECTION_NAMES, buildAssignments } from '../lib/assign.js';
 
@@ -28,7 +29,8 @@ function assignedBlock(list, sid) {
 }
 export async function studentCard(params) {
   if (!isLive()) return { title: 'Ученик', html: needLive('В демо-режиме карточки учеников недоступны.') };
-  const d = await src.studentDetail(params[0]);
+  const [d, { mocks }] = await Promise.all([src.studentDetail(params[0]), src.studentMocks(params[0])]);
+  d.submissions = d.submissions.filter(x => !x.mock); // mock tests are listed apart
   const st = d.student, f = d.summary.forecast, ov = fullBand(f), tgt = st.target ?? 4.5;
   const pre = k => d.summary.readiness?.[k]?.status === 'prelim';
   const weak = sec => Object.entries(d.stats[sec]?.types || {}).filter(([, v]) => v.n >= 3).sort((a, b) => a[1].acc - b[1].acc).slice(0, 5);
@@ -36,7 +38,7 @@ export async function studentCard(params) {
   const wrows = (list, k) => list.map(([n, v]) => `<a class="qb c${k}" href="#/t/student/${st.id}/log/${k}/${encodeURIComponent(n)}" title="Показать ответы ученика"><span class="qn">${esc(n)}</span><div class="bar"><i style="width:${v.acc}%;background:${v.acc < 60 ? 'var(--sS)' : 'var(--ok)'}"></i></div><b>${v.acc}%</b>${ic('right', 16)}</a>`).join('');
   const LV = [['R', 'ctw', 'Complete the Words'], ['R', 'rdl', 'Read in Daily Life'], ['R', 'rap', 'Read an Academic Passage'], ['W', 'bas', 'Build a Sentence'], ['L', 'lcr', 'Listen and Choose'], ['L', 'lco', 'Conversation'], ['L', 'lan', 'Announcement'], ['L', 'lat', 'Academic Talk']];
   const lvlLine = LV.map(([sec, t, nm]) => { const lv = d.stats[sec]?.levels?.[t], n = d.stats[sec]?.tasks?.[t]?.n; return n ? `<span class="lvrow"><span>${nm}</span><b class="chip lvl">${lv}</b></span>` : ''; }).join('');
-  const att = d.attempts.filter(a => a.finished_at).slice(0, 8);
+  const att = d.attempts.filter(a => a.finished_at && a.kind !== 'mock').slice(0, 8);
   const subs = d.submissions.slice(0, 8);
   const nGraded = d.submissions.filter(x => x.status === 'graded').length, nPending = d.submissions.filter(x => x.status === 'pending').length;
   return {
@@ -47,7 +49,10 @@ export async function studentCard(params) {
       <div class="kpi hot skpi">${ic('trend', 18)}<b class="serif">${band(ov)}</b><span>${ov == null ? `общий: ${secCount(f)} из 4 секций` : `общий · ${cefr(ov)} · цель ${band(tgt)}`}</span></div></div>
     <div class="lbl">Готовность к экзамену</div>${readyCard(d.summary.readiness, tgt)}
     ${assignedBlock(d.assignments || [], st.id)}
-    <div class="card pad histbar"><div><b>История заданий</b><div class="mut sm">Всё, что ученик выполнил: ваши проверки, работы на проверке, тренировки и пробники. Есть поиск.</div></div>
+    <div class="lbl">Пробники${mocks.length ? ` <b>${mocks.length}</b>` : ''}</div>
+    ${mocks.length ? `${mockCards(mocks.slice(0, 3))}${mocks.length > 3 ? `<div class="row-btns" style="margin:10px 0 0"><a class="btn sm" href="#/t/student/${st.id}/mocks">Все пробники · ${mocks.length}</a></div>` : ''}` : '<div class="card empty"><b>Пройденных пробников пока нет</b></div>'}
+    <div class="lbl">Тренировки</div>
+    <div class="card pad histbar"><div><b>История заданий</b><div class="mut sm">Тренировки и работы ученика, без пробников. Есть поиск.</div></div>
       <div class="row-btns"><a class="btn sm pri" href="#/t/student/${st.id}/history/graded">${ic('check', 16)} Проверено${nGraded ? ` · ${nGraded}` : ''}</a>
         ${nPending ? `<a class="btn sm" href="#/t/student/${st.id}/history/pending">Ждут проверки · ${nPending}</a>` : ''}
         <a class="btn sm" href="#/t/student/${st.id}/history/all">Все задания</a></div></div>
@@ -57,13 +62,13 @@ export async function studentCard(params) {
           <div class="row-btns" style="margin-top:12px"><button class="btn sm" data-act="assign" data-sid="${st.id}">${ic('plus', 16)} Назначить тренажёр</button>
             </div></div>
         ${lvlLine ? `<div class="lbl">Текущий уровень заданий</div><div class="card pad lvls">${lvlLine}</div>` : ''}
-        <div class="lbl">Последние попытки</div>
+        <div class="lbl">Последние тренировки</div>
         <a class="btn sm" href="#/t/student/${st.id}/log/all" style="margin-bottom:10px">Журнал ответов по вопросам</a>
         ${att.length ? `<div class="card tblwrap"><table class="tbl"><thead><tr><th>Дата</th><th>Что</th><th>Результат</th></tr></thead><tbody>${att.map(a => `<tr><td>${dateLabel(a.finished_at)}</td>
           <td>${a.kind === 'mock' ? `<a href="#/mock/result/${a.id}"><b>Пробник ${esc((a.task || '').replace(/^T/, ''))}</b></a> · <a href="#/t/student/${st.id}/attempt/${a.id}">ответы</a>` : `<a href="#/t/student/${st.id}/attempt/${a.id}"><b>${KIND[a.kind] || a.kind}</b></a>`}${a.section ? ' · ' + SEC[a.section].name : ''}${a.route?.R ? ` · ${a.route.R === 'upper' ? 'трудный' : 'лёгкий'} модуль 2` : ''}</td>
-          <td class="num">${['R', 'L', 'W', 'S'].filter(k => a.kind !== 'practice' && a.bands?.[k] != null).map(k => `${k} ${band(a.bands[k])}`).join(' · ') || Object.values(a.raw || {}).map(x => `${x.got} из ${x.of}`).join(' · ') || '—'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="card empty"><b>Попыток пока нет</b></div>'}
+          <td class="num">${['R', 'L', 'W', 'S'].filter(k => a.kind !== 'practice' && a.bands?.[k] != null).map(k => `${k} ${band(a.bands[k])}`).join(' · ') || Object.values(a.raw || {}).map(x => `${x.got} из ${x.of}`).join(' · ') || '—'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="card empty"><b>Тренировок пока нет</b></div>'}
       </section>
-      <section><div class="lbl">Работы Writing и Speaking</div>
+      <section><div class="lbl">Работы Writing и Speaking из тренировок</div>
         ${subs.length ? `<div class="card rows">${subs.map(s => `<a class="row c${s.section}" href="#/t/review/${s.id}"><span class="sq">${ic(SEC[s.section].ic, 19)}</span>
           <div class="t"><div class="nm">${esc(src.TASK_NAMES[s.task] || s.task)}</div><div class="mt">${esc(s.prompt?.title || s.prompt?.subject || s.prompt?.course || '')} · ${dateLabel(s.submitted_at || s.created_at)}</div></div>
           <div class="end">${s.status === 'pending' ? '<span class="chip warn">ждёт</span>' : s.score != null ? `<b class="serif">${band(s.score)}</b>` : ''}${ic('right', 18)}</div></a>`).join('')}</div>` : '<div class="card empty"><b>Работ пока нет</b></div>'}

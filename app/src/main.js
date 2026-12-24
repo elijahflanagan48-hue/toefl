@@ -20,7 +20,7 @@ import write from './views/write.js';
 import work from './views/work.js';
 import speak from './views/speak.js';
 import listen from './views/listen.js';
-import { studentLog, studentHistory } from './views/slog.js';
+import { studentLog, studentHistory, studentMocks } from './views/slog.js';
 import { studentCard, assignView, bankView, assignResults, calibrationView } from './views/tcab.js';
 import { login, join, setup, password } from './views/auth.js';
 
@@ -32,11 +32,11 @@ const ROUTES = {
   login, join, setup, password
 };
 const PUBLIC = new Set(['login', 'join', 'setup']);
-const PARAM_ROUTES = [['mock/result/', mockResult], ['train/', train], ['t/review/', reviewItem], ['practice/', practice], ['write/', write], ['speak/', speak], ['listen/', listen], ['t/student/', params => (params[1] === 'history' ? studentHistory(params) : params[1] === 'log' || params[1] === 'attempt' ? studentLog(params) : studentCard(params))], ['t/assign/', assignResults], ['work/', work]];
+const PARAM_ROUTES = [['mock/result/', mockResult], ['train/', train], ['t/review/', reviewItem], ['practice/', practice], ['write/', write], ['speak/', speak], ['listen/', listen], ['t/student/', params => (params[1] === 'mocks' ? studentMocks(params) : params[1] === 'history' ? studentHistory(params) : params[1] === 'log' || params[1] === 'attempt' ? studentLog(params) : studentCard(params))], ['t/assign/', assignResults], ['work/', work]];
 
 const NAV = {
-  // mock tests open only when the teacher assigns one: they come up on «Сегодня», not as a tab
-  student: [['today', 'today', 'Сегодня'], ['train', 'layers', 'Тренировка'], ['progress', 'trend', 'Прогресс'], ['profile', 'user', 'Профиль']],
+  // «Пробники»: results of the passed mocks, apart from trainings. A new mock still opens only when the teacher assigns it.
+  student: [['today', 'today', 'Сегодня'], ['train', 'layers', 'Тренировка'], ['mock', 'timer', 'Пробники'], ['progress', 'trend', 'Прогресс'], ['profile', 'user', 'Профиль']],
   // the teacher's own practice / mock pages live inside «Контент» (seen through the student's eyes); profile = avatar
   teacher: [['t/home', 'grid', 'Обзор'], ['t/review', 'inbox', 'Проверка'], ['t/students', 'users', 'Ученики'], ['t/assign', 'cal', 'Назначения'], ['t/content', 'db', 'Контент']]
 };
@@ -45,7 +45,7 @@ function activeTab(path, r) {
   const T = r === 'teacher';
   const rules = [
     [/^t\/student\//, 't/students'], [/^t\/(bank|calibration)/, 't/content'], [/^t\/assign/, 't/assign'], [/^t\/review/, 't/review'],
-    [/^(train|practice|write|speak|listen|exam)/, T ? 't/content' : 'train'], [/^mock/, T ? 't/content' : 'today'],
+    [/^(train|practice|write|speak|listen|exam)/, T ? 't/content' : 'train'], [/^mock\/result/, T ? 't/students' : 'mock'], [/^mock/, T ? 't/content' : 'mock'],
     [/^work\//, 'progress'], [/^profile/, T ? '' : 'profile']
   ];
   const own = NAV[r].find(([p]) => path === p || path.startsWith(p + '/'));

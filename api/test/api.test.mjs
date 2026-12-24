@@ -390,6 +390,27 @@ ok(!pre2.headers.get('Access-Control-Allow-Origin'), 'other origins get no CORS 
   ok((await call('GET', `/attempts/${at}`, { token: S3 })).data.responses[0].correct === 0, 'learning mode: an answer given after the key was shown does not replace the first one');
 }
 
+// --- mock tests live apart from trainings
+{
+  const at = (await call('POST', '/attempts', { token: T, json: { kind: 'mock', mode: 'exam', task: 'TX' } }));
+  const uidT = (await call('GET', '/me', { token: T })).data.user.id;
+  if (at.status === 200) {
+    const id = at.data.id;
+    ok(!(await call('GET', '/me/mocks', { token: T })).data.mocks.some(m => m.id === id), 'a mock opened by mistake (no answers) is not listed');
+    await call('POST', `/attempts/${id}/responses`, { token: T, json: { responses: [{ item_id: 'T-LAT-1', q: 0, answer: 0, module: 1 }] } });
+    const w = (await call('POST', '/submissions', { token: T, json: { section: 'W', task: 'eml', item_id: 'T-EML-M', text: 'Dear all', attempt_id: id } })).data.id;
+    let m = (await call('GET', '/me/mocks', { token: T })).data.mocks.find(x => x.id === id);
+    ok(m && !m.finished && m.W.eml.id === w && m.W.eml.status === 'pending', 'unfinished mock is listed with its works', JSON.stringify(m));
+    await call('POST', `/attempts/${id}/finish`, { token: T });
+    m = (await call('GET', `/teacher/students/${uidT}/mocks`, { token: T })).data.mocks.find(x => x.id === id);
+    ok(m?.finished && m.bands.L != null && m.bands.overall == null, 'finished mock: Listening band, no overall before the check', JSON.stringify(m?.bands));
+    const h = (await call('GET', `/teacher/students/${uidT}/history`, { token: T })).data;
+    ok(h.mocks === 1 && !h.rows.some(x => x.kind === 'mock' || (x.type === 'sub' && x.id === w)), 'history of trainings has neither the mock nor its works');
+    ok((await call('GET', '/me/submissions', { token: T })).data.submissions.find(x => x.id === w)?.mock === 1, 'mock works are marked');
+  } else ok(false, 'teacher can start a mock', JSON.stringify(at));
+  ok((await call('GET', `/teacher/students/${uidT}/mocks`, { token: S3 })).status === 403, 'students cannot read other people\'s mocks');
+}
+
 r = await call('POST', '/auth/logout', { token: S3 });
 r = await call('GET', '/me', { token: S3 });
 ok(r.status === 401, 'logout revokes token');

@@ -20,7 +20,7 @@ const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : ' 
   ok(await p.$$eval('#hlist .row .end b', r => r.every(x => /^\d,\d$/.test(x.textContent.trim()))), 'every checked row shows the score');
   ok(/проверено вами/.test(await p.textContent('#hlist')), 'rows say who checked');
   ok(await p.$('#hlist .hmon') !== null, 'month headings are shown');
-  const cnt = await p.$$eval('.lgtabs:not(.sec) a .hn', a => a.map(x => Number(x.textContent)));
+  const cnt = await p.$$eval('.lgtabs:not(.sec) a:not([href$="/mocks"]) .hn', a => a.map(x => Number(x.textContent)));
   ok(cnt.length === 4 && cnt[0] === cnt[1] + cnt[2] + cnt[3], 'counters add up', cnt.join('/'));
   ok(cnt[1] === n || n === 30, 'graded counter equals the listed rows', `${cnt[1]} vs ${n}`);
   // pending

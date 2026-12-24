@@ -28,8 +28,9 @@ function chart(mocks, target) {
 
 export default async function progress() {
   const live = isLive();
-  const [allMocks, works, me, pst] = await Promise.all([src.mocks(), src.works(), src.today(), live ? src.stats('R').catch(() => null) : null]);
-  const mocks = allMocks.filter(m => !m.repeat);
+  const [allMocks, allWorks, me, pst] = await Promise.all([live ? src.mockResults() : src.mocks(), src.works(), src.today(), live ? src.stats('R').catch(() => null) : null]);
+  const mocks = live ? allMocks.filter(m => m.finished && !m.repeat).reverse().map(m => ({ date: src.dayLabel(m.at), ...m.bands })) : allMocks;
+  const works = allWorks.filter(w => !w.mock); // mock works open from the mock itself
   const types = live ? Object.entries(pst?.types || {}).filter(([t]) => t !== 'Complete the Words' && t !== 'ctw').map(([t, v]) => [t, v.acc, v.n]).sort((a, b) => a[1] - b[1]) : [...catalog.R.types].sort((a, b) => a[1] - b[1]);
   const st = { review: '<span class="chip warn">на проверке</span>', draft: '<span class="chip">черновик</span>' };
   const used = ['R', 'L', 'W', 'S'].filter(k => mocks.some(m => m[k] != null));
@@ -40,9 +41,9 @@ export default async function progress() {
     ${live && me.readiness ? `<div class="lbl">Готовность к экзамену</div>${readyCard(me.readiness, me.target)}` : ''}
     <div class="g-prog">
       <section class="card pad pchart">
-        <div class="pc-hd"><div><div class="nm">Баллы по пробникам</div><div class="mt">Шкала 1–6, как в отчёте ETS</div></div>
+        <div class="pc-hd"><div><div class="nm">Баллы по пробникам</div><div class="mt">Шкала 1–6, как в отчёте ETS${live && allMocks.length ? ' · <a href="#/mock">все пробники</a>' : ''}</div></div>
           <div class="legend">${used.map(k => `<span class="c${k}"><i class="dot"></i>${SEC[k].name}</span>`).join('')}</div></div>
-        ${mocks.length ? chart(mocks, me.target) : `<div class="empty"><b>Графика пока нет</b>Он появится после первого модуля или пробника</div>`}
+        ${mocks.length ? chart(mocks, me.target) : `<div class="empty"><b>Графика пока нет</b>Он появится после первого пробника</div>`}
       </section>
       <section>
         <div class="lbl">Reading · типы вопросов <b>от слабых к сильным</b></div>
@@ -54,7 +55,7 @@ export default async function progress() {
         <a class="card pad errbook" href="#/train/R">
           <div class="eb-n serif">23</div><div class="t"><div class="nm">ошибки ждут повтора</div><div class="mt">6 на сегодня · чаще всего Inference и Rhetorical Purpose</div></div>${ic('right', 20)}
         </a>`}
-        <div class="lbl">Мои тексты и записи</div>
+        <div class="lbl">Мои тексты и записи${live ? ' из тренировок' : ''}</div>
         ${works.length ? `<div class="card rows">${works.map(w => `<${w.id ? `a href="#/work/${w.id}"` : 'div'} class="row c${w.k}"><span class="sq">${ic(SEC[w.k].ic, 19)}</span>
           <div class="t"><div class="nm">${w.nm}</div><div class="mt">${w.mt ? w.mt + ' · ' : ''}${w.when}</div></div>
           <div class="end">${w.status ? st[w.status] : w.score != null ? `<b class="serif big">${band(w.score)}</b><span class="fade">/5</span>` : ''}</div></${w.id ? 'a' : 'div'}>`).join('')}</div>`

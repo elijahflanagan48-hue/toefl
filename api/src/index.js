@@ -413,6 +413,8 @@ on('GET', '/teacher/students/:id/log', async ({ env, user, params, url }) => {
   if (section) { where.push('r.section = ?'); b.push(section); }
   if (task) { where.push('i.task = ?'); b.push(task); }
   if (qtype) { where.push('r.qtype = ?'); b.push(qtype); }
+  // the plain journal is about trainings; a mock's answers open from the mock itself, and a question type shows everything its percentage is made of
+  if (!attempt && !qtype && !task) where.push("a.kind != 'mock'");
   // newest (attempt, item) pairs that match the filter, one page; then all their responses
   const pairs = await all(env, `SELECT a.id AS attempt_id, r.item_id, MAX(r.created_at) AS at
     FROM responses r JOIN attempts a ON a.id = r.attempt_id LEFT JOIN items i ON i.id = r.item_id
@@ -427,8 +429,9 @@ on('GET', '/teacher/students/:id/log', async ({ env, user, params, url }) => {
   }
   const st = await one(env, 'SELECT id, name FROM users WHERE id = ?', sid);
   // teacher-graded work (Writing / Speaking) belongs to the same history; sent with the first page only
-  const subs = !offset && !attempt && !qtype && !task && (!section || section === 'W' || section === 'S')
+  const works = !offset && !attempt && !qtype && !task && (!section || section === 'W' || section === 'S')
     ? await submissionsList(env, `WHERE s.user_id = ?${section ? ' AND s.section = ?' : ''}`, ...(section ? [sid, section] : [sid])) : [];
+  const subs = works.filter(s => !s.mock);
   return { student: st, filter: { attempt: attempt ? Number(attempt) : null, section, task, qtype }, groups, subs, more: pairs.length === limit };
 });
 
@@ -444,13 +447,14 @@ on('GET', '/teacher/students/:id/history', async ({ env, user, params, url }) =>
   const text = (q.get('q') || '').trim().slice(0, 80);
   const limit = Math.min(60, Math.max(1, Number(q.get('limit')) || 30)), offset = Math.max(0, Number(q.get('offset')) || 0);
   const need = offset + limit + 1;
+  const NOT_MOCK = ` AND NOT EXISTS (SELECT 1 FROM attempts ma WHERE ma.id = s.attempt_id AND ma.kind = 'mock')`; // mock tests have their own list
 
   const subSql = (extra, ...b) => `SELECT s.id, s.section, s.task, s.prompt, s.words, s.status, s.assignment_id, COALESCE(s.submitted_at, s.created_at) AS sent_at,
       r.score, r.comment, r.created_at AS rated_at, r.rater_id, ru.name AS rater, ag.title AS assignment
     FROM submissions s
     LEFT JOIN ratings r ON r.id = (SELECT id FROM ratings WHERE submission_id = s.id AND is_final = 1 ORDER BY created_at DESC LIMIT 1)
     LEFT JOIN users ru ON ru.id = r.rater_id LEFT JOIN assignments ag ON ag.id = s.assignment_id
-    WHERE s.user_id = ? AND s.status != 'draft'${extra}`;
+    WHERE s.user_id = ? AND s.status != 'draft'${NOT_MOCK}${extra}`;
   const subWhere = [], sb = [];
   if (section) { subWhere.push('s.section = ?'); sb.push(section); }
   if (text) { subWhere.push('(s.text LIKE ? OR s.prompt LIKE ? OR s.task LIKE ?)'); sb.push(`%${text}%`, `%${text}%`, `%${text}%`); }
@@ -463,12 +467,12 @@ on('GET', '/teacher/students/:id/history', async ({ env, user, params, url }) =>
   if (wantAtt) {
     atts = await all(env, `SELECT a.id, a.kind, a.mode, a.section, a.task, a.bands, a.finished_at AS sent_at, ag.title AS assignment
       FROM attempts a LEFT JOIN assignments ag ON ag.id = a.assignment_id
-      WHERE a.user_id = ? AND a.finished_at IS NOT NULL${section ? ' AND a.section = ?' : ''} ORDER BY a.finished_at DESC LIMIT ?`, ...(section ? [sid, section, need] : [sid, need]));
+      WHERE a.user_id = ? AND a.kind != 'mock' AND a.finished_at IS NOT NULL${section ? ' AND a.section = ?' : ''} ORDER BY a.finished_at DESC LIMIT ?`, ...(section ? [sid, section, need] : [sid, need]));
     if (atts.length) {
       const ids = atts.map(a => a.id);
       const cnt = await all(env, `SELECT attempt_id, COUNT(*) AS n, SUM(correct) AS c FROM responses WHERE attempt_id IN (${ids.map(() => '?').join(',')}) AND correct IS NOT NULL GROUP BY attempt_id`, ...ids);
       const by = Object.fromEntries(cnt.map(c => [c.attempt_id, c]));
-      atts = atts.filter(a => a.kind === 'mock' || by[a.id]?.n).map(a => ({ ...a, bands: parse(a.bands), n: by[a.id]?.n || 0, got: by[a.id]?.c || 0 }));
+      atts = atts.filter(a => by[a.id]?.n).map(a => ({ ...a, bands: parse(a.bands), n: by[a.id]?.n || 0, got: by[a.id]?.c || 0 }));
     }
   }
   const rows = [
@@ -478,11 +482,12 @@ on('GET', '/teacher/students/:id/history', async ({ env, user, params, url }) =>
     ...atts.map(a => ({ type: 'att', id: a.id, kind: a.kind, mode: a.mode, section: a.section, task: a.task, at: a.sent_at, n: a.n, got: a.got, bands: a.bands, assignment: a.assignment }))
   ].sort((x, y) => y.at - x.at);
   // tab counters ignore the tab itself but respect the section
-  const cs = await all(env, `SELECT s.status, COUNT(*) AS n FROM submissions s WHERE s.user_id = ? AND s.status != 'draft'${section ? ' AND s.section = ?' : ''} GROUP BY s.status`, ...(section ? [sid, section] : [sid]));
-  const ca = await one(env, `SELECT COUNT(*) AS n FROM attempts a WHERE a.user_id = ? AND a.finished_at IS NOT NULL${section ? ' AND a.section = ?' : ''}`, ...(section ? [sid, section] : [sid]));
+  const cs = await all(env, `SELECT s.status, COUNT(*) AS n FROM submissions s WHERE s.user_id = ? AND s.status != 'draft'${NOT_MOCK}${section ? ' AND s.section = ?' : ''} GROUP BY s.status`, ...(section ? [sid, section] : [sid]));
+  const ca = await one(env, `SELECT COUNT(*) AS n FROM attempts a WHERE a.user_id = ? AND a.kind != 'mock' AND a.finished_at IS NOT NULL${section ? ' AND a.section = ?' : ''}`, ...(section ? [sid, section] : [sid]));
   const cnt = { graded: cs.find(x => x.status === 'graded')?.n || 0, pending: cs.find(x => x.status === 'pending')?.n || 0, auto: ca?.n || 0 };
+  const mocks = (await one(env, `SELECT COUNT(*) AS n FROM attempts WHERE user_id = ? AND kind = 'mock' AND finished_at IS NOT NULL`, sid))?.n || 0;
   const st = await one(env, 'SELECT id, name FROM users WHERE id = ?', sid);
-  return { student: st, filter, section, q: text, counts: { ...cnt, all: cnt.graded + cnt.pending + cnt.auto }, rows: rows.slice(offset, offset + limit), more: rows.length > offset + limit };
+  return { student: st, filter, section, q: text, mocks, counts: { ...cnt, all: cnt.graded + cnt.pending + cnt.auto }, rows: rows.slice(offset, offset + limit), more: rows.length > offset + limit };
 });
 
 on('POST', '/teacher/students/:id/reset-password', async ({ env, user, params }) => {
@@ -870,6 +875,33 @@ on('GET', '/attempts/:id/summary', async ({ env, user, params }) => {
   requireUser(user);
   const a = await one(env, 'SELECT * FROM attempts WHERE id = ?', Number(params.id));
   if (!a || !(await canSeeStudent(env, user, a.user_id))) throw notFound();
+  const m = a.kind === 'mock' && a.task ? await one(env, 'SELECT title FROM mocks WHERE id = ?', a.task) : null;
+  const st = user.id !== a.user_id ? await one(env, 'SELECT id, name FROM users WHERE id = ?', a.user_id) : null;
+  return { ...(await attemptSummary(env, a)), title: m?.title || null, student: st };
+});
+
+/** every full mock of one person, newest first, with the bands of all four sections (Writing / Speaking once the teacher has checked them) */
+async function mocksOf(env, uid) {
+  const rows = await all(env, `SELECT a.*, m.title FROM attempts a LEFT JOIN mocks m ON m.id = a.task WHERE a.user_id = ? AND a.kind = 'mock'
+      AND (a.finished_at IS NOT NULL OR EXISTS (SELECT 1 FROM responses r WHERE r.attempt_id = a.id) OR EXISTS (SELECT 1 FROM submissions s WHERE s.attempt_id = a.id AND s.status != 'draft'))
+    ORDER BY a.started_at DESC, a.id DESC LIMIT 60`, uid);
+  const out = [], met = new Set();
+  for (const a of rows.reverse()) { // oldest first: a later run of the same mock has familiar tasks
+    const s = await attemptSummary(env, a);
+    out.unshift({ id: a.id, task: a.task, title: a.title || 'Пробник ' + String(a.task || '').replace(/^T/, ''), at: a.finished_at || a.started_at, finished: !!a.finished_at, repeat: met.has(a.task), route: s.route, bands: s.bands, modules: s.modules, W: s.W, S: s.S });
+    met.add(a.task);
+  }
+  return out;
+}
+on('GET', '/me/mocks', async ({ env, user }) => { requireUser(user); return { mocks: await mocksOf(env, user.id) }; });
+on('GET', '/teacher/students/:id/mocks', async ({ env, user, params }) => {
+  requireTeacher(user);
+  const sid = Number(params.id);
+  if (!(await canSeeStudent(env, user, sid))) throw notFound();
+  return { student: await one(env, 'SELECT id, name FROM users WHERE id = ?', sid), mocks: await mocksOf(env, sid) };
+});
+
+async function attemptSummary(env, a) {
   const secs = await all(env, `SELECT section, module, COUNT(*) AS n, SUM(correct) AS got FROM responses WHERE attempt_id = ? AND correct IS NOT NULL GROUP BY section, module`, a.id);
   const subs = await all(env, `SELECT s.id, s.section, s.task, s.status, s.item_id,
       (SELECT score FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY id DESC LIMIT 1) AS score,
@@ -893,7 +925,7 @@ on('GET', '/attempts/:id/summary', async ({ env, user, params }) => {
   const modules = {};
   for (const x of secs) if (x.section === 'R' || x.section === 'L') (modules[x.section] ||= {})[x.module] = { got: x.got || 0, of: x.n };
   return { attempt: { id: a.id, kind: a.kind, task: a.task, started_at: a.started_at, finished_at: a.finished_at }, route, bands, modules, W, S };
-});
+}
 
 async function ownAttempt(env, user, id) {
   const a = await one(env, 'SELECT * FROM attempts WHERE id = ?', Number(id));
@@ -1030,7 +1062,7 @@ on('GET', '/attempts/:id', async ({ env, user, params }) => {
 /* ------------------------------------------------------------------ submissions (W/S, teacher-graded) */
 async function submissionsList(env, where, ...b) {
   const rows = await all(env, `SELECT s.id, s.user_id, u.name AS student, s.section, s.task, s.item_id, s.prompt, s.words, s.parts, s.status,
-      s.created_at, s.submitted_at, s.assignment_id,
+      s.created_at, s.submitted_at, s.assignment_id, (SELECT 1 FROM attempts a WHERE a.id = s.attempt_id AND a.kind = 'mock') AS mock,
       (SELECT score FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY r.created_at DESC LIMIT 1) AS score
     FROM submissions s JOIN users u ON u.id = s.user_id ${where} ORDER BY COALESCE(s.submitted_at, s.created_at) DESC LIMIT 200`, ...b);
   return rows.map(r => ({ ...r, prompt: parse(r.prompt) }));
@@ -1127,9 +1159,10 @@ on('GET', '/teacher/queue', async ({ env, user, url }) => {
   const extra = section === 'W' || section === 'S' ? ' AND s.section = ?' : '';
   const b = extra ? [user.id, section] : [user.id];
   const rows = await all(env, `SELECT s.id, s.user_id, u.name AS student, s.section, s.task, s.prompt, s.words, s.parts, s.submitted_at, s.assignment_id,
-      a.due_at FROM submissions s JOIN users u ON u.id = s.user_id LEFT JOIN assignments a ON a.id = s.assignment_id
+      a.due_at, at.task AS mock_task, m.title AS mock FROM submissions s JOIN users u ON u.id = s.user_id LEFT JOIN assignments a ON a.id = s.assignment_id
+      LEFT JOIN attempts at ON at.id = s.attempt_id AND at.kind = 'mock' LEFT JOIN mocks m ON m.id = at.task
     WHERE u.teacher_id = ? AND s.status = 'pending'${extra} ORDER BY s.submitted_at ASC LIMIT 200`, ...b);
-  return { queue: rows.map(r => ({ ...r, prompt: parse(r.prompt), late: !!(r.due_at && r.submitted_at > r.due_at) })) };
+  return { queue: rows.map(r => ({ ...r, prompt: parse(r.prompt), mock: r.mock || (r.mock_task ? 'Пробник' : null), late: !!(r.due_at && r.submitted_at > r.due_at) })) };
 });
 
 /** remove a work for good (e.g. a recording with no sound): text, recordings, ratings. Everything computed from works (forecast, history, activity)
