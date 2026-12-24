@@ -6,6 +6,7 @@ export const supported = () => !!(navigator.mediaDevices?.getUserMedia && window
 const MIMES = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/ogg;codecs=opus'];
 export const pickMime = () => MIMES.find(m => { try { return MediaRecorder.isTypeSupported(m); } catch (e) { return false; } }) || '';
 
+import { mediaUrl } from './api.js';
 let stream = null, ctx = null;
 export function audioCtx() {
   if (!ctx) { const C = window.AudioContext || window.webkitAudioContext; if (C) ctx = new C(); }
@@ -104,7 +105,7 @@ function enVoice(role) {
 const bufs = new Map();
 function loadBuf(url) {
   if (!bufs.has(url)) {
-    bufs.set(url, fetch(url).then(r => { if (!r.ok) throw new Error('http'); return r.arrayBuffer(); })
+    bufs.set(url, mediaUrl(url).then(u => fetch(u)).then(r => { if (!r.ok) throw new Error('http'); return r.arrayBuffer(); })
       .then(ab => new Promise((ok, no) => { const p = audioCtx().decodeAudioData(ab, ok, no); if (p && p.catch) p.catch(no); }))
       .catch(() => { bufs.delete(url); return null; }));
   }
@@ -134,7 +135,7 @@ export function playClip(url) {
     if (buf && c) {
       try { node = c.createBufferSource(); node.buffer = buf; const g = c.createGain(); g.gain.value = 1.5; const lim = c.createDynamicsCompressor(); lim.threshold.value = -8; lim.knee.value = 4; lim.ratio.value = 20; lim.attack.value = 0.002; lim.release.value = 0.1; node.connect(g); g.connect(lim); lim.connect(c.destination); node.onended = () => end('ended'); node.start(); return; } catch (e) { node = null; }
     }
-    try { a = new Audio(url); a.onended = () => end('ended'); a.onerror = () => end('error'); a.play().catch(() => end('error')); } catch (e) { end('error'); }
+    try { a = new Audio(await mediaUrl(url)); a.onended = () => end('ended'); a.onerror = () => end('error'); a.play().catch(() => end('error')); } catch (e) { end('error'); }
   });
 }
 /** speaks `text`; resolves when finished (or after an estimated time if the browser has no voice / never fires onend) */

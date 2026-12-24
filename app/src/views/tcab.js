@@ -1,6 +1,6 @@
 // Teacher cabinet (P9): student card, assignments with deadlines, bank browser with import / edit.
 import * as src from '../data/source.js';
-import { isLive } from '../lib/api.js';
+import { isLive, audioTag } from '../lib/api.js';
 import { ic } from '../lib/icons.js';
 import { band, cefr, fullBand, secCount, heat, SEC, esc, plural } from '../lib/util.js';
 import { hdr, on, toast, modal, closeModal } from '../lib/ui.js';
@@ -143,8 +143,8 @@ on('assign', async el => {
       <optgroup label="Группа">${groups.map(g => `<option value="g${g.id}">${esc(g.name)} · ${g.students ?? ''} уч.</option>`).join('')}</optgroup>
       <optgroup label="Ученик">${students.map(s => `<option value="s${s.id}" ${String(s.id) === sid ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}</optgroup></select></div>
     <div class="field"><label>Что назначить <span class="fade small">— можно отметить несколько заданий или сразу весь раздел</span></label>
-      <div class="picklist">${['R', 'L', 'W', 'S', 'M'].map(sec => {
-        const ts = ASSIGN_TASKS.filter(t => t.section === sec), core = ts.filter(t => t.core);
+      <div class="picklist">${['R', 'L', 'W', 'S', 'M', 'OG'].map(sec => {
+        const ts = ASSIGN_TASKS.filter(t => (t.group || t.section) === sec), core = ts.filter(t => t.core);
         return `<fieldset class="pickgrp"><legend>${SECTION_NAMES[sec]}</legend>
           ${core.length ? `<label class="pick all"><input type="checkbox" data-pick="all" data-sec="${sec}"> <b>Весь ${SECTION_NAMES[sec]}</b> <span class="fade small">${core.length} типа заданий</span></label>` : ''}
           ${ts.map(t => `<label class="pick"><input type="checkbox" name="a-task" value="${t.v}" data-core="${t.core ? 1 : ''}" data-sec="${sec}" data-pick="one"> ${esc(t.nm.replace(/^[^·]*· /, ''))}</label>`).join('')}</fieldset>`;
@@ -227,7 +227,7 @@ on('bank-open', async el => {
     const json = JSON.stringify({ id: r.item.id, section: r.item.section, task: r.item.task, level: r.item.level, status: r.item.status, body: r.item.body, key: r.item.key, explain: r.item.explain, qtypes: r.item.qtypes }, null, 1);
     modal(`<h2>${esc(r.item.id)}</h2><p class="mut small" style="margin-bottom:8px">${TNAME[r.item.task] || r.item.task} · ${r.item.level} · ответов: ${r.stats.n}${r.stats.n >= 5 ? ', верно ' + Math.round(r.stats.correct / r.stats.n * 100) + '%' : ''}</p>
       <div class="seg" style="margin-bottom:10px">${Object.entries(STATUS).map(([v, l]) => `<button class="${r.item.status === v ? 'on' : ''}" data-act="bank-status" data-v="${v}">${l}</button>`).join('')}</div>
-      ${r.item.body?.audio ? `<audio controls preload="none" src="${esc(r.item.body.audio)}" style="width:100%;margin-bottom:10px"></audio>` : ''}
+      ${r.item.body?.audio ? audioTag(r.item.body.audio, 'style="width:100%;margin-bottom:10px"') : ''}
       <div class="field"><label for="b-json">Содержимое (JSON) — можно править</label><textarea class="inp" id="b-json" rows="14" spellcheck="false" style="font-family:ui-monospace,monospace;font-size:12.5px">${esc(json)}</textarea></div>
       <div class="row-btns"><button class="btn" data-act="modal-close">Закрыть</button><button class="btn pri" data-act="bank-save">Сохранить</button></div>`, { cls: 'wide' });
   } catch (e) { toast(e.message); }
@@ -327,7 +327,7 @@ export async function assignResults(params) {
   const blocks = itemList.map(({ id, bad }) => {
     const it = r.items[id], ctx = ctxOf(it), qs = Object.keys(byItem[id]).map(Number).sort((x, y) => x - y);
     return `<article class="card pad rq-item"><div class="rq-top"><b>${esc(id)}</b><span class="fade small">${TNAME[it.task] || it.task} · ${it.level}</span><span class="chip ${bad > 0.3 ? 'bad' : bad > 0 ? 'warn' : 'ok'}">ошибок ${Math.round(bad * 100)}%</span></div>
-      ${it.body?.audio ? `<audio controls preload="none" src="${esc(it.body.audio)}" style="width:100%;margin:6px 0"></audio>` : ''}
+      ${it.body?.audio ? audioTag(it.body.audio, 'style="width:100%;margin:6px 0"') : ''}
       ${ctx ? `<details class="rq-ctx"><summary>${it.task.startsWith('l') ? 'Расшифровка' : 'Текст'}</summary><p>${esc(ctx).replace(/\n/g, '<br>')}</p></details>` : ''}
       ${qs.map(q => qBlock(it, q, byItem[id][q], names)).join('')}</article>`;
   }).join('');

@@ -7,6 +7,7 @@ import * as src from '../data/source.js';
 import { ic } from '../lib/icons.js';
 import { resultHero } from '../lib/scale.js';
 import { esc } from '../lib/util.js';
+import { audioTag, mediaUrl, readyUrl, preloadMedia } from '../lib/api.js';
 import { on, modal, closeModal, toast } from '../lib/ui.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
@@ -78,16 +79,23 @@ function stopAudio() { if (audio) { audio.onended = audio.onerror = audio.ontime
 
 function playOnce(s, auto) {
   stopAudio();
-  const a = audio = new Audio(s.it.body.audio);
+  const url = readyUrl(s.it.body.audio), run = P;
+  if (!url) { // closed recording that has not arrived yet
+    P.playing = true; render();
+    const here = () => P === run && P.screens[P.at] === s;
+    mediaUrl(s.it.body.audio).then(() => { if (here()) playOnce(s, auto); }, () => { if (here()) { P.playing = false; P.audioErr = true; render(); } });
+    return;
+  }
+  const a = audio = new Audio(url);
   P.playing = true; render();
   a.ontimeupdate = () => { const b = document.querySelector('.ls-prog i'); if (b && a.duration) b.style.width = (a.currentTime / a.duration * 100) + '%'; };
   a.onended = () => { P.played[s.it.id] = true; P.playing = false; audio = null; go(P.at + 1); };
   a.onerror = () => { P.playing = false; P.audioErr = true; audio = null; render(); };
-  a.play().catch(() => { P.playing = false; P.audioErr = !auto; audio = null; render(); }); // blocked autoplay → plain «Слушать» button instead of an error
+  a.play().catch(e => { P.playing = false; P.audioErr = !auto && e?.name !== 'NotAllowedError'; audio = null; render(); }); // blocked autoplay → plain «Слушать» button instead of an error
 }
 
 /* ---------------- renderers ---------------- */
-const player = it => `<audio class="ls-audio" controls preload="auto" src="${esc(it.body.audio)}"></audio>`;
+const player = it => audioTag(it.body.audio, 'class="ls-audio" preload="auto"');
 
 function audioScreen(s) {
   const it = s.it, n = it.body.qs.length, timed = P.mode === 'timed';
@@ -273,6 +281,7 @@ async function start(task, mode, qtype, exclude = [], bank, snap = null) {
   document.getElementById('app').innerHTML = `<div class="exam"><div class="xbar"><div class="xb-l"><span class="xsec">${esc(title)}</span></div></div><div class="xres-in"><div class="skel"></div></div></div>`;
   try {
     const { items, screens } = await load(task, mode, qtype, exclude, bank, mock);
+    preloadMedia(items.map(i => i.body.audio));
     Object.assign(P, { items, screens });
     if (screens.length) {
       const a = mock ? { id: mock.attempt } : await src.practiceStart({ mode: mode === 'mistakes' ? 'mistakes' : mode, section: 'L', task: task === 'types' || task === 'mistakes' ? null : task });

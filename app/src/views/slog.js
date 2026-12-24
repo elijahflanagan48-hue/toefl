@@ -1,6 +1,6 @@
 // Teacher: what exactly a student did — items served, answers given, key and explanation (opened from the student card).
 import * as src from '../data/source.js';
-import { isLive } from '../lib/api.js';
+import { isLive, audioTag } from '../lib/api.js';
 import { SEC, esc, plural } from '../lib/util.js';
 import { hdr, on } from '../lib/ui.js';
 import { ic } from '../lib/icons.js';
@@ -48,7 +48,7 @@ function sourceHtml(it) {
   if (it.task === 'rap' && b.paras) return `<details class="lgsrc" open><summary>Текст</summary><div class="xpass"><h3>${esc(b.title || '')}</h3>${b.paras.map(p => `<p>${p.map(esc).join(' ')}</p>`).join('')}</div>${b.insert ? `<p class="mut sm">Для вопроса о вставке: «${esc(b.insert.sentence)}» — квадраты стоят перед предложениями ${b.insert.slots.map(k => k + 1).join(', ')} абзаца ${b.insert.p + 1}.</p>` : ''}</details>`;
   if (it.section === 'L') {
     const ex = Array.isArray(it.explain) ? it.explain : [], tr = ex.length > (it.key?.length || 0) ? ex[ex.length - 1] : '';
-    return `<details class="lgsrc" open><summary>Запись</summary>${b.audio ? `<audio controls preload="none" src="${esc(b.audio)}"></audio>` : ''}${tr ? `<p class="lgtr">${esc(tr).replace(/\n/g, '<br>')}</p>` : ''}</details>`;
+    return `<details class="lgsrc" open><summary>Запись</summary>${b.audio ? audioTag(b.audio) : ''}${tr ? `<p class="lgtr">${esc(tr).replace(/\n/g, '<br>')}</p>` : ''}</details>`;
   }
   return '';
 }

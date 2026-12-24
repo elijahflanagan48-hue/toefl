@@ -855,6 +855,16 @@ on('GET', '/mocks/:id/part', async ({ env, user, params, url }) => {
   return { items: out };
 });
 
+/** closed recording of a mock (R2 closed/<mock>/<file>): teachers, and students who have this mock assigned */
+on('GET', '/mocks/:id/audio/:file', async ({ env, user, params }) => {
+  requireUser(user);
+  if (!/^T\d+$/.test(params.id) || !/^[A-Z0-9-]+\.mp3$/.test(params.file)) throw notFound();
+  if (user.role === 'student' && !(await mockAssignments(env, user)).some(a => a.spec.task === params.id)) throw forbidden();
+  const obj = await env.AUDIO.get(`closed/${params.id}/${params.file}`);
+  if (!obj) throw notFound();
+  return new Response(obj.body, { headers: { 'Content-Type': 'audio/mpeg', 'Content-Length': String(obj.size), 'Cache-Control': 'private, max-age=3600' } });
+});
+
 /** result of a mock attempt: R/L bands from the attempt, W/S from teacher ratings once they exist */
 on('GET', '/attempts/:id/summary', async ({ env, user, params }) => {
   requireUser(user);

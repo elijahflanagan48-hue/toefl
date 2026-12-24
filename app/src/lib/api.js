@@ -121,6 +121,33 @@ export async function audioUrl(subId, part) {
 /* Recordings load on the first press of play. Chromium on a computer fires no `play` event for an <audio controls> that has no source at all
    (Safari and phones do), so the player starts with a silent placeholder: the press is seen, the real file is fetched with the sign-in and played. */
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
+/* Closed recordings (mocks T6, T7…): not on the public site. body.audio = 'mocks/<id>/audio/<file>' is an API path; the server gives the file
+   only to a teacher or to a student who has that mock assigned. Each file is fetched once per page load and played from memory. */
+export const isClosed = p => /^mocks\//.test(p || '');
+const media = new Map(), mediaReady = new Map();
+export const readyUrl = p => (isClosed(p) ? mediaReady.get(p) || null : p);
+export function mediaUrl(p) {
+  if (!isClosed(p)) return Promise.resolve(p);
+  if (!media.has(p)) media.set(p, (async () => {
+    for (let k = 0; ; k++) {
+      try { const u = URL.createObjectURL(await (await api('GET', '/' + p)).blob()); mediaReady.set(p, u); return u; }
+      catch (e) { if (k >= 1 || (e.status >= 400 && e.status < 500)) { media.delete(p); throw e; } }
+    }
+  })());
+  return media.get(p);
+}
+/** loads recordings one after another ahead of time, so the next one starts at once */
+export async function preloadMedia(paths) { for (const p of paths.filter(isClosed)) { try { await mediaUrl(p); } catch (e) { /* tried again when it is needed */ } } }
+/** <audio controls> for a public or a closed recording */
+export const audioTag = (p, attrs = '') => (isClosed(p) ? `<audio controls preload="none" src="${SILENT}" data-closed="${p.replace(/[^\w./-]/g, '')}" ${attrs}></audio>` : `<audio controls ${/preload=/.test(attrs) ? '' : 'preload="none" '}src="${String(p).replace(/"/g, '&quot;')}" ${attrs}></audio>`);
+if (typeof document !== 'undefined') document.addEventListener('play', async e => {
+  const a = e.target, p = a?.dataset?.closed;
+  if (!p || a.dataset.state) return;
+  a.dataset.state = 'load'; a.pause();
+  try { a.src = await mediaUrl(p); a.dataset.state = 'ready'; await a.play(); }
+  catch (err) { if (a.dataset.state !== 'ready') { a.src = SILENT; delete a.dataset.state; } }
+}, true);
+
 export function lazyAudio(root, onError) {
   root.querySelectorAll('audio[data-sub]').forEach(a => {
     let ready = false, loading = false;

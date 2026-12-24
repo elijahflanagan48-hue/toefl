@@ -115,7 +115,7 @@ on('s-go', () => { cleanupAll(); rec.releaseMic(); S.phase = 'intro'; render(); 
 on('s-start', () => begin());
 
 /** recorded voice (audio/S/SP-LR|INT-<level>-<nnn>-<k>.mp3, k=0 narrator intro); browser voice only when the file is missing */
-const clipUrl = k => `audio/S/${S.item.id.replace('S-LRP-', 'SP-LR-').replace('S-INT-', 'SP-INT-')}-${k}.mp3`;
+const clipUrl = k => S.item.body.clips ? `${S.item.body.clips}${k}.mp3` : `audio/S/${S.item.id.replace('S-LRP-', 'SP-LR-').replace('S-INT-', 'SP-INT-')}-${k}.mp3`;
 async function say(k, text, role, rate) {
   if (!S) return;
   const r = await rec.playClip(clipUrl(k));

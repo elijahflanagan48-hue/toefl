@@ -1,12 +1,14 @@
 // E2E: full mock test — Reading M1 → M2 (by score) → Listening M1 → M2 → Writing (BaS, Email, Discussion) → Speaking.
 // UI path runs until the end of Listen and Repeat; the Interview and the final result are completed over the API (45 s answers are too slow for CI).
+// MOCK=T6 node e2e/e2e-mock.cjs — the same run for a closed mock (needs its items and recordings in the local D1/R2, see content/private/pack.mjs).
 const { chromium } = require('playwright');
+const MOCK = process.env.MOCK || 'T1', CLOSED = Number(MOCK.slice(1)) >= 6;
 const fs = require('fs');
 const APP = 'http://localhost:4173/', API = 'http://127.0.0.1:8787', OUT = process.argv[2] || '/tmp/e2e-mock';
 let pass = 0, fail = 0;
 const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : '  ✗', n, c ? '' : x); };
 const until = async (p, fn, ms = 30000) => { const t = Date.now(); while (Date.now() - t < ms) { if (await p.evaluate(fn).catch(() => false)) return true; await p.waitForTimeout(100); } return false; };
-const FAKE_AUDIO = () => { window.__plays = 0; const Real = window.Audio; window.Audio = class { constructor(src) { this.src = src; this.duration = 0.3; window.__plays++; }
+const FAKE_AUDIO = () => { window.__plays = 0; const Real = window.Audio; window.Audio = class { constructor(src) { this.src = src; (window.__srcs ||= []).push(src); this.duration = 0.3; window.__plays++; }
   play() { setTimeout(() => this.onended && this.onended(), 250); return Promise.resolve(); } pause() {} }; };
 const hash = p => p.evaluate(() => location.hash);
 
@@ -33,8 +35,17 @@ const hash = p => p.evaluate(() => location.hash);
   // closed until the teacher assigns it
   await s.goto(APP + '#/mock'); await s.waitForTimeout(1000);
   ok(!(await s.$('[data-act="mock-start"]')) && /открывает учитель/.test(await s.textContent('#app')), 'student: mock page is locked until assigned');
+  const closed = (tok, f) => fetch(API + `/mocks/${MOCK}/audio/${f}`, { headers: tok ? { Authorization: 'Bearer ' + tok } : {} });
+  if (CLOSED) {
+    const st = await s.evaluate(() => localStorage.getItem('nt.token')), tt = await t.evaluate(() => localStorage.getItem('nt.token')), file = MOCK === 'T6' ? 'LCR-901.mp3' : 'LCR-923.mp3';
+    ok((await closed(null, file)).status === 401, 'closed recording: anonymous → 401');
+    ok((await closed(st, file)).status === 403, 'closed recording: student without the assignment → 403');
+    const r = await closed(tt, file), b = new Uint8Array(await r.arrayBuffer());
+    ok(r.status === 200 && b.length > 5000 && r.headers.get('content-type') === 'audio/mpeg', 'closed recording: teacher gets the file', r.status + ' ' + b.length);
+    ok((await closed(tt, 'NOPE-1.mp3')).status === 404 && (await closed(tt, '..%2F..%2Fu1.mp3')).status === 404, 'closed recording: unknown names → 404');
+  }
   const ttok = await t.evaluate(() => localStorage.getItem('nt.token')), sid = (await api(s, 'GET', '/me')).user.id;
-  await fetch(API + '/teacher/assignments', { method: 'POST', headers: { Authorization: 'Bearer ' + ttok, 'Content-Type': 'application/json' }, body: JSON.stringify({ title: 'Полный пробник 1', student_id: sid, spec: { section: 'M', task: 'T1' } }) });
+  await fetch(API + '/teacher/assignments', { method: 'POST', headers: { Authorization: 'Bearer ' + ttok, 'Content-Type': 'application/json' }, body: JSON.stringify({ title: 'Полный пробник ' + MOCK.slice(1), student_id: sid, spec: { section: 'M', task: MOCK } }) });
 
   // start
   await s.goto(APP + '#/progress'); await s.waitForTimeout(3200); await s.goto(APP + '#/mock'); await s.waitForTimeout(1000);
@@ -42,7 +53,7 @@ const hash = p => p.evaluate(() => location.hash);
   await s.click('[data-act="mock-start"]'); await s.waitForTimeout(600);
   ok((await s.$$('[data-act="mock-go"]')).length === 1, 'only the assigned test is offered');
   await s.screenshot({ path: OUT + '/start.png' });
-  await s.click('[data-act="mock-go"][data-id="T1"]'); await s.waitForTimeout(1500);
+  await s.click('[data-act="mock-go"][data-id="' + MOCK + '"]'); await s.waitForTimeout(1500);
   ok((await hash(s)).includes('practice/mock') && (await hash(s)).includes('R:M1'), 'starts with Reading module 1', await hash(s));
   ok(await s.evaluate(() => !!document.querySelector('.xtime')), 'module timer is shown');
 
@@ -70,6 +81,7 @@ const hash = p => p.evaluate(() => location.hash);
     }
   };
   await runL();
+  if (CLOSED) { const srcs = await s.evaluate(() => window.__srcs || []); ok(srcs.length === 29 && srcs.every(x => x.startsWith('blob:')) && new Set(srcs).size === 29, '29 closed recordings played from memory', srcs.length + ' ' + srcs.find(x => !x.startsWith('blob:'))); }
   ok((await hash(s)).includes('mock/next'), 'Listening done → interstitial', await hash(s));
   await s.click('a.btn.pri'); await s.waitForTimeout(1500);
   ok((await hash(s)).includes('W:bas'), 'Writing starts with Build a Sentence', await hash(s));
@@ -85,9 +97,11 @@ const hash = p => p.evaluate(() => location.hash);
   ok((await hash(s)).includes('mock/next') && (await s.textContent('#app')).includes('Speaking'), 'Speaking announced', await hash(s));
   await s.click('a.btn.pri'); await s.waitForTimeout(1200);
   ok((await hash(s)).includes('speak/lrp') && (await hash(s)).includes('mock=1'), 'Speaking: Listen and Repeat', await hash(s));
+  const clips = []; s.on('response', r => { if (/\/audio\//.test(r.url()) && /SP-/.test(r.url())) clips.push(r.status() + ' ' + r.url()); });
   await s.click('[data-act="s-mic"]'); await until(s, () => !!document.querySelector('[data-act="s-go"]'), 8000);
   await s.click('[data-act="s-go"]'); await s.click('[data-act="s-start"]');
   ok(await until(s, () => /speak\/int/.test(location.hash), 150000), 'after the 7 sentences → Interview', await hash(s));
+  ok(clips.filter(c => c.startsWith('200') && c.includes('SP-LR-')).length === 8 && (!CLOSED || clips.every(c => c.includes('/mocks/' + MOCK))), 'Listen and Repeat: 8 recorded clips loaded', clips.join(' | '));
   await s.screenshot({ path: OUT + '/speak-int.png' });
 
   // finish the rest over the API: interview submission → finish → summary → teacher ratings
@@ -96,7 +110,7 @@ const hash = p => p.evaluate(() => location.hash);
   const subs0 = await api(s, 'GET', '/me/submissions');
   const mine = subs0.submissions || subs0;
   ok(mine.filter(x => x.attempt_id === flow.attempt || true).length >= 3, 'email, discussion and speaking submissions exist');
-  const sub = await api(s, 'POST', '/submissions', { section: 'S', task: 'int', item_id: 'S-INT-B-006', parts: 4, prompt: {}, attempt_id: flow.attempt });
+  const sub = await api(s, 'POST', '/submissions', { section: 'S', task: 'int', item_id: CLOSED ? (MOCK === 'T6' ? 'S-INT-B-901' : 'S-INT-B-902') : 'S-INT-B-006', parts: 4, prompt: {}, attempt_id: flow.attempt });
   const au = await fetch(API + `/submissions/${sub.id}/audio/0`, { method: 'PUT', headers: { Authorization: 'Bearer ' + await s.evaluate(() => localStorage.getItem('nt.token')), 'Content-Type': 'audio/webm' }, body: new Uint8Array(2000) });
   await api(s, 'POST', `/submissions/${sub.id}/submit`);
   await api(s, 'POST', `/attempts/${flow.attempt}/finish`);

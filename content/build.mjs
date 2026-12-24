@@ -153,14 +153,14 @@ for (const it of read('content/speaking/lrp.json')) {
   it.sentences.forEach((s, k) => { const n = sylS(s);
     if (!/[.?]$/.test(s)) err(it.id, `sentence ${k + 1} must end with . or ?`);
     if (n < SYL[k][0] - 1 || n > SYL[k][1] + 1) warn(it.id, `sentence ${k + 1} ≈${n} syllables, target ${SYL[k].join('–')}: ${s}`); });
-  spkItems.push({ id: it.id, section: 'S', task: 'lrp', level: it.level, b: B[it.level], body: { title: it.title, scenario: it.scenario, sentences: it.sentences, syl: it.sentences.map(sylS) }, key: null, explain: null, qtypes: null });
+  spkItems.push({ id: it.id, section: 'S', task: 'lrp', level: it.level, b: B[it.level], body: { title: it.title, scenario: it.scenario, sentences: it.sentences, syl: it.sentences.map(sylS), ...(it.clips ? { clips: it.clips } : {}) }, key: null, explain: null, qtypes: null });
 }
 for (const it of read('content/speaking/int.json')) {
   if (!/^S-INT-[ABC]-\d{3}$/.test(it.id) || it.id.split('-')[2] !== it.level) err(it.id, 'id/level');
   if (ids.has(it.id)) err(it.id, 'duplicate id'); ids.add(it.id);
   if (!it.title || words(it.scenario) < 12 || words(it.scenario) > 40) err(it.id, 'title / scenario 12–40 words');
   if (!Array.isArray(it.questions) || it.questions.length !== 4 || it.questions.some(x => !/[?.]$/.test(x) || words(x) < 6 || words(x) > 40)) err(it.id, '4 questions ending with ? or ., 6–40 words');
-  spkItems.push({ id: it.id, section: 'S', task: 'int', level: it.level, b: B[it.level], body: { title: it.title, scenario: it.scenario, questions: it.questions }, key: null, explain: null, qtypes: null });
+  spkItems.push({ id: it.id, section: 'S', task: 'int', level: it.level, b: B[it.level], body: { title: it.title, scenario: it.scenario, questions: it.questions, ...(it.clips ? { clips: it.clips } : {}) }, key: null, explain: null, qtypes: null });
 }
 console.log(`speaking: listen and repeat ${spkItems.filter(i => i.task === 'lrp').length}, interview ${spkItems.filter(i => i.task === 'int').length}`);
 
