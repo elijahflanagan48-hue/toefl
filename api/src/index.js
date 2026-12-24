@@ -648,7 +648,7 @@ on('GET', '/me/stats', async ({ env, user, url }) => {
   const bank = await all(env, `SELECT task, COUNT(*) AS n FROM items WHERE section = ? AND status = 'active' GROUP BY task`, section);
   const mk = rows => Object.fromEntries(rows.map(r => [r.task ?? r.qtype, { n: r.n, got: r.got || 0, acc: r.n ? Math.round((r.got || 0) / r.n * 100) : null }]));
   const levels = {};
-  for (const t of TASKS[section] || []) levels[t] = await autoLevel(env, uid, section, t);
+  for (const t of TASKS[section] || []) if (!LINEAR.has(t)) levels[t] = await autoLevel(env, uid, section, t);
   return { tasks: mk(byTask), types: mk(byType), levels, done: Object.fromEntries(items.map(r => [r.task, r.done])), bank: Object.fromEntries(bank.map(r => [r.task, r.n])) };
 });
 
@@ -673,6 +673,16 @@ const publicItem = it => ({ id: it.id, section: it.section, task: it.task, level
 /** items the student has already met (answered in any attempt, or submitted for teacher review) — never served again */
 const SEEN = `SELECT r.item_id FROM responses r JOIN attempts a ON a.id = r.attempt_id WHERE a.user_id = ? AND r.item_id != ''
   UNION SELECT item_id FROM submissions WHERE user_id = ? AND item_id IS NOT NULL AND item_id != ''`;
+/** Only Reading and Listening are adaptive in TOEFL. Writing is linear: Build a Sentence always comes as one mixed set, 3 easy, 4 medium and
+ *  3 hard per ten in random order, the same for everybody. */
+const LINEAR = new Set(['bas']);
+const shuffled = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function levelMix(n) {
+  const out = [];
+  // each ten starts with one of every level, so a short set is mixed too
+  while (out.length < n) out.push(...shuffled(['A', 'B', 'C']), ...shuffled(['A', 'A', 'B', 'B', 'B', 'C', 'C']));
+  return out.slice(0, n);
+}
 const LEVEL_ORDER = { A: ['A', 'B', 'C'], B: ['B', 'A', 'C'], C: ['C', 'B', 'A'] };
 
 on('GET', '/items', async ({ env, user, url }) => {
@@ -689,6 +699,18 @@ on('GET', '/items', async ({ env, user, url }) => {
   const exclude = (url.searchParams.get('exclude') || '').split(',').filter(Boolean).slice(0, 50);
   if (exclude.length) { where.push(`id NOT IN (${exclude.map(() => '?').join(',')})`); b.push(...exclude); }
   let lv = level, order = [level || null];
+  if (lv === 'auto' && LINEAR.has(task)) {
+    const mix = levelMix(limit), rows = [];
+    const take = async (l, n) => {
+      if (n < 1) return;
+      const got = rows.map(r => r.id);
+      rows.push(...await all(env, `SELECT * FROM items WHERE ${where.join(' AND ')}${l ? ' AND level = ?' : ''}${got.length ? ` AND id NOT IN (${got.map(() => '?').join(',')})` : ''}
+        ORDER BY RANDOM() LIMIT ${n}`, ...b, ...(l ? [l] : []), ...got));
+    };
+    for (const l of ['A', 'B', 'C']) await take(l, mix.filter(x => x === l).length);
+    await take(null, limit - rows.length); // a level has run out of new sentences: the others fill the set
+    return { items: shuffled(rows).map(publicItem), level: null };
+  }
   if (lv === 'auto') { lv = await autoLevel(env, user.id, section, task); order = LEVEL_ORDER[lv]; } // own level first; when its fresh tasks run out, the nearest level
   const rows = [];
   for (const l of order) {

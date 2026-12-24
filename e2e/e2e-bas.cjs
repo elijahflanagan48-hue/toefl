@@ -39,8 +39,9 @@ async function placeAll(p, slots, { wrong = false, dragFirst = false } = {}) {
   await p.click('a[href="#/practice/bas?mode=learn"]');
   const items = (await (await resp).json()).items;
   await p.waitForTimeout(900);
-  // level=auto: B for a fresh account, moves up after correct answers (the local DB keeps earlier runs)
-  ok(items.length === 10 && new Set(items.map(i => i.id.split('-')[2])).size === 1, '10 items at one adaptive level', items.map(i => i.id).join(','));
+  // Writing is linear: a mixed set for everybody, no adaptation
+  const lvN = l => items.filter(i => i.level === l).length;
+  ok(items.length === 10 && lvN('A') === 3 && lvN('B') === 4 && lvN('C') === 3, '10 items of mixed difficulty: 3 easy, 4 medium, 3 hard', items.map(i => i.id).join(','));
   ok(items.every(i => !('key' in i)), 'no keys sent to the browser');
   for (let n = 0; n < items.length; n++) {
     const it = bank[items[n].id];

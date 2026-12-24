@@ -214,6 +214,9 @@ for (const [t, m] of Object.entries(MOCKS)) {
     if (k !== (mod === 'M1' ? 32 : 15)) err(t, `Listening ${mod}: ${k} questions`);
   }
   if (m.W.bas.length !== 10) err(t, 'Writing needs 10 Build a Sentence');
+  // linear section: every mock mixes easy, medium and hard sentences
+  const lv = l => m.W.bas.filter(id => byId[id]?.level === l).length;
+  if (!lv('A') || !lv('B') || !lv('C')) err(t, `Build a Sentence must mix levels (now A${lv('A')} B${lv('B')} C${lv('C')})`);
   m.W.bas.forEach(id => needTask(t, id, 'bas')); needTask(t, m.W.eml, 'eml'); needTask(t, m.W.dsc, 'dsc');
   if (m.draft && !m.S) continue;
   needTask(t, m.S.lrp, 'lrp'); needTask(t, m.S.int, 'int');

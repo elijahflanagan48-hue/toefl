@@ -328,6 +328,24 @@ ok(r.data.items.length === 0, 'an explicit level stays strict');
 r = await call('GET', `/me/stats?section=R&user=${sid}`, { token: T });
 ok(r.data.levels && ['A', 'B', 'C'].includes(r.data.levels.rdl), 'stats carry the current level per task for the teacher');
 
+// --- Build a Sentence is not adaptive: a mixed set whatever the results
+{
+  const B = (l, i) => ({ id: `T-BAS-${l}-${i}`, section: 'W', task: 'bas', level: l, body: { a: 'Hi?', parts: [null, null, '.'], chunks: ['x', 'y'] }, key: [['x', 'y']], explain: ['…'], qtypes: ['Focus'] });
+  await call('POST', '/teacher/items', { token: T, json: { items: ['A', 'B', 'C'].flatMap(l => Array.from({ length: 6 }, (_, i) => B(l, i))) } });
+  const get = async n => (await call('GET', `/items?section=W&task=bas&level=auto&limit=${n}`, { token: S5 })).data;
+  const mix = d => ['A', 'B', 'C'].map(l => d.items.filter(i => i.level === l).length).join('/');
+  let d = await get(10);
+  ok(mix(d) === '3/4/3' && d.level === null, 'ten sentences: 3 easy, 4 medium, 3 hard', mix(d));
+  ok(new Set(d.items.map(i => i.id)).size === 10, 'no repeats in a set');
+  ok(mix(await get(3)) === '1/1/1', 'a short set is mixed too');
+  const at = (await call('POST', '/attempts', { token: S5, json: { kind: 'practice', mode: 'timed', section: 'W', task: 'bas' } })).data.id;
+  await call('POST', `/attempts/${at}/responses`, { token: S5, json: { responses: d.items.filter(i => i.level !== 'C').map(i => ({ item_id: i.id, q: 0, answer: ['y', 'x'] })) } });
+  d = await get(8);
+  ok(d.items.length === 8 && ['A', 'B', 'C'].every(l => d.items.some(i => i.level === l)), 'after seven wrong answers the set is still mixed', mix(d));
+  r = await call('GET', '/me/stats?section=W', { token: S5 });
+  ok(!('bas' in r.data.levels), 'no adaptive level is reported for Build a Sentence');
+}
+
 // --- push notifications
 await pushTests({ call, ok, T, code, tag });
 
