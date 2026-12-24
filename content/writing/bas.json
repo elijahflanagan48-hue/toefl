@@ -12722,5 +12722,689 @@
   ],
   "extra": "Whatever",
   "ex": "«Сколько бы ни стоил» — However much it costs. Whatever не сочетается с much."
+ },
+ {
+  "id": "W-BAS-A-187",
+  "level": "A",
+  "focus": "Вопрос What + do + need",
+  "a": "I'm going to the bookstore after lunch.",
+  "parts": [
+   "What",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "need",
+   "to buy"
+  ],
+  "extra": "does",
+  "ex": "С подлежащим you нужен do: What do you need to buy? Does — только для he, she, it."
+ },
+ {
+  "id": "W-BAS-A-188",
+  "level": "A",
+  "focus": "Вопрос How did it go",
+  "a": "I just finished my first chemistry lab.",
+  "parts": [
+   "How",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "it",
+   "go"
+  ],
+  "extra": "went",
+  "ex": "После did глагол стоит в начальной форме: How did it go? Went после did неверно."
+ },
+ {
+  "id": "W-BAS-A-189",
+  "level": "A",
+  "focus": "Вопрос с Should",
+  "a": "The bus to campus is late again.",
+  "parts": [
+   "Should",
+   null,
+   null,
+   null,
+   "instead?"
+  ],
+  "slots": [
+   "we",
+   "take",
+   "a taxi"
+  ],
+  "extra": "taking",
+  "ex": "После should глагол в начальной форме: Should we take a taxi? Форма taking после should неверна."
+ },
+ {
+  "id": "W-BAS-A-190",
+  "level": "A",
+  "focus": "Вопрос When + do + they",
+  "a": "I'm joining the photography club this year.",
+  "parts": [
+   "When",
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "they",
+   "meet"
+  ],
+  "extra": "meets",
+  "ex": "В вопросе с do глагол без окончания: When do they meet? Окончание -s после do не ставится."
+ },
+ {
+  "id": "W-BAS-A-191",
+  "level": "A",
+  "focus": "Притяжательное местоимение mine",
+  "a": "Do you have a pen I can borrow?",
+  "parts": [
+   "Sure,",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "you",
+   "can",
+   "use",
+   "mine"
+  ],
+  "extra": "my",
+  "ex": "Без существительного после местоимения нужна форма mine: you can use mine. My требует существительного (my pen)."
+ },
+ {
+  "id": "W-BAS-A-192",
+  "level": "A",
+  "focus": "Present Simple, 3-е лицо",
+  "a": "Can we study at the library on Saturday?",
+  "parts": [
+   "Yes, but",
+   null,
+   null,
+   null,
+   "on weekends."
+  ],
+  "slots": [
+   "it",
+   "closes",
+   "early"
+  ],
+  "extra": "close",
+  "ex": "Подлежащее it — третье лицо единственного числа, поэтому closes. Форма close без -s неверна."
+ },
+ {
+  "id": "W-BAS-A-193",
+  "level": "A",
+  "focus": "Вопрос с глаголом be",
+  "a": "I need to talk to Professor Diaz.",
+  "parts": [
+   "Is",
+   null,
+   null,
+   null,
+   "today?"
+  ],
+  "slots": [
+   "she",
+   "in",
+   "her office"
+  ],
+  "extra": "Does",
+  "ex": "Вопрос о местонахождении строится с глаголом be: Is she in her office? Does без смыслового глагола невозможен."
+ },
+ {
+  "id": "W-BAS-A-194",
+  "level": "A",
+  "focus": "Want + to-инфинитив в вопросе",
+  "a": "My phone battery is almost dead.",
+  "parts": [
+   "Do",
+   null,
+   null,
+   null,
+   "my charger?"
+  ],
+  "slots": [
+   "you",
+   "want",
+   "to use"
+  ],
+  "extra": "using",
+  "ex": "После want нужен инфинитив с to: Do you want to use my charger? Форма using после want неверна."
+ },
+ {
+  "id": "W-BAS-A-195",
+  "level": "A",
+  "focus": "Ask somebody for something",
+  "a": "This math problem is really hard.",
+  "parts": [
+   "Let's",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "ask",
+   "the teacher",
+   "for",
+   "help"
+  ],
+  "extra": "to",
+  "ex": "Ask somebody for help — попросить кого-то о помощи: ask the teacher for help. Предлог to после ask перед человеком не ставится."
+ },
+ {
+  "id": "W-BAS-A-196",
+  "level": "A",
+  "focus": "Past Simple",
+  "a": "What did you do last weekend?",
+  "parts": [
+   "I",
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "visited",
+   "my cousin",
+   "in",
+   "the city"
+  ],
+  "extra": "visiting",
+  "ex": "О законченном действии в прошлом — Past Simple: I visited my cousin. Форма visiting без вспомогательного глагола не может быть сказуемым."
+ },
+ {
+  "id": "W-BAS-B-189",
+  "level": "B",
+  "focus": "Вопрос Which + существительное",
+  "a": "I'm thinking about joining the campus orchestra.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "Which",
+   "instrument",
+   "do",
+   "you",
+   "play"
+  ],
+  "extra": "plays",
+  "ex": "В вопросе с do глагол без окончания: Which instrument do you play? Plays после do неверно."
+ },
+ {
+  "id": "W-BAS-B-190",
+  "level": "B",
+  "focus": "Косвенный вопрос с Past Perfect",
+  "a": "The seminar room was locked this morning.",
+  "parts": [
+   "Do you know",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "why",
+   "nobody",
+   "had",
+   "unlocked",
+   "it"
+  ],
+  "extra": "did",
+  "ex": "В косвенном вопросе прямой порядок слов: why nobody had unlocked it. Did не сочетается с had unlocked."
+ },
+ {
+  "id": "W-BAS-B-191",
+  "level": "B",
+  "focus": "Present Perfect с yet в вопросе",
+  "a": "The professor posted the reading list this morning.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   "yet?"
+  ],
+  "slots": [
+   "Have",
+   "you",
+   "looked at",
+   "it"
+  ],
+  "extra": "Did",
+  "ex": "С yet в вопросе — Present Perfect: Have you looked at it yet? После Did нужна начальная форма look, а не looked."
+ },
+ {
+  "id": "W-BAS-B-192",
+  "level": "B",
+  "focus": "Are there any + придаточное без that",
+  "a": "I'm going to the career fair on Friday.",
+  "parts": [
+   "Are there any",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "companies",
+   "you're",
+   "hoping",
+   "to talk to"
+  ],
+  "extra": "your",
+  "ex": "Придаточное companies (that) you're hoping to talk to: you're = you are. Your — притяжательное местоимение и не может быть подлежащим."
+ },
+ {
+  "id": "W-BAS-B-193",
+  "level": "B",
+  "focus": "Вопрос с предлогом в конце",
+  "a": "I can't decide which elective to take.",
+  "parts": [
+   "What",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "are",
+   "you",
+   "most interested",
+   "in"
+  ],
+  "extra": "do",
+  "ex": "Прилагательное interested употребляется с be: What are you most interested in? Do не сочетается с interested."
+ },
+ {
+  "id": "W-BAS-B-194",
+  "level": "B",
+  "focus": "Условие с get + объект + причастие",
+  "a": "Are you coming to the movie night on Saturday?",
+  "parts": [
+   "I might",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "if",
+   "I",
+   "get",
+   "my shift",
+   "covered"
+  ],
+  "extra": "cover",
+  "ex": "Кто-то другой подменит меня — get + объект + третья форма: get my shift covered. Начальная форма cover в этой конструкции неверна."
+ },
+ {
+  "id": "W-BAS-B-195",
+  "level": "B",
+  "focus": "Определительное придаточное с who",
+  "a": "Do you know anyone who can fix bikes?",
+  "parts": [
+   "My roommate",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "last month."
+  ],
+  "slots": [
+   "is",
+   "the one",
+   "who",
+   "repaired",
+   "mine"
+  ],
+  "extra": "which",
+  "ex": "О человеке — who: the one who repaired mine. Which используется для предметов."
+ },
+ {
+  "id": "W-BAS-B-196",
+  "level": "B",
+  "focus": "Вопрос What time + наречие частоты",
+  "a": "I've started going to the campus gym.",
+  "parts": [
+   "What time",
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "usually",
+   "go"
+  ],
+  "extra": "goes",
+  "ex": "Наречие usually стоит между подлежащим и смысловым глаголом: What time do you usually go? Goes после do неверно."
+ },
+ {
+  "id": "W-BAS-B-197",
+  "level": "B",
+  "focus": "Косвенный вопрос с whether",
+  "a": "Is the final exam open-book?",
+  "parts": [
+   "I'm not sure",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "whether",
+   "we",
+   "can",
+   "bring",
+   "our notes"
+  ],
+  "extra": "are",
+  "ex": "После whether — прямой порядок слов: whether we can bring our notes. Are не сочетается с can bring ни в одной позиции."
+ },
+ {
+  "id": "W-BAS-B-198",
+  "level": "B",
+  "focus": "Present Perfect Continuous в вопросе",
+  "a": "I'm so tired of this group project.",
+  "parts": [
+   "How long",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "have",
+   "you",
+   "been",
+   "working",
+   "on it"
+  ],
+  "extra": "did",
+  "ex": "Действие длится до настоящего момента — Present Perfect Continuous: How long have you been working on it? Did не сочетается с been."
+ },
+ {
+  "id": "W-BAS-C-187",
+  "level": "C",
+  "focus": "Вопрос с определительным придаточным",
+  "a": "I'm planning to apply for the summer research program.",
+  "parts": [
+   "Have you",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "found",
+   "a professor",
+   "who",
+   "is willing",
+   "to supervise",
+   "your project"
+  ],
+  "extra": "whose",
+  "ex": "Нужен руководитель, который готов взяться за проект: a professor who is willing to supervise. Whose требует существительного после себя (whose project)."
+ },
+ {
+  "id": "W-BAS-C-188",
+  "level": "C",
+  "focus": "Косвенный вопрос с модальным перфектом",
+  "a": "Our lab results don't match anyone else's.",
+  "parts": [
+   "Do you have any idea",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "could",
+   "have",
+   "caused",
+   "the difference"
+  ],
+  "extra": "did",
+  "ex": "В косвенном вопросе what — подлежащее, порядок прямой: what could have caused the difference. Did не сочетается с could have caused."
+ },
+ {
+  "id": "W-BAS-C-189",
+  "level": "C",
+  "focus": "Is there anyone who + Present Perfect",
+  "a": "I'm writing my thesis on urban gardens.",
+  "parts": [
+   "Is there",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "that topic?"
+  ],
+  "slots": [
+   "anyone",
+   "in your department",
+   "who",
+   "has",
+   "studied"
+  ],
+  "extra": "which",
+  "ex": "О человеке — who: anyone who has studied that topic. Which используется для предметов, а не для людей."
+ },
+ {
+  "id": "W-BAS-C-190",
+  "level": "C",
+  "focus": "Косвенный вопрос с предлогом в конце",
+  "a": "My advisor wants to see me tomorrow.",
+  "parts": [
+   "Do you know",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "she",
+   "wants",
+   "to",
+   "talk about"
+  ],
+  "extra": "does",
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: what she wants to talk about. Does здесь лишний."
+ },
+ {
+  "id": "W-BAS-C-191",
+  "level": "C",
+  "focus": "Придаточное с who + so that",
+  "a": "How are you preparing for the speaking test?",
+  "parts": [
+   "I'm practicing",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "review them later."
+  ],
+  "slots": [
+   "with",
+   "a tutor",
+   "who",
+   "records",
+   "our sessions",
+   "so that I can"
+  ],
+  "extra": "which",
+  "ex": "О человеке — who: a tutor who records our sessions. So that I can вводит цель. Which используется для предметов."
+ },
+ {
+  "id": "W-BAS-C-192",
+  "level": "C",
+  "focus": "Пассив в Present Perfect в вопросе",
+  "a": "The new dormitory rules start next week.",
+  "parts": [
+   "Have",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "yet?"
+  ],
+  "slots": [
+   "the students",
+   "been",
+   "told",
+   "about",
+   "the changes"
+  ],
+  "extra": "being",
+  "ex": "Пассив в Present Perfect — have been told. Being не сочетается с have."
+ },
+ {
+  "id": "W-BAS-C-193",
+  "level": "C",
+  "focus": "Псевдорасщеплённое предложение + косвенный вопрос",
+  "a": "The library might extend its hours during exams.",
+  "parts": [
+   "What I want to know is",
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "whether",
+   "it",
+   "will",
+   "stay",
+   "open",
+   "on weekends"
+  ],
+  "extra": "is",
+  "ex": "После What I want to know is — косвенный вопрос с прямым порядком слов: whether it will stay open. Is не сочетается с will stay ни в одной позиции."
+ },
+ {
+  "id": "W-BAS-C-194",
+  "level": "C",
+  "focus": "Определительное придаточное без that",
+  "a": "Did the professor explain why the exam was moved?",
+  "parts": [
+   "She just said that",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "."
+  ],
+  "slots": [
+   "the room",
+   "we",
+   "had",
+   "booked",
+   "was no longer available"
+  ],
+  "extra": "it",
+  "ex": "Придаточное the room (that) we had booked уже содержит дополнение — само слово room. Лишнее it повторяет его, так в английском нельзя."
+ },
+ {
+  "id": "W-BAS-C-195",
+  "level": "C",
+  "focus": "Is there anything + объект + to-инфинитив",
+  "a": "I'm going to the hardware store later.",
+  "parts": [
+   "Is there",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "while I'm there?"
+  ],
+  "slots": [
+   "anything",
+   "you",
+   "need",
+   "me",
+   "to pick up"
+  ],
+  "extra": "for",
+  "ex": "Конструкция need + объект + to-инфинитив: anything you need me to pick up. For перед инфинитивом в этой конструкции не ставится."
+ },
+ {
+  "id": "W-BAS-C-196",
+  "level": "C",
+  "focus": "How would you feel about + -ing",
+  "a": "The weather looks terrible for our group meeting.",
+  "parts": [
+   "How",
+   null,
+   null,
+   null,
+   null,
+   null,
+   "online instead?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "feel",
+   "about",
+   "meeting"
+  ],
+  "extra": "meet",
+  "ex": "После предлога about нужна форма -ing: How would you feel about meeting online? Начальная форма meet после предлога невозможна."
  }
 ]
