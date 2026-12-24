@@ -1122,6 +1122,23 @@ on('GET', '/teacher/queue', async ({ env, user, url }) => {
   return { queue: rows.map(r => ({ ...r, prompt: parse(r.prompt), late: !!(r.due_at && r.submitted_at > r.due_at) })) };
 });
 
+/** remove a work for good (e.g. a recording with no sound): text, recordings, ratings. Everything computed from works (forecast, history, activity)
+ *  forgets it, the assignment is open again and the student may get the same task once more. */
+on('DELETE', '/teacher/submissions/:id', async ({ env, user, params }) => {
+  requireTeacher(user);
+  const s = await one(env, 'SELECT id, user_id, status FROM submissions WHERE id = ?', Number(params.id));
+  if (!s || !(await canSeeStudent(env, user, s.user_id))) throw notFound();
+  if (s.status === 'draft') throw bad('not_submitted', 'Ученик ещё записывает эту работу');
+  const keys = (await all(env, 'SELECT r2_key FROM audio WHERE submission_id = ?', s.id)).map(a => a.r2_key);
+  await env.DB.batch([
+    env.DB.prepare('DELETE FROM ratings WHERE submission_id = ?').bind(s.id),
+    env.DB.prepare('DELETE FROM audio WHERE submission_id = ?').bind(s.id),
+    env.DB.prepare('DELETE FROM submissions WHERE id = ?').bind(s.id)
+  ]);
+  if (keys.length) { try { await env.AUDIO.delete(keys); } catch (e) { console.error('orphan audio', keys, e); } } // the work is gone either way
+  return { ok: true };
+});
+
 const MARK_TYPES = new Set(['hl-y', 'hl-g', 'hl-p', 'u', 'wav', 'x', 'ins', 'cm']);
 on('POST', '/teacher/submissions/:id/rating', async ({ req, env, user, params, later }) => {
   requireTeacher(user);

@@ -4,7 +4,7 @@ import * as src from '../data/source.js';
 import { isLive, lazyAudio } from '../lib/api.js';
 import { ic } from '../lib/icons.js';
 import { band, cefr, overallBand, fullBand, heat, SEC, esc, plural } from '../lib/util.js';
-import { hdr, on, toast, modal } from '../lib/ui.js';
+import { hdr, on, toast, modal, closeModal } from '../lib/ui.js';
 import { pref } from '../lib/store.js';
 import { contentLive } from './tcab.js';
 
@@ -171,6 +171,7 @@ export async function reviewItem(params) {
   const ticked = pref.get('crit.' + q.id, null) ?? savedCrit;
   const comment = pref.get('cmt.' + q.id, null) ?? (prev?.comment || '');
   RV.kind = kind;
+  if (live) RV.del = { what: `${q.task} · ${q.student}`, mock: !!sub.attempt_id, asg: !!sub.assignment_id, rated: !!prev, voice: !isW, back: prev ? `#/t/student/${sub.user_id}` : '#/t/review' };
   const panel = `<aside class="card pad rubric">
     <div class="rb-hd"><span class="av">${esc(initials(q.student))}</span><div><b>${esc(q.student)}</b><span class="fade">${esc(q.task)}</span></div></div>
     ${prev ? `<p class="chip ok" style="margin-top:10px">Оценено: ${band(prev.score)} / 5</p>` : ''}
@@ -185,6 +186,7 @@ export async function reviewItem(params) {
     <textarea class="inp" id="rcomment" rows="4" placeholder="Что получилось и что улучшить">${esc(comment)}</textarea>
     <div class="rb-ft"><a class="btn ghost" href="#/t/review">К очереди</a><button class="btn pri" data-act="save-score" data-q="${q.id}" data-s="${isW ? 'W' : 'S'}" data-k="${kind}" data-parts="${isW ? 0 : nParts}">${ic('check', 17)} Сохранить</button></div>
     <p class="fade small kbdh"><kbd>0</kbd>–<kbd>5</kbd> балл · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> сохранить · <kbd>J</kbd>/<kbd>K</kbd> следующая/предыдущая</p>
+    ${live ? `<button class="lnk badtx rv-del" data-act="work-del">Удалить работу</button>` : ''}
   </aside>`;
 
   const queueIds = live ? (await src.queue()).map(x => x.id) : (await src.queue()).map(x => x.id);
@@ -222,6 +224,25 @@ export async function reviewItem(params) {
   };
 }
 let RV = null;
+/* ---- delete a work: the recording is unusable, sent by mistake… ---- */
+on('work-del', () => {
+  const d = RV?.del; if (!d) return;
+  modal(`<h2>Удалить работу?</h2><p class="mut" style="margin-bottom:10px"><b>${esc(d.what)}</b></p>
+    <p class="mut" style="margin-bottom:14px">${d.voice ? 'Запись' : 'Текст'}${d.rated ? ', оценка и комментарий' : ''} удалятся навсегда и не будут влиять на прогноз и статистику.
+      ${d.mock ? 'Это часть пробника: переписать её отдельно нельзя, и балл пробника за эту секцию не посчитается.' : d.asg ? 'Назначение снова станет невыполненным, и ученик сможет сделать его ещё раз.' : 'Ученик сможет сделать это задание ещё раз.'}</p>
+    <button class="btn pri block" data-act="work-del-yes" data-id="${RV.id}" style="background:var(--bad);color:#fff">Удалить навсегда</button>
+    <button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Отмена</button>`);
+});
+on('work-del-yes', async el => {
+  const id = el.dataset.id, back = RV?.del?.back || '#/t/review';
+  el.disabled = true;
+  try {
+    await src.deleteSubmission(id);
+    for (const k of ['score.', 'marks.', 'crit.', 'cmt.']) pref.set(k + id, null);
+    for (let i = 0; i < 12; i++) if (pref.get('sc.' + id + '.' + i, null) != null) pref.set('sc.' + id + '.' + i, null);
+    closeModal(); toast('Работа удалена'); location.hash = back;
+  } catch (e) { el.disabled = false; toast(e.message || 'Не удалось удалить'); }
+});
 on('phrase', el => {
   const ta = document.getElementById('rcomment'); if (!ta) return;
   ta.value = (ta.value.trim() ? ta.value.trim() + ' ' : '') + el.dataset.t;

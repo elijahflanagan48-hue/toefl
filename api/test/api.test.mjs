@@ -337,6 +337,31 @@ ok(pre.status === 204 && pre.headers.get('Access-Control-Allow-Origin') === 'htt
 const pre2 = await fetch(BASE + '/me', { method: 'OPTIONS', headers: { Origin: 'https://evil.example' } });
 ok(!pre2.headers.get('Access-Control-Allow-Origin'), 'other origins get no CORS header');
 
+// --- deleting a work: recording, rating and its effect on the forecast are gone, the task is open again
+{
+  const seen = async () => (await call('GET', '/me/summary', { token: S3 })).data.readiness.S;
+  const before = await seen();
+  const asg = (await call('POST', '/teacher/assignments', { token: T, json: { items: [{ title: 'Interview', spec: { section: 'S', task: 'int', mode: 'timed' } }], student_id: sid } })).data.id;
+  const id = (await call('POST', '/submissions', { token: S3, json: { section: 'S', task: 'int', item_id: 'T-INT-X', parts: 1, assignment_id: asg } })).data.id;
+  await call('PUT', `/submissions/${id}/audio/0`, { token: S3, raw: fake, type: 'audio/webm' });
+  r = await call('DELETE', `/teacher/submissions/${id}`, { token: T });
+  ok(r.status === 400, 'a recording in progress cannot be deleted');
+  await call('POST', `/submissions/${id}/submit`, { token: S3 });
+  await call('POST', `/teacher/submissions/${id}/rating`, { token: T, json: { parts: [0] } });
+  const asgDone = async () => (await call('GET', `/teacher/students/${sid}`, { token: T })).data.assignments.find(x => x.id === asg)?.status;
+  ok((await seen()).n === before.n + 1 && (await asgDone()) === 'done', 'the rated work counts and completes the assignment');
+  r = await call('DELETE', `/teacher/submissions/${id}`, { token: S3 });
+  ok(r.status === 403, 'a student cannot delete a work');
+  r = await call('DELETE', `/teacher/submissions/${id}`, { token: T });
+  ok(r.status === 200, 'teacher deletes the work');
+  ok(JSON.stringify(await seen()) === JSON.stringify(before), 'the forecast is exactly as before the work');
+  ok((await asgDone()) === 'new', 'the assignment is open again');
+  ok((await call('GET', `/submissions/${id}`, { token: T })).status === 404 && (await call('GET', `/submissions/${id}/audio/0`, { token: T })).status === 404, 'the work and its recording are gone');
+  r = await call('DELETE', `/teacher/submissions/${id}`, { token: T });
+  ok(r.status === 404, 'deleting twice → 404');
+  await call('DELETE', `/teacher/assignments/${asg}`, { token: T });
+}
+
 // --- readiness: only first tries count; mistakes, repeats and skipped answers cannot raise it
 {
   const opts = ['a', 'b', 'c', 'd'], mk = (id, section, task, n) => ({ id, section, task, level: 'B', body: { qs: Array.from({ length: n }, () => ({ stem: 'Q', opts })) }, key: Array(n).fill(0), explain: Array(n).fill('x'), qtypes: Array(n).fill('Factual') });

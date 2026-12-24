@@ -158,6 +158,7 @@ export async function submission(id) {
   if (!isLive()) return null;
   return get('/submissions/' + id);
 }
+export const deleteSubmission = id => api('DELETE', '/teacher/submissions/' + id);
 export const rate = (id, payload) => post(`/teacher/submissions/${id}/rating`, payload);
 
 export async function groups() {
