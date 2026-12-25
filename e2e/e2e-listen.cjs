@@ -1,4 +1,4 @@
-// E2E: Listening player — learn mode (replay, check, explanation, transcript), timed mode (audio once, no back, per-question timer),
+// E2E: Listening player — learn mode (replay, check, explanation, transcript), timed mode (audio once, no back, one clock for all answers),
 // teacher test-bank access, student pool restriction, results breakdown.
 const { chromium } = require('playwright');
 const fs = require('fs');
@@ -59,7 +59,7 @@ const FAKE_AUDIO = () => { // deterministic: the "recording" lasts 400 ms
   await t.waitForTimeout(300);
   ok(!!(await t.$('.opts .opt')) && !(await t.$('.ls-replay')), 'timed: after the recording the first question appears without a replay player');
   ok(await t.evaluate(() => window.__plays.length === 1), 'timed: the recording was started exactly once');
-  ok(!!(await t.$('.xtime')), 'timed: per-question countdown shown');
+  ok(!!(await t.$('.xtime')), 'timed: countdown shown');
   await t.keyboard.press('2'); await t.waitForTimeout(150);
   await t.keyboard.press('Enter'); await t.waitForTimeout(400); // next question (answered)
   await t.keyboard.press('Enter'); await t.waitForTimeout(400); // skip second (unanswered) → next audio or finish

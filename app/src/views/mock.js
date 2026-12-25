@@ -7,7 +7,7 @@ import * as mockflow from '../lib/mockflow.js';
 import { mockCards } from '../lib/mocklist.js';
 
 const FLOW = [
-  { k: 'R', min: 30, q: 50, note: 'адаптивная' },
+  { k: 'R', min: 29, q: 50, note: 'адаптивная' },
   { k: 'L', min: 27, q: 47, note: 'адаптивная' },
   { k: 'W', min: 23, q: 12, note: '3 таймера' },
   { k: 'S', min: 8, q: 11, note: 'запись' }
@@ -22,7 +22,7 @@ on('mock-start', async () => {
   <div class="rows card" style="margin-bottom:14px">
     <div class="row">${ic('monitor', 20)}<div class="t"><div class="nm">Компьютер и тишина</div><div class="mt">Home Edition сдаётся только на компьютере</div></div></div>
     <div class="row">${ic('volume', 20)}<div class="t"><div class="nm">Наушники и микрофон</div><div class="mt">Listening звучит один раз; микрофон проверим перед Speaking</div></div></div>
-    <div class="row">${ic('clock', 20)}<div class="t"><div class="nm">≈ ${total} минут</div><div class="mt">Reading 29 · Listening 27 · Writing 23 · Speaking 8</div></div></div>
+    <div class="row">${ic('clock', 20)}<div class="t"><div class="nm">≈ ${total} минут</div><div class="mt">Reading 29 · Listening 25–29 · Writing 23 · Speaking 8</div></div></div>
   </div>
   ${list.length ? list.map(m => `<button class="btn pri block" style="margin-bottom:6px" data-act="mock-go" data-id="${m.id}" data-aid="${m.assignment_id || ''}" ${m.done ? 'disabled' : ''}>${ic('play', 17)} ${m.title}${m.done ? ' · пройден' : ''}</button>`).join('') : '<p class="mut">Пробник открывает учитель: он назначает его вам или группе.</p>'}
   <button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Отмена</button>`);

@@ -11,6 +11,7 @@ import { isLive } from '../lib/api.js';
 import { WTASK, countWords, promptBlock } from '../lib/writing.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
+import { WRITE_MIN, timeLine, learnTimerOn, clock, stopwatch } from '../lib/timing.js';
 import { saveRun, clearRun, takeRun, onLeave, currentHash } from '../lib/resume.js';
 
 const TIPS = {
@@ -43,10 +44,10 @@ async function start(task, mode, snap = null) {
   if (snap && snap.task === task && snap.mode === mode && snap.item && snap.mock === (activeFlow()?.attempt ?? null)) {
     W = { task, mode, item: snap.item, text: snap.text || '', left: snap.left, used: snap.used || 0, hideTime: !!snap.hideTime, hideWords: !!snap.hideWords, done: null, loading: false };
     render();
-    timer = setInterval(tick, 1000);
+    W.sw = stopwatch(); timer = setInterval(tick, 1000);
     return;
   }
-  W = { task, mode, item: null, text: '', left: WTASK[task].min * 60, used: 0, hideTime: false, hideWords: false, done: null, loading: true };
+  W = { task, mode, item: null, text: '', left: WRITE_MIN[task] * 60, used: 0, hideTime: false, hideWords: false, done: null, loading: true };
   render();
   try {
     const done = await src.myWritingItems().catch(() => []);
@@ -55,25 +56,30 @@ async function start(task, mode, snap = null) {
   W.loading = false;
   if (W.item) W.text = pref.get(draftKey(), '') || '';
   render();
-  timer = setInterval(tick, 1000);
+  W.sw = stopwatch(); timer = setInterval(tick, 1000);
 }
 
 function tick() {
   if (!W || W.done || !W.item) return;
-  W.used++;
+  const dt = activeFlow() ? W.sw?.() ?? 1 : 1; // in a mock the clock never stops, even with the phone locked
+  W.used += dt;
   if (W.used % 5 === 0) persist();
   if (W.mode === 'timed') {
-    W.left--;
+    W.left -= dt;
     if (W.left <= 0) { clearInterval(timer); submit(true); return; }
   }
   paintTime();
 }
+/** what the clock shows: timed — time left; learning — nothing, or (switched on) the exam time that is left / exceeded */
+const overtime = () => W.mode !== 'timed' && WRITE_MIN[W.task] * 60 - W.used < 0;
+const shown = () => W.mode === 'timed' ? mmss(W.left) : learnTimerOn() ? clock(WRITE_MIN[W.task] * 60 - W.used) : '';
+const onLearnTimer = () => { if (!W?.item || W.done) return; const t = document.getElementById('wtext'); if (t) W.text = t.value; if (learnTimerOn()) W.used = 0; render(); };
 function paintTime() {
   const t = document.querySelector('.xtime');
   if (t) {
     const force = W.mode === 'timed' && W.left <= 60;
-    t.textContent = W.hideTime && !force ? '' : mmss(W.mode === 'timed' ? W.left : W.used);
-    t.classList.toggle('warn', force);
+    t.textContent = W.hideTime && !force ? '' : shown();
+    t.classList.toggle('warn', force || (learnTimerOn() && overtime()));
   }
 }
 
@@ -81,8 +87,8 @@ function bar() {
   const force = W.mode === 'timed' && W.left <= 60;
   return `<div class="xbar">
     <div class="xb-l"><button class="xexit" data-act="w-exit" aria-label="Выйти">${ic('x', 18)}</button><span class="xsec">${esc(WTASK[W.task].name)}<span> · ${W.mode === 'timed' ? 'на время' : 'учиться'}</span></span></div>
-    <div class="xb-c">${W.mode === 'timed' ? `<button class="xbtn link" data-act="w-hidetime">${W.hideTime && !force ? 'Show Time' : 'Hide Time'}</button>` : '<span class="xq-n">без ограничения</span>'}
-      <span class="xtime ${force ? 'warn' : ''}">${W.hideTime && !force ? '' : mmss(W.mode === 'timed' ? W.left : W.used)}</span></div>
+    <div class="xb-c">${W.mode === 'timed' ? `<button class="xbtn link" data-act="w-hidetime">${W.hideTime && !force ? 'Show Time' : 'Hide Time'}</button>` : learnTimerOn() ? '' : '<span class="xq-n">без ограничения</span>'}
+      <span class="xtime ${force ? 'warn' : ''}">${W.hideTime && !force ? '' : shown()}</span></div>
     <div class="xb-r">${W.done ? '' : `<button class="xbtn pri" data-act="w-submit" ${W.item ? '' : 'disabled'}><span>Отправить</span>${ic('check', 17)}</button>`}</div></div>`;
 }
 
@@ -110,7 +116,7 @@ function render() {
   }
   if (W.done) return renderDone(root);
   const tips = W.mode !== 'timed' ? `<details class="wtips" open><summary>${ic('spark', 15)} Как построить ответ</summary><ul>${TIPS[W.task].map(t => `<li>${esc(t)}</li>`).join('')}</ul></details>` : '';
-  root.innerHTML = `<div class="exam writing">${bar()}
+  root.innerHTML = `<div class="exam writing">${bar()}${activeFlow() ? '' : timeLine(W.task, { toggle: W.mode !== 'timed' })}
     <div class="xbody two">
       <div class="xpane left">${promptBlock(W.task, W.item.body)}${tips}
         ${W.text || activeFlow() ? '' : `<button class="lnk sm wother" data-act="w-other">${ic('repeat', 14)} Другое задание</button>`}</div>
@@ -193,8 +199,8 @@ export default function write(params) {
   const mode = qs.get('mode') === 'learn' ? 'learn' : 'timed';
   return {
     exam: true, title: WTASK[task].name,
-    mount() { start(task, mode, takeRun('write')); offLeave = onLeave(persist); document.addEventListener('input', onInput); },
-    unmount() { offLeave?.(); clearInterval(timer); document.removeEventListener('input', onInput); W = null; },
+    mount() { start(task, mode, takeRun('write')); offLeave = onLeave(persist); window.addEventListener('nt-learn-timer', onLearnTimer); document.addEventListener('input', onInput); },
+    unmount() { offLeave?.(); window.removeEventListener('nt-learn-timer', onLearnTimer); clearInterval(timer); document.removeEventListener('input', onInput); W = null; },
     keys(e) { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && W && !W.done) { e.preventDefault(); document.querySelector('[data-act="w-submit"]')?.click(); } }
   };
 }

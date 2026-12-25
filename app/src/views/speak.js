@@ -9,10 +9,10 @@ import { isLive } from '../lib/api.js';
 import * as rec from '../lib/rec.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
+import { LRP_LIMIT, INT_LIMIT, timeLine } from '../lib/timing.js';
 
 const NAME = { lrp: 'Listen and Repeat', int: 'Take an Interview' };
-const LRP_LIMIT = [8, 8, 10, 10, 10, 12, 12];
-const limitFor = (task, k) => (task === 'lrp' ? LRP_LIMIT[k] : 45);
+const limitFor = (task, k) => (task === 'lrp' ? LRP_LIMIT[k] : INT_LIMIT);
 
 let S = null, run = 0, cleanup = [];
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -53,7 +53,7 @@ const progress = () => {
   const n = lines().length;
   return `<div class="spk-prog" aria-label="Ответ ${S.k + 1} из ${n}">${Array.from({ length: n }, (_, i) => `<i class="${i < S.k ? 'ok' : i === S.k ? 'on' : ''}"></i>`).join('')}</div>`;
 };
-const show = html => { document.getElementById('app').innerHTML = `<div class="exam speaking">${bar(S.phase === 'rec' ? '<span class="xq-n">идёт запись</span>' : '')}<div class="spk">${html}</div></div>`; };
+const show = html => { document.getElementById('app').innerHTML = `<div class="exam speaking">${bar(S.phase === 'rec' ? '<span class="xq-n">идёт запись</span>' : '')}${!activeFlow() && ['mic', 'intro'].includes(S.phase) ? timeLine(S.task) : ''}<div class="spk">${html}</div></div>`; };
 
 function render() {
   if (!S) return;

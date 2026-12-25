@@ -8,18 +8,18 @@ import { esc, mmss } from '../lib/util.js';
 import { on, modal, closeModal, toast } from '../lib/ui.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
+import { SEC_PER, MODULE_SEC, timeLine, learnTimerOn, setLearnTimer, clock, stopwatch } from '../lib/timing.js';
 import { saveRun, clearRun, takeRun, onLeave, currentHash } from '../lib/resume.js';
 
 const TASK = {
-  ctw: { name: 'Complete the Words', per: 1, limit: 2, sec: 150 },
-  rdl: { name: 'Read in Daily Life', limit: 3, sec: 40 },
-  rap: { name: 'Read an Academic Passage', limit: 1, sec: 50 },
-  bas: { name: 'Build a Sentence', limit: 10, sec: 35, section: 'W' },
-  types: { name: 'Тренажёр типа вопроса', limit: 6, sec: 50 },
-  mistakes: { name: 'Мои ошибки', limit: 5, sec: 50 },
-  mock: { name: 'Пробник', limit: 99, sec: 40 } // full mock test: R modules and Build a Sentence, items fixed by the mock
+  ctw: { name: 'Complete the Words', per: 1, limit: 2 },
+  rdl: { name: 'Read in Daily Life', limit: 3 },
+  rap: { name: 'Read an Academic Passage', limit: 1 },
+  bas: { name: 'Build a Sentence', limit: 10, section: 'W' },
+  types: { name: 'Тренажёр типа вопроса', limit: 6 },
+  mistakes: { name: 'Мои ошибки', limit: 5 },
+  mock: { name: 'Пробник', limit: 99 } // full mock test: R modules and Build a Sentence, items fixed by the mock
 };
-const MOCK_TIME = { 'R:M1': 20 * 60, 'R:lower': 9 * 60, 'R:upper': 9 * 60, 'W:bas': 6 * 60 };
 const MOCK_TITLE = { 'R:M1': 'Reading · Module 1', 'R:lower': 'Reading · Module 2', 'R:upper': 'Reading · Module 2', 'W:bas': 'Writing · Build a Sentence' };
 const MODE = { learn: 'Учиться', timed: 'На время', mistakes: 'Мои ошибки' };
 const LETTERS = 'ABCD';
@@ -273,7 +273,7 @@ function bar() {
        <button class="xbtn pri" data-act="pr-next"><span>${P.at < total - 1 ? 'Next' : 'Finish'}</span>${ic('right', 17)}</button>`;
   return `<div class="xbar">
     <div class="xb-l"><button class="xexit" data-act="pr-exit" aria-label="Выйти">${ic('x', 18)}</button><span class="xsec">${esc(P.title)}<span> · ${MODE[P.mode] || ''}</span></span></div>
-    <div class="xb-c"><span class="xq-n">${learn ? 'Шаг' : 'Screen'} ${P.at + 1} / ${total}</span>${P.mode === 'timed' ? `<span class="xtime ${P.left <= 60 ? 'warn' : ''}">${mmss(P.left)}</span>` : ''}</div>
+    <div class="xb-c"><span class="xq-n">${learn ? 'Шаг' : 'Screen'} ${P.at + 1} / ${total}</span>${P.mode === 'timed' ? `<span class="xtime ${P.left <= 60 ? 'warn' : ''}">${mmss(P.left)}</span>` : learnTimerOn() ? `<span class="xtime ${paceLeft(s) < 0 ? 'warn' : ''}">${clock(paceLeft(s))}</span>` : ''}</div>
     <div class="xb-r">${right}</div></div>`;
 }
 
@@ -291,7 +291,7 @@ function render() {
   const s = P.screens[P.at];
   const one = s.kind === 'ctw' || s.kind === 'bas';
   const progress = P.screens.filter(x => P.mode === 'timed' ? answered(x) : checked(x)).length / P.screens.length * 100;
-  root.innerHTML = `<div class="exam practice ${P.mode}">${bar()}<div class="xprogress"><i style="width:${progress}%"></i></div>
+  root.innerHTML = `<div class="exam practice ${P.mode}">${bar()}<div class="xprogress"><i style="width:${progress}%"></i></div>${P.mock ? '' : timeLine(s.it.task, { toggle: P.mode !== 'timed' })}
     <div class="xbody ${one ? 'one' : 'two'}">
       ${s.kind === 'bas' ? `<div class="xpane">${basHtml(s)}</div>`
         : one ? `<div class="xpane"><p class="xdir">Fill in the missing letters in the paragraph.</p>${ctwHtml(s)}
@@ -421,9 +421,26 @@ function onInput(e) {
   persist();
 }
 
+const secOf = s => SEC_PER[s.kind === 'ctw' ? 'ctw' : s.it.task] || 60;
+/** learning mode: time left for this task (all its questions together), at the exam's pace */
+const paceLeft = s => (P.pace ||= {})[s.it.id] ??= P.screens.filter(x => x.it.id === s.it.id).reduce((t, x) => t + secOf(x), 0);
+on('learn-timer', () => { setLearnTimer(!learnTimerOn()); window.dispatchEvent(new Event('nt-learn-timer')); });
+const onLearnTimer = () => { if (P && !P.results) { P.pace = {}; keepInput(render); } };
+/** redraw without losing the letter field being typed in */
+function keepInput(fn) { const i = [...document.querySelectorAll('.lb')].indexOf(document.activeElement); fn(); if (i >= 0) document.querySelectorAll('.lb')[i]?.focus(); }
+
 function tick() {
   if (!P || P.results) return;
-  P.left--;
+  const dt = P.sw(); // the real time that has passed
+  if (P.mode !== 'timed') {
+    const s = P.screens[P.at];
+    if (!learnTimerOn() || !s || checked(s)) return;
+    paceLeft(s); P.pace[s.it.id]--;
+    const el = document.querySelector('.xtime');
+    if (el) { el.textContent = clock(P.pace[s.it.id]); el.classList.toggle('warn', P.pace[s.it.id] < 0); }
+    return;
+  }
+  P.left -= P.mock ? dt : 1;
   if (P.left <= 0) { finish(); return; }
   if (P.left % 5 === 0) persist();
   const t = document.querySelector('.xtime');
@@ -439,7 +456,7 @@ async function start(task, mode, qtype, exclude = [], section = 'R', snap = null
   const flow = activeFlow();
   if (snap && snap.task === task && (!snap.mock || (flow && flow.attempt === snap.mock.attempt))) {
     restore(snap);
-    if (P.mode === 'timed' && P.left > 0) timer = setInterval(tick, 1000);
+    P.sw = stopwatch(); timer = setInterval(tick, 1000);
     render();
     return;
   }
@@ -452,9 +469,9 @@ async function start(task, mode, qtype, exclude = [], section = 'R', snap = null
       const a = mock ? { id: mock.attempt } : await src.practiceStart({ mode: mode === 'mistakes' ? 'mistakes' : mode, section: P.section, task: task === 'types' || task === 'mistakes' ? null : task });
       P.attemptId = a.id;
       if (mode === 'timed') {
-        P.left = mock ? (MOCK_TIME[mock.part] || 600) : screens.reduce((t, s) => t + (s.kind === 'ctw' ? TASK.ctw.sec : (TASK[s.it.task]?.sec || 45)), 0);
-        timer = setInterval(tick, 1000);
+        P.left = mock ? (MODULE_SEC[mock.part] || 600) : screens.reduce((t, s) => t + secOf(s), 0);
       }
+      P.sw = stopwatch(); timer = setInterval(tick, 1000);
     }
   } catch (e) { toast(e.message); }
   render();
@@ -468,8 +485,8 @@ export default function practice(params) {
   const section = TASK[task].section || (['R', 'W', 'S', 'L'].includes(qs.get('sec')) ? qs.get('sec') : 'R');
   return {
     exam: true, title: TASK[task].name,
-    mount() { start(task, mode, qtype, [], section, takeRun('practice')); offLeave = onLeave(persist); document.addEventListener('input', onInput); document.addEventListener('pointerdown', onDown); document.addEventListener('pointermove', onMove, { passive: false }); document.addEventListener('pointerup', onUp); },
-    unmount() { offLeave?.(); clearInterval(timer); document.removeEventListener('input', onInput); document.removeEventListener('pointerdown', onDown); document.removeEventListener('pointermove', onMove); document.removeEventListener('pointerup', onUp); drag.ghost?.remove(); P = null; },
+    mount() { start(task, mode, qtype, [], section, takeRun('practice')); offLeave = onLeave(persist); window.addEventListener('nt-learn-timer', onLearnTimer); document.addEventListener('input', onInput); document.addEventListener('pointerdown', onDown); document.addEventListener('pointermove', onMove, { passive: false }); document.addEventListener('pointerup', onUp); },
+    unmount() { offLeave?.(); window.removeEventListener('nt-learn-timer', onLearnTimer); clearInterval(timer); document.removeEventListener('input', onInput); document.removeEventListener('pointerdown', onDown); document.removeEventListener('pointermove', onMove); document.removeEventListener('pointerup', onUp); drag.ghost?.remove(); P = null; },
     keys(e) {
       if (!P || P.results || document.querySelector('.scrim')) return;
       const t = e.target, s = P.screens[P.at];

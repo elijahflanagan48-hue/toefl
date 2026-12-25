@@ -3,7 +3,7 @@
 // Layout follows the ETS module order: Complete the Words → Daily Life → Academic Passage.
 
 export const demoModule = {
-  section: 'Reading', module: 1, minutes: 12,
+  section: 'Reading', module: 1, minutes: 10,
   sets: [
     {
       type: 'ctw', title: 'Fill in the missing letters in the paragraph.',

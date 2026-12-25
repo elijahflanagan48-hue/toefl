@@ -11,16 +11,17 @@ import { audioTag, mediaUrl, readyUrl, preloadMedia } from '../lib/api.js';
 import { on, modal, closeModal, toast } from '../lib/ui.js';
 import { activeFlow } from '../lib/mockstate.js';
 import * as mockflow from '../lib/mockflow.js';
+import { SEC_PER, MODULE_SEC, timeLine, learnTimerOn, clock, stopwatch } from '../lib/timing.js';
 import { saveRun, clearRun, takeRun, onLeave, currentHash } from '../lib/resume.js';
 
 const TASK = {
-  lcr: { name: 'Listen and Choose a Response', limit: 8, sec: 20 },
-  lco: { name: 'Listen to a Conversation', limit: 2, sec: 30 },
-  lan: { name: 'Listen to an Announcement', limit: 3, sec: 30 },
-  lat: { name: 'Listen to an Academic Talk', limit: 2, sec: 35 },
-  types: { name: 'Тренажёр типа вопроса', limit: 5, sec: 30 },
-  mistakes: { name: 'Мои ошибки', limit: 5, sec: 30 },
-  mock: { name: 'Listening', limit: 99, sec: 30 } // full mock test: items fixed by the mock
+  lcr: { name: 'Listen and Choose a Response', limit: 8 },
+  lco: { name: 'Listen to a Conversation', limit: 2 },
+  lan: { name: 'Listen to an Announcement', limit: 3 },
+  lat: { name: 'Listen to an Academic Talk', limit: 2 },
+  types: { name: 'Тренажёр типа вопроса', limit: 5 },
+  mistakes: { name: 'Мои ошибки', limit: 5 },
+  mock: { name: 'Listening', limit: 99 } // full mock test: items fixed by the mock
 };
 const MODE = { learn: 'Учиться', timed: 'На время', mistakes: 'Мои ошибки' };
 const LETTERS = 'ABCD';
@@ -72,7 +73,10 @@ const isQ = s => s.kind === 'q';
 const answered = s => !isQ(s) || P.ans[qid(s.it, s.i)] != null;
 const checked = s => !isQ(s) || !!P.fb[qid(s.it, s.i)];
 const qScreens = () => P.screens.filter(isQ);
-const secFor = s => TASK[s.it.task]?.sec || 30;
+const secFor = s => SEC_PER[s.it.task] || 25;
+/** learning mode: time left for the questions of this recording, at the exam's pace */
+const paceLeft = s => (P.pace ||= {})[s.it.id] ??= P.screens.filter(x => isQ(x) && x.it.id === s.it.id).reduce((t, x) => t + secFor(x), 0);
+const onLearnTimer = () => { if (P && !P.results) { P.pace = {}; render(); } };
 
 /* ---------------- audio ---------------- */
 function stopAudio() { if (audio) { audio.onended = audio.onerror = audio.ontimeupdate = null; audio.pause(); audio = null; } }
@@ -143,7 +147,7 @@ function bar() {
   else right = isQ(s) ? `<button class="xbtn pri" data-act="ls-next"><span>${P.at < total - 1 ? 'Next' : 'Finish'}</span>${ic('right', 17)}</button>` : '';
   return `<div class="xbar">
     <div class="xb-l"><button class="xexit" data-act="ls-exit" aria-label="Выйти">${ic('x', 18)}</button><span class="xsec">${esc(P.title)}<span> · ${MODE[P.mode] || ''}</span></span></div>
-    <div class="xb-c"><span class="xq-n">${learn ? 'Вопрос' : 'Question'} ${qi} / ${qn.length}</span>${!learn && isQ(s) ? `<span class="xtime ${P.left <= 8 ? 'warn' : ''}">${P.left}</span>` : ''}</div>
+    <div class="xb-c"><span class="xq-n">${learn ? 'Вопрос' : 'Question'} ${qi} / ${qn.length}</span>${!learn ? `<span class="xtime ${P.left <= 60 ? 'warn' : ''}">${clock(P.left)}</span>` : learnTimerOn() && isQ(s) ? `<span class="xtime ${paceLeft(s) < 0 ? 'warn' : ''}">${clock(paceLeft(s))}</span>` : ''}</div>
     <div class="xb-r">${right}</div></div>`;
 }
 
@@ -161,7 +165,7 @@ function render() {
   }
   const s = P.screens[P.at];
   const progress = P.screens.filter(x => isQ(x) && (P.mode === 'timed' ? answered(x) : checked(x))).length / qScreens().length * 100;
-  root.innerHTML = `<div class="exam practice listen ${P.mode}">${bar()}<div class="xprogress"><i style="width:${progress}%"></i></div>
+  root.innerHTML = `<div class="exam practice listen ${P.mode}">${bar()}<div class="xprogress"><i style="width:${progress}%"></i></div>${P.mock ? '' : timeLine(s.it.task, { toggle: P.mode !== 'timed' })}
     <div class="xbody one"><div class="xpane">${isQ(s) ? questionScreen(s) : audioScreen(s)}</div></div>
     <div class="xkeys fade">${P.mode === 'timed' ? '1–4 вариант · Enter — дальше' : '1–4 вариант · Enter — проверить / дальше'}</div></div>`;
   persist();
@@ -197,7 +201,6 @@ function go(i) {
   if (i >= P.screens.length) return finish();
   P.at = Math.max(0, i);
   const s = P.screens[P.at];
-  if (P.mode === 'timed' && isQ(s)) P.left = secFor(s);
   render(); window.scrollTo(0, 0);
   if (P.mode === 'timed' && !isQ(s) && !P.played[s.it.id]) playOnce(s, true);
 }
@@ -249,14 +252,29 @@ async function finish() {
   render(); window.scrollTo(0, 0);
 }
 
+/* One clock for the whole module, as in the exam. In a mock it includes the recordings (but not the waiting for a slow network);
+   in training «На время» it counts only the time for answers. */
 function tick() {
-  if (!P || P.results || P.mode !== 'timed') return;
-  const s = P.screens[P.at];
-  if (!isQ(s)) return;
-  P.left--;
-  if (P.left <= 0) { go(P.at + 1); return; }
+  if (!P || P.results || P.busy) return;
+  const s = P.screens[P.at], dt = P.sw();
+  if (!s) return;
+  if (P.mode !== 'timed') {
+    if (!learnTimerOn() || !isQ(s) || checked(s)) return;
+    const a = document.querySelector('.ls-audio'); // starts after the recording has been heard and waits while it is replayed
+    if (a && !a.paused) { (P.heard ||= {})[s.it.id] = true; return; }
+    if (!P.heard?.[s.it.id]) return;
+    paceLeft(s); P.pace[s.it.id]--;
+    const el = document.querySelector('.xtime');
+    if (el) { el.textContent = clock(P.pace[s.it.id]); el.classList.toggle('warn', P.pace[s.it.id] < 0); }
+    return;
+  }
+  const ct = audio ? audio.currentTime || 0 : 0, sounding = ct > 0 && ct !== P.ct; // really moving: a recording stuck on a slow network does not cost time
+  P.ct = ct;
+  if (!isQ(s) && !(P.mock && sounding)) return;
+  P.left -= P.mock ? dt : 1;
+  if (P.left <= 0) { P.left = 0; toast('Время вышло'); finish(); return; }
   const t = document.querySelector('.xtime');
-  if (t) { t.textContent = P.left; t.classList.toggle('warn', P.left <= 8); }
+  if (t) { t.textContent = clock(P.left); t.classList.toggle('warn', P.left <= 60); }
 }
 
 on('ls-play', () => { const s = P?.screens[P.at]; if (s && !isQ(s) && !P.played[s.it.id]) { P.audioErr = false; playOnce(s); } });
@@ -276,7 +294,7 @@ async function start(task, mode, qtype, exclude = [], bank, snap = null) {
   const mock = fl ? { mock: fl.mock, part: new URLSearchParams(location.hash.split('?')[1] || '').get('part'), attempt: fl.attempt } : null;
   if (task === 'mock') mode = 'timed';
   const title = mock ? 'Listening · Module ' + (mock.part === 'L:M1' ? 1 : 2) : task === 'types' ? qtype : TASK[task].name;
-  if (snap && snap.task === task && snap.mode === mode && !mock) { restore(snap); render(); return; }
+  if (snap && snap.task === task && snap.mode === mode && !mock) { restore(snap); P.sw = stopwatch(); timer = setInterval(tick, 1000); render(); return; }
   P = { task, mode, qtype, bank, mock, title, section: 'L', items: [], screens: [], at: 0, ans: {}, fb: {}, log: [], results: null, busy: false, played: {}, playing: false, left: 0 };
   document.getElementById('app').innerHTML = `<div class="exam"><div class="xbar"><div class="xb-l"><span class="xsec">${esc(title)}</span></div></div><div class="xres-in"><div class="skel"></div></div></div>`;
   try {
@@ -286,7 +304,8 @@ async function start(task, mode, qtype, exclude = [], bank, snap = null) {
     if (screens.length) {
       const a = mock ? { id: mock.attempt } : await src.practiceStart({ mode: mode === 'mistakes' ? 'mistakes' : mode, section: 'L', task: task === 'types' || task === 'mistakes' ? null : task });
       P.attemptId = a.id;
-      if (mode === 'timed') { P.left = secFor(screens[0]); timer = setInterval(tick, 1000); }
+      if (mode === 'timed') P.left = mock ? (MODULE_SEC[mock.part] || 1080) : screens.filter(isQ).reduce((t, x) => t + secFor(x), 0);
+      P.sw = stopwatch(); timer = setInterval(tick, 1000);
     }
   } catch (e) { toast(e.message); }
   render();
@@ -300,8 +319,8 @@ export default function listen(params) {
   const mode = task === 'mistakes' ? 'mistakes' : ['learn', 'timed', 'mistakes'].includes(qs.get('mode')) ? qs.get('mode') : 'learn';
   return {
     exam: true, title: TASK[task].name,
-    mount() { start(task, mode, qs.get('type'), [], qs.get('bank') === 'test' ? 'test' : undefined, takeRun('listen')); offLeave = onLeave(persist); },
-    unmount() { offLeave?.(); clearInterval(timer); stopAudio(); P = null; },
+    mount() { start(task, mode, qs.get('type'), [], qs.get('bank') === 'test' ? 'test' : undefined, takeRun('listen')); offLeave = onLeave(persist); window.addEventListener('nt-learn-timer', onLearnTimer); },
+    unmount() { offLeave?.(); window.removeEventListener('nt-learn-timer', onLearnTimer); clearInterval(timer); stopAudio(); P = null; },
     keys(e) {
       if (!P || P.results || document.querySelector('.scrim')) return;
       const s = P.screens[P.at];

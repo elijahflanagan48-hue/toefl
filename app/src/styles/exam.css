@@ -301,3 +301,9 @@ mark.xhl{background:#ffe9a8;color:inherit;padding:0 2px}
 .ls-rw summary{cursor:pointer;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .ls-rw p{margin:8px 0 0;font-size:14.5px;line-height:1.55}
 
+
+/* exam time of the task + the optional clock of the learning mode */
+.xinfo{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;padding:7px 14px;font-size:13px;line-height:1.4;color:var(--x-mut);background:rgba(91,98,113,.08)}
+.xinfo svg{flex:none}.xinfo span{flex:1 1 220px}.xinfo b{font-weight:650}
+.xtog{flex:none;border:1px solid currentColor;background:none;color:inherit;border-radius:999px;font:inherit;font-weight:650;font-size:12.5px;padding:5px 11px;min-height:30px;cursor:pointer}
+.xtog.on{background:#5b6271;color:#fff;border-color:#5b6271}
