@@ -700,13 +700,19 @@ on('GET', '/items', async ({ env, user, url }) => {
   let lv = level, order = [level || null];
   if (lv === 'auto' && LINEAR.has(task)) {
     const mix = levelMix(limit), rows = [];
-    const take = async (l, n) => {
+    // in the Official Guide tests the sentence to build is a question in about six cases out of ten
+    const asks = task === 'bas' ? ` AND body LIKE '%?"],"chunks"%'` : '';
+    const take = async (l, n, q = '') => {
       if (n < 1) return;
       const got = rows.map(r => r.id);
-      rows.push(...await all(env, `SELECT * FROM items WHERE ${where.join(' AND ')}${l ? ' AND level = ?' : ''}${got.length ? ` AND id NOT IN (${got.map(() => '?').join(',')})` : ''}
+      rows.push(...await all(env, `SELECT * FROM items WHERE ${where.join(' AND ')}${l ? ' AND level = ?' : ''}${q}${got.length ? ` AND id NOT IN (${got.map(() => '?').join(',')})` : ''}
         ORDER BY RANDOM() LIMIT ${n}`, ...b, ...(l ? [l] : []), ...got));
     };
-    for (const l of ['A', 'B', 'C']) await take(l, mix.filter(x => x === l).length);
+    for (const l of ['A', 'B', 'C']) {
+      const n = mix.filter(x => x === l).length, had = rows.length;
+      if (asks) await take(l, Math.round(n * 0.6), asks);
+      await take(l, n - (rows.length - had), asks && asks.replace('LIKE', 'NOT LIKE'));
+    }
     await take(null, limit - rows.length); // a level has run out of new sentences: the others fill the set
     return { items: shuffled(rows).map(publicItem), level: null };
   }

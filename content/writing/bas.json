@@ -42,8 +42,8 @@
    "beside",
    "the main entrance"
   ],
-  "extra": "waits",
-  "ex": "Действие происходит сейчас: is waiting. Waits (Present Simple) не подходит после He is."
+  "extra": null,
+  "ex": "Действие происходит сейчас: is waiting."
  },
  {
   "id": "W-BAS-A-003",
@@ -161,8 +161,8 @@
    "I opened",
    "it"
   ],
-  "extra": "was opening",
-  "ex": "So вводит следствие: было жарко, поэтому я открыл окно. Was opening не нужно — действие завершено, нужен Past Simple."
+  "extra": null,
+  "ex": "So вводит следствие: было жарко, поэтому я открыл окно."
  },
  {
   "id": "W-BAS-A-008",
@@ -229,7 +229,7 @@
    "something",
    "to sit on"
   ],
-  "extra": "brought",
+  "extra": null,
   "ex": "Please + глагол в начальной форме (bring). Something to sit on — «на чём сидеть», предлог стоит в конце."
  },
  {
@@ -365,8 +365,8 @@
    "for",
    "our neighbors"
   ],
-  "extra": "to make",
-  "ex": "I am making — действие сейчас. To make после I am грамматически невозможно."
+  "extra": null,
+  "ex": "I am making — действие сейчас."
  },
  {
   "id": "W-BAS-A-017",
@@ -430,7 +430,7 @@
    "every step",
    "very clearly"
   ],
-  "extra": "was explain",
+  "extra": null,
   "ex": "Explained — прошедшее время. Very clearly стоит в конце, после дополнения every step."
  },
  {
@@ -506,8 +506,8 @@
    "was available",
    "online"
   ],
-  "extra": "is",
-  "ex": "Wanted to know whether + прямой порядок слов. Согласование времён: was available, а не is."
+  "extra": null,
+  "ex": "Wanted to know whether + прямой порядок слов."
  },
  {
   "id": "W-BAS-B-003",
@@ -529,8 +529,8 @@
    "the main room",
    "is being painted"
   ],
-  "extra": "was moving",
-  "ex": "Are being moved / is being painted — действие над предметом происходит сейчас. Was moving — активный залог и не то время."
+  "extra": null,
+  "ex": "Are being moved / is being painted — действие над предметом происходит сейчас."
  },
  {
   "id": "W-BAS-B-004",
@@ -552,8 +552,8 @@
    "every speaker",
    "has confirmed"
   ],
-  "extra": "confirming",
-  "ex": "Будущее в главной части (will be announced), Present Perfect после once (has confirmed). Confirming не образует сказуемое."
+  "extra": null,
+  "ex": "Будущее в главной части (will be announced), Present Perfect после once (has confirmed)."
  },
  {
   "id": "W-BAS-B-005",
@@ -577,7 +577,7 @@
    "last year's records",
    "had been stored"
   ],
-  "extra": "have stored",
+  "extra": null,
   "ex": "The folder where … records had been stored. Past Perfect Passive — хранились до момента поиска."
  },
  {
@@ -602,8 +602,8 @@
    "had arrived",
    "on time"
   ],
-  "extra": "will come",
-  "ex": "Would have come + if … had arrived — нереальное условие в прошлом. Will come не подходит."
+  "extra": null,
+  "ex": "Would have come + if … had arrived — нереальное условие в прошлом."
  },
  {
   "id": "W-BAS-B-007",
@@ -719,8 +719,8 @@
    "they were meant",
    "to illustrate"
   ],
-  "extra": "most clear",
-  "ex": "Were clearer than … — сравнительная степень. Most clear — превосходная и неверная форма."
+  "extra": null,
+  "ex": "Were clearer than … — сравнительная степень."
  },
  {
   "id": "W-BAS-B-012",
@@ -740,7 +740,7 @@
    "in",
    "the written update"
   ],
-  "extra": "have answering",
+  "extra": null,
   "ex": "Had already been answered — на вопросы уже ответили до собрания."
  },
  {
@@ -765,7 +765,7 @@
    "who left",
    "before the break"
   ],
-  "extra": "to belonging",
+  "extra": null,
   "ex": "Might belong to the student who left… После модального — инфинитив без to: belong."
  },
  {
@@ -842,8 +842,8 @@
    "one",
    "that worked reliably"
   ],
-  "extra": "which working",
-  "ex": "Until they found one that worked reliably. Which working — неверная форма."
+  "extra": null,
+  "ex": "Until they found one that worked reliably."
  },
  {
   "id": "W-BAS-B-017",
@@ -865,8 +865,8 @@
    "at least twelve students",
    "register"
   ],
-  "extra": "will register",
-  "ex": "May be canceled unless … register. После unless — Present Simple, а не will register."
+  "extra": null,
+  "ex": "May be canceled unless … register."
  },
  {
   "id": "W-BAS-B-018",
@@ -890,7 +890,7 @@
    "during",
    "the storm"
   ],
-  "extra": "damaging",
+  "extra": null,
   "ex": "The path that was damaged during the storm — дорожка, которую повредили."
  },
  {
@@ -917,7 +917,7 @@
    "was supposed",
    "to accomplish"
   ],
-  "extra": "did accomplish",
+  "extra": null,
   "ex": "What the final step was supposed to accomplish — прямой порядок, без did."
  },
  {
@@ -970,8 +970,8 @@
    "the proposal",
    "was drafted"
   ],
-  "extra": "has drafted",
-  "ex": "Wanted members to review evidence that had not been available when the proposal was drafted. Пассив was drafted, а не has drafted."
+  "extra": null,
+  "ex": "Wanted members to review evidence that had not been available when the proposal was drafted."
  },
  {
   "id": "W-BAS-C-002",
@@ -998,7 +998,7 @@
    "students",
    "from comparable backgrounds"
   ],
-  "extra": "comparing",
+  "extra": null,
   "ex": "Should be compared with those of similar programs — those заменяет results."
  },
  {
@@ -1080,7 +1080,7 @@
    "by",
    "the current criteria"
   ],
-  "extra": "are disadvantaging",
+  "extra": null,
   "ex": "Applicants whose schools offer … may be disadvantaged. Whose — «чьи», which здесь не подходит."
  },
  {
@@ -1108,8 +1108,8 @@
    "funds",
    "to a permanent system"
   ],
-  "extra": "expanding",
-  "ex": "Recommended that the city expand — глагол в начальной форме без -s. Expanding не подходит."
+  "extra": null,
+  "ex": "Recommended that the city expand — глагол в начальной форме без -s."
  },
  {
   "id": "W-BAS-C-007",
@@ -1190,7 +1190,7 @@
    "and access",
    "to transportation"
   ],
-  "extra": "including",
+  "extra": null,
   "ex": "Participants who differ in age, income, and access… Однородные члены через запятую."
  },
  {
@@ -1218,7 +1218,7 @@
    "decisions",
    "would be reviewed"
   ],
-  "extra": "although",
+  "extra": null,
   "ex": "Not only did it omit…, but it also failed… После Not only в начале — вспомогательный глагол перед подлежащим."
  },
  {
@@ -1246,7 +1246,7 @@
    "familiarity",
    "with the test"
   ],
-  "extra": "distinguished",
+  "extra": null,
   "ex": "Requires instructors to distinguish X from Y. Причастие caused by описывает gains."
  },
  {
@@ -1301,8 +1301,8 @@
    "objects",
    "to direct airflow"
   ],
-  "extra": "controlled",
-  "ex": "Designed so that temperature changes could be controlled — цель. Because of не вводит предложение."
+  "extra": null,
+  "ex": "Because of не вводит предложение."
  },
  {
   "id": "W-BAS-C-014",
@@ -1328,7 +1328,7 @@
    "would have been detected",
    "months earlier"
   ],
-  "extra": "was detecting",
+  "extra": null,
   "ex": "Had expenses been recorded … = If expenses had been recorded. Would have been detected."
  },
  {
@@ -1356,8 +1356,8 @@
    "that shape",
    "their choices"
   ],
-  "extra": "which shapes",
-  "ex": "Asks respondents what they prefer … constraints that shape their choices. Which shapes — неверное согласование."
+  "extra": null,
+  "ex": "Asks respondents what they prefer … constraints that shape their choices."
  },
  {
   "id": "W-BAS-C-016",
@@ -1384,7 +1384,7 @@
    "that point",
    "to a different conclusion"
   ],
-  "extra": "favored",
+  "extra": null,
   "ex": "Explain which interpretation they favor while acknowledging findings that point…"
  },
  {
@@ -1409,7 +1409,7 @@
    "before fulfilling",
    "its obligations"
   ],
-  "extra": "allowing to",
+  "extra": null,
   "ex": "Could have allowed one party to withdraw before fulfilling — allow + объект + to."
  },
  {
@@ -1493,7 +1493,7 @@
    "on institutions",
    "beyond their control"
   ],
-  "extra": "depending",
+  "extra": null,
   "ex": "Applicants whose access … depends on institutions. Подлежащее access — ед. ч., поэтому depends."
  },
  {
@@ -1742,8 +1742,8 @@
    "boy",
    "in our class"
   ],
-  "extra": "most tall",
-  "ex": "У коротких прилагательных превосходная степень образуется суффиксом -est: the tallest. Most tall — ошибка."
+  "extra": null,
+  "ex": "У коротких прилагательных превосходная степень образуется суффиксом -est: the tallest."
  },
  {
   "id": "W-BAS-A-033",
@@ -1765,8 +1765,8 @@
    "click",
    "Next"
   ],
-  "extra": "entering",
-  "ex": "Инструкция — это повелительное наклонение: глагол без изменений. Entering не работает как команда."
+  "extra": null,
+  "ex": "Инструкция — это повелительное наклонение: глагол без изменений."
  },
  {
   "id": "W-BAS-A-034",
@@ -1809,8 +1809,8 @@
    "my project",
    "tonight"
   ],
-  "extra": "must to",
-  "ex": "Обязанность выражается have to + инфинитив. Must to — ошибка: после must частица to не нужна."
+  "extra": null,
+  "ex": "Обязанность выражается have to + инфинитив."
  },
  {
   "id": "W-BAS-A-036",
@@ -1854,8 +1854,8 @@
    "it",
    "close"
   ],
-  "extra": "closes",
-  "ex": "В вопросе с does смысловой глагол стоит в начальной форме: does it close. Closes после does не нужен."
+  "extra": null,
+  "ex": "В вопросе с does смысловой глагол стоит в начальной форме: does it close."
  },
  {
   "id": "W-BAS-A-038",
@@ -1897,7 +1897,7 @@
    "and",
    "an apple"
   ],
-  "extra": "eated",
+  "extra": null,
   "ex": "Eat — неправильный глагол: ate. Артикль a перед согласным звуком, an — перед гласным."
  },
  {
@@ -1941,8 +1941,8 @@
    "and",
    "the school"
   ],
-  "extra": "among",
-  "ex": "Between используется для двух объектов и требует and: between the bank and the school. Among — для групп из трёх и более."
+  "extra": null,
+  "ex": "Between используется для двух объектов и требует and: between the bank and the school."
  },
  {
   "id": "W-BAS-A-042",
@@ -2005,8 +2005,8 @@
    "with",
    "my cousin"
   ],
-  "extra": "were",
-  "ex": "С местоимением I в прошедшем времени используется was. Were подходит к you, we, they."
+  "extra": null,
+  "ex": "С местоимением I в прошедшем времени используется was."
  },
  {
   "id": "W-BAS-A-045",
@@ -2027,8 +2027,8 @@
    "lunch",
    "with Sam"
   ],
-  "extra": "will",
-  "ex": "Намерение выражается am going to + инфинитив. Will в этой конструкции не нужен."
+  "extra": null,
+  "ex": "Намерение выражается am going to + инфинитив."
  },
  {
   "id": "W-BAS-A-046",
@@ -2049,8 +2049,8 @@
    "been",
    "there"
   ],
-  "extra": "was",
-  "ex": "Опыт выражается Present Perfect: have never been. Was never не отвечает на вопрос в этом времени."
+  "extra": null,
+  "ex": "Опыт выражается Present Perfect: have never been."
  },
  {
   "id": "W-BAS-A-047",
@@ -2133,8 +2133,8 @@
    "after",
    "class"
   ],
-  "extra": "will calls",
-  "ex": "После will глагол без окончания: will call. Will calls — ошибка."
+  "extra": null,
+  "ex": "После will глагол без окончания: will call."
  },
  {
   "id": "W-BAS-B-021",
@@ -2157,8 +2157,8 @@
    "had parked",
    "my car"
   ],
-  "extra": "did I",
-  "ex": "После wanted to know порядок слов прямой: where I had parked. Did I — порядок прямого вопроса, здесь он не нужен."
+  "extra": null,
+  "ex": "После wanted to know порядок слов прямой: where I had parked."
  },
  {
   "id": "W-BAS-B-022",
@@ -2179,8 +2179,8 @@
    "the final",
    "on Saturday"
   ],
-  "extra": "to play",
-  "ex": "После said that идёт полное придаточное со сдвигом времён: we would play. To play не образует сказуемое."
+  "extra": null,
+  "ex": "После said that идёт полное придаточное со сдвигом времён: we would play."
  },
  {
   "id": "W-BAS-B-023",
@@ -2225,8 +2225,8 @@
    "teaches",
    "my chemistry class"
   ],
-  "extra": "which",
-  "ex": "К людям относится who: the professor who teaches. Which употребляется для предметов."
+  "extra": null,
+  "ex": "К людям относится who: the professor who teaches."
  },
  {
   "id": "W-BAS-B-025",
@@ -2293,7 +2293,7 @@
    "with",
    "international students"
   ],
-  "extra": "to work",
+  "extra": null,
   "ex": "После enjoy идёт герундий: enjoy working. Инфинитив с to здесь не используется."
  },
  {
@@ -2337,8 +2337,8 @@
    "as",
    "the old one"
   ],
-  "extra": "more big",
-  "ex": "Равенство и неравенство: not as big as. Форма more big неверна: у коротких прилагательных суффикс -er."
+  "extra": null,
+  "ex": "Равенство и неравенство: not as big as."
  },
  {
   "id": "W-BAS-B-030",
@@ -2359,7 +2359,7 @@
    "been",
    "sleeping"
   ],
-  "extra": "might has",
+  "extra": null,
   "ex": "Предположение о прошлом: might have been sleeping. После модального глагола have без окончаний."
  },
  {
@@ -2381,8 +2381,8 @@
    "sent",
    "to the director"
   ],
-  "extra": "have",
-  "ex": "Present Perfect Passive: has been sent. С it нужен has, а не have."
+  "extra": null,
+  "ex": "Present Perfect Passive: has been sent."
  },
  {
   "id": "W-BAS-B-032",
@@ -2403,8 +2403,8 @@
    "closer",
    "to campus"
   ],
-  "extra": "live",
-  "ex": "Нереальное желание о настоящем выражается через Past Simple: I wish I lived. Начальная форма live не подходит."
+  "extra": null,
+  "ex": "Нереальное желание о настоящем выражается через Past Simple: I wish I lived."
  },
  {
   "id": "W-BAS-B-033",
@@ -2471,8 +2471,8 @@
    "wouldn't",
    "be late"
   ],
-  "extra": "so as",
-  "ex": "So that вводит цель, после него идёт полное придаточное: so that she wouldn't be late. So as требует инфинитива."
+  "extra": null,
+  "ex": "So that вводит цель, после него идёт полное придаточное: so that she wouldn't be late."
  },
  {
   "id": "W-BAS-B-036",
@@ -2578,8 +2578,8 @@
    "heavy",
    "for me"
   ],
-  "extra": "enough",
-  "ex": "Too heavy for me — слишком тяжёлая. Enough в утвердительной конструкции так не ставится, и значение было бы противоположным."
+  "extra": null,
+  "ex": "Too heavy for me — слишком тяжёлая."
  },
  {
   "id": "W-BAS-B-041",
@@ -2600,7 +2600,7 @@
    "to the museum",
    "on Saturday"
   ],
-  "extra": "to go",
+  "extra": null,
   "ex": "После suggest идёт герундий: suggest going. Инфинитив с to здесь неправилен."
  },
  {
@@ -2621,8 +2621,8 @@
    "it",
    "announced"
   ],
-  "extra": "did",
-  "ex": "В вопросе пассива вспомогательный глагол be стоит перед подлежащим: was it announced. Did не нужен."
+  "extra": null,
+  "ex": "В вопросе пассива вспомогательный глагол be стоит перед подлежащим: was it announced."
  },
  {
   "id": "W-BAS-B-043",
@@ -2665,8 +2665,8 @@
    "my professor",
    "recommended"
   ],
-  "extra": "what",
-  "ex": "The one that my professor recommended — определительное придаточное. What не может присоединяться к существительному."
+  "extra": null,
+  "ex": "The one that my professor recommended — определительное придаточное."
  },
  {
   "id": "W-BAS-B-045",
@@ -2689,8 +2689,8 @@
    "the teachers",
    "finish grading"
   ],
-  "extra": "will finish",
-  "ex": "После as soon as будущее выражается через Present Simple: finish grading. Will finish в придаточном времени неправильно."
+  "extra": null,
+  "ex": "После as soon as будущее выражается через Present Simple: finish grading."
  },
  {
   "id": "W-BAS-B-046",
@@ -2713,8 +2713,8 @@
    "and",
    "speaking"
   ],
-  "extra": "either",
-  "ex": "Both … and соединяет два элемента: both writing and speaking. Either требует or."
+  "extra": null,
+  "ex": "Both … and соединяет два элемента: both writing and speaking."
  },
  {
   "id": "W-BAS-B-047",
@@ -2737,7 +2737,7 @@
    "to accept it",
    "yet"
   ],
-  "extra": "decide",
+  "extra": null,
   "ex": "Present Perfect: hasn't decided. После hasn't нужна форма третьей формы глагола, а не начальная."
  },
  {
@@ -2759,7 +2759,7 @@
    "for",
    "the holiday"
   ],
-  "extra": "have went",
+  "extra": null,
   "ex": "Present Perfect образуется с причастием gone. Form went — это Past Simple."
  },
  {
@@ -2783,7 +2783,7 @@
    "time",
    "left"
   ],
-  "extra": "very few",
+  "extra": null,
   "ex": "Time — неисчисляемое существительное, поэтому little. Few используется с исчисляемыми."
  },
  {
@@ -2807,8 +2807,8 @@
    "watching",
    "online lectures"
   ],
-  "extra": "watch",
-  "ex": "После предлога by идёт герундий: by watching. Начальная форма watch после предлога невозможна."
+  "extra": null,
+  "ex": "После предлога by идёт герундий: by watching."
  },
  {
   "id": "W-BAS-C-021",
@@ -2905,8 +2905,8 @@
    "made",
    "the final decision"
   ],
-  "extra": "what",
-  "ex": "Cleft-конструкция: it was the committee that made. What не присоединяется к существительному."
+  "extra": null,
+  "ex": "Cleft-конструкция: it was the committee that made."
  },
  {
   "id": "W-BAS-C-025",
@@ -2931,7 +2931,7 @@
    "had passed",
    "the exam"
   ],
-  "extra": "would have been",
+  "extra": null,
   "ex": "Смешанный тип: условие в прошлом, следствие в настоящем. Had passed в условии, would be studying в главной."
  },
  {
@@ -2997,8 +2997,8 @@
    "everyone",
    "is studying"
   ],
-  "extra": "what",
-  "ex": "Which присоединяет комментарий к предыдущему предложению: which is why. What не может выполнять эту функцию."
+  "extra": null,
+  "ex": "Which присоединяет комментарий к предыдущему предложению: which is why."
  },
  {
   "id": "W-BAS-C-029",
@@ -3063,8 +3063,8 @@
    "left",
    "early"
   ],
-  "extra": "to had",
-  "ex": "Seem to have left — перфектный инфинитив. To had — ошибка: после to нужна начальная форма."
+  "extra": null,
+  "ex": "Seem to have left — перфектный инфинитив."
  },
  {
   "id": "W-BAS-C-032",
@@ -3085,8 +3085,8 @@
    "working",
    "at the front desk"
   ],
-  "extra": "whatever",
-  "ex": "Whoever — любой человек, который. Whatever относится к предметам."
+  "extra": null,
+  "ex": "Whoever — любой человек, который."
  },
  {
   "id": "W-BAS-C-033",
@@ -3107,8 +3107,8 @@
    "repaired",
    "by a technician"
   ],
-  "extra": "repair",
-  "ex": "Каузатив: had it repaired. Начальная форма repair в этой конструкции не подходит."
+  "extra": null,
+  "ex": "Каузатив: had it repaired."
  },
  {
   "id": "W-BAS-C-034",
@@ -3131,8 +3131,8 @@
    "enter",
    "the archive"
   ],
-  "extra": "students can",
-  "ex": "После Only after идёт инверсия: can students enter. Students can — прямой порядок."
+  "extra": null,
+  "ex": "После Only after идёт инверсия: can students enter."
  },
  {
   "id": "W-BAS-C-035",
@@ -3155,8 +3155,8 @@
    "would have",
    "failed"
   ],
-  "extra": "will have",
-  "ex": "Without + местоимение заменяет условное придаточное: would have failed. Will have failed относится к будущему."
+  "extra": null,
+  "ex": "Without + местоимение заменяет условное придаточное: would have failed."
  },
  {
   "id": "W-BAS-C-036",
@@ -3179,8 +3179,8 @@
    "wait",
    "in the rain"
   ],
-  "extra": "prefer",
-  "ex": "Would rather + инфинитив без to: would rather walk than wait. Prefer требует to или другой конструкции."
+  "extra": null,
+  "ex": "Would rather + инфинитив без to: would rather walk than wait."
  },
  {
   "id": "W-BAS-C-037",
@@ -3227,8 +3227,8 @@
    "the weather",
    "improves"
   ],
-  "extra": "that",
-  "ex": "Depends on whether — зависит от того, ли. That в этой роли не подходит."
+  "extra": null,
+  "ex": "Depends on whether — зависит от того, ли."
  },
  {
   "id": "W-BAS-C-039",
@@ -3295,8 +3295,8 @@
    "replaced",
    "as soon as possible"
   ],
-  "extra": "replacing",
-  "ex": "Needs to be replaced — пассивный инфинитив. Replacing с to be не сочетается."
+  "extra": null,
+  "ex": "Needs to be replaced — пассивный инфинитив."
  },
  {
   "id": "W-BAS-C-042",
@@ -3343,8 +3343,8 @@
    "ideas",
    "with a professor"
   ],
-  "extra": "that",
-  "ex": "Предлог перед which: in which students discuss. That не может стоять после предлога."
+  "extra": null,
+  "ex": "Предлог перед which: in which students discuss."
  },
  {
   "id": "W-BAS-C-044",
@@ -3367,8 +3367,8 @@
    "post",
    "the scores"
   ],
-  "extra": "had",
-  "ex": "После Not until … идёт инверсия: did the office post. Had не образует вопросительную структуру с post."
+  "extra": null,
+  "ex": "После Not until … идёт инверсия: did the office post."
  },
  {
   "id": "W-BAS-C-045",
@@ -3439,8 +3439,8 @@
    "can work",
    "without more money"
   ],
-  "extra": "that",
-  "ex": "Whether вводит придаточное с альтернативой: whether the plan can work. That здесь меняет смысл и конструкцию."
+  "extra": null,
+  "ex": "Whether вводит придаточное с альтернативой: whether the plan can work."
  },
  {
   "id": "W-BAS-C-048",
@@ -3464,8 +3464,8 @@
    "would have",
    "succeeded"
   ],
-  "extra": "should",
-  "ex": "Had they used = if they had used. В главной части would have succeeded. Should не подходит."
+  "extra": null,
+  "ex": "Had they used = if they had used. В главной части would have succeeded."
  },
  {
   "id": "W-BAS-C-049",
@@ -3695,8 +3695,8 @@
    "plan",
    "to go"
   ],
-  "extra": "does",
-  "ex": "В вопросе вспомогательный глагол стоит перед подлежащим: do you plan. С you нужен do, а не does."
+  "extra": null,
+  "ex": "В вопросе вспомогательный глагол стоит перед подлежащим: do you plan."
  },
  {
   "id": "W-BAS-A-060",
@@ -3717,8 +3717,8 @@
    "visit",
    "the museum"
   ],
-  "extra": "go",
-  "ex": "Для плана используется are going to + глагол: going to visit. Форма go вместо going to не передаёт план."
+  "extra": null,
+  "ex": "Для плана используется are going to + глагол: going to visit."
  },
  {
   "id": "W-BAS-B-051",
@@ -3739,8 +3739,8 @@
    "like",
    "it"
   ],
-  "extra": "liked",
-  "ex": "В отрицании прошлой привычки после didn't стоит use to без -d, а за ним инфинитив: didn't use to like. Форма liked после to невозможна."
+  "extra": null,
+  "ex": "В отрицании прошлой привычки после didn't стоит use to без -d, а за ним инфинитив: didn't use to like."
  },
  {
   "id": "W-BAS-B-052",
@@ -3786,8 +3786,8 @@
    "people",
    "come"
   ],
-  "extra": "depend",
-  "ex": "Подлежащее That — третье лицо, глагол получает -s: depends on. Depend без окончания не подходит."
+  "extra": null,
+  "ex": "Подлежащее That — третье лицо, глагол получает -s: depends on."
  },
  {
   "id": "W-BAS-B-054",
@@ -3832,8 +3832,8 @@
    "since",
    "2020"
   ],
-  "extra": "for",
-  "ex": "Since используется с точкой во времени: since 2020. For — с периодом: for six years."
+  "extra": null,
+  "ex": "Since используется с точкой во времени: since 2020."
  },
  {
   "id": "W-BAS-B-056",
@@ -3876,8 +3876,8 @@
    "I",
    "couldn't finish"
   ],
-  "extra": "such",
-  "ex": "So + прилагательное: so hard that. Such требует существительного: such a hard exam."
+  "extra": null,
+  "ex": "So + прилагательное: so hard that."
  },
  {
   "id": "W-BAS-B-058",
@@ -3898,7 +3898,7 @@
    "in",
    "the 1990s"
   ],
-  "extra": "was build",
+  "extra": null,
   "ex": "Пассив прошедшего времени: was built. Build — начальная форма, а не причастие."
  },
  {
@@ -3922,8 +3922,8 @@
    "in",
    "geology"
   ],
-  "extra": "interesting",
-  "ex": "Чувство человека описывает прилагательное на -ed: interested in. Interesting описывает предмет или тему."
+  "extra": null,
+  "ex": "Чувство человека описывает прилагательное на -ed: interested in."
  },
  {
   "id": "W-BAS-B-060",
@@ -3944,8 +3944,8 @@
    "won",
    "the prize"
   ],
-  "extra": "who's",
-  "ex": "Whose выражает принадлежность: whose book. Who's означает who is и здесь не подходит."
+  "extra": null,
+  "ex": "Whose выражает принадлежность: whose book."
  },
  {
   "id": "W-BAS-C-051",
@@ -3993,8 +3993,8 @@
    "taken",
    "the offer"
   ],
-  "extra": "would take",
-  "ex": "Сожаление о прошлом выражается через wish + Past Perfect: had taken. Would take относится к желанию изменить будущее."
+  "extra": null,
+  "ex": "Сожаление о прошлом выражается через wish + Past Perfect: had taken."
  },
  {
   "id": "W-BAS-C-053",
@@ -4015,7 +4015,7 @@
    "postpone",
    "the launch"
   ],
-  "extra": "postpones",
+  "extra": null,
   "ex": "После suggest в формальной речи используется that + подлежащее + инфинитив без to: we postpone. Окончание -s не добавляется."
  },
  {
@@ -4039,8 +4039,8 @@
    "fixed",
    "the error"
   ],
-  "extra": "which",
-  "ex": "Для человека в выделительной конструкции используется who. Which употребляется для предметов."
+  "extra": null,
+  "ex": "Для человека в выделительной конструкции используется who."
  },
  {
   "id": "W-BAS-C-055",
@@ -4093,8 +4093,8 @@
    "began",
    "to sing"
   ],
-  "extra": "when",
-  "ex": "Конструкция No sooner had … started than требует инверсии. When используется с hardly: hardly … when."
+  "extra": null,
+  "ex": "Конструкция No sooner had … started than требует инверсии."
  },
  {
   "id": "W-BAS-C-057",
@@ -4120,8 +4120,8 @@
    "not be late",
    "now"
   ],
-  "extra": "will",
-  "ex": "Смешанное условное: if + Past Perfect, would + инфинитив. Will в условном придаточном такого типа не используется."
+  "extra": null,
+  "ex": "Смешанное условное: if + Past Perfect, would + инфинитив."
  },
  {
   "id": "W-BAS-C-058",
@@ -4144,8 +4144,8 @@
    "notice",
    "the error"
   ],
-  "extra": "we did",
-  "ex": "После Not until в начале предложения главная часть идёт с инверсией: did we notice. Порядок we did неверен."
+  "extra": null,
+  "ex": "После Not until в начале предложения главная часть идёт с инверсией: did we notice."
  },
  {
   "id": "W-BAS-C-059",
@@ -4166,8 +4166,8 @@
    "is",
    "based"
   ],
-  "extra": "that",
-  "ex": "Предлог ставится перед which: on which. После предлога that не используется."
+  "extra": null,
+  "ex": "Предлог ставится перед which: on which."
  },
  {
   "id": "W-BAS-C-060",
@@ -4232,8 +4232,8 @@
    "students",
    "in my class"
   ],
-  "extra": "is",
-  "ex": "Students — множественное число, поэтому there are. There is стоит только перед единственным числом."
+  "extra": null,
+  "ex": "Students — множественное число, поэтому there are."
  },
  {
   "id": "W-BAS-A-063",
@@ -4336,8 +4336,8 @@
    "expensive",
    "for me"
   ],
-  "extra": "enough",
-  "ex": "Too + прилагательное = «слишком»: too expensive. Enough стоит после прилагательного и означает «достаточно»."
+  "extra": null,
+  "ex": "Too + прилагательное = «слишком»: too expensive."
  },
  {
   "id": "W-BAS-A-068",
@@ -4544,8 +4544,8 @@
    "than",
    "the old one"
   ],
-  "extra": "more big",
-  "ex": "Короткое прилагательное образует сравнительную степень суффиксом: bigger. Форма more big неверна."
+  "extra": null,
+  "ex": "Короткое прилагательное образует сравнительную степень суффиксом: bigger."
  },
  {
   "id": "W-BAS-A-078",
@@ -4566,8 +4566,8 @@
    "my essay",
    "today"
   ],
-  "extra": "must to",
-  "ex": "Have to + инфинитив без to-частицы после него: have to hand in. Must не требует to, поэтому must to неверно."
+  "extra": null,
+  "ex": "Have to + инфинитив без to-частицы после него: have to hand in."
  },
  {
   "id": "W-BAS-A-079",
@@ -4670,8 +4670,8 @@
    "studying",
    "with noise"
   ],
-  "extra": "use to",
-  "ex": "Be used to + -ing означает «привык»: am used to studying. Форма use to без be относится к привычкам в прошлом."
+  "extra": null,
+  "ex": "Be used to + -ing означает «привык»: am used to studying."
  },
  {
   "id": "W-BAS-B-064",
@@ -4734,8 +4734,8 @@
    "had",
    "a job there"
   ],
-  "extra": "having",
-  "ex": "Условное 2-го типа: would + инфинитив … if + Past Simple (had). Форма having без вспомогательного глагола не образует сказуемое."
+  "extra": null,
+  "ex": "Условное 2-го типа: would + инфинитив … if + Past Simple (had)."
  },
  {
   "id": "W-BAS-B-067",
@@ -4778,8 +4778,8 @@
    "could",
    "review it later"
   ],
-  "extra": "so as to",
-  "ex": "So that вводит придаточное цели с собственным подлежащим: so that I could review it. So as to требует инфинитива без подлежащего."
+  "extra": null,
+  "ex": "So that вводит придаточное цели с собственным подлежащим: so that I could review it."
  },
  {
   "id": "W-BAS-B-069",
@@ -4820,8 +4820,8 @@
    "seeing",
    "the museum"
   ],
-  "extra": "see",
-  "ex": "В look forward to частица to — предлог, поэтому дальше идёт -ing: to seeing. Инфинитив see неверен."
+  "extra": null,
+  "ex": "В look forward to частица to — предлог, поэтому дальше идёт -ing: to seeing."
  },
  {
   "id": "W-BAS-B-071",
@@ -4862,8 +4862,8 @@
    "extended",
    "it"
   ],
-  "extra": "what",
-  "ex": "Whether вводит косвенный вопрос «да/нет»: whether she extended it. What требует пропущенного члена предложения, а здесь все члены уже есть."
+  "extra": null,
+  "ex": "Whether вводит косвенный вопрос «да/нет»: whether she extended it."
  },
  {
   "id": "W-BAS-B-073",
@@ -4884,8 +4884,8 @@
    "tutoring",
    "first-years"
   ],
-  "extra": "which",
-  "ex": "К человеку относится who: the student who has been tutoring. Which употребляется с предметами."
+  "extra": null,
+  "ex": "К человеку относится who: the student who has been tutoring."
  },
  {
   "id": "W-BAS-B-074",
@@ -4907,8 +4907,8 @@
    "used",
    "the quiet room"
   ],
-  "extra": "Did",
-  "ex": "Вопрос в Present Perfect: have + подлежащее + третья форма. Did требует Past Simple и не сочетается с used после ever в этой конструкции."
+  "extra": null,
+  "ex": "Вопрос в Present Perfect: have + подлежащее + третья форма."
  },
  {
   "id": "W-BAS-B-075",
@@ -4932,8 +4932,8 @@
    "would have",
    "gone"
   ],
-  "extra": "have known",
-  "ex": "Условное 3-го типа: if + Past Perfect (had known), would have + третья форма. Форма have known после if не образует нужное условие."
+  "extra": null,
+  "ex": "Условное 3-го типа: if + Past Perfect (had known), would have + третья форма."
  },
  {
   "id": "W-BAS-B-076",
@@ -4954,8 +4954,8 @@
    "closer",
    "to campus"
   ],
-  "extra": "live",
-  "ex": "Желание о нереальном настоящем: wish + Past Simple (lived). Форма live выражает реальное настоящее."
+  "extra": null,
+  "ex": "Желание о нереальном настоящем: wish + Past Simple (lived)."
  },
  {
   "id": "W-BAS-B-077",
@@ -4996,8 +4996,8 @@
    "submitted",
    "by Friday"
   ],
-  "extra": "submitting",
-  "ex": "Пассив с модальным: must be submitted. Форма submitting пассив не образует."
+  "extra": null,
+  "ex": "Пассив с модальным: must be submitted."
  },
  {
   "id": "W-BAS-B-079",
@@ -5021,8 +5021,8 @@
    "finished",
    "early"
   ],
-  "extra": "Despite",
-  "ex": "Although вводит целое придаточное: although the exam was long. Despite требует существительного или герундия, а не предложения."
+  "extra": null,
+  "ex": "Although вводит целое придаточное: although the exam was long."
  },
  {
   "id": "W-BAS-B-080",
@@ -5065,8 +5065,8 @@
    "when",
    "the rain started"
   ],
-  "extra": "did we",
-  "ex": "После Hardly подлежащее и вспомогательный меняются местами: had we left. Форма did we не сочетается с Hardly … when."
+  "extra": null,
+  "ex": "После Hardly подлежащее и вспомогательный меняются местами: had we left."
  },
  {
   "id": "W-BAS-C-062",
@@ -5128,8 +5128,8 @@
    "co-authored",
    "the paper"
   ],
-  "extra": "who",
-  "ex": "После предлога относительное местоимение — whom: with whom. Who после предлога не ставится."
+  "extra": null,
+  "ex": "После предлога относительное местоимение — whom: with whom."
  },
  {
   "id": "W-BAS-C-065",
@@ -5150,8 +5150,8 @@
    "be",
    "reviewed"
   ],
-  "extra": "being",
-  "ex": "После insist that используется сослагательное наклонение: that the policy be reviewed. Форма being здесь неверна."
+  "extra": null,
+  "ex": "После insist that используется сослагательное наклонение: that the policy be reviewed."
  },
  {
   "id": "W-BAS-C-066",
@@ -5172,8 +5172,8 @@
    "we",
    "publish"
   ],
-  "extra": "did",
-  "ex": "После Only when в главной части инверсия: will we publish. Did относится к прошлому и не сочетается с are verified."
+  "extra": null,
+  "ex": "После Only when в главной части инверсия: will we publish."
  },
  {
   "id": "W-BAS-C-067",
@@ -5195,8 +5195,8 @@
    "was",
    "small"
   ],
-  "extra": "were",
-  "ex": "The number of … — единственное число: the number was small. Форма were относилась бы к a number of."
+  "extra": null,
+  "ex": "The number of … — единственное число: the number was small."
  },
  {
   "id": "W-BAS-C-068",
@@ -5217,8 +5217,8 @@
    "share",
    "your password"
   ],
-  "extra": "sharing",
-  "ex": "После Under no circumstances инверсия: should you share. Форма sharing после should не подходит."
+  "extra": null,
+  "ex": "После Under no circumstances инверсия: should you share."
  },
  {
   "id": "W-BAS-C-069",
@@ -5259,8 +5259,8 @@
    "the forecast",
    "gets worse"
   ],
-  "extra": "otherwise",
-  "ex": "Unless = if not и вводит придаточное: unless the forecast gets worse. Otherwise — наречие и придаточное не вводит."
+  "extra": null,
+  "ex": "Unless = if not и вводит придаточное: unless the forecast gets worse."
  },
  {
   "id": "W-BAS-C-071",
@@ -5305,8 +5305,8 @@
    "that",
    "many students stood"
   ],
-  "extra": "such",
-  "ex": "После So + прилагательное в начале идёт инверсия: So crowded was the hall. Such требует существительного."
+  "extra": null,
+  "ex": "После So + прилагательное в начале идёт инверсия: So crowded was the hall."
  },
  {
   "id": "W-BAS-C-073",
@@ -5327,8 +5327,8 @@
    "was",
    "the low turnout"
   ],
-  "extra": "surprising",
-  "ex": "Придаточное-подлежащее: What surprised everyone was …. Форма surprising в роли сказуемого неверна."
+  "extra": null,
+  "ex": "Придаточное-подлежащее: What surprised everyone was …."
  },
  {
   "id": "W-BAS-C-074",
@@ -5349,8 +5349,8 @@
    "had known",
    "it was allowed"
   ],
-  "extra": "have known",
-  "ex": "Условное 3-го типа: would have asked, if I had known. Форма have known после if не подходит."
+  "extra": null,
+  "ex": "Условное 3-го типа: would have asked, if I had known."
  },
  {
   "id": "W-BAS-C-075",
@@ -5371,8 +5371,8 @@
    "repaired",
    "by a technician"
   ],
-  "extra": "repairing",
-  "ex": "Пассивный инфинитив: needs to be repaired. Форма repairing после to be неверна."
+  "extra": null,
+  "ex": "Пассивный инфинитив: needs to be repaired."
  },
  {
   "id": "W-BAS-C-076",
@@ -5396,8 +5396,8 @@
    "remains",
    "unclear"
   ],
-  "extra": "whose",
-  "ex": "После extent нужен предлог и which: the extent to which. Whose вводит принадлежность и здесь невозможно."
+  "extra": null,
+  "ex": "После extent нужен предлог и which: the extent to which."
  },
  {
   "id": "W-BAS-C-077",
@@ -5420,8 +5420,8 @@
    "us",
    "of the closure"
   ],
-  "extra": "were",
-  "ex": "После At no point инверсия с did: did the staff inform. Were не сочетается с inform us."
+  "extra": null,
+  "ex": "После At no point инверсия с did: did the staff inform."
  },
  {
   "id": "W-BAS-C-078",
@@ -5442,8 +5442,8 @@
    "as",
    "the old one"
   ],
-  "extra": "than",
-  "ex": "Кратное сравнение: twice as large as. Than после as large не ставится."
+  "extra": null,
+  "ex": "Кратное сравнение: twice as large as."
  },
  {
   "id": "W-BAS-C-079",
@@ -5484,8 +5484,8 @@
    "unable",
    "to attend"
   ],
-  "extra": "be",
-  "ex": "После предлога to употребляется герундий: due to the speaker being unable. Форма be после to даёт неверную структуру."
+  "extra": null,
+  "ex": "После предлога to употребляется герундий: due to the speaker being unable."
  },
  {
   "id": "W-BAS-A-081",
@@ -5506,8 +5506,8 @@
    "you",
    "go there"
   ],
-  "extra": "does",
-  "ex": "Порядок в вопросе: how often + do + подлежащее + глагол. После you нужен вспомогательный глагол do, а не does."
+  "extra": null,
+  "ex": "Порядок в вопросе: how often + do + подлежащее + глагол."
  },
  {
   "id": "W-BAS-A-082",
@@ -5568,8 +5568,8 @@
    "than",
    "my old one"
   ],
-  "extra": "friendly",
-  "ex": "Сравнение: friendlier than. Форма friendly без -er сравнение не образует."
+  "extra": null,
+  "ex": "Сравнение: friendlier than."
  },
  {
   "id": "W-BAS-A-085",
@@ -5716,8 +5716,8 @@
    "is",
    "located"
   ],
-  "extra": "does",
-  "ex": "В косвенном вопросе прямой порядок слов: where the admissions office is located. Вспомогательный does здесь не нужен."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов: where the admissions office is located."
  },
  {
   "id": "W-BAS-B-082",
@@ -5758,8 +5758,8 @@
    "holds",
    "its meetings"
   ],
-  "extra": "which",
-  "ex": "К месту относится where: the room where the club holds its meetings. Which потребовал бы предлога и дополнения."
+  "extra": null,
+  "ex": "К месту относится where: the room where the club holds its meetings."
  },
  {
   "id": "W-BAS-B-084",
@@ -5841,7 +5841,7 @@
    "bad",
    "for your health"
   ],
-  "extra": "Stay up late",
+  "extra": null,
   "ex": "Подлежащее-действие выражаем герундием: Staying up late is bad. Инфинитив без to в роли подлежащего невозможен."
  },
  {
@@ -5885,8 +5885,8 @@
    "answered",
    "it"
   ],
-  "extra": "nobody",
-  "ex": "Neither of them — «ни один из двоих». Nobody of them так не употребляется."
+  "extra": null,
+  "ex": "Neither of them — «ни один из двоих»."
  },
  {
   "id": "W-BAS-B-090",
@@ -5907,8 +5907,8 @@
    "stop",
    "it"
   ],
-  "extra": "will",
-  "ex": "Раздражение и просьба о прекращении — wish + would: I wish they would stop. Will после wish не используется."
+  "extra": null,
+  "ex": "Раздражение и просьба о прекращении — wish + would: I wish they would stop."
  },
  {
   "id": "W-BAS-C-081",
@@ -5955,8 +5955,8 @@
    "submitted",
    "their work"
   ],
-  "extra": "Although",
-  "ex": "Despite требует существительного: Despite the delay. После Although нужно целое придаточное с подлежащим и сказуемым."
+  "extra": null,
+  "ex": "Despite требует существительного: Despite the delay."
  },
  {
   "id": "W-BAS-C-083",
@@ -5979,8 +5979,8 @@
    "has reduced",
    "costs"
   ],
-  "extra": "believing",
-  "ex": "Безличный пассив: it is widely believed that …. Форма believing пассив не образует."
+  "extra": null,
+  "ex": "Безличный пассив: it is widely believed that …."
  },
  {
   "id": "W-BAS-C-084",
@@ -6024,8 +6024,8 @@
    "troubled",
    "the board"
   ],
-  "extra": "what",
-  "ex": "Придаточное-подлежащее вводится словами the fact that. What в этой позиции не употребляется."
+  "extra": null,
+  "ex": "Придаточное-подлежащее вводится словами the fact that."
  },
  {
   "id": "W-BAS-C-086",
@@ -6072,8 +6072,8 @@
    "is widely",
    "disputed"
   ],
-  "extra": "that on",
-  "ex": "После предлога относительное местоимение — which: on which. Сочетание that on так не строится."
+  "extra": null,
+  "ex": "После предлога относительное местоимение — which: on which."
  },
  {
   "id": "W-BAS-C-088",
@@ -6098,8 +6098,8 @@
    "critics",
    "took notice"
   ],
-  "extra": "being",
-  "ex": "Расщеплённая конструкция в пассиве: after the results were published. Форма being без were пассив в этой позиции не образует."
+  "extra": null,
+  "ex": "Расщеплённая конструкция в пассиве: after the results were published."
  },
  {
   "id": "W-BAS-C-089",
@@ -6120,8 +6120,8 @@
    "know",
    "about budgeting"
   ],
-  "extra": "does",
-  "ex": "В придаточном дополнении прямой порядок слов: how little students know. Does здесь лишний."
+  "extra": null,
+  "ex": "В придаточном дополнении прямой порядок слов: how little students know."
  },
  {
   "id": "W-BAS-C-090",
@@ -6145,8 +6145,8 @@
    "stays",
    "the same"
   ],
-  "extra": "whatever",
-  "ex": "No matter how many — «сколько бы ни». Форма whatever many неверна."
+  "extra": null,
+  "ex": "No matter how many — «сколько бы ни»."
  },
  {
   "id": "W-BAS-A-091",
@@ -6167,8 +6167,8 @@
    "last",
    "see"
   ],
-  "extra": "saw",
-  "ex": "В вопросе в Past Simple после did глагол стоит в начальной форме: did you last see. Форма saw после did неверна."
+  "extra": null,
+  "ex": "В вопросе в Past Simple после did глагол стоит в начальной форме: did you last see."
  },
  {
   "id": "W-BAS-A-092",
@@ -6209,8 +6209,8 @@
    "it",
    "cost"
   ],
-  "extra": "costed",
-  "ex": "О цене спрашиваем how much did it cost. После did глагол стоит в начальной форме; к тому же cost — неправильный глагол (cost – cost – cost), формы costed нет."
+  "extra": null,
+  "ex": "О цене спрашиваем how much did it cost."
  },
  {
   "id": "W-BAS-A-094",
@@ -6251,8 +6251,8 @@
    "planning",
    "my moves"
   ],
-  "extra": "plan",
-  "ex": "После предлога at глагол принимает форму -ing: good at planning. Начальная форма plan после предлога невозможна."
+  "extra": null,
+  "ex": "После предлога at глагол принимает форму -ing: good at planning."
  },
  {
   "id": "W-BAS-A-096",
@@ -6273,8 +6273,8 @@
    "it",
    "yet"
   ],
-  "extra": "didn't",
-  "ex": "Незавершённое к настоящему моменту действие с yet — Present Perfect: haven't finished it yet. После didn't нужна начальная форма, а не finished."
+  "extra": null,
+  "ex": "Незавершённое к настоящему моменту действие с yet — Present Perfect: haven't finished it yet."
  },
  {
   "id": "W-BAS-A-097",
@@ -6315,8 +6315,8 @@
    "many",
    "people"
   ],
-  "extra": "much",
-  "ex": "People — исчисляемое существительное во множественном числе, поэтому too many people. Much используется с неисчисляемыми."
+  "extra": null,
+  "ex": "People — исчисляемое существительное во множественном числе, поэтому too many people."
  },
  {
   "id": "W-BAS-A-099",
@@ -6357,8 +6357,8 @@
    "for",
    "ten minutes"
   ],
-  "extra": "taking",
-  "ex": "После let's идёт инфинитив без to: Let's take a break. Форма taking после let's неверна."
+  "extra": null,
+  "ex": "После let's идёт инфинитив без to: Let's take a break."
  },
  {
   "id": "W-BAS-B-091",
@@ -6379,8 +6379,8 @@
    "will",
    "take"
   ],
-  "extra": "does",
-  "ex": "В косвенном вопросе прямой порядок слов: how long the trip will take. Вспомогательный does здесь не нужен."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов: how long the trip will take."
  },
  {
   "id": "W-BAS-B-092",
@@ -6449,8 +6449,8 @@
    "hard",
    "to concentrate"
   ],
-  "extra": "what",
-  "ex": "Which после запятой относится ко всей предыдущей мысли: which made it hard to concentrate. What в такой позиции не употребляется."
+  "extra": null,
+  "ex": "Which после запятой относится ко всей предыдущей мысли: which made it hard to concentrate."
  },
  {
   "id": "W-BAS-B-095",
@@ -6517,8 +6517,8 @@
    "if you",
    "got"
   ],
-  "extra": "will",
-  "ex": "Гипотетическая ситуация — второй тип: What would you do if you got it? Will в главной части не сочетается с got в придаточном."
+  "extra": null,
+  "ex": "Гипотетическая ситуация — второй тип: What would you do if you got it?"
  },
  {
   "id": "W-BAS-B-098",
@@ -6561,8 +6561,8 @@
    "repaired",
    "this week"
   ],
-  "extra": "repair",
-  "ex": "Действие выполняет мастер: have + объект + третья форма (having the screen repaired). Начальная форма repair в этой конструкции неверна."
+  "extra": null,
+  "ex": "Действие выполняет мастер: have + объект + третья форма (having the screen repaired)."
  },
  {
   "id": "W-BAS-B-100",
@@ -6611,8 +6611,8 @@
    "to",
    "this rule"
   ],
-  "extra": "makes",
-  "ex": "После отрицательного наречия Seldom в начале — инверсия: does the committee make. После does глагол в начальной форме, поэтому makes неверно."
+  "extra": null,
+  "ex": "После отрицательного наречия Seldom в начале — инверсия: does the committee make."
  },
  {
   "id": "W-BAS-C-092",
@@ -6687,8 +6687,8 @@
    "the original",
    "documents"
   ],
-  "extra": "to submit",
-  "ex": "После it is essential that — сослагательное наклонение: глагол в начальной форме без to (each applicant submit). To submit после подлежащего неверно."
+  "extra": null,
+  "ex": "После it is essential that — сослагательное наклонение: глагол в начальной форме без to (each applicant submit)."
  },
  {
   "id": "W-BAS-C-095",
@@ -6713,8 +6713,8 @@
    "nobody",
    "wanted to miss"
   ],
-  "extra": "very",
-  "ex": "Such + a/an + прилагательное + существительное + that: such an engaging course that…. Very не ставится перед артиклем."
+  "extra": null,
+  "ex": "Such + a/an + прилагательное + существительное + that: such an engaging course that…."
  },
  {
   "id": "W-BAS-C-096",
@@ -6741,8 +6741,8 @@
    "exactly what",
    "to expect"
   ],
-  "extra": "Have",
-  "ex": "Предшествующее действие выражено перфектным причастием: Having taught the course…. Форма Have без -ing не может начинать причастный оборот."
+  "extra": null,
+  "ex": "Предшествующее действие выражено перфектным причастием: Having taught the course…."
  },
  {
   "id": "W-BAS-C-097",
@@ -6791,8 +6791,8 @@
    "us",
    "for years"
   ],
-  "extra": "knowing",
-  "ex": "Нереальное сравнение о предшествующем периоде: as if she had known us for years. Форма knowing не может быть сказуемым придаточного."
+  "extra": null,
+  "ex": "Нереальное сравнение о предшествующем периоде: as if she had known us for years."
  },
  {
   "id": "W-BAS-C-099",
@@ -6815,8 +6815,8 @@
    "to",
    "the cuts"
   ],
-  "extra": "referred",
-  "ex": "После Not once в начале — инверсия с did: did he refer. После did глагол в начальной форме, поэтому referred неверно."
+  "extra": null,
+  "ex": "После Not once в начале — инверсия с did: did he refer."
  },
  {
   "id": "W-BAS-C-100",
@@ -6884,8 +6884,8 @@
    "you",
    "taking"
   ],
-  "extra": "do",
-  "ex": "Действие в текущем семестре — Present Continuous: Which one are you taking? Do не сочетается с формой taking."
+  "extra": null,
+  "ex": "Действие в текущем семестре — Present Continuous: Which one are you taking?"
  },
  {
   "id": "W-BAS-A-103",
@@ -6906,8 +6906,8 @@
    "of",
    "December"
   ],
-  "extra": "on",
-  "ex": "In the middle of + месяц: in the middle of December. On используется с датами и днями, а не с серединой месяца."
+  "extra": null,
+  "ex": "In the middle of + месяц: in the middle of December."
  },
  {
   "id": "W-BAS-A-104",
@@ -7008,8 +7008,8 @@
    "you",
    "carry"
   ],
-  "extra": "helping",
-  "ex": "Спонтанное предложение помощи — will + глагол: I will help you carry it. После will форма helping неверна."
+  "extra": null,
+  "ex": "Спонтанное предложение помощи — will + глагол: I will help you carry it."
  },
  {
   "id": "W-BAS-A-109",
@@ -7054,8 +7054,8 @@
    "in",
    "photography"
   ],
-  "extra": "on",
-  "ex": "Прилагательное interested требует предлога in: interested in photography. Предлог on с ним не употребляется."
+  "extra": null,
+  "ex": "Прилагательное interested требует предлога in: interested in photography."
  },
  {
   "id": "W-BAS-B-101",
@@ -7076,8 +7076,8 @@
    "the fair",
    "starts"
   ],
-  "extra": "does",
-  "ex": "В косвенном вопросе прямой порядок слов: what time the fair starts. Вспомогательный does здесь не нужен."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов: what time the fair starts."
  },
  {
   "id": "W-BAS-B-102",
@@ -7098,8 +7098,8 @@
    "by",
    "the library"
   ],
-  "extra": "provides",
-  "ex": "Печать предоставляется библиотекой — пассив: is provided by. Активная форма provides после printing даёт неверный смысл и неграмматична рядом с is и by."
+  "extra": null,
+  "ex": "Печать предоставляется библиотекой — пассив: is provided by."
  },
  {
   "id": "W-BAS-B-103",
@@ -7120,8 +7120,8 @@
    "for",
    "a meeting"
   ],
-  "extra": "leave",
-  "ex": "Только что завершившееся действие — has just + третья форма: has just left. Начальная форма leave после has неверна."
+  "extra": null,
+  "ex": "Только что завершившееся действие — has just + третья форма: has just left."
  },
  {
   "id": "W-BAS-B-104",
@@ -7142,8 +7142,8 @@
    "our",
    "statistics class"
   ],
-  "extra": "which",
-  "ex": "О человеке — who: the professor who teaches. Which относится к предметам и животным."
+  "extra": null,
+  "ex": "О человеке — who: the professor who teaches."
  },
  {
   "id": "W-BAS-B-105",
@@ -7229,8 +7229,8 @@
    "or",
    "send"
   ],
-  "extra": "nor",
-  "ex": "Either сочетается с or: either call her or send an email. Nor пишется в паре с neither."
+  "extra": null,
+  "ex": "Either сочетается с or: either call her or send an email."
  },
  {
   "id": "W-BAS-B-109",
@@ -7299,8 +7299,8 @@
    "policy",
    "enforced"
   ],
-  "extra": "does",
-  "ex": "После Nowhere else в начале — инверсия, а пассив образуется с be: is such a strict policy enforced. Does не сочетается с причастием enforced."
+  "extra": null,
+  "ex": "После Nowhere else в начале — инверсия, а пассив образуется с be: is such a strict policy enforced."
  },
  {
   "id": "W-BAS-C-102",
@@ -7351,8 +7351,8 @@
    "with",
    "newer models"
   ],
-  "extra": "replace",
-  "ex": "После It is high time действие выражается прошедшим временем: the university replaced it. Начальная форма replace после единственного числа неверна."
+  "extra": null,
+  "ex": "После It is high time действие выражается прошедшим временем: the university replaced it."
  },
  {
   "id": "W-BAS-C-104",
@@ -7375,8 +7375,8 @@
    "society",
    "as a whole"
   ],
-  "extra": "emphasize",
-  "ex": "Подлежащее the second — третье лицо единственного числа, поэтому emphasizes. Форма emphasize без -s не согласуется с ним."
+  "extra": null,
+  "ex": "Подлежащее the second — третье лицо единственного числа, поэтому emphasizes."
  },
  {
   "id": "W-BAS-C-105",
@@ -7427,8 +7427,8 @@
    "your instructor",
    "in advance"
   ],
-  "extra": "provide",
-  "ex": "Условие «при условии что» — provided that + придаточное. Форма provide that так не употребляется."
+  "extra": null,
+  "ex": "Условие «при условии что» — provided that + придаточное."
  },
  {
   "id": "W-BAS-C-107",
@@ -7451,8 +7451,8 @@
    "had",
    "no experience"
   ],
-  "extra": "who",
-  "ex": "После предлога в относительном придаточном — whom: most of whom. Who после of не употребляется."
+  "extra": null,
+  "ex": "После предлога в относительном придаточном — whom: most of whom."
  },
  {
   "id": "W-BAS-C-108",
@@ -7479,8 +7479,8 @@
    "is",
    "consistent"
   ],
-  "extra": "However",
-  "ex": "«Какой бы ни» с существительным — whatever format you choose. However соединяется с прилагательным или наречием (however hard), а не с существительным."
+  "extra": null,
+  "ex": "«Какой бы ни» с существительным — whatever format you choose."
  },
  {
   "id": "W-BAS-C-109",
@@ -7503,8 +7503,8 @@
    "submitted",
    "last week"
   ],
-  "extra": "be",
-  "ex": "Ожидавшееся, но несостоявшееся действие в пассиве: was supposed to have been submitted. Be без to и без was ломает конструкцию."
+  "extra": null,
+  "ex": "Ожидавшееся, но несостоявшееся действие в пассиве: was supposed to have been submitted."
  },
  {
   "id": "W-BAS-C-110",
@@ -7528,8 +7528,8 @@
    "was",
    "exhausted"
   ],
-  "extra": "enjoyed",
-  "ex": "Эмфатическое did усиливает утверждение, после него глагол в начальной форме: I did enjoy it. Did enjoyed неверно."
+  "extra": null,
+  "ex": "Эмфатическое did усиливает утверждение, после него глагол в начальной форме: I did enjoy it."
  },
  {
   "id": "W-BAS-A-111",
@@ -7610,8 +7610,8 @@
    "me",
    "yours"
   ],
-  "extra": "borrow",
-  "ex": "Дать на время — lend: Could you lend me yours? Borrow значит «взять на время» и не употребляется с дополнением me в таком значении."
+  "extra": null,
+  "ex": "Дать на время — lend: Could you lend me yours?"
  },
  {
   "id": "W-BAS-A-115",
@@ -7672,8 +7672,8 @@
    "to",
    "rain"
   ],
-  "extra": "will",
-  "ex": "Прогноз по видимым признакам — be going to: It is going to rain. Will не сочетается с going to."
+  "extra": null,
+  "ex": "Прогноз по видимым признакам — be going to: It is going to rain."
  },
  {
   "id": "W-BAS-A-118",
@@ -7754,8 +7754,8 @@
    "giving",
    "the speech"
   ],
-  "extra": "does",
-  "ex": "Когда who — подлежащее, порядок в косвенном вопросе не меняется: who is giving the speech. Does здесь лишний."
+  "extra": null,
+  "ex": "Когда who — подлежащее, порядок в косвенном вопросе не меняется: who is giving the speech."
  },
  {
   "id": "W-BAS-B-112",
@@ -7818,8 +7818,8 @@
    "as",
    "last year's"
   ],
-  "extra": "like",
-  "ex": "Устойчивая конструкция — the same as. Сочетание the same like неверно."
+  "extra": null,
+  "ex": "Устойчивая конструкция — the same as."
  },
  {
   "id": "W-BAS-B-115",
@@ -7860,8 +7860,8 @@
    "was",
    "canceled"
   ],
-  "extra": "were",
-  "ex": "Practice — неисчисляемое, единственное число, поэтому was canceled. Were не согласуется с этим подлежащим."
+  "extra": null,
+  "ex": "Practice — неисчисляемое, единственное число, поэтому was canceled."
  },
  {
   "id": "W-BAS-B-117",
@@ -7882,8 +7882,8 @@
    "each other",
    "since"
   ],
-  "extra": "knew",
-  "ex": "Состояние с прошлого до настоящего — Present Perfect: have known since. Форма knew после have неверна."
+  "extra": null,
+  "ex": "Состояние с прошлого до настоящего — Present Perfect: have known since."
  },
  {
   "id": "W-BAS-B-118",
@@ -7904,8 +7904,8 @@
    "asking",
    "questions"
   ],
-  "extra": "whose",
-  "ex": "Who's = who is: who's always asking questions. Whose означает «чей» и требует существительного после себя."
+  "extra": null,
+  "ex": "Who's = who is: who's always asking questions."
  },
  {
   "id": "W-BAS-B-119",
@@ -7974,8 +7974,8 @@
    "the data",
    "were flawed"
   ],
-  "extra": "realized",
-  "ex": "После Only then в начале — инверсия: did they realize. После did глагол стоит в начальной форме, поэтому realized неверно."
+  "extra": null,
+  "ex": "После Only then в начале — инверсия: did they realize."
  },
  {
   "id": "W-BAS-C-112",
@@ -8000,8 +8000,8 @@
    "were",
    "contaminated"
   ],
-  "extra": "because",
-  "ex": "Конструкция The reason (why) … is that …. Слово because не может заменить is that: без глагола is предложение остаётся без сказуемого."
+  "extra": null,
+  "ex": "Конструкция The reason (why) … is that …."
  },
  {
   "id": "W-BAS-C-113",
@@ -8028,8 +8028,8 @@
    "too shy",
    "to speak up"
   ],
-  "extra": "Don't",
-  "ex": "Отрицательный причастный оборот строится через Not + -ing: Not knowing anyone…. Don't с формой -ing не сочетается."
+  "extra": null,
+  "ex": "Отрицательный причастный оборот строится через Not + -ing: Not knowing anyone…."
  },
  {
   "id": "W-BAS-C-114",
@@ -8076,8 +8076,8 @@
    "is",
    "a quiet place"
   ],
-  "extra": "are",
-  "ex": "Придаточное All that I need — подлежащее в единственном числе, поэтому is. Are не согласуется с ним."
+  "extra": null,
+  "ex": "Придаточное All that I need — подлежащее в единственном числе, поэтому is."
  },
  {
   "id": "W-BAS-C-116",
@@ -8102,8 +8102,8 @@
    "over fifty",
    "buildings"
   ],
-  "extra": "says",
-  "ex": "Личная пассивная конструкция: He is said to have designed… (= говорят, что он спроектировал). Форма says после is невозможна."
+  "extra": null,
+  "ex": "Личная пассивная конструкция: He is said to have designed… (= говорят, что он спроектировал)."
  },
  {
   "id": "W-BAS-C-117",
@@ -8126,8 +8126,8 @@
    "left",
    "open"
   ],
-  "extra": "being",
-  "ex": "После On no account в начале — инверсия с модальным глаголом: should the door be left open. Being не может заменить ни should, ни be."
+  "extra": null,
+  "ex": "После On no account в начале — инверсия с модальным глаголом: should the door be left open."
  },
  {
   "id": "W-BAS-C-118",
@@ -8155,8 +8155,8 @@
    "finish",
    "it"
   ],
-  "extra": "Whatever",
-  "ex": "«Каким бы трудным ни» — However + прилагательное: However hard it may seem. Whatever сочетается с существительным, а не с прилагательным."
+  "extra": null,
+  "ex": "«Каким бы трудным ни» — However + прилагательное: However hard it may seem."
  },
  {
   "id": "W-BAS-C-119",
@@ -8210,8 +8210,8 @@
    "fit",
    "another course"
   ],
-  "extra": "though",
-  "ex": "Устойчивая уступительная конструкция — Much as I enjoy… (= Хотя мне очень нравятся…). Сочетание Much though не употребляется."
+  "extra": null,
+  "ex": "Устойчивая уступительная конструкция — Much as I enjoy… (= Хотя мне очень нравятся…)."
  },
  {
   "id": "W-BAS-A-121",
@@ -8232,8 +8232,8 @@
    "it",
    "online"
   ],
-  "extra": "orders",
-  "ex": "Always стоит перед смысловым глаголом, а после I глагол без -s: I always order it. Форма orders подходит только к he, she, it."
+  "extra": null,
+  "ex": "Always стоит перед смысловым глаголом, а после I глагол без -s: I always order it."
  },
  {
   "id": "W-BAS-A-122",
@@ -8253,8 +8253,8 @@
    "ever",
    "visited"
   ],
-  "extra": "Did",
-  "ex": "Вопрос об опыте — Present Perfect: Have you ever visited…? После Did нужна начальная форма (visit), а не visited."
+  "extra": null,
+  "ex": "Вопрос об опыте — Present Perfect: Have you ever visited…?"
  },
  {
   "id": "W-BAS-A-123",
@@ -8317,8 +8317,8 @@
    "doesn't",
    "rain"
   ],
-  "extra": "won't",
-  "ex": "В придаточном условия будущее выражается настоящим временем: if it doesn't rain. Won't после if неверно."
+  "extra": null,
+  "ex": "В придаточном условия будущее выражается настоящим временем: if it doesn't rain."
  },
  {
   "id": "W-BAS-A-126",
@@ -8359,8 +8359,8 @@
    "closed",
    "so early"
   ],
-  "extra": "did",
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: why it closed so early. Did здесь лишний."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: why it closed so early."
  },
  {
   "id": "W-BAS-B-122",
@@ -8426,8 +8426,8 @@
    "seen",
    "it"
   ],
-  "extra": "Did",
-  "ex": "С yet в вопросе — Present Perfect: Have you seen it yet? После Did нужна начальная форма see, а не seen."
+  "extra": null,
+  "ex": "С yet в вопросе — Present Perfect: Have you seen it yet?"
  },
  {
   "id": "W-BAS-B-125",
@@ -8471,8 +8471,8 @@
    "lucky",
    "break"
   ],
-  "extra": "How",
-  "ex": "Восклицание с существительным: What a lucky break! How используется с прилагательным без существительного (How lucky!)."
+  "extra": null,
+  "ex": "Восклицание с существительным: What a lucky break!"
  },
  {
   "id": "W-BAS-B-127",
@@ -8539,8 +8539,8 @@
    "when",
    "the fire alarm"
   ],
-  "extra": "did",
-  "ex": "После Scarcely в начале — инверсия с Past Perfect: had the chair begun … when. Did не сочетается с причастием begun."
+  "extra": null,
+  "ex": "После Scarcely в начале — инверсия с Past Perfect: had the chair begun … when."
  },
  {
   "id": "W-BAS-C-122",
@@ -8637,8 +8637,8 @@
    "be",
    "repaired"
   ],
-  "extra": "Have been",
-  "ex": "Предшествующее пассивное действие — Having been + третья форма: Having been damaged…. Have been не может начинать причастный оборот."
+  "extra": null,
+  "ex": "Предшествующее пассивное действие — Having been + третья форма: Having been damaged…."
  },
  {
   "id": "W-BAS-C-126",
@@ -8661,8 +8661,8 @@
    "laptops",
    "to first-year students"
   ],
-  "extra": "lends",
-  "ex": "После No longer в начале — инверсия с does: does the library lend. После does глагол стоит в начальной форме, поэтому lends неверно."
+  "extra": null,
+  "ex": "После No longer в начале — инверсия с does: does the library lend."
  },
  {
   "id": "W-BAS-A-127",
@@ -8925,8 +8925,8 @@
    "for",
    "me"
   ],
-  "extra": "enough",
-  "ex": "«Слишком тяжёлый для меня» — too heavy for me to lift. Enough ставится после прилагательного (heavy enough) и с for me to lift даёт обратный смысл."
+  "extra": null,
+  "ex": "«Слишком тяжёлый для меня» — too heavy for me to lift."
  },
  {
   "id": "W-BAS-B-132",
@@ -8993,8 +8993,8 @@
    "taking",
    "an exam"
   ],
-  "extra": "take",
-  "ex": "Действие будет в процессе в определённый момент будущего — Future Continuous: will be taking. Will be take неверно."
+  "extra": null,
+  "ex": "Действие будет в процессе в определённый момент будущего — Future Continuous: will be taking."
  },
  {
   "id": "W-BAS-B-135",
@@ -9059,8 +9059,8 @@
    "get",
    "home"
   ],
-  "extra": "will get",
-  "ex": "После as soon as будущее выражается настоящим временем: as soon as I get home. Will get после as soon as неверно."
+  "extra": null,
+  "ex": "После as soon as будущее выражается настоящим временем: as soon as I get home."
  },
  {
   "id": "W-BAS-B-138",
@@ -9129,8 +9129,8 @@
    "rewrite",
    "the whole function"
   ],
-  "extra": "rewrote",
-  "ex": "В конструкции What I did was … после was идёт инфинитив без to: was rewrite. Форма rewrote здесь неверна."
+  "extra": null,
+  "ex": "В конструкции What I did was … после was идёт инфинитив без to: was rewrite."
  },
  {
   "id": "W-BAS-C-129",
@@ -9153,8 +9153,8 @@
    "ask",
    "the speaker"
   ],
-  "extra": "asked",
-  "ex": "После отрицательного выражения Not a single question в начале — инверсия с did: did the audience ask. После did глагол стоит в начальной форме, поэтому asked неверно."
+  "extra": null,
+  "ex": "После отрицательного выражения Not a single question в начале — инверсия с did: did the audience ask."
  },
  {
   "id": "W-BAS-C-130",
@@ -9225,8 +9225,8 @@
    "not to",
    "miss"
   ],
-  "extra": "for",
-  "ex": "Отрицательная цель — so as not to + инфинитив: so as not to miss. For перед глаголом в таком значении не употребляется."
+  "extra": null,
+  "ex": "Отрицательная цель — so as not to + инфинитив: so as not to miss."
  },
  {
   "id": "W-BAS-C-133",
@@ -9275,8 +9275,8 @@
    "was",
    "too expensive"
   ],
-  "extra": "because",
-  "ex": "Книжная причина — on the grounds that + придаточное. Because не может заменить ни on, ни that в этой конструкции."
+  "extra": null,
+  "ex": "Книжная причина — on the grounds that + придаточное."
  },
  {
   "id": "W-BAS-C-135",
@@ -9299,8 +9299,8 @@
    "to",
    "discourage"
   ],
-  "extra": "that",
-  "ex": "Not so + прилагательное + as to + инфинитив = «не настолько …, чтобы». That не сочетается с to discourage."
+  "extra": null,
+  "ex": "Not so + прилагательное + as to + инфинитив = «не настолько …, чтобы»."
  },
  {
   "id": "W-BAS-C-136",
@@ -9323,8 +9323,8 @@
    "more students",
    "to hear"
   ],
-  "extra": "that",
-  "ex": "Конструкция What we need is for + объект + to-инфинитив: for more students to hear. That с инфинитивом to hear не сочетается."
+  "extra": null,
+  "ex": "Конструкция What we need is for + объект + to-инфинитив: for more students to hear."
  },
  {
   "id": "W-BAS-A-137",
@@ -9345,8 +9345,8 @@
    "go",
    "to"
   ],
-  "extra": "goes",
-  "ex": "В вопросе с does смысловой глагол без окончания: does he go to. Окончание -s уже выражено в does, поэтому goes неверно."
+  "extra": null,
+  "ex": "В вопросе с does смысловой глагол без окончания: does he go to."
  },
  {
   "id": "W-BAS-A-138",
@@ -9387,8 +9387,8 @@
    "behind",
    "you"
   ],
-  "extra": "closing",
-  "ex": "Просьба — повелительное наклонение, глагол в начальной форме: Please close the door. Форма closing неверна."
+  "extra": null,
+  "ex": "Просьба — повелительное наклонение, глагол в начальной форме: Please close the door."
  },
  {
   "id": "W-BAS-A-140",
@@ -9409,8 +9409,8 @@
    "thirty",
    "students"
   ],
-  "extra": "is",
-  "ex": "Students — множественное число, поэтому there are. There is используется с единственным числом."
+  "extra": null,
+  "ex": "Students — множественное число, поэтому there are."
  },
  {
   "id": "W-BAS-A-141",
@@ -9473,7 +9473,7 @@
    "to",
    "music"
   ],
-  "extra": "listens",
+  "extra": null,
   "ex": "После doesn't глагол стоит в начальной форме: he doesn't listen. Окончание -s уже есть в does."
  },
  {
@@ -9515,8 +9515,8 @@
    "in",
    "town"
   ],
-  "extra": "better",
-  "ex": "Выделяем одно из многих — превосходная степень: the best in town. Better — сравнительная степень, она не сочетается с the … in town."
+  "extra": null,
+  "ex": "Выделяем одно из многих — превосходная степень: the best in town."
  },
  {
   "id": "W-BAS-A-146",
@@ -9557,8 +9557,8 @@
    "left",
    "it"
   ],
-  "extra": "did",
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: where you left it. Did здесь лишний."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: where you left it."
  },
  {
   "id": "W-BAS-B-140",
@@ -9579,8 +9579,8 @@
    "with",
    "a tutor"
   ],
-  "extra": "practice",
-  "ex": "Действие длится до настоящего — Present Perfect Continuous: have been practicing. После have been нужна форма -ing, а не practice."
+  "extra": null,
+  "ex": "Действие длится до настоящего — Present Perfect Continuous: have been practicing."
  },
  {
   "id": "W-BAS-B-141",
@@ -9625,8 +9625,8 @@
    "had",
    "chosen"
   ],
-  "extra": "did",
-  "ex": "В косвенном вопросе после if прямой порядок слов: if I had chosen. Did не сочетается с причастием chosen."
+  "extra": null,
+  "ex": "В косвенном вопросе после if прямой порядок слов: if I had chosen."
  },
  {
   "id": "W-BAS-B-143",
@@ -9689,8 +9689,8 @@
    "turned off",
    "before"
   ],
-  "extra": "turn off",
-  "ex": "Пассив с модальным глаголом: must be + третья форма (must be turned off). Must be turn off неверно."
+  "extra": null,
+  "ex": "Пассив с модальным глаголом: must be + третья форма (must be turned off)."
  },
  {
   "id": "W-BAS-B-146",
@@ -9753,8 +9753,8 @@
    "can",
    "hear"
   ],
-  "extra": "for",
-  "ex": "Цель с подлежащим и модальным глаголом — so that I can hear. For перед придаточным с подлежащим не ставится."
+  "extra": null,
+  "ex": "Цель с подлежащим и модальным глаголом — so that I can hear."
  },
  {
   "id": "W-BAS-C-137",
@@ -9805,8 +9805,8 @@
    "decided",
    "to walk"
   ],
-  "extra": "Have been",
-  "ex": "Предшествующее пассивное действие — Having been + третья форма: Having been told about the delay. Have been не может начинать причастный оборот."
+  "extra": null,
+  "ex": "Предшествующее пассивное действие — Having been + третья форма: Having been told about the delay."
  },
  {
   "id": "W-BAS-C-139",
@@ -9829,8 +9829,8 @@
    "them",
    "again"
   ],
-  "extra": "call",
-  "ex": "Устойчивая конструкция It's no use + -ing: It's no use calling them. Начальная форма call после no use невозможна."
+  "extra": null,
+  "ex": "Устойчивая конструкция It's no use + -ing: It's no use calling them."
  },
  {
   "id": "W-BAS-C-140",
@@ -9853,8 +9853,8 @@
    "the project",
    "earlier"
   ],
-  "extra": "have",
-  "ex": "Сожаление о прошлом — If only + Past Perfect: If only we had started. Have started — настоящее время, оно не выражает нереальное прошлое."
+  "extra": null,
+  "ex": "Сожаление о прошлом — If only + Past Perfect: If only we had started."
  },
  {
   "id": "W-BAS-C-141",
@@ -9903,8 +9903,8 @@
    "notice",
    "it"
   ],
-  "extra": "noticing",
-  "ex": "Be bound to + инфинитив = «непременно, обязательно»: She is bound to notice it. Форма noticing после to неверна."
+  "extra": null,
+  "ex": "Be bound to + инфинитив = «непременно, обязательно»: She is bound to notice it."
  },
  {
   "id": "W-BAS-C-143",
@@ -9927,8 +9927,8 @@
    "how slow",
    "the service was"
   ],
-  "extra": "mentioning",
-  "ex": "Устойчивое выражение not to mention = «не говоря уже о». После to нужна начальная форма mention, а не mentioning."
+  "extra": null,
+  "ex": "Устойчивое выражение not to mention = «не говоря уже о»."
  },
  {
   "id": "W-BAS-C-144",
@@ -9953,8 +9953,8 @@
    "in",
    "the spring"
   ],
-  "extra": "opening",
-  "ex": "Be due to + инфинитив = «по плану должен»: It is due to open in the spring. Форма opening после due to в этом значении неверна."
+  "extra": null,
+  "ex": "Be due to + инфинитив = «по плану должен»: It is due to open in the spring."
  },
  {
   "id": "W-BAS-C-145",
@@ -9977,8 +9977,8 @@
    "toward",
    "two majors"
   ],
-  "extra": "what",
-  "ex": "The fact that + придаточное: The fact that it counts toward two majors…. What после the fact не употребляется."
+  "extra": null,
+  "ex": "The fact that + придаточное: The fact that it counts toward two majors…."
  },
  {
   "id": "W-BAS-C-146",
@@ -10001,8 +10001,8 @@
    "for",
    "the delay"
   ],
-  "extra": "was",
-  "ex": "После In no way в начале — инверсия: were the students responsible. Students — множественное число, поэтому were, а не was."
+  "extra": null,
+  "ex": "После In no way в начале — инверсия: were the students responsible."
  },
  {
   "id": "W-BAS-A-147",
@@ -10189,8 +10189,8 @@
    "to",
    "have"
   ],
-  "extra": "will",
-  "ex": "Заранее запланированное действие — be going to: We are going to have a party. Will не сочетается с going to."
+  "extra": null,
+  "ex": "Заранее запланированное действие — be going to: We are going to have a party."
  },
  {
   "id": "W-BAS-A-156",
@@ -10231,8 +10231,8 @@
    "closes",
    "today"
   ],
-  "extra": "does",
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: when the office closes today. Does здесь лишний."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: when the office closes today."
  },
  {
   "id": "W-BAS-B-150",
@@ -10253,8 +10253,8 @@
    "to",
    "at the fair"
   ],
-  "extra": "her",
-  "ex": "В придаточном объект уже выражен самим словом woman: the woman I spoke to. Добавленное her повторяет его — так нельзя."
+  "extra": null,
+  "ex": "В придаточном объект уже выражен самим словом woman: the woman I spoke to."
  },
  {
   "id": "W-BAS-B-151",
@@ -10275,8 +10275,8 @@
    "change",
    "the conclusion"
   ],
-  "extra": "to change",
-  "ex": "После make + объект инфинитив без to: made me change. Made me to change неверно."
+  "extra": null,
+  "ex": "После make + объект инфинитив без to: made me change."
  },
  {
   "id": "W-BAS-B-152",
@@ -10297,8 +10297,8 @@
    "use",
    "the microwave"
   ],
-  "extra": "to use",
-  "ex": "После let + объект инфинитив без to: lets us use. Lets us to use неверно."
+  "extra": null,
+  "ex": "После let + объект инфинитив без to: lets us use."
  },
  {
   "id": "W-BAS-B-153",
@@ -10361,8 +10361,8 @@
    "repaired",
    "this week"
   ],
-  "extra": "been",
-  "ex": "Действие в процессе в пассиве — is being repaired. Is been repaired неверно."
+  "extra": null,
+  "ex": "Действие в процессе в пассиве — is being repaired."
  },
  {
   "id": "W-BAS-B-156",
@@ -10383,8 +10383,8 @@
    "is",
    "open"
   ],
-  "extra": "does",
-  "ex": "После if в косвенном вопросе прямой порядок слов: if it is open. Does не сочетается с is open."
+  "extra": null,
+  "ex": "После if в косвенном вопросе прямой порядок слов: if it is open."
  },
  {
   "id": "W-BAS-B-157",
@@ -10405,8 +10405,8 @@
    "pages",
    "to read"
   ],
-  "extra": "too much",
-  "ex": "Pages — исчисляемое во множественном числе: too many pages. Too much используется с неисчисляемыми."
+  "extra": null,
+  "ex": "Pages — исчисляемое во множественном числе: too many pages."
  },
  {
   "id": "W-BAS-B-158",
@@ -10449,8 +10449,8 @@
    "for",
    "a class"
   ],
-  "extra": "signed up",
-  "ex": "После Never again в начале — инверсия: will I sign up. После will глагол в начальной форме, поэтому signed up неверно."
+  "extra": null,
+  "ex": "После Never again в начале — инверсия: will I sign up."
  },
  {
   "id": "W-BAS-C-148",
@@ -10521,8 +10521,8 @@
    "from",
    "the website"
   ],
-  "extra": "can",
-  "ex": "Упущенная возможность в прошлом — could have + третья форма: You could have found out. Can have found out неверно."
+  "extra": null,
+  "ex": "Упущенная возможность в прошлом — could have + третья форма: You could have found out."
  },
  {
   "id": "W-BAS-C-151",
@@ -10572,8 +10572,8 @@
    "be",
    "submitted"
   ],
-  "extra": "signing",
-  "ex": "Сокращённое придаточное в пассиве: Once signed by your advisor (= once it has been signed). Форма signing даёт активный смысл и неверна."
+  "extra": null,
+  "ex": "Сокращённое придаточное в пассиве: Once signed by your advisor (= once it has been signed)."
  },
  {
   "id": "W-BAS-C-153",
@@ -10600,8 +10600,8 @@
    "have to",
    "close"
   ],
-  "extra": "Was",
-  "ex": "Условие без if с инверсией: Were it not for … (= If it were not for …). В этой конструкции используется только were, а не was."
+  "extra": null,
+  "ex": "Условие без if с инверсией: Were it not for … (= If it were not for …)."
  },
  {
   "id": "W-BAS-C-154",
@@ -10624,8 +10624,8 @@
    "aware",
    "of"
   ],
-  "extra": "or",
-  "ex": "Neither сочетается с nor: neither the professor nor her assistant. Or используется в паре с either."
+  "extra": null,
+  "ex": "Neither сочетается с nor: neither the professor nor her assistant."
  },
  {
   "id": "W-BAS-C-155",
@@ -10734,8 +10734,8 @@
    "you",
    "get"
   ],
-  "extra": "got",
-  "ex": "После did глагол стоит в начальной форме: When did you get them? Got после did неверно."
+  "extra": null,
+  "ex": "После did глагол стоит в начальной форме: When did you get them?"
  },
  {
   "id": "W-BAS-A-160",
@@ -10817,8 +10817,8 @@
    "gave",
    "me"
   ],
-  "extra": "gived",
-  "ex": "Give — неправильный глагол: give – gave – given. Формы gived не существует."
+  "extra": null,
+  "ex": "Give — неправильный глагол: give – gave – given."
  },
  {
   "id": "W-BAS-A-164",
@@ -10839,8 +10839,8 @@
    "feeling",
    "well"
   ],
-  "extra": "don't",
-  "ex": "Отрицание в Present Continuous — am not + -ing: I am not feeling well. Don't не сочетается с формой feeling."
+  "extra": null,
+  "ex": "Отрицание в Present Continuous — am not + -ing: I am not feeling well."
  },
  {
   "id": "W-BAS-A-165",
@@ -10860,8 +10860,8 @@
    "to set",
    "your alarm"
   ],
-  "extra": "Not",
-  "ex": "Отрицательный совет в повелительном наклонении — Don't + глагол: Don't forget. Одного Not перед глаголом недостаточно."
+  "extra": null,
+  "ex": "Отрицательный совет в повелительном наклонении — Don't + глагол: Don't forget."
  },
  {
   "id": "W-BAS-A-166",
@@ -10942,8 +10942,8 @@
    "by the time",
    "I"
   ],
-  "extra": "has",
-  "ex": "Действие завершилось раньше другого прошедшего — Past Perfect: had begun by the time I arrived. Has begun не сочетается с arrived."
+  "extra": null,
+  "ex": "Действие завершилось раньше другого прошедшего — Past Perfect: had begun by the time I arrived."
  },
  {
   "id": "W-BAS-B-162",
@@ -11008,8 +11008,8 @@
    "at",
    "home"
   ],
-  "extra": "study",
-  "ex": "После prefer в значении «предпочитать что-то делать» — форма -ing (или to-инфинитив): prefer studying. Начальная форма study неверна."
+  "extra": null,
+  "ex": "После prefer в значении «предпочитать что-то делать» — форма -ing (или to-инфинитив): prefer studying."
  },
  {
   "id": "W-BAS-B-165",
@@ -11052,8 +11052,8 @@
    "finish",
    "in an hour"
   ],
-  "extra": "finishing",
-  "ex": "Конструкция it's easy to + инфинитив: easy to finish. Форма finishing после to неверна."
+  "extra": null,
+  "ex": "Конструкция it's easy to + инфинитив: easy to finish."
  },
  {
   "id": "W-BAS-B-167",
@@ -11074,8 +11074,8 @@
    "read",
    "it"
   ],
-  "extra": "has",
-  "ex": "Упрёк о прошлом — should have + третья форма: You should have read it. После модального глагола has не используется."
+  "extra": null,
+  "ex": "Упрёк о прошлом — should have + третья форма: You should have read it."
  },
  {
   "id": "W-BAS-B-168",
@@ -11098,8 +11098,8 @@
    "it",
    "was"
   ],
-  "extra": "said",
-  "ex": "Told требует объекта без предлога: told me that…. Said me неверно (только said to me)."
+  "extra": null,
+  "ex": "Told требует объекта без предлога: told me that…."
  },
  {
   "id": "W-BAS-C-157",
@@ -11124,8 +11124,8 @@
    "will",
    "you"
   ],
-  "extra": "withdrew",
-  "ex": "Only if + настоящее время в придаточном, а в главной части инверсия: will you get. Прошедшее withdrew не сочетается с will."
+  "extra": null,
+  "ex": "Only if + настоящее время в придаточном, а в главной части инверсия: will you get."
  },
  {
   "id": "W-BAS-C-158",
@@ -11178,8 +11178,8 @@
    "lead",
    "the session"
   ],
-  "extra": "Supposed",
-  "ex": "Supposing = «предположим, что» вводит условие. Форма Supposed в этом значении не употребляется."
+  "extra": null,
+  "ex": "Supposing = «предположим, что» вводит условие."
  },
  {
   "id": "W-BAS-C-160",
@@ -11284,8 +11284,8 @@
    "be",
    "very popular"
   ],
-  "extra": "Judged",
-  "ex": "Устойчивый оборот Judging by = «судя по». Judged by означает «оценённый кем-то» и здесь не подходит."
+  "extra": null,
+  "ex": "Устойчивый оборот Judging by = «судя по»."
  },
  {
   "id": "W-BAS-C-164",
@@ -11308,8 +11308,8 @@
    "were",
    "useful"
   ],
-  "extra": "them",
-  "ex": "Относительное придаточное после запятой — none of which were useful. С them получится два предложения, соединённых только запятой, что неверно."
+  "extra": null,
+  "ex": "Относительное придаточное после запятой — none of which were useful."
  },
  {
   "id": "W-BAS-C-165",
@@ -11335,8 +11335,8 @@
    "kept",
    "working"
   ],
-  "extra": "Though",
-  "ex": "Уступительная конструкция Tired as she was = «хотя она и устала». Though не ставится после прилагательного в этой конструкции."
+  "extra": null,
+  "ex": "Уступительная конструкция Tired as she was = «хотя она и устала»."
  },
  {
   "id": "W-BAS-C-166",
@@ -11359,8 +11359,8 @@
    "such",
    "a crowded"
   ],
-  "extra": "did",
-  "ex": "После Rarely в начале — инверсия: have I seen. Did не сочетается с причастием seen."
+  "extra": null,
+  "ex": "После Rarely в начале — инверсия: have I seen."
  },
  {
   "id": "W-BAS-A-167",
@@ -11423,8 +11423,8 @@
    "so many",
    "people"
   ],
-  "extra": "was",
-  "ex": "People — множественное число, поэтому there were. There was используется с единственным числом."
+  "extra": null,
+  "ex": "People — множественное число, поэтому there were."
  },
  {
   "id": "W-BAS-A-170",
@@ -11445,8 +11445,8 @@
    "for",
    "class"
   ],
-  "extra": "ever",
-  "ex": "Always стоит после глагола be: He is always late. Ever в утвердительном предложении так не употребляется."
+  "extra": null,
+  "ex": "Always стоит после глагола be: He is always late."
  },
  {
   "id": "W-BAS-A-171",
@@ -11489,8 +11489,8 @@
    "at",
    "the café"
   ],
-  "extra": "turning",
-  "ex": "В указаниях — повелительное наклонение: turn left. Форма turning после and в этой фразе неверна."
+  "extra": null,
+  "ex": "В указаниях — повелительное наклонение: turn left."
  },
  {
   "id": "W-BAS-A-173",
@@ -11533,8 +11533,8 @@
    "learn",
    "to drive"
   ],
-  "extra": "learning",
-  "ex": "После want нужен инфинитив с to: I want to learn. Форма learning после to неверна."
+  "extra": null,
+  "ex": "После want нужен инфинитив с to: I want to learn."
  },
  {
   "id": "W-BAS-A-175",
@@ -11595,8 +11595,8 @@
    "the room",
    "holds"
   ],
-  "extra": "does",
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: how many students the room holds. Does здесь лишний."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: how many students the room holds."
  },
  {
   "id": "W-BAS-B-170",
@@ -11639,8 +11639,8 @@
    "lived",
    "here"
   ],
-  "extra": "did",
-  "ex": "Период до настоящего момента — Present Perfect: How long has your roommate lived here? Did не сочетается с причастием lived."
+  "extra": null,
+  "ex": "Период до настоящего момента — Present Perfect: How long has your roommate lived here?"
  },
  {
   "id": "W-BAS-B-172",
@@ -11685,8 +11685,8 @@
    "by",
    "the teaching assistant"
   ],
-  "extra": "was",
-  "ex": "Пассив в Present Perfect — has been graded. Was been graded неверно."
+  "extra": null,
+  "ex": "Пассив в Present Perfect — has been graded."
  },
  {
   "id": "W-BAS-B-174",
@@ -11707,8 +11707,8 @@
    "one",
    "if I had"
   ],
-  "extra": "will",
-  "ex": "Нереальное условие в настоящем: would buy one if I had more money. Will не сочетается с had в придаточном."
+  "extra": null,
+  "ex": "Нереальное условие в настоящем: would buy one if I had more money."
  },
  {
   "id": "W-BAS-B-175",
@@ -11729,8 +11729,8 @@
    "waiting",
    "for"
   ],
-  "extra": "wait",
-  "ex": "После предлога of нужна форма -ing: tired of waiting. Начальная форма wait после предлога невозможна."
+  "extra": null,
+  "ex": "После предлога of нужна форма -ing: tired of waiting."
  },
  {
   "id": "W-BAS-B-176",
@@ -11751,8 +11751,8 @@
    "that",
    "I stayed"
   ],
-  "extra": "such",
-  "ex": "Перед прилагательным без существительного — so: so hot that…. Such ставится перед существительным (such a hot day)."
+  "extra": null,
+  "ex": "Перед прилагательным без существительного — so: so hot that…."
  },
  {
   "id": "W-BAS-B-177",
@@ -11773,8 +11773,8 @@
    "in",
    "the lab"
   ],
-  "extra": "to be",
-  "ex": "После might глагол без to: She might be in the lab. Might to be неверно."
+  "extra": null,
+  "ex": "После might глагол без to: She might be in the lab."
  },
  {
   "id": "W-BAS-B-178",
@@ -11795,8 +11795,8 @@
    "would",
    "come"
   ],
-  "extra": "told",
-  "ex": "Told требует объекта: told me (that)…. Без объекта нужно said: She said she would come later."
+  "extra": null,
+  "ex": "Без объекта нужно said: She said she would come later."
  },
  {
   "id": "W-BAS-C-167",
@@ -11821,8 +11821,8 @@
    "the error",
    "was"
   ],
-  "extra": "realized",
-  "ex": "После Only later в начале — инверсия с did: did they realize. Внутри косвенного вопроса порядок прямой: how serious the error was. После did нужна начальная форма, поэтому realized неверно."
+  "extra": null,
+  "ex": "После Only later в начале — инверсия с did: did they realize. Внутри косвенного вопроса порядок прямой: how serious the error was."
  },
  {
   "id": "W-BAS-C-168",
@@ -11873,8 +11873,8 @@
    "asked",
    "to chair"
   ],
-  "extra": "Been",
-  "ex": "Причина в причастном обороте — Being + существительное: Being the only expert…. Been без having не может начинать оборот."
+  "extra": null,
+  "ex": "Причина в причастном обороте — Being + существительное: Being the only expert…."
  },
  {
   "id": "W-BAS-C-170",
@@ -11897,8 +11897,8 @@
    "take",
    "a lighter course load"
   ],
-  "extra": "to take",
-  "ex": "После suggest that — придаточное с глаголом в начальной форме: that I take. To take после подлежащего I неверно."
+  "extra": null,
+  "ex": "После suggest that — придаточное с глаголом в начальной форме: that I take."
  },
  {
   "id": "W-BAS-C-171",
@@ -11972,8 +11972,8 @@
    "has won",
    "several awards"
   ],
-  "extra": "who's",
-  "ex": "Принадлежность — whose + существительное: whose research. Who's = who is/has и с research не сочетается."
+  "extra": null,
+  "ex": "Принадлежность — whose + существительное: whose research."
  },
  {
   "id": "W-BAS-C-174",
@@ -11996,8 +11996,8 @@
    "to wait",
    "for the next one"
   ],
-  "extra": "than",
-  "ex": "Устойчивое выражение have no choice but to = «не оставалось ничего, кроме как». Than в этой конструкции не употребляется."
+  "extra": null,
+  "ex": "Устойчивое выражение have no choice but to = «не оставалось ничего, кроме как»."
  },
  {
   "id": "W-BAS-C-175",
@@ -12020,8 +12020,8 @@
    "published",
    "next month"
   ],
-  "extra": "being",
-  "ex": "После be expected — инфинитив, в пассиве to be published. Being после expected неверно."
+  "extra": null,
+  "ex": "После be expected — инфинитив, в пассиве to be published."
  },
  {
   "id": "W-BAS-C-176",
@@ -12044,8 +12044,8 @@
    "students",
    "waited"
   ],
-  "extra": "is",
-  "ex": "Инверсия с вынесенным вперёд Gone: Gone are the days. Days — множественное число, поэтому are, а не is."
+  "extra": null,
+  "ex": "Инверсия с вынесенным вперёд Gone: Gone are the days."
  },
  {
   "id": "W-BAS-A-177",
@@ -12086,8 +12086,8 @@
    "because",
    "I was"
   ],
-  "extra": "went",
-  "ex": "После didn't глагол стоит в начальной форме: I didn't go. Went после didn't неверно."
+  "extra": null,
+  "ex": "После didn't глагол стоит в начальной форме: I didn't go."
  },
  {
   "id": "W-BAS-A-179",
@@ -12172,8 +12172,8 @@
    "on",
    "your desk"
   ],
-  "extra": "they",
-  "ex": "После глагола нужно объектное местоимение: I put them on your desk. They — форма подлежащего."
+  "extra": null,
+  "ex": "После глагола нужно объектное местоимение: I put them on your desk."
  },
  {
   "id": "W-BAS-A-183",
@@ -12295,8 +12295,8 @@
    "have to",
    "walk"
   ],
-  "extra": "will miss",
-  "ex": "Общее правило — нулевой тип: If you miss…, you have to…. Will miss после if неверно."
+  "extra": null,
+  "ex": "Общее правило — нулевой тип: If you miss…, you have to…."
  },
  {
   "id": "W-BAS-B-181",
@@ -12341,8 +12341,8 @@
    "on",
    "the department website"
   ],
-  "extra": "post",
-  "ex": "Результаты публикуют — пассив: are posted. Are post неверно."
+  "extra": null,
+  "ex": "Результаты публикуют — пассив: are posted."
  },
  {
   "id": "W-BAS-B-183",
@@ -12427,8 +12427,8 @@
    "than",
    "my old one"
   ],
-  "extra": "fewer",
-  "ex": "С прилагательным — less expensive than. Fewer используется только с исчисляемыми существительными (fewer calls)."
+  "extra": null,
+  "ex": "С прилагательным — less expensive than."
  },
  {
   "id": "W-BAS-B-187",
@@ -12449,8 +12449,8 @@
    "canceled",
    "because of"
   ],
-  "extra": "is",
-  "ex": "Пассив в Present Perfect — has been canceled. Is been canceled неверно."
+  "extra": null,
+  "ex": "Пассив в Present Perfect — has been canceled."
  },
  {
   "id": "W-BAS-B-188",
@@ -12471,8 +12471,8 @@
    "taken",
    "it"
   ],
-  "extra": "has",
-  "ex": "Уверенное предположение о прошлом — must have + третья форма: must have taken. После модального must нельзя ставить has."
+  "extra": null,
+  "ex": "Уверенное предположение о прошлом — must have + третья форма: must have taken."
  },
  {
   "id": "W-BAS-C-177",
@@ -12495,8 +12495,8 @@
    "attended",
    "a debate"
   ],
-  "extra": "did",
-  "ex": "После Never before в начале — инверсия: had so many students attended. Did не сочетается с причастием attended."
+  "extra": null,
+  "ex": "После Never before в начале — инверсия: had so many students attended."
  },
  {
   "id": "W-BAS-C-178",
@@ -12521,8 +12521,8 @@
    "moved",
    "indoors"
   ],
-  "extra": "been",
-  "ex": "Самостоятельный оборот с причастием: The weather being so bad, … (= Because the weather was so bad). Форма been без having не может образовать такой оборот."
+  "extra": null,
+  "ex": "Самостоятельный оборот с причастием: The weather being so bad, … (= Because the weather was so bad)."
  },
  {
   "id": "W-BAS-C-179",
@@ -12545,8 +12545,8 @@
    "be",
    "reduced"
   ],
-  "extra": "to be",
-  "ex": "После demand that — сослагательное наклонение: that the fee be reduced. To be после подлежащего the fee неверно."
+  "extra": null,
+  "ex": "После demand that — сослагательное наклонение: that the fee be reduced."
  },
  {
   "id": "W-BAS-C-180",
@@ -12569,8 +12569,8 @@
    "that",
    "the library"
   ],
-  "extra": "is",
-  "ex": "Безличный пассив в Present Perfect — It has been suggested that…. Is не сочетается ни с been, ни с has."
+  "extra": null,
+  "ex": "Безличный пассив в Present Perfect — It has been suggested that…."
  },
  {
   "id": "W-BAS-C-181",
@@ -12593,8 +12593,8 @@
    "ask a question",
    "about"
   ],
-  "extra": "asked",
-  "ex": "В конструкции All I did was … после was идёт инфинитив без to: was ask. Форма asked здесь неверна."
+  "extra": null,
+  "ex": "В конструкции All I did was … после was идёт инфинитив без to: was ask."
  },
  {
   "id": "W-BAS-C-182",
@@ -12644,8 +12644,8 @@
    "will have",
    "left"
   ],
-  "extra": "when",
-  "ex": "By which time = «к тому времени». When не сочетается с time в этой конструкции."
+  "extra": null,
+  "ex": "By which time = «к тому времени»."
  },
  {
   "id": "W-BAS-C-184",
@@ -12668,8 +12668,8 @@
    "by",
    "the end of August"
   ],
-  "extra": "has",
-  "ex": "Действие завершится к моменту в будущем — Future Perfect: will have finished. После will нельзя ставить has."
+  "extra": null,
+  "ex": "Действие завершится к моменту в будущем — Future Perfect: will have finished."
  },
  {
   "id": "W-BAS-C-185",
@@ -12742,8 +12742,8 @@
    "need",
    "to buy"
   ],
-  "extra": "does",
-  "ex": "С подлежащим you нужен do: What do you need to buy? Does — только для he, she, it."
+  "extra": null,
+  "ex": "С подлежащим you нужен do: What do you need to buy?"
  },
  {
   "id": "W-BAS-A-188",
@@ -12906,8 +12906,8 @@
    "for",
    "help"
   ],
-  "extra": "to",
-  "ex": "Ask somebody for help — попросить кого-то о помощи: ask the teacher for help. Предлог to после ask перед человеком не ставится."
+  "extra": null,
+  "ex": "Ask somebody for help — попросить кого-то о помощи: ask the teacher for help."
  },
  {
   "id": "W-BAS-A-196",
@@ -12928,8 +12928,8 @@
    "in",
    "the city"
   ],
-  "extra": "visiting",
-  "ex": "О законченном действии в прошлом — Past Simple: I visited my cousin. Форма visiting без вспомогательного глагола не может быть сказуемым."
+  "extra": null,
+  "ex": "О законченном действии в прошлом — Past Simple: I visited my cousin."
  },
  {
   "id": "W-BAS-B-189",
@@ -12951,8 +12951,8 @@
    "you",
    "play"
   ],
-  "extra": "plays",
-  "ex": "В вопросе с do глагол без окончания: Which instrument do you play? Plays после do неверно."
+  "extra": null,
+  "ex": "В вопросе с do глагол без окончания: Which instrument do you play?"
  },
  {
   "id": "W-BAS-B-190",
@@ -12975,8 +12975,8 @@
    "unlocked",
    "it"
   ],
-  "extra": "did",
-  "ex": "В косвенном вопросе прямой порядок слов: why nobody had unlocked it. Did не сочетается с had unlocked."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов: why nobody had unlocked it."
  },
  {
   "id": "W-BAS-B-191",
@@ -12996,8 +12996,8 @@
    "looked at",
    "it"
   ],
-  "extra": "Did",
-  "ex": "С yet в вопросе — Present Perfect: Have you looked at it yet? После Did нужна начальная форма look, а не looked."
+  "extra": null,
+  "ex": "С yet в вопросе — Present Perfect: Have you looked at it yet?"
  },
  {
   "id": "W-BAS-B-192",
@@ -13018,8 +13018,8 @@
    "hoping",
    "to talk to"
   ],
-  "extra": "your",
-  "ex": "Придаточное companies (that) you're hoping to talk to: you're = you are. Your — притяжательное местоимение и не может быть подлежащим."
+  "extra": null,
+  "ex": "Придаточное companies (that) you're hoping to talk to: you're = you are."
  },
  {
   "id": "W-BAS-B-193",
@@ -13040,8 +13040,8 @@
    "most interested",
    "in"
   ],
-  "extra": "do",
-  "ex": "Прилагательное interested употребляется с be: What are you most interested in? Do не сочетается с interested."
+  "extra": null,
+  "ex": "Прилагательное interested употребляется с be: What are you most interested in?"
  },
  {
   "id": "W-BAS-B-194",
@@ -13064,8 +13064,8 @@
    "my shift",
    "covered"
   ],
-  "extra": "cover",
-  "ex": "Кто-то другой подменит меня — get + объект + третья форма: get my shift covered. Начальная форма cover в этой конструкции неверна."
+  "extra": null,
+  "ex": "Кто-то другой подменит меня — get + объект + третья форма: get my shift covered."
  },
  {
   "id": "W-BAS-B-195",
@@ -13088,8 +13088,8 @@
    "repaired",
    "mine"
   ],
-  "extra": "which",
-  "ex": "О человеке — who: the one who repaired mine. Which используется для предметов."
+  "extra": null,
+  "ex": "О человеке — who: the one who repaired mine."
  },
  {
   "id": "W-BAS-B-196",
@@ -13134,8 +13134,8 @@
    "bring",
    "our notes"
   ],
-  "extra": "are",
-  "ex": "После whether — прямой порядок слов: whether we can bring our notes. Are не сочетается с can bring ни в одной позиции."
+  "extra": null,
+  "ex": "После whether — прямой порядок слов: whether we can bring our notes."
  },
  {
   "id": "W-BAS-B-198",
@@ -13158,8 +13158,8 @@
    "working",
    "on it"
   ],
-  "extra": "did",
-  "ex": "Действие длится до настоящего момента — Present Perfect Continuous: How long have you been working on it? Did не сочетается с been."
+  "extra": null,
+  "ex": "Действие длится до настоящего момента — Present Perfect Continuous: How long have you been working on it?"
  },
  {
   "id": "W-BAS-C-187",
@@ -13184,8 +13184,8 @@
    "to supervise",
    "your project"
   ],
-  "extra": "whose",
-  "ex": "Нужен руководитель, который готов взяться за проект: a professor who is willing to supervise. Whose требует существительного после себя (whose project)."
+  "extra": null,
+  "ex": "Нужен руководитель, который готов взяться за проект: a professor who is willing to supervise."
  },
  {
   "id": "W-BAS-C-188",
@@ -13232,8 +13232,8 @@
    "has",
    "studied"
   ],
-  "extra": "which",
-  "ex": "О человеке — who: anyone who has studied that topic. Which используется для предметов, а не для людей."
+  "extra": null,
+  "ex": "О человеке — who: anyone who has studied that topic."
  },
  {
   "id": "W-BAS-C-190",
@@ -13256,8 +13256,8 @@
    "to",
    "talk about"
   ],
-  "extra": "does",
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: what she wants to talk about. Does здесь лишний."
+  "extra": null,
+  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: what she wants to talk about."
  },
  {
   "id": "W-BAS-C-191",
@@ -13282,8 +13282,8 @@
    "our sessions",
    "so that I can"
   ],
-  "extra": "which",
-  "ex": "О человеке — who: a tutor who records our sessions. So that I can вводит цель. Which используется для предметов."
+  "extra": null,
+  "ex": "О человеке — who: a tutor who records our sessions. So that I can вводит цель."
  },
  {
   "id": "W-BAS-C-192",
@@ -13306,8 +13306,8 @@
    "about",
    "the changes"
   ],
-  "extra": "being",
-  "ex": "Пассив в Present Perfect — have been told. Being не сочетается с have."
+  "extra": null,
+  "ex": "Пассив в Present Perfect — have been told."
  },
  {
   "id": "W-BAS-C-193",
@@ -13356,8 +13356,8 @@
    "booked",
    "was no longer available"
   ],
-  "extra": "it",
-  "ex": "Придаточное the room (that) we had booked уже содержит дополнение — само слово room. Лишнее it повторяет его, так в английском нельзя."
+  "extra": null,
+  "ex": "Придаточное the room (that) we had booked уже содержит дополнение — само слово room."
  },
  {
   "id": "W-BAS-C-195",
@@ -13406,5 +13406,3023 @@
   ],
   "extra": "meet",
   "ex": "После предлога about нужна форма -ing: How would you feel about meeting online? Начальная форма meet после предлога невозможна."
+ },
+ {
+  "id": "W-BAS-A-197",
+  "level": "A",
+  "focus": "Вопрос с can",
+  "a": "I need to return these books today.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "can",
+   "you",
+   "take",
+   "them",
+   "to the library",
+   "for me"
+  ],
+  "extra": null,
+  "ex": "Can + подлежащее + начальная форма: can you take. Take something to a place — «отнести куда-то»."
+ },
+ {
+  "id": "W-BAS-A-198",
+  "level": "A",
+  "focus": "Вопрос в Present Continuous",
+  "a": "I haven't seen you at the pool lately.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "are",
+   "you",
+   "still taking",
+   "swimming",
+   "lessons"
+  ],
+  "extra": null,
+  "ex": "Are + подлежащее + форма на -ing. Still стоит после подлежащего: are you still taking."
+ },
+ {
+  "id": "W-BAS-A-199",
+  "level": "A",
+  "focus": "Вопрос с where",
+  "a": "I found a set of keys in the hallway.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "where exactly",
+   "did",
+   "you",
+   "find",
+   "them"
+  ],
+  "extra": "found",
+  "ex": "Where + did + подлежащее + начальная форма: did you find. Found после did невозможно."
+ },
+ {
+  "id": "W-BAS-A-200",
+  "level": "A",
+  "focus": "Вопрос с which",
+  "a": "The museum has three new exhibitions.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "first?"
+  ],
+  "slots": [
+   "which one",
+   "do",
+   "you",
+   "want",
+   "to see"
+  ],
+  "extra": null,
+  "ex": "Which one + do + подлежащее + want to see."
+ },
+ {
+  "id": "W-BAS-A-201",
+  "level": "A",
+  "focus": "Вопрос с there is",
+  "a": "We're having lunch at the café next door.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "is",
+   "there",
+   "a table",
+   "for",
+   "six people"
+  ],
+  "extra": null,
+  "ex": "Is there — «есть ли». Дальше подлежащее a table и уточнение for six people."
+ },
+ {
+  "id": "W-BAS-A-202",
+  "level": "A",
+  "focus": "Вопрос с how long",
+  "a": "The tour starts at ten.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how long",
+   "does",
+   "it",
+   "take",
+   "to see",
+   "everything"
+  ],
+  "extra": "takes",
+  "ex": "How long does it take + инфинитив. После does — take, а не takes."
+ },
+ {
+  "id": "W-BAS-A-203",
+  "level": "A",
+  "focus": "Просьба с could",
+  "a": "The printer is making a strange noise.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "could",
+   "you",
+   "show",
+   "me",
+   "how",
+   "to stop it"
+  ],
+  "extra": null,
+  "ex": "Could you + начальная форма: show me how to stop it."
+ },
+ {
+  "id": "W-BAS-A-204",
+  "level": "A",
+  "focus": "Вопрос в Past Simple",
+  "a": "My cousin visited me last weekend.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "did",
+   "you",
+   "do",
+   "together"
+  ],
+  "extra": null,
+  "ex": "What + did + подлежащее + начальная форма: what did you do."
+ },
+ {
+  "id": "W-BAS-A-205",
+  "level": "A",
+  "focus": "Вопрос с going to",
+  "a": "I've saved enough money for a trip.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "where",
+   "are",
+   "you",
+   "going",
+   "to go"
+  ],
+  "extra": null,
+  "ex": "Планы: are you going to + инфинитив."
+ },
+ {
+  "id": "W-BAS-A-206",
+  "level": "A",
+  "focus": "Вопрос с have to",
+  "a": "The library is closing in ten minutes.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "we",
+   "have",
+   "to leave",
+   "right now"
+  ],
+  "extra": "must",
+  "ex": "Have to — обычный глагол, вопрос строится с do: do we have to leave."
+ },
+ {
+  "id": "W-BAS-A-207",
+  "level": "A",
+  "focus": "Вопрос с how much",
+  "a": "I'd like to join the ski trip.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how much",
+   "does",
+   "it",
+   "cost",
+   "for",
+   "students"
+  ],
+  "extra": null,
+  "ex": "How much + does + подлежащее + начальная форма: does it cost."
+ },
+ {
+  "id": "W-BAS-A-208",
+  "level": "A",
+  "focus": "Вопрос с when",
+  "a": "The new cafeteria isn't ready yet.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "when",
+   "will",
+   "it",
+   "open",
+   "to",
+   "the public"
+  ],
+  "extra": null,
+  "ex": "When + will + подлежащее + начальная форма: will it open."
+ },
+ {
+  "id": "W-BAS-A-209",
+  "level": "A",
+  "focus": "Вопрос с anyone",
+  "a": "I left my jacket in the classroom.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "anyone",
+   "see",
+   "it",
+   "after",
+   "the lecture"
+  ],
+  "extra": "saw",
+  "ex": "Did + anyone + начальная форма: did anyone see it. Saw после did невозможно."
+ },
+ {
+  "id": "W-BAS-A-210",
+  "level": "A",
+  "focus": "Вопрос с would you like",
+  "a": "I'm making a pot of tea.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "like",
+   "a cup",
+   "with",
+   "some honey"
+  ],
+  "extra": null,
+  "ex": "Would you like + существительное: a cup with some honey."
+ },
+ {
+  "id": "W-BAS-A-211",
+  "level": "A",
+  "focus": "Вопрос с who",
+  "a": "The posters look wonderful.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "who",
+   "helped",
+   "you",
+   "make",
+   "them"
+  ],
+  "extra": null,
+  "ex": "Вопрос к подлежащему: who helped, без did. Help somebody do — make без to."
+ },
+ {
+  "id": "W-BAS-A-212",
+  "level": "A",
+  "focus": "Вопрос с why",
+  "a": "I'm not going to the picnic.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "why",
+   "don't",
+   "you",
+   "want",
+   "to come",
+   "with us"
+  ],
+  "extra": null,
+  "ex": "Why + don't + подлежащее + want + инфинитив."
+ },
+ {
+  "id": "W-BAS-A-213",
+  "level": "A",
+  "focus": "Вопрос с what kind",
+  "a": "I'm looking for a used bicycle.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "kind",
+   "of",
+   "bicycle",
+   "do",
+   "you",
+   "need"
+  ],
+  "extra": null,
+  "ex": "What kind of + существительное, затем do you need."
+ },
+ {
+  "id": "W-BAS-A-214",
+  "level": "A",
+  "focus": "Вопрос с how many",
+  "a": "Some of my friends are coming for dinner.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how many",
+   "chairs",
+   "do",
+   "we",
+   "need"
+  ],
+  "extra": "are",
+  "ex": "How many + существительное, затем do we need. С need нужен do, а не are."
+ },
+ {
+  "id": "W-BAS-A-215",
+  "level": "A",
+  "focus": "Вопрос с should",
+  "a": "It's getting dark outside.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "should",
+   "we",
+   "turn on",
+   "the lights",
+   "in",
+   "the garden"
+  ],
+  "extra": null,
+  "ex": "Should + подлежащее + начальная форма: should we turn on."
+ },
+ {
+  "id": "W-BAS-A-216",
+  "level": "A",
+  "focus": "Вопрос с whose",
+  "a": "Somebody left a bag under the table.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "know",
+   "whose",
+   "bag",
+   "it is"
+  ],
+  "extra": null,
+  "ex": "Do you know, дальше прямой порядок слов: whose bag it is."
+ },
+ {
+  "id": "W-BAS-A-217",
+  "level": "A",
+  "focus": "Вопрос с ever",
+  "a": "I grew up near the ocean.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "have",
+   "you",
+   "ever",
+   "tried",
+   "to surf"
+  ],
+  "extra": null,
+  "ex": "Present Perfect: have you ever + третья форма. Try to do — «попробовать»."
+ },
+ {
+  "id": "W-BAS-A-218",
+  "level": "A",
+  "focus": "Вопрос с was",
+  "a": "I went to the opening of the gallery.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "was",
+   "it",
+   "as crowded",
+   "as",
+   "you",
+   "expected"
+  ],
+  "extra": null,
+  "ex": "Was + подлежащее + сравнение as crowded as: «так же людно, как ты ожидал»."
+ },
+ {
+  "id": "W-BAS-A-219",
+  "level": "A",
+  "focus": "Вопрос с need",
+  "a": "My flight leaves early in the morning.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "need",
+   "a ride",
+   "to",
+   "the airport"
+  ],
+  "extra": null,
+  "ex": "Do you need + дополнение: a ride to the airport."
+ },
+ {
+  "id": "W-BAS-A-220",
+  "level": "A",
+  "focus": "Вопрос с may",
+  "a": "I've brought photos from the school play.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "may",
+   "I",
+   "share",
+   "them",
+   "with my parents"
+  ],
+  "extra": "sharing",
+  "ex": "May + подлежащее + начальная форма: may I share. Share something with somebody."
+ },
+ {
+  "id": "W-BAS-A-221",
+  "level": "A",
+  "focus": "Вопрос с does",
+  "a": "My sister works at the city zoo.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "she",
+   "take care",
+   "of",
+   "the elephants"
+  ],
+  "extra": null,
+  "ex": "Does + подлежащее + начальная форма: does she take care of."
+ },
+ {
+  "id": "W-BAS-B-199",
+  "level": "B",
+  "focus": "Косвенный вопрос с where",
+  "a": "The physics lecture isn't in the usual room.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "know",
+   "where",
+   "it",
+   "will be held"
+  ],
+  "extra": null,
+  "ex": "После Do you know — прямой порядок слов: where it will be held (пассив)."
+ },
+ {
+  "id": "W-BAS-B-200",
+  "level": "B",
+  "focus": "Косвенный вопрос с if",
+  "a": "I have an extra ticket for the ballet.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "think",
+   "your roommate",
+   "would like",
+   "to come"
+  ],
+  "extra": null,
+  "ex": "После do you think — прямой порядок слов: your roommate would like to come."
+ },
+ {
+  "id": "W-BAS-B-201",
+  "level": "B",
+  "focus": "Present Perfect Continuous",
+  "a": "Anna speaks excellent Korean.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how long",
+   "has",
+   "she",
+   "been",
+   "studying",
+   "it"
+  ],
+  "extra": "is",
+  "ex": "How long + Present Perfect Continuous: has she been studying. Is с been не сочетается."
+ },
+ {
+  "id": "W-BAS-B-202",
+  "level": "B",
+  "focus": "Used to в вопросе",
+  "a": "My grandfather was a sailor.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "about the sea?"
+  ],
+  "slots": [
+   "did",
+   "he",
+   "use",
+   "to tell",
+   "you",
+   "stories"
+  ],
+  "extra": "used",
+  "ex": "После did — начальная форма: did he use to tell. Used после did не нужно."
+ },
+ {
+  "id": "W-BAS-B-203",
+  "level": "B",
+  "focus": "Mind doing",
+  "a": "The bus will be here in five minutes.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "mind",
+   "waiting",
+   "with",
+   "me"
+  ],
+  "extra": "to wait",
+  "ex": "Would you mind + форма на -ing: waiting. Инфинитив после mind невозможен."
+ },
+ {
+  "id": "W-BAS-B-204",
+  "level": "B",
+  "focus": "Пассив в вопросе",
+  "a": "My application was sent two weeks ago.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "yet?"
+  ],
+  "slots": [
+   "has",
+   "it",
+   "been",
+   "reviewed",
+   "by",
+   "the committee"
+  ],
+  "extra": null,
+  "ex": "Present Perfect в пассиве: has it been reviewed by."
+ },
+ {
+  "id": "W-BAS-B-205",
+  "level": "B",
+  "focus": "Suggest doing",
+  "a": "We have nothing planned for Sunday afternoon.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how",
+   "about",
+   "going",
+   "to",
+   "the botanical garden"
+  ],
+  "extra": null,
+  "ex": "How about + форма на -ing — «как насчёт того, чтобы». Going to the botanical garden."
+ },
+ {
+  "id": "W-BAS-B-206",
+  "level": "B",
+  "focus": "Remember to do",
+  "a": "The oven is still warm.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "you",
+   "remember",
+   "to turn",
+   "it",
+   "off"
+  ],
+  "extra": null,
+  "ex": "Remember + инфинитив — «не забыть сделать». Местоимение внутри фразового глагола: turn it off."
+ },
+ {
+  "id": "W-BAS-B-207",
+  "level": "B",
+  "focus": "Вопрос к подлежащему",
+  "a": "The hallway has been painted bright yellow.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "whose idea",
+   "was",
+   "it",
+   "to choose",
+   "that color"
+  ],
+  "extra": null,
+  "ex": "Whose idea was it + инфинитив: «чья это была идея»."
+ },
+ {
+  "id": "W-BAS-B-208",
+  "level": "B",
+  "focus": "Вопрос с enough",
+  "a": "Eight of us want to go to the lake.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "is",
+   "your car",
+   "big",
+   "enough",
+   "for",
+   "everyone"
+  ],
+  "extra": null,
+  "ex": "Enough стоит после прилагательного: big enough for everyone."
+ },
+ {
+  "id": "W-BAS-B-209",
+  "level": "B",
+  "focus": "Want somebody to do",
+  "a": "I have to move a heavy bookcase tonight.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "like",
+   "me",
+   "to give",
+   "you a hand"
+  ],
+  "extra": null,
+  "ex": "Would you like me + инфинитив: «хочешь, чтобы я помог». Give somebody a hand — «помочь»."
+ },
+ {
+  "id": "W-BAS-B-210",
+  "level": "B",
+  "focus": "Let somebody do",
+  "a": "The library has laptops for students.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "will",
+   "they",
+   "let",
+   "you",
+   "borrow",
+   "one"
+  ],
+  "extra": "to borrow",
+  "ex": "Let somebody do — без to: let you borrow one."
+ },
+ {
+  "id": "W-BAS-B-211",
+  "level": "B",
+  "focus": "Косвенный вопрос с how",
+  "a": "The coffee machine in the lounge is new.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "can",
+   "you",
+   "explain",
+   "how",
+   "it",
+   "works"
+  ],
+  "extra": "does",
+  "ex": "После explain — прямой порядок слов: how it works, без does."
+ },
+ {
+  "id": "W-BAS-B-212",
+  "level": "B",
+  "focus": "Be worth doing",
+  "a": "The castle is two hours away by train.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "is",
+   "it",
+   "really worth",
+   "going",
+   "that far"
+  ],
+  "extra": null,
+  "ex": "Be worth + форма на -ing: worth going. Really стоит перед worth."
+ },
+ {
+  "id": "W-BAS-B-213",
+  "level": "B",
+  "focus": "Too … for",
+  "a": "I bought this sweater for my brother.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "don't",
+   "you",
+   "think",
+   "it's",
+   "too small",
+   "for him"
+  ],
+  "extra": null,
+  "ex": "Don't you think, дальше прямой порядок слов: it's too small for him."
+ },
+ {
+  "id": "W-BAS-B-214",
+  "level": "B",
+  "focus": "Would you rather",
+  "a": "We can walk or take a taxi.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "which",
+   "would",
+   "you",
+   "rather",
+   "do"
+  ],
+  "extra": null,
+  "ex": "Would rather + начальная форма: which would you rather do."
+ },
+ {
+  "id": "W-BAS-B-215",
+  "level": "B",
+  "focus": "Look forward to doing",
+  "a": "My exchange semester starts in January.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "are",
+   "you",
+   "looking forward",
+   "to",
+   "living",
+   "abroad"
+  ],
+  "extra": "live",
+  "ex": "Look forward to + форма на -ing: to living. Live здесь не подходит."
+ },
+ {
+  "id": "W-BAS-B-216",
+  "level": "B",
+  "focus": "Have time to do",
+  "a": "The dress rehearsal starts at four.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "will",
+   "we",
+   "have",
+   "enough time",
+   "to change",
+   "our clothes"
+  ],
+  "extra": null,
+  "ex": "Will + подлежащее + have enough time + инфинитив."
+ },
+ {
+  "id": "W-BAS-B-217",
+  "level": "B",
+  "focus": "Be able to в вопросе",
+  "a": "My ankle feels much better today.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "will",
+   "you",
+   "be able",
+   "to play",
+   "in",
+   "the final"
+  ],
+  "extra": "can",
+  "ex": "Will you be able to play: can после will невозможно."
+ },
+ {
+  "id": "W-BAS-B-218",
+  "level": "B",
+  "focus": "What … for",
+  "a": "I bought a huge glass jar at the market.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "are",
+   "you",
+   "going",
+   "to use",
+   "it for"
+  ],
+  "extra": null,
+  "ex": "Предлог for стоит в конце вопроса: what … it for — «для чего»."
+ },
+ {
+  "id": "W-BAS-B-219",
+  "level": "B",
+  "focus": "Present Perfect с already",
+  "a": "There's a reading list on the course website.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "have",
+   "you",
+   "already bought",
+   "any of",
+   "the books"
+  ],
+  "extra": null,
+  "ex": "Already стоит между подлежащим и третьей формой: have you already bought."
+ },
+ {
+  "id": "W-BAS-B-220",
+  "level": "B",
+  "focus": "Ask somebody to do",
+  "a": "The technicians were in the building this morning.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "anybody",
+   "ask",
+   "them",
+   "to look at",
+   "the projector"
+  ],
+  "extra": null,
+  "ex": "Ask somebody + инфинитив: ask them to look at the projector."
+ },
+ {
+  "id": "W-BAS-B-221",
+  "level": "B",
+  "focus": "Why don't we",
+  "a": "It's too noisy to study in here.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "why",
+   "don't",
+   "we",
+   "look for",
+   "a quieter",
+   "place"
+  ],
+  "extra": "quiet",
+  "ex": "Предложение: why don't we + начальная форма. Перед place с артиклем стоит сравнительная степень a quieter."
+ },
+ {
+  "id": "W-BAS-B-222",
+  "level": "B",
+  "focus": "Who … with",
+  "a": "I'm going to a jazz concert on Friday.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "who",
+   "are",
+   "you",
+   "going there",
+   "with"
+  ],
+  "extra": null,
+  "ex": "Предлог with стоит в конце вопроса: who are you going there with."
+ },
+ {
+  "id": "W-BAS-B-223",
+  "level": "B",
+  "focus": "Косвенный вопрос с who",
+  "a": "The painting in the lobby is beautiful.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "anyone",
+   "know",
+   "who",
+   "painted",
+   "it"
+  ],
+  "extra": null,
+  "ex": "Does anyone know, дальше who — подлежащее: who painted it, без did."
+ },
+ {
+  "id": "W-BAS-B-224",
+  "level": "B",
+  "focus": "Stop doing",
+  "a": "Our neighbor plays the drums every evening.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "so late?"
+  ],
+  "slots": [
+   "could",
+   "you",
+   "ask",
+   "him",
+   "to stop",
+   "playing"
+  ],
+  "extra": "to play",
+  "ex": "Stop + форма на -ing — «перестать делать»: stop playing."
+ },
+ {
+  "id": "W-BAS-B-225",
+  "level": "B",
+  "focus": "Seem to do",
+  "a": "I talked to the new coach yesterday.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "he",
+   "seem",
+   "to know",
+   "what",
+   "he's doing"
+  ],
+  "extra": null,
+  "ex": "Seem + инфинитив: does he seem to know. Дальше прямой порядок слов: what he's doing."
+ },
+ {
+  "id": "W-BAS-B-226",
+  "level": "B",
+  "focus": "Prefer doing to doing",
+  "a": "The train is slower but cheaper.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "prefer",
+   "traveling",
+   "by",
+   "train"
+  ],
+  "extra": null,
+  "ex": "Prefer + форма на -ing: prefer traveling by train."
+ },
+ {
+  "id": "W-BAS-B-227",
+  "level": "B",
+  "focus": "Prepositional question",
+  "a": "I got a letter from the housing office.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "was",
+   "it",
+   "about this time"
+  ],
+  "extra": null,
+  "ex": "Предлог about стоит в конце: what was it about."
+ },
+ {
+  "id": "W-BAS-B-228",
+  "level": "B",
+  "focus": "Will have to",
+  "a": "The road to the beach is closed.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "will",
+   "we",
+   "have",
+   "to take",
+   "a different",
+   "route"
+  ],
+  "extra": "must",
+  "ex": "Will + have to: will we have to take. Must после will не употребляется."
+ },
+ {
+  "id": "W-BAS-B-229",
+  "level": "B",
+  "focus": "Encourage somebody to do",
+  "a": "My chemistry teacher was amazing.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "she",
+   "encourage",
+   "you",
+   "to become",
+   "a scientist"
+  ],
+  "extra": null,
+  "ex": "Encourage somebody + инфинитив: encourage you to become."
+ },
+ {
+  "id": "W-BAS-B-230",
+  "level": "B",
+  "focus": "What time … supposed to",
+  "a": "The guests are still not here.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what time",
+   "were",
+   "they",
+   "supposed",
+   "to arrive"
+  ],
+  "extra": null,
+  "ex": "Be supposed to do в прошлом: were they supposed to arrive."
+ },
+ {
+  "id": "W-BAS-B-231",
+  "level": "B",
+  "focus": "Косвенный вопрос с how much",
+  "a": "I'm thinking of buying that guitar.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "have",
+   "you",
+   "asked",
+   "how much",
+   "it",
+   "costs"
+  ],
+  "extra": "does",
+  "ex": "После asked — прямой порядок слов: how much it costs, без does."
+ },
+ {
+  "id": "W-BAS-B-232",
+  "level": "B",
+  "focus": "As soon as",
+  "a": "My plane takes off at six tomorrow.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "can",
+   "you",
+   "call",
+   "me",
+   "as soon as",
+   "you land"
+  ],
+  "extra": null,
+  "ex": "As soon as + Present Simple о будущем: as soon as you land."
+ },
+ {
+  "id": "W-BAS-B-233",
+  "level": "B",
+  "focus": "Be ready to do",
+  "a": "The taxi is waiting outside.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "is",
+   "everybody",
+   "ready",
+   "to leave",
+   "for",
+   "the station"
+  ],
+  "extra": null,
+  "ex": "Everybody требует is. Ready + инфинитив: ready to leave for the station."
+ },
+ {
+  "id": "W-BAS-B-234",
+  "level": "B",
+  "focus": "Feel like doing",
+  "a": "We've been working since breakfast.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "feel",
+   "like",
+   "taking",
+   "a short break"
+  ],
+  "extra": "to take",
+  "ex": "Feel like + форма на -ing: like taking. Инфинитив здесь не подходит."
+ },
+ {
+  "id": "W-BAS-B-235",
+  "level": "B",
+  "focus": "Be used to",
+  "a": "I started working night shifts last month.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "now?"
+  ],
+  "slots": [
+   "are",
+   "you",
+   "used",
+   "to",
+   "sleeping",
+   "during the day"
+  ],
+  "extra": null,
+  "ex": "Be used to + форма на -ing: to sleeping."
+ },
+ {
+  "id": "W-BAS-B-236",
+  "level": "B",
+  "focus": "Косвенный вопрос с what time",
+  "a": "The box office was closed when I got there.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "the sign",
+   "say",
+   "what time",
+   "it",
+   "opens"
+  ],
+  "extra": null,
+  "ex": "Did the sign say, дальше прямой порядок слов: what time it opens."
+ },
+ {
+  "id": "W-BAS-B-237",
+  "level": "B",
+  "focus": "Mean to do",
+  "a": "I've spilled coffee on the application form.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "should",
+   "I",
+   "print",
+   "another",
+   "copy",
+   "for you"
+  ],
+  "extra": null,
+  "ex": "Should + подлежащее + начальная форма: should I print another copy."
+ },
+ {
+  "id": "W-BAS-B-238",
+  "level": "B",
+  "focus": "Past Continuous",
+  "a": "I heard the phone ring, but I didn't answer it.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "were",
+   "you",
+   "already asleep",
+   "when",
+   "I",
+   "called"
+  ],
+  "extra": null,
+  "ex": "Were you asleep when + Past Simple: were you already asleep when I called."
+ },
+ {
+  "id": "W-BAS-B-239",
+  "level": "B",
+  "focus": "Spend time doing",
+  "a": "My brother finished his model ship.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how much",
+   "time",
+   "did",
+   "he",
+   "spend",
+   "building it"
+  ],
+  "extra": "to build",
+  "ex": "Spend time + форма на -ing: building it. To build после spend time не подходит."
+ },
+ {
+  "id": "W-BAS-B-240",
+  "level": "B",
+  "focus": "Have trouble doing",
+  "a": "The instructions are only in German.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "you",
+   "have",
+   "trouble",
+   "putting",
+   "it together"
+  ],
+  "extra": null,
+  "ex": "Have trouble + форма на -ing: trouble putting it together."
+ },
+ {
+  "id": "W-BAS-B-241",
+  "level": "B",
+  "focus": "Instead of doing",
+  "a": "The elevator takes forever in the morning.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "why",
+   "don't",
+   "you",
+   "use",
+   "the stairs instead"
+  ],
+  "extra": null,
+  "ex": "Why don't you + начальная форма; instead в конце — «вместо этого»."
+ },
+ {
+  "id": "W-BAS-B-242",
+  "level": "B",
+  "focus": "Know how to",
+  "a": "The hikers are planning to cook outdoors.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "any of them",
+   "know",
+   "how",
+   "to light",
+   "a fire"
+  ],
+  "extra": "does",
+  "ex": "Any of them — множественное число: do any of them know. How + инфинитив."
+ },
+ {
+  "id": "W-BAS-B-243",
+  "level": "B",
+  "focus": "Expect somebody to do",
+  "a": "The director is flying in tonight.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "at the airport?"
+  ],
+  "slots": [
+   "does",
+   "she",
+   "expect",
+   "us",
+   "to wait",
+   "for her"
+  ],
+  "extra": "we",
+  "ex": "Expect somebody + инфинитив: expect us to wait. Нужна форма us, а не we."
+ },
+ {
+  "id": "W-BAS-C-197",
+  "level": "C",
+  "focus": "Косвенный вопрос после wonder",
+  "a": "The results still haven't been published.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "don't",
+   "you",
+   "wonder",
+   "why",
+   "it's",
+   "taking",
+   "so long"
+  ],
+  "extra": null,
+  "ex": "Don't you wonder, дальше прямой порядок слов: why it's taking so long."
+ },
+ {
+  "id": "W-BAS-C-198",
+  "level": "C",
+  "focus": "Did you happen to",
+  "a": "The professor mentioned an interesting article.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "you",
+   "happen",
+   "to write down",
+   "what",
+   "it",
+   "was called"
+  ],
+  "extra": null,
+  "ex": "Happen to do — «случайно сделать». Дальше прямой порядок слов: what it was called."
+ },
+ {
+  "id": "W-BAS-C-199",
+  "level": "C",
+  "focus": "Have something done",
+  "a": "The strap on my watch is broken.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "where",
+   "can",
+   "you",
+   "have it",
+   "replaced"
+  ],
+  "extra": "replace",
+  "ex": "Have something done — «чтобы кто-то сделал»: have it replaced."
+ },
+ {
+  "id": "W-BAS-C-200",
+  "level": "C",
+  "focus": "Would it have been",
+  "a": "We arrived just as the gates were closing.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "the earlier train?"
+  ],
+  "slots": [
+   "would",
+   "it",
+   "have",
+   "been",
+   "better",
+   "to take"
+  ],
+  "extra": null,
+  "ex": "Would it have been better + инфинитив: оценка несбывшегося варианта в прошлом."
+ },
+ {
+  "id": "W-BAS-C-201",
+  "level": "C",
+  "focus": "What if",
+  "a": "The outdoor concert is on Saturday.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "will",
+   "they",
+   "do",
+   "if",
+   "it",
+   "rains"
+  ],
+  "extra": "will rain",
+  "ex": "После if о будущем — Present Simple: if it rains, а не will rain."
+ },
+ {
+  "id": "W-BAS-C-202",
+  "level": "C",
+  "focus": "Second Conditional в вопросе",
+  "a": "I've been offered a job in another city.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "higher?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "accept",
+   "it",
+   "if",
+   "the salary",
+   "were"
+  ],
+  "extra": null,
+  "ex": "Нереальное условие: would you accept it if the salary were higher."
+ },
+ {
+  "id": "W-BAS-C-203",
+  "level": "C",
+  "focus": "Third Conditional в вопросе",
+  "a": "I had no idea the shop was closing down.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "have",
+   "gone",
+   "there",
+   "if",
+   "you'd known"
+  ],
+  "extra": null,
+  "ex": "Условие о прошлом: would you have gone, if you'd (had) known."
+ },
+ {
+  "id": "W-BAS-C-204",
+  "level": "C",
+  "focus": "By the time",
+  "a": "The movie starts at eight, and I finish work at half past seven.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "will",
+   "you",
+   "have",
+   "eaten",
+   "by the time",
+   "we meet"
+  ],
+  "extra": null,
+  "ex": "Future Perfect: will you have eaten к моменту в будущем. После by the time — Present Simple."
+ },
+ {
+  "id": "W-BAS-C-205",
+  "level": "C",
+  "focus": "Косвенный вопрос с whether",
+  "a": "The guest list keeps getting longer.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "has",
+   "anybody",
+   "checked",
+   "whether",
+   "the hall",
+   "is",
+   "big enough"
+  ],
+  "extra": null,
+  "ex": "Has anybody checked, дальше whether и прямой порядок слов: the hall is big enough."
+ },
+ {
+  "id": "W-BAS-C-206",
+  "level": "C",
+  "focus": "The reason why",
+  "a": "The orchestra has changed its program.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "they",
+   "give",
+   "any reason",
+   "for",
+   "making",
+   "the change"
+  ],
+  "extra": "make",
+  "ex": "После предлога for — форма на -ing: for making the change."
+ },
+ {
+  "id": "W-BAS-C-207",
+  "level": "C",
+  "focus": "Not … until",
+  "a": "The dining hall is closed for repairs.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "spring?"
+  ],
+  "slots": [
+   "does",
+   "that",
+   "mean",
+   "we",
+   "can't",
+   "eat there",
+   "until"
+  ],
+  "extra": null,
+  "ex": "Does that mean, дальше прямой порядок слов: we can't eat there until spring."
+ },
+ {
+  "id": "W-BAS-C-208",
+  "level": "C",
+  "focus": "Be the first to do",
+  "a": "The marathon had over a thousand runners.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "who",
+   "was",
+   "the first",
+   "to cross",
+   "the finish",
+   "line"
+  ],
+  "extra": null,
+  "ex": "The first + инфинитив: the first to cross — «кто пересёк первым»."
+ },
+ {
+  "id": "W-BAS-C-209",
+  "level": "C",
+  "focus": "Косвенный вопрос после tell",
+  "a": "I've already read the final chapter.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "could",
+   "you",
+   "tell",
+   "me",
+   "how",
+   "it",
+   "ends"
+  ],
+  "extra": "does",
+  "ex": "После tell me — прямой порядок слов: how it ends, без does."
+ },
+ {
+  "id": "W-BAS-C-210",
+  "level": "C",
+  "focus": "How come",
+  "a": "I thought the exhibition was free.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how come",
+   "they're",
+   "charging",
+   "us",
+   "for",
+   "the tickets"
+  ],
+  "extra": "are they",
+  "ex": "После how come — прямой порядок слов: they're charging."
+ },
+ {
+  "id": "W-BAS-C-211",
+  "level": "C",
+  "focus": "Be made to do",
+  "a": "The cadets get up at five every morning.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "are",
+   "they",
+   "made",
+   "to run",
+   "before",
+   "breakfast"
+  ],
+  "extra": null,
+  "ex": "Пассив от make: be made + инфинитив с to — «их заставляют бегать»."
+ },
+ {
+  "id": "W-BAS-C-212",
+  "level": "C",
+  "focus": "Regret doing",
+  "a": "My uncle sold his farm last year.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "he",
+   "ever",
+   "regret",
+   "having",
+   "sold",
+   "it"
+  ],
+  "extra": "to have",
+  "ex": "Regret + форма на -ing: regret having sold it. Инфинитив здесь меняет смысл и не подходит."
+ },
+ {
+  "id": "W-BAS-C-213",
+  "level": "C",
+  "focus": "It takes somebody",
+  "a": "Your garden looks completely different.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "into this shape?"
+  ],
+  "slots": [
+   "how much",
+   "work",
+   "did",
+   "it",
+   "take",
+   "to get it"
+  ],
+  "extra": null,
+  "ex": "It takes + время или усилия + инфинитив: how much work did it take to get."
+ },
+ {
+  "id": "W-BAS-C-214",
+  "level": "C",
+  "focus": "Would you mind if",
+  "a": "The window seat has the best light.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "there?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "mind",
+   "if",
+   "I",
+   "moved",
+   "my easel"
+  ],
+  "extra": null,
+  "ex": "Would you mind if + Past Simple: вежливая просьба о разрешении."
+ },
+ {
+  "id": "W-BAS-C-215",
+  "level": "C",
+  "focus": "Whom … recommended",
+  "a": "I need a good dentist near campus.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "is",
+   "there",
+   "anyone",
+   "you",
+   "would",
+   "recommend"
+  ],
+  "extra": null,
+  "ex": "Is there anyone (that) you would recommend: относительное местоимение опущено."
+ },
+ {
+  "id": "W-BAS-C-216",
+  "level": "C",
+  "focus": "Wish в вопросе",
+  "a": "You looked bored during the whole ceremony.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "wish",
+   "you'd",
+   "stayed",
+   "home"
+  ],
+  "extra": "you've",
+  "ex": "Сожаление о прошлом: wish + Past Perfect (you'd = you had stayed). You've после wish не подходит."
+ },
+ {
+  "id": "W-BAS-C-217",
+  "level": "C",
+  "focus": "Can't have done",
+  "a": "Somebody turned off the alarm before midnight.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "could",
+   "it",
+   "have",
+   "been",
+   "the night",
+   "guard"
+  ],
+  "extra": null,
+  "ex": "Предположение о прошлом: could it have been — «мог ли это быть»."
+ },
+ {
+  "id": "W-BAS-C-218",
+  "level": "C",
+  "focus": "In case",
+  "a": "The forecast says it will be sunny.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "shouldn't",
+   "we",
+   "take",
+   "a tent",
+   "in case",
+   "it's",
+   "wrong"
+  ],
+  "extra": null,
+  "ex": "Shouldn't we take; in case + настоящее время — «на случай, если»."
+ },
+ {
+  "id": "W-BAS-C-219",
+  "level": "C",
+  "focus": "Предлог + who",
+  "a": "The scholarship is given to two students a year.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "get it?"
+  ],
+  "slots": [
+   "do",
+   "you",
+   "know",
+   "who",
+   "decides",
+   "which students"
+  ],
+  "extra": null,
+  "ex": "Do you know, дальше who — подлежащее: who decides which students get it."
+ },
+ {
+  "id": "W-BAS-C-220",
+  "level": "C",
+  "focus": "Be likely to",
+  "a": "Two of our players are injured.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "are",
+   "we",
+   "still likely",
+   "to win",
+   "the tournament"
+  ],
+  "extra": null,
+  "ex": "Be likely + инфинитив: are we still likely to win."
+ },
+ {
+  "id": "W-BAS-C-221",
+  "level": "C",
+  "focus": "What makes you think",
+  "a": "I'm sure the package has been lost.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "makes",
+   "you",
+   "think",
+   "it",
+   "won't",
+   "arrive"
+  ],
+  "extra": null,
+  "ex": "What makes you think, дальше прямой порядок слов: it won't arrive."
+ },
+ {
+  "id": "W-BAS-C-222",
+  "level": "C",
+  "focus": "Object to doing",
+  "a": "The committee wants to hold meetings on Sundays.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "will",
+   "anybody",
+   "object",
+   "to",
+   "working",
+   "on",
+   "weekends"
+  ],
+  "extra": null,
+  "ex": "Object to + форма на -ing: to working on weekends."
+ },
+ {
+  "id": "W-BAS-C-223",
+  "level": "C",
+  "focus": "Косвенный вопрос после say",
+  "a": "The architect called this morning.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "she",
+   "say",
+   "when",
+   "the plans",
+   "would",
+   "be ready"
+  ],
+  "extra": null,
+  "ex": "Did she say, дальше прямой порядок слов: when the plans would be ready."
+ },
+ {
+  "id": "W-BAS-C-224",
+  "level": "C",
+  "focus": "Not only",
+  "a": "The bridge was finished a year early.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how",
+   "did",
+   "they",
+   "manage",
+   "to build",
+   "it",
+   "so quickly"
+  ],
+  "extra": "building",
+  "ex": "Manage + инфинитив: manage to build. Building после manage невозможно."
+ },
+ {
+  "id": "W-BAS-C-225",
+  "level": "C",
+  "focus": "Must … mean",
+  "a": "There's a light on in the archive.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "doesn't",
+   "that",
+   "mean",
+   "somebody",
+   "is",
+   "working",
+   "late"
+  ],
+  "extra": null,
+  "ex": "Doesn't that mean, дальше прямой порядок слов: somebody is working late."
+ },
+ {
+  "id": "W-BAS-C-226",
+  "level": "C",
+  "focus": "Have been known",
+  "a": "The comet will be visible all week.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how often",
+   "can",
+   "it",
+   "be",
+   "seen",
+   "from",
+   "Earth"
+  ],
+  "extra": null,
+  "ex": "Пассив с модальным: can it be seen from Earth."
+ },
+ {
+  "id": "W-BAS-C-227",
+  "level": "C",
+  "focus": "Prevent somebody from doing",
+  "a": "The river floods the village almost every spring.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "can't",
+   "anything",
+   "be",
+   "done",
+   "to prevent",
+   "it"
+  ],
+  "extra": "do",
+  "ex": "Пассив с модальным: can't anything be done. Do после be невозможно."
+ },
+ {
+  "id": "W-BAS-C-228",
+  "level": "C",
+  "focus": "As if",
+  "a": "The manager keeps checking his watch.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "he",
+   "look",
+   "as if",
+   "he wants",
+   "to leave"
+  ],
+  "extra": null,
+  "ex": "As if + подлежащее и сказуемое: as if he wants to leave."
+ },
+ {
+  "id": "W-BAS-C-229",
+  "level": "C",
+  "focus": "What happens if",
+  "a": "The committee votes on our plan in March.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "what",
+   "happens",
+   "if",
+   "they",
+   "don't",
+   "approve",
+   "it"
+  ],
+  "extra": "won't",
+  "ex": "После if о будущем — настоящее время: if they don't approve it, а не won't."
+ },
+ {
+  "id": "W-BAS-C-230",
+  "level": "C",
+  "focus": "To whom",
+  "a": "Nobody has signed this letter.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "who",
+   "do",
+   "you",
+   "think",
+   "might",
+   "have written",
+   "it"
+  ],
+  "extra": null,
+  "ex": "Do you think вставлено в вопрос к подлежащему: who (do you think) might have written it."
+ },
+ {
+  "id": "W-BAS-C-231",
+  "level": "C",
+  "focus": "Used to living",
+  "a": "She moved here from a tiny village.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "people?"
+  ],
+  "slots": [
+   "is",
+   "she",
+   "used",
+   "to",
+   "living",
+   "among",
+   "so many"
+  ],
+  "extra": "live",
+  "ex": "Be used to + форма на -ing: used to living. Live здесь не подходит."
+ },
+ {
+  "id": "W-BAS-C-232",
+  "level": "C",
+  "focus": "It's time",
+  "a": "These hiking boots are full of holes.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "isn't",
+   "it",
+   "time",
+   "you",
+   "bought",
+   "a new",
+   "pair"
+  ],
+  "extra": "buy",
+  "ex": "It's time you + Past Simple: you bought. Buy после you здесь не подходит."
+ },
+ {
+  "id": "W-BAS-C-233",
+  "level": "C",
+  "focus": "Rather … did",
+  "a": "The baby is finally asleep.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "later?"
+  ],
+  "slots": [
+   "would",
+   "you",
+   "rather",
+   "I",
+   "called you",
+   "back"
+  ],
+  "extra": null,
+  "ex": "Would rather + другое подлежащее + Past Simple: would you rather I called."
+ },
+ {
+  "id": "W-BAS-C-234",
+  "level": "C",
+  "focus": "No matter",
+  "a": "My research partner has just quit.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "is",
+   "there",
+   "enough time",
+   "to find",
+   "somebody",
+   "to replace",
+   "her"
+  ],
+  "extra": null,
+  "ex": "Enough time + инфинитив: to find somebody to replace her."
+ },
+ {
+  "id": "W-BAS-C-235",
+  "level": "C",
+  "focus": "Whether … or",
+  "a": "The rules for the contest are confusing.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "it",
+   "matter",
+   "whether",
+   "we",
+   "work",
+   "alone"
+  ],
+  "extra": null,
+  "ex": "Does it matter, дальше whether и прямой порядок слов: we work alone."
+ },
+ {
+  "id": "W-BAS-C-236",
+  "level": "C",
+  "focus": "Allow doing",
+  "a": "The archive has some rare maps.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "are",
+   "visitors",
+   "allowed",
+   "to",
+   "take",
+   "photographs",
+   "of them"
+  ],
+  "extra": "taking",
+  "ex": "Be allowed + инфинитив: allowed to take. Taking здесь не подходит."
+ },
+ {
+  "id": "W-BAS-C-237",
+  "level": "C",
+  "focus": "Подлежащее-герундий",
+  "a": "I ride my bike to work every day.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "doesn't",
+   "cycling",
+   "in",
+   "heavy traffic",
+   "make",
+   "you",
+   "nervous"
+  ],
+  "extra": null,
+  "ex": "Cycling in heavy traffic — подлежащее: doesn't … make you nervous."
+ },
+ {
+  "id": "W-BAS-C-238",
+  "level": "C",
+  "focus": "Be about to",
+  "a": "The lights in the theater are going down.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "early?"
+  ],
+  "slots": [
+   "is",
+   "the performance",
+   "about",
+   "to begin",
+   "or",
+   "are",
+   "we"
+  ],
+  "extra": null,
+  "ex": "Be about to do — «вот-вот начаться». Вторая часть тоже вопрос: or are we early."
+ },
+ {
+  "id": "W-BAS-C-239",
+  "level": "C",
+  "focus": "Which of",
+  "a": "I've read all three of her novels.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "which",
+   "of them",
+   "would",
+   "you",
+   "recommend",
+   "to",
+   "a beginner"
+  ],
+  "extra": null,
+  "ex": "Which of them + would + подлежащее + начальная форма. Recommend something to somebody."
+ },
+ {
+  "id": "W-BAS-C-240",
+  "level": "C",
+  "focus": "Keep somebody waiting",
+  "a": "The clinic is always full on Mondays.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how long",
+   "do",
+   "they",
+   "usually keep",
+   "patients",
+   "waiting"
+  ],
+  "extra": "to wait",
+  "ex": "Keep somebody doing: keep patients waiting. Инфинитив здесь невозможен."
+ },
+ {
+  "id": "W-BAS-C-241",
+  "level": "C",
+  "focus": "Косвенный вопрос после idea",
+  "a": "The statue disappeared during the night.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "do",
+   "the police",
+   "have",
+   "any idea",
+   "who",
+   "took",
+   "it"
+  ],
+  "extra": "does",
+  "ex": "The police — множественное число: do the police have. Дальше who took it, без did."
+ },
+ {
+  "id": "W-BAS-C-242",
+  "level": "C",
+  "focus": "Need doing",
+  "a": "The boat hasn't been used since last summer.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "does",
+   "the engine",
+   "need",
+   "to",
+   "be",
+   "checked"
+  ],
+  "extra": null,
+  "ex": "Need to be done — пассивный инфинитив: need to be checked."
+ },
+ {
+  "id": "W-BAS-C-243",
+  "level": "C",
+  "focus": "Far from",
+  "a": "The new stadium cost twice as much as planned.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "who",
+   "is",
+   "going",
+   "to",
+   "pay for",
+   "the extra",
+   "expenses"
+  ],
+  "extra": null,
+  "ex": "Who — подлежащее: who is going to pay for the extra expenses."
+ },
+ {
+  "id": "W-BAS-C-244",
+  "level": "C",
+  "focus": "Turn out",
+  "a": "I was worried about the surprise party.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how",
+   "did",
+   "everything",
+   "turn out",
+   "in",
+   "the end"
+  ],
+  "extra": "turned",
+  "ex": "Did + подлежащее + начальная форма: did everything turn out — «чем всё кончилось»."
+ },
+ {
+  "id": "W-BAS-C-245",
+  "level": "C",
+  "focus": "Succeed in doing",
+  "a": "They tried to raise the old ship from the seabed.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "did",
+   "they",
+   "succeed",
+   "in",
+   "bringing",
+   "it",
+   "up"
+  ],
+  "extra": "to bring",
+  "ex": "Succeed in + форма на -ing: in bringing it up."
+ },
+ {
+  "id": "W-BAS-C-246",
+  "level": "C",
+  "focus": "Without doing",
+  "a": "The door was locked from the inside.",
+  "parts": [
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   "?"
+  ],
+  "slots": [
+   "how",
+   "did",
+   "the cat",
+   "get out",
+   "without",
+   "being",
+   "noticed"
+  ],
+  "extra": "been",
+  "ex": "Without + форма на -ing: without being noticed. Been без have не употребляется."
  }
 ]
