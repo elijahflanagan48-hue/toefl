@@ -36,6 +36,7 @@ function persist() {
       screens: P.screens.map(s => ({ kind: s.kind, id: s.it.id, i: s.i })) }
   });
 }
+const persistMock = () => { if (P?.mock && P.screens.length && !P.results) mockflow.savePart(P.mock.part, { at: P.at, ans: P.ans, played: P.played, left: P.left, from: audio ? { id: P.screens[P.at]?.it.id, t: Math.max(P.from?.t || 0, audio.currentTime || 0) } : P.from }, P.tickAt); };
 function restore(sn) {
   const byId = Object.fromEntries(sn.items.map(it => [it.id, it]));
   const screens = sn.screens.map(d => { const it = byId[d.id]; return d.kind === 'q' ? { kind: 'q', it, q: { ...it.body.qs[d.i], type: (it.qtypes || [])[d.i] || 'Question' }, i: d.i } : { kind: 'a', it }; });
@@ -93,7 +94,9 @@ function playOnce(s, auto) {
   const a = audio = new Audio(url);
   P.playing = true; render();
   a.ontimeupdate = () => { const b = document.querySelector('.ls-prog i'); if (b && a.duration) b.style.width = (a.currentTime / a.duration * 100) + '%'; };
-  a.onended = () => { P.played[s.it.id] = true; P.playing = false; audio = null; go(P.at + 1); };
+  const from = P.from?.id === s.it.id ? P.from.t : 0; // after a reload the recording goes on from the same second
+  if (from > 0.5) { const seek = () => { try { if (Math.abs(a.currentTime - from) > 1) a.currentTime = from; } catch (e) {} }; seek(); a.addEventListener?.('loadedmetadata', seek, { once: true }); }
+  a.onended = () => { P.from = null; P.played[s.it.id] = true; P.playing = false; audio = null; go(P.at + 1); };
   a.onerror = () => { P.playing = false; P.audioErr = true; audio = null; render(); };
   a.play().catch(e => { P.playing = false; P.audioErr = !auto && e?.name !== 'NotAllowedError'; audio = null; render(); }); // blocked autoplay → plain «Слушать» button instead of an error
 }
@@ -246,7 +249,10 @@ async function finish() {
       await src.practiceFinish(P.attemptId, []);
       P.results = P.log;
     }
-  } catch (e) { toast('Не сохранилось: ' + e.message); P.results = P.log; }
+  } catch (e) {
+    if (P?.mock) { persistMock(); P.busy = false; P.locked = true; mockflow.retryCard(mockflow.NOT_SENT, finish); return; }
+    toast('Не сохранилось: ' + e.message); P.results = P.log;
+  }
   try { P.fc = await src.forecastNow(); } catch (e) { P.fc = null; }
   P.busy = false;
   render(); window.scrollTo(0, 0);
@@ -258,6 +264,7 @@ function tick() {
   if (!P || P.results || P.busy) return;
   const s = P.screens[P.at], dt = P.sw();
   if (!s) return;
+  P.tickAt = Date.now(); persistMock();
   if (P.mode !== 'timed') {
     if (!learnTimerOn() || !isQ(s) || checked(s)) return;
     const a = document.querySelector('.ls-audio'); // starts after the recording has been heard and waits while it is replayed
@@ -293,6 +300,7 @@ async function start(task, mode, qtype, exclude = [], bank, snap = null) {
   const fl = task === 'mock' ? activeFlow() : null;
   const mock = fl ? { mock: fl.mock, part: new URLSearchParams(location.hash.split('?')[1] || '').get('part'), attempt: fl.attempt } : null;
   if (task === 'mock') mode = 'timed';
+  const saved = mock ? mockflow.takePart(mock.part) : null;
   const title = mock ? 'Listening · Module ' + (mock.part === 'L:M1' ? 1 : 2) : task === 'types' ? qtype : TASK[task].name;
   if (snap && snap.task === task && snap.mode === mode && !mock) { restore(snap); P.sw = stopwatch(); timer = setInterval(tick, 1000); render(); return; }
   P = { task, mode, qtype, bank, mock, title, section: 'L', items: [], screens: [], at: 0, ans: {}, fb: {}, log: [], results: null, busy: false, played: {}, playing: false, left: 0 };
@@ -305,11 +313,18 @@ async function start(task, mode, qtype, exclude = [], bank, snap = null) {
       const a = mock ? { id: mock.attempt } : await src.practiceStart({ mode: mode === 'mistakes' ? 'mistakes' : mode, section: 'L', task: task === 'types' || task === 'mistakes' ? null : task });
       P.attemptId = a.id;
       if (mode === 'timed') P.left = mock ? (MODULE_SEC[mock.part] || 1080) : screens.filter(isQ).reduce((t, x) => t + secFor(x), 0);
-      P.sw = stopwatch(); timer = setInterval(tick, 1000);
+      if (saved) { P.left = saved.left; P.at = Math.min(saved.at, screens.length - 1); P.ans = saved.ans; P.played = saved.played || {}; P.from = saved.from || null; }
+      P.tickAt = Date.now(); P.sw = stopwatch(); timer = setInterval(tick, 1000);
+      persistMock();
     }
-  } catch (e) { toast(e.message); }
+  } catch (e) {
+    if (!P) return; // left the page while it was loading
+    if (mock) { mockflow.retryCard(mockflow.NOT_LOADED, () => start(task, mode, qtype, exclude, bank)); return; }
+    toast(e.message);
+  }
+  if (saved && P.left <= 0) { toast('Время вышло'); finish(); return; }
   render();
-  const f = P?.screens[0];
+  const f = P?.screens[P.at];
   if (f && P.mode === 'timed' && !isQ(f)) playOnce(f, true);
 }
 
@@ -319,10 +334,10 @@ export default function listen(params) {
   const mode = task === 'mistakes' ? 'mistakes' : ['learn', 'timed', 'mistakes'].includes(qs.get('mode')) ? qs.get('mode') : 'learn';
   return {
     exam: true, title: TASK[task].name,
-    mount() { start(task, mode, qs.get('type'), [], qs.get('bank') === 'test' ? 'test' : undefined, takeRun('listen')); offLeave = onLeave(persist); window.addEventListener('nt-learn-timer', onLearnTimer); },
+    mount() { start(task, mode, qs.get('type'), [], qs.get('bank') === 'test' ? 'test' : undefined, takeRun('listen')); offLeave = onLeave(() => { persist(); persistMock(); }); window.addEventListener('nt-learn-timer', onLearnTimer); },
     unmount() { offLeave?.(); window.removeEventListener('nt-learn-timer', onLearnTimer); clearInterval(timer); stopAudio(); P = null; },
     keys(e) {
-      if (!P || P.results || document.querySelector('.scrim')) return;
+      if (!P || P.results || P.locked || document.querySelector('.scrim')) return;
       const s = P.screens[P.at];
       if (!s || e.target.closest?.('input,textarea,audio')) return;
       if (/^[1-4]$/.test(e.key) && isQ(s) && !checked(s)) { P.ans[qid(s.it, s.i)] = +e.key - 1; render(); }

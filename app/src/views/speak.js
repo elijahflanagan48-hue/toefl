@@ -27,6 +27,19 @@ async function load(exclude) {
   return r.items[0] || null;
 }
 
+/* Mock: what has been answered survives a page reload. A sentence that was only being played is asked again, and so is an answer that had not reached
+   the server; an answer interrupted while it was being recorded counts as given (one attempt, as in the exam). */
+const settled = p => !!p && p.up === 'ok';
+const persistMock = () => { if (S?.item && activeFlow()) mockflow.savePart('S:' + S.task, { subId: S.subId, parts: lines().map((_, k) => { const p = S.parts[k]; return p ? (p.up === 'ok' ? (p.empty ? 'e' : 'u') : 'x') : k === S.k && S.phase === 'rec' ? 'e' : null; }) }); };
+function restoreMock() {
+  const d = activeFlow() ? mockflow.takePart('S:' + S.task) : null;
+  if (!d) return;
+  S.subId = d.subId || null;
+  S.parts = d.parts.map(x => (x === 'u' ? { up: 'ok' } : x === 'e' ? { empty: true, up: 'ok' } : undefined));
+  if (S.parts.every(settled) && S.parts.every(p => p.empty)) S.parts[S.parts.length - 1] = undefined; // nothing recorded at all: the last one is asked again
+  S.resumed = S.parts.some(settled);
+}
+
 async function start(task, mode) {
   cleanupAll();
   run++;
@@ -35,7 +48,12 @@ async function start(task, mode) {
   try {
     const done = await src.mySpeakingItems().catch(() => []);
     S.item = await load(done);
-  } catch (e) { toast(e.message); }
+  } catch (e) {
+    if (activeFlow()) { mockflow.retryCard(mockflow.NOT_LOADED, () => start(task, mode)); return; }
+    toast(e.message);
+  }
+  if (S.item) restoreMock();
+  if (S.resumed && lines().every((_, k) => settled(S.parts[k]))) { S.phase = 'send'; render(); finish(run); return; } // everything was answered, only the sending was cut off
   S.phase = S.item ? 'mic' : 'empty';
   render();
 }
@@ -69,7 +87,7 @@ function render() {
     <p class="big">${esc(it.body.scenario)}</p>
     <p>${S.task === 'lrp' ? 'Вы услышите 7 предложений. После каждого — короткая пауза и сигнал: повторите предложение так точно, как можете. Каждое предложение звучит один раз.'
       : 'Вам зададут 4 вопроса. После каждого раздастся сигнал, и сразу начнётся запись — 45 секунд. Времени на подготовку нет.'}</p>
-    <div class="spk-btns"><button class="btn pri" data-act="s-start">Начать</button></div>
+    <div class="spk-btns"><button class="btn pri" data-act="s-start">${S.resumed ? `Продолжить с ${S.task === 'lrp' ? 'предложения' : 'вопроса'} ${lines().findIndex((_, k) => !settled(S.parts[k])) + 1}` : 'Начать'}</button></div>
     <p class="spk-hint">Включите звук: задания озвучены диктором.</p></div>`);
   if (ph === 'narr') return show(`<div class="spk-card"><div class="spk-ic say">${ic('volume', 30)}</div><h2>Слушайте</h2><p class="big">${esc(it.body.scenario)}</p></div>`);
   if (ph === 'listen' || ph === 'gap' || ph === 'rec') {
@@ -127,14 +145,15 @@ async function begin() {
   const tok = ++run;
   rec.audioCtx(); // unlock audio inside the user gesture
   rec.preload(Array.from({ length: lines().length + 1 }, (_, k) => clipUrl(k))); // decode every clip of the task up front
-  S.phase = 'narr'; render();
+  S.phase = S.resumed ? 'gap' : 'narr'; if (S.resumed) S.k = Math.max(0, lines().findIndex((_, k) => !settled(S.parts[k]))); render();
   await rec.warmUp(); // right after the mic check iOS is still switching its audio route: the first seconds come out as crackle
   if (!alive(tok)) return;
-  await say(0, S.item.body.scenario, 'int', 0.95);
+  if (!S.resumed) await say(0, S.item.body.scenario, 'int', 0.95);
   if (!alive(tok)) return;
   await wait(600);
   for (let k = 0, n = lines().length; k < n; k++) {
     if (!alive(tok)) return;
+    if (S.resumed && settled(S.parts[k])) continue;
     S.k = k;
     try { await runPart(tok); } catch (e) { if (!alive(tok)) return; S.err = e.message; S.phase = 'mic'; S.micOk = false; render(); return; }
   }
@@ -158,7 +177,7 @@ async function runPart(tok) {
   await rec.beep();
   if (!alive(tok)) return;
   const r = rec.recorder(S.stream);
-  S.phase = 'rec'; S.stop = null; render();
+  S.phase = 'rec'; S.stop = null; render(); persistMock();
   r.start();
   const stopMeter = bindMeter(S.stream);
   const t0 = performance.now();
@@ -177,9 +196,9 @@ async function runPart(tok) {
   const out = await r.stop();
   rec.releaseMic(); S.stream = null;
   if (!alive(tok)) return;
-  if (out.blob.size < 300) { S.parts[k] = { empty: true, up: 'ok' }; return; } // stopped before any sound was captured
+  if (out.blob.size < 300) { S.parts[k] = { empty: true, up: 'ok' }; persistMock(); return; } // stopped before any sound was captured
   S.parts[k] = { ...out, url: URL.createObjectURL(out.blob), up: 'idle' };
-  queueUpload(k);
+  persistMock(); queueUpload(k);
 }
 on('s-stop', () => S?.stop?.());
 
@@ -195,7 +214,7 @@ function queueUpload(k) {
   const s = S; // the session at the time of recording
   s.chain = s.chain.then(async () => {
     const p = s.parts[k]; if (!p || p.up === 'ok') return;
-    try { p.up = 'busy'; const id = await ensureSub(s); await src.uploadAudio(id, k, p.blob, p.ms); p.up = 'ok'; }
+    try { p.up = 'busy'; const id = await ensureSub(s); await src.uploadAudio(id, k, p.blob, p.ms); p.up = 'ok'; if (S === s) persistMock(); }
     catch (e) { p.up = 'err'; p.msg = e.message; }
   });
 }

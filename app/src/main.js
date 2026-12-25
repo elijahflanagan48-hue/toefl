@@ -1,3 +1,4 @@
+import { misplaced } from './lib/mockflow.js';
 import { ic, mark } from './lib/icons.js';
 import { actions, role, closeModal, toast } from './lib/ui.js';
 import { pref, applyTheme } from './lib/store.js';
@@ -131,6 +132,7 @@ async function route() {
     if (isLive() && PUBLIC.has(path)) { location.replace('#/' + home()); return; }
     if (isLive() && pushSynced !== session.token) { pushSynced = session.token; pushSync(); } // this device ↔ the signed-in account
   }
+  const back = misplaced(); if (back) { location.replace(back); return; } // a finished part of a mock cannot be reopened
   if (!path) path = home();
   document.body.dataset.role = navRole();
   const hit = resolve(path);

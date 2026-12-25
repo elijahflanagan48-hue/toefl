@@ -30,6 +30,7 @@ function persist() {
     snap: { task: W.task, mode: W.mode, item: W.item, text: W.text, used: W.used, left: W.left, hideTime: W.hideTime, hideWords: W.hideWords, mock: activeFlow()?.attempt ?? null }
   });
 }
+const persistMock = () => { if (W?.item && !W.done && !W.loading && activeFlow()) mockflow.savePart('W:' + W.task, { text: W.text, left: W.left, used: W.used, hideTime: W.hideTime, hideWords: W.hideWords }, W.tickAt); };
 const draftKey = () => 'wdraft.' + W.item.id;
 
 async function load(task, exclude) {
@@ -47,14 +48,21 @@ async function start(task, mode, snap = null) {
     W.sw = stopwatch(); timer = setInterval(tick, 1000);
     return;
   }
+  const saved = activeFlow() ? mockflow.takePart('W:' + task) : null;
   W = { task, mode, item: null, text: '', left: WRITE_MIN[task] * 60, used: 0, hideTime: false, hideWords: false, done: null, loading: true };
   render();
   try {
     const done = await src.myWritingItems().catch(() => []);
     W.item = await load(task, done);
-  } catch (e) { toast(e.message); }
+  } catch (e) {
+    if (activeFlow()) { mockflow.retryCard(mockflow.NOT_LOADED, () => start(task, mode)); return; }
+    toast(e.message);
+  }
   W.loading = false;
   if (W.item) W.text = pref.get(draftKey(), '') || '';
+  if (saved && W.item) { const { text, left, used, hideTime, hideWords } = saved; Object.assign(W, { text, left, used, hideTime, hideWords }); }
+  if (saved && W.left <= 0) { toast('Время вышло'); submit(true); return; }
+  W.tickAt = Date.now(); persistMock();
   render();
   W.sw = stopwatch(); timer = setInterval(tick, 1000);
 }
@@ -62,10 +70,10 @@ async function start(task, mode, snap = null) {
 function tick() {
   if (!W || W.done || !W.item) return;
   const dt = activeFlow() ? W.sw?.() ?? 1 : 1; // in a mock the clock never stops, even with the phone locked
-  W.used += dt;
+  W.used += dt; W.tickAt = Date.now();
   if (W.used % 5 === 0) persist();
   if (W.mode === 'timed') {
-    W.left -= dt;
+    W.left -= dt; persistMock();
     if (W.left <= 0) { clearInterval(timer); submit(true); return; }
   }
   paintTime();
@@ -152,7 +160,9 @@ async function submit(auto = false) {
     if (activeFlow()) { mockflow.advance(); return; }
     render();
   } catch (e) {
-    W.sending = false; toast(e.message);
+    W.sending = false;
+    if (auto && activeFlow()) { persistMock(); mockflow.retryCard(mockflow.NOT_SENT, () => submit(true)); return; }
+    toast(e.message);
     if (!auto) timer = setInterval(tick, 1000);
   }
 }
@@ -199,7 +209,7 @@ export default function write(params) {
   const mode = qs.get('mode') === 'learn' ? 'learn' : 'timed';
   return {
     exam: true, title: WTASK[task].name,
-    mount() { start(task, mode, takeRun('write')); offLeave = onLeave(persist); window.addEventListener('nt-learn-timer', onLearnTimer); document.addEventListener('input', onInput); },
+    mount() { start(task, mode, takeRun('write')); offLeave = onLeave(() => { persist(); persistMock(); }); window.addEventListener('nt-learn-timer', onLearnTimer); document.addEventListener('input', onInput); },
     unmount() { offLeave?.(); window.removeEventListener('nt-learn-timer', onLearnTimer); clearInterval(timer); document.removeEventListener('input', onInput); W = null; },
     keys(e) { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && W && !W.done) { e.preventDefault(); document.querySelector('[data-act="w-submit"]')?.click(); } }
   };

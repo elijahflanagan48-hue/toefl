@@ -34,6 +34,7 @@ function persist() {
       screens: P.screens.map(s => ({ kind: s.kind, id: s.it.id, i: s.i, qs: s.qs })) }
   });
 }
+const persistMock = () => { if (P?.mock && P.screens.length && !P.results) mockflow.savePart(P.mock.part, { at: P.at, ans: P.ans, left: P.left }, P.tickAt); };
 function restore(sn) {
   const byId = Object.fromEntries(sn.items.map(it => [it.id, it]));
   const screens = sn.screens.map(d => { const it = byId[d.id]; return d.kind === 'bas' ? { kind: 'bas', it, i: 0 } : d.kind === 'ctw' ? { kind: 'ctw', it, qs: d.qs } : { kind: 'q', it, q: it.body.qs[d.i], i: d.i }; });
@@ -371,7 +372,10 @@ async function finish() {
       await src.practiceFinish(P.attemptId, []);
       P.results = P.log;
     }
-  } catch (e) { toast('Не сохранилось: ' + e.message); P.results = P.log; }
+  } catch (e) {
+    if (P?.mock) { persistMock(); P.busy = false; P.locked = true; mockflow.retryCard(mockflow.NOT_SENT, finish); return; }
+    toast('Не сохранилось: ' + e.message); P.results = P.log;
+  }
   try { P.fc = await src.forecastNow(); } catch (e) { P.fc = null; }
   P.busy = false;
   render(); window.scrollTo(0, 0);
@@ -440,7 +444,8 @@ function tick() {
     if (el) { el.textContent = clock(P.pace[s.it.id]); el.classList.toggle('warn', P.pace[s.it.id] < 0); }
     return;
   }
-  P.left -= P.mock ? dt : 1;
+  P.left -= P.mock ? dt : 1; P.tickAt = Date.now();
+  persistMock();
   if (P.left <= 0) { finish(); return; }
   if (P.left % 5 === 0) persist();
   const t = document.querySelector('.xtime');
@@ -452,6 +457,7 @@ async function start(task, mode, qtype, exclude = [], section = 'R', snap = null
   const fl = task === 'mock' ? activeFlow() : null;
   const mock = fl ? { mock: fl.mock, part: new URLSearchParams(location.hash.split('?')[1] || '').get('part'), attempt: fl.attempt } : null;
   if (task === 'mock') { mode = 'timed'; if (mock) section = mock.part[0]; }
+  const saved = mock ? mockflow.takePart(mock.part) : null;
   const title = mock ? MOCK_TITLE[mock.part] || 'Пробник' : task === 'types' ? qtype : TASK[task].name;
   const flow = activeFlow();
   if (snap && snap.task === task && (!snap.mock || (flow && flow.attempt === snap.mock.attempt))) {
@@ -471,9 +477,16 @@ async function start(task, mode, qtype, exclude = [], section = 'R', snap = null
       if (mode === 'timed') {
         P.left = mock ? (MODULE_SEC[mock.part] || 600) : screens.reduce((t, s) => t + secOf(s), 0);
       }
-      P.sw = stopwatch(); timer = setInterval(tick, 1000);
+      if (saved) { P.left = saved.left; P.at = Math.min(saved.at, screens.length - 1); P.ans = saved.ans; }
+      P.tickAt = Date.now(); P.sw = stopwatch(); timer = setInterval(tick, 1000);
+      persistMock();
     }
-  } catch (e) { toast(e.message); }
+  } catch (e) {
+    if (!P) return; // left the page while it was loading
+    if (mock) { mockflow.retryCard(mockflow.NOT_LOADED, () => start(task, mode, qtype, exclude, section)); return; }
+    toast(e.message);
+  }
+  if (saved && P.left <= 0) { toast('Время вышло'); finish(); return; }
   render();
 }
 
@@ -485,10 +498,10 @@ export default function practice(params) {
   const section = TASK[task].section || (['R', 'W', 'S', 'L'].includes(qs.get('sec')) ? qs.get('sec') : 'R');
   return {
     exam: true, title: TASK[task].name,
-    mount() { start(task, mode, qtype, [], section, takeRun('practice')); offLeave = onLeave(persist); window.addEventListener('nt-learn-timer', onLearnTimer); document.addEventListener('input', onInput); document.addEventListener('pointerdown', onDown); document.addEventListener('pointermove', onMove, { passive: false }); document.addEventListener('pointerup', onUp); },
+    mount() { start(task, mode, qtype, [], section, takeRun('practice')); offLeave = onLeave(() => { persist(); persistMock(); }); window.addEventListener('nt-learn-timer', onLearnTimer); document.addEventListener('input', onInput); document.addEventListener('pointerdown', onDown); document.addEventListener('pointermove', onMove, { passive: false }); document.addEventListener('pointerup', onUp); },
     unmount() { offLeave?.(); window.removeEventListener('nt-learn-timer', onLearnTimer); clearInterval(timer); document.removeEventListener('input', onInput); document.removeEventListener('pointerdown', onDown); document.removeEventListener('pointermove', onMove); document.removeEventListener('pointerup', onUp); drag.ghost?.remove(); P = null; },
     keys(e) {
-      if (!P || P.results || document.querySelector('.scrim')) return;
+      if (!P || P.results || P.locked || document.querySelector('.scrim')) return;
       const t = e.target, s = P.screens[P.at];
       if (!s) return;
       if (t.classList?.contains('lb')) {
