@@ -1,5 +1,5 @@
 // Everything the app derives from a student's answers, computed from ONE read of those answers (pure functions, no I/O).
-// Before this, each screen ran 6–8 window queries over the same rows and used up D1's daily read allowance.
+// Before this, each screen ran 6–8 window queries over the same rows and used up D1's daily read allowance. Limits: 5M rows read per day on the free plan, shared by the whole account.
 // rows: { id, attempt_id, item_id, section, q, qtype, correct (0|1|null), scored, at, kind, mode, task, isec, b } — task / isec / b come from the bank item
 
 const PER_SECTION = 500; // the latest answers that take part in the forecast
