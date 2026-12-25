@@ -1,4 +1,4 @@
-// Closed mocks (T6, T7 …). Plaintext lives only in content/private/src and content/private/media (git-ignored);
+// Closed mocks (T6, T7 … and the remade parts of T1–T5, whose definitions are in content/mocks/mocks.json with "closed": true). Plaintext lives only in content/private/src and content/private/media (git-ignored);
 // the public repo holds bundle.enc (items) and audio-<mock>.enc (recordings).
 // AES-256-GCM key: D1 table private_keys, name 'content' (hex). Recordings go to R2 closed/<mock>/<file>, served by GET /mocks/:id/audio/:file.
 //   CONTENT_KEY=… node content/private/pack.mjs pack     src/*.mjs + media/<mock>/audio/*.mp3 → checked by content/build.mjs in a temp copy → *.enc
@@ -20,7 +20,10 @@ const split1 = b => { const n = b.readUInt32BE(0), h = JSON.parse(b.subarray(4, 
 const audioPacks = () => readdirSync(HERE).filter(f => /^audio-T\d+\.enc$/.test(f)).map(f => [f.slice(6, -4), join(HERE, f)]);
 const mode = process.argv[2], KEY = process.env.CONTENT_KEY;
 if (mode === 'pack') {
-  const R = await import(pathToFileURL(join(SRC, 'rw.mjs'))), L = await import(pathToFileURL(join(SRC, 'ls.mjs')));
+  process.env.NOEON_ROOT = ROOT; // the T1–T5 sources take passages and transcripts from the public files
+  const [R0, L0, R1, L1] = await Promise.all(['rw', 'ls', 't15_reading', 't15_rest'].map(f => import(pathToFileURL(join(SRC, f + '.mjs')))));
+  const R = { CTW: R0.CTW, MOCKS: R0.MOCKS, RDL: [...R0.RDL, ...R1.RDL], RAP: [...R0.RAP, ...R1.RAP], BAS: [...R0.BAS, ...L1.BAS], EML: [...R0.EML, ...L1.EML], DSC: [...R0.DSC, ...L1.DSC] };
+  const L = { LRP: L0.LRP, INT: L0.INT, MOD: L0.MOD, LIS: [...L0.LIS, ...L1.LIS] };
   const spk = a => a.map(({ voice, test, ...x }) => ({ ...x, clips: `mocks/${test}/audio/${x.id.replace('S-LRP-', 'SP-LR-').replace('S-INT-', 'SP-INT-')}-` }));
   const LRP = spk(L.LRP), INT = spk(L.INT), sp = Object.fromEntries([...L.LRP.map(x => [x.test + 'lrp', x.id]), ...L.INT.map(x => [x.test + 'int', x.id])]);
   const MOCKS = Object.fromEntries(Object.entries(R.MOCKS).map(([t, m]) => [t, { ...m, L: L.MOD[t], S: { lrp: sp[t + 'lrp'], int: sp[t + 'int'] } }]));
@@ -34,8 +37,10 @@ if (mode === 'pack') {
   add('listening/items.json', L.LIS); add('speaking/lrp.json', LRP); add('speaking/int.json', INT);
   for (const [t] of Object.entries(MOCKS)) for (const x of [...LRP.map(x => [x, 8]), ...INT.map(x => [x, 5])]) for (let k = 0; k < x[1]; k++)
     if (x[0].clips.startsWith(`mocks/${t}/`) && !existsSync(join(tmp, 'app/public', `${x[0].clips}${k}.mp3`))) throw new Error('no clip ' + x[0].clips + k);
-  const mf = join(tmp, 'content/mocks/mocks.json'); writeFileSync(mf, JSON.stringify({ ...JSON.parse(readFileSync(mf)), ...MOCKS }));
-  console.log(execFileSync('node', ['content/build.mjs'], { cwd: tmp, encoding: 'utf8' }).split('\n').filter(l => /-9\d\d\b|^mocks|T6|T7/.test(l)).join('\n'));
+  const mf = join(tmp, 'content/mocks/mocks.json'), pub = JSON.parse(readFileSync(mf));
+  for (const [t, { closed, ...m }] of Object.entries(pub)) if (closed) MOCKS[t] = m;
+  writeFileSync(mf, JSON.stringify({ ...pub, ...MOCKS }));
+  console.log(execFileSync('node', ['content/build.mjs'], { cwd: tmp, encoding: 'utf8' }).split('\n').filter(l => /-[89]\d\d\b|^mocks|T\d/.test(l)).join('\n'));
   const own = new Set([...R.CTW, ...R.RDL, ...R.RAP, ...R.BAS, ...R.EML, ...R.DSC, ...L.LIS, ...LRP, ...INT].map(x => x.id)), sql = [];
   for (const f of ['reading', 'writing', 'listening', 'speaking', 'mocks']) for (const st of readFileSync(join(tmp, `api/seed/${f}.sql`), 'utf8').split(/\n(?=INSERT INTO)/)) {
     const id = /VALUES \('([^']+)'/.exec(st)?.[1]; if (own.has(id) || Object.keys(MOCKS).includes(id)) sql.push(st.trim()); }

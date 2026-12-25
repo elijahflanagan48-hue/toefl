@@ -684,33 +684,33 @@
    "msgs": [
     {
      "who": "Ellis",
-     "time": "4",
-     "text": "10 p.m.: Can you pick me up for the match tomorrow? My bike has a flat tire."
+     "time": "4:10 PM",
+     "text": "Can you pick me up for the match tomorrow? My bike has a flat tire."
     },
     {
      "who": "Priya",
-     "time": "4",
-     "text": "13 p.m.: Sure. I'm leaving home at 9:20. I can reach your house at 9:30."
+     "time": "4:13 PM",
+     "text": "Sure. I'm leaving home at 9:20. I can reach your house at 9:30."
     },
     {
      "who": "Ellis",
-     "time": "4",
-     "text": "15 p.m.: Thanks! I'll wait outside. Should I bring water for both of us?"
+     "time": "4:15 PM",
+     "text": "Thanks! I'll wait outside. Should I bring water for both of us?"
     },
     {
      "who": "Priya",
-     "time": "4",
-     "text": "17 p.m.: Just for yourself. I have mine. Bring the tickets, though. You bought them."
+     "time": "4:17 PM",
+     "text": "Just for yourself. I have mine. Bring the tickets, though. You bought them."
     },
     {
      "who": "Ellis",
-     "time": "4",
-     "text": "18 p.m.: They're already in my bag."
+     "time": "4:18 PM",
+     "text": "They're already in my bag."
     },
     {
      "who": "Priya",
-     "time": "4",
-     "text": "20 p.m.: The weather looks sunny, so bring a hat too. We can get lunch near the ground after the match."
+     "time": "4:20 PM",
+     "text": "The weather looks sunny, so bring a hat too. We can get lunch near the ground after the match."
     }
    ]
   },
@@ -1122,33 +1122,33 @@
    "msgs": [
     {
      "who": "Tessa",
-     "time": "2",
-     "text": "05 p.m.: I think I left my green notebook at your place yesterday."
+     "time": "2:05 PM",
+     "text": "I think I left my green notebook at your place yesterday."
     },
     {
      "who": "Jon",
-     "time": "2",
-     "text": "09 p.m.: Yes, it's on the chair by the window. Do you need it today?"
+     "time": "2:09 PM",
+     "text": "Yes, it's on the chair by the window. Do you need it today?"
     },
     {
      "who": "Tessa",
-     "time": "2",
-     "text": "11 p.m.: Yes, for my evening class. Could you leave it with your sister? I'll pass your house at five."
+     "time": "2:11 PM",
+     "text": "Yes, for my evening class. Could you leave it with your sister? I'll pass your house at five."
     },
     {
      "who": "Jon",
-     "time": "2",
-     "text": "14 p.m.: She'll be home then. I'll put it on the hall table and tell her you're coming."
+     "time": "2:14 PM",
+     "text": "She'll be home then. I'll put it on the hall table and tell her you're coming."
     },
     {
      "who": "Tessa",
-     "time": "2",
-     "text": "15 p.m.: Great, thanks!"
+     "time": "2:15 PM",
+     "text": "Great, thanks!"
     },
     {
      "who": "Jon",
-     "time": "2",
-     "text": "17 p.m.: My sister might be cooking when you arrive, so ring the bell twice if she doesn't hear it. She knows which notebook is yours; the other one is blue."
+     "time": "2:17 PM",
+     "text": "My sister might be cooking when you arrive, so ring the bell twice if she doesn't hear it. She knows which notebook is yours; the other one is blue."
     }
    ]
   },
@@ -1613,38 +1613,38 @@
    "msgs": [
     {
      "who": "Ruth",
-     "time": "10",
-     "text": "02: Have we ordered Daniel's leaving gift yet?"
+     "time": "10:02 AM",
+     "text": "Have we ordered Daniel's leaving gift yet?"
     },
     {
      "who": "Mateo",
-     "time": "10",
-     "text": "04: Not yet. The photo book needs everyone's pictures by tonight if it is to arrive Friday."
+     "time": "10:04 AM",
+     "text": "Not yet. The photo book needs everyone's pictures by tonight if it is to arrive Friday."
     },
     {
      "who": "Ruth",
-     "time": "10",
-     "text": "06: I can upload mine after work. Is the café voucher still part of the gift?"
+     "time": "10:06 AM",
+     "text": "I can upload mine after work. Is the café voucher still part of the gift?"
     },
     {
      "who": "Mateo",
-     "time": "10",
-     "text": "08: Yes. We have enough money for both, but not for express delivery as well."
+     "time": "10:08 AM",
+     "text": "Yes. We have enough money for both, but not for express delivery as well."
     },
     {
      "who": "Ruth",
-     "time": "10",
-     "text": "10: Then let's remind everyone now. I don't want to hand him an empty bag!"
+     "time": "10:10 AM",
+     "text": "Then let's remind everyone now. I don't want to hand him an empty bag!"
     },
     {
      "who": "Mateo",
-     "time": "10",
-     "text": "12: I'll send a message. If the book misses Friday, we can give him the voucher first."
+     "time": "10:12 AM",
+     "text": "I'll send a message. If the book misses Friday, we can give him the voucher first."
     },
     {
      "who": "Mateo",
-     "time": "10",
-     "text": "14: Please choose clear photos without filters. The printer warned that very dark images may lose detail in the book."
+     "time": "10:14 AM",
+     "text": "Please choose clear photos without filters. The printer warned that very dark images may lose detail in the book."
     }
    ]
   },
@@ -2272,38 +2272,38 @@
    "msgs": [
     {
      "who": "Noor",
-     "time": "12",
-     "text": "40: The bakery says our cake is ready, but they close at four today. Can you collect it?"
+     "time": "12:40 PM",
+     "text": "The bakery says our cake is ready, but they close at four today. Can you collect it?"
     },
     {
      "who": "Ethan",
-     "time": "12",
-     "text": "43: I finish work at three. I can go straight there. Have you paid?"
+     "time": "12:43 PM",
+     "text": "I finish work at three. I can go straight there. Have you paid?"
     },
     {
      "who": "Noor",
-     "time": "12",
-     "text": "45: Yes. Ask for the order under my name. Keep the box flat; the decorations are delicate."
+     "time": "12:45 PM",
+     "text": "Yes. Ask for the order under my name. Keep the box flat; the decorations are delicate."
     },
     {
      "who": "Ethan",
-     "time": "12",
-     "text": "47: I'll put it on the car floor, then. Should I take it to the restaurant?"
+     "time": "12:47 PM",
+     "text": "I'll put it on the car floor, then. Should I take it to the restaurant?"
     },
     {
      "who": "Noor",
-     "time": "12",
-     "text": "49: Please bring it to my flat instead. The restaurant won't store outside food before six."
+     "time": "12:49 PM",
+     "text": "Please bring it to my flat instead. The restaurant won't store outside food before six."
     },
     {
      "who": "Ethan",
-     "time": "12",
-     "text": "51: Fine. I'll call when I'm downstairs."
+     "time": "12:51 PM",
+     "text": "Fine. I'll call when I'm downstairs."
     },
     {
      "who": "Ethan",
-     "time": "12",
-     "text": "53: I'll drive carefully and avoid the rough road near the park. Please clear a space in your fridge before I arrive."
+     "time": "12:53 PM",
+     "text": "I'll drive carefully and avoid the rough road near the park. Please clear a space in your fridge before I arrive."
     }
    ]
   },
@@ -2799,43 +2799,43 @@
    "msgs": [
     {
      "who": "Mina",
-     "time": "18",
-     "text": "02: The sofa is yours. The photograph looks gray, but the fabric is pale green."
+     "time": "6:02 PM",
+     "text": "The sofa is yours. The photograph looks gray, but the fabric is pale green."
     },
     {
      "who": "Cal",
-     "time": "18",
-     "text": "06: That's fine. Can your building lift take it?"
+     "time": "6:06 PM",
+     "text": "That's fine. Can your building lift take it?"
     },
     {
      "who": "Mina",
-     "time": "18",
-     "text": "09: The lift is too narrow; bring someone to help on the stairs. I can hold doors, but my wrist means I can't lift anything."
+     "time": "6:09 PM",
+     "text": "The lift is too narrow; bring someone to help on the stairs. I can hold doors, but my wrist means I can't lift anything."
     },
     {
      "who": "Cal",
-     "time": "18",
-     "text": "12: My brother is free Saturday. Could we come at eleven?"
+     "time": "6:12 PM",
+     "text": "My brother is free Saturday. Could we come at eleven?"
     },
     {
      "who": "Mina",
-     "time": "18",
-     "text": "15: Yes, provided you're finished by noon. The loading bay is booked for a delivery after that."
+     "time": "6:15 PM",
+     "text": "Yes, provided you're finished by noon. The loading bay is booked for a delivery after that."
     },
     {
      "who": "Cal",
-     "time": "18",
-     "text": "18: Would you accept $80 rather than $90?"
+     "time": "6:18 PM",
+     "text": "Would you accept $80 rather than $90?"
     },
     {
      "who": "Mina",
-     "time": "18",
-     "text": "22: If you take it Saturday, yes. Otherwise I'll leave the listing up."
+     "time": "6:22 PM",
+     "text": "If you take it Saturday, yes. Otherwise I'll leave the listing up."
     },
     {
      "who": "Mina",
-     "time": "18",
-     "text": "24: The feet unscrew for easier handling."
+     "time": "6:24 PM",
+     "text": "The feet unscrew for easier handling."
     }
    ]
   },
@@ -3176,43 +3176,43 @@
    "msgs": [
     {
      "who": "Alma",
-     "time": "09",
-     "text": "10: I'm working that Saturday now. Could you take my furniture-painting workshop place?"
+     "time": "9:10 AM",
+     "text": "I'm working that Saturday now. Could you take my furniture-painting workshop place?"
     },
     {
      "who": "Victor",
-     "time": "09",
-     "text": "14: I'd like to. Does the organizer allow transfers?"
+     "time": "9:14 AM",
+     "text": "I'd like to. Does the organizer allow transfers?"
     },
     {
      "who": "Alma",
-     "time": "09",
-     "text": "17: Yes, up to Thursday noon. I need to email your name. The booking includes materials for a small wooden item, which you bring yourself."
+     "time": "9:17 AM",
+     "text": "Yes, up to Thursday noon. I need to email your name. The booking includes materials for a small wooden item, which you bring yourself."
     },
     {
      "who": "Victor",
-     "time": "09",
-     "text": "21: I have a metal chair. Would that work?"
+     "time": "9:21 AM",
+     "text": "I have a metal chair. Would that work?"
     },
     {
      "who": "Alma",
-     "time": "09",
-     "text": "25: The email specifically says wood. A wooden shelf could work. It must fit on a table; transport isn't provided."
+     "time": "9:25 AM",
+     "text": "The email specifically says wood. A wooden shelf could work. It must fit on a table; transport isn't provided."
     },
     {
      "who": "Victor",
-     "time": "09",
-     "text": "29: I'll check what I have this evening before committing."
+     "time": "9:29 AM",
+     "text": "I'll check what I have this evening before committing."
     },
     {
      "who": "Alma",
-     "time": "09",
-     "text": "32: Please let me know by ten tomorrow morning. If you can't go, I'll offer it to my cousin so I can still meet the transfer deadline."
+     "time": "9:32 AM",
+     "text": "Please let me know by ten tomorrow morning. If you can't go, I'll offer it to my cousin so I can still meet the transfer deadline."
     },
     {
      "who": "Victor",
-     "time": "09",
-     "text": "34: I'll measure my shelf tonight."
+     "time": "9:34 AM",
+     "text": "I'll measure my shelf tonight."
     }
    ]
   },
@@ -3765,48 +3765,48 @@
    "msgs": [
     {
      "who": "Isabel",
-     "time": "20",
-     "text": "01: Is the workspace in your flat's photos available for our exchange week?"
+     "time": "8:01 PM",
+     "text": "Is the workspace in your flat's photos available for our exchange week?"
     },
     {
      "who": "Drew",
-     "time": "20",
-     "text": "05: The desk is, but the monitor belongs to my employer, so I'll lock it away. The Wi-Fi works throughout the flat."
+     "time": "8:05 PM",
+     "text": "The desk is, but the monitor belongs to my employer, so I'll lock it away. The Wi-Fi works throughout the flat."
     },
     {
      "who": "Isabel",
-     "time": "20",
-     "text": "09: Fine. My partner has calls most mornings. Is the street quiet?"
+     "time": "8:09 PM",
+     "text": "Fine. My partner has calls most mornings. Is the street quiet?"
     },
     {
      "who": "Drew",
-     "time": "20",
-     "text": "13: Usually, though the council has scheduled paving that week. They haven't confirmed hours. I wouldn't promise silence."
+     "time": "8:13 PM",
+     "text": "Usually, though the council has scheduled paving that week. They haven't confirmed hours. I wouldn't promise silence."
     },
     {
      "who": "Isabel",
-     "time": "20",
-     "text": "17: Could we postpone by a week?"
+     "time": "8:17 PM",
+     "text": "Could we postpone by a week?"
     },
     {
      "who": "Drew",
-     "time": "20",
-     "text": "21: I could, but my original train tickets are nonrefundable. I'd need you to cover the change fee if we switch."
+     "time": "8:21 PM",
+     "text": "I could, but my original train tickets are nonrefundable. I'd need you to cover the change fee if we switch."
     },
     {
      "who": "Isabel",
-     "time": "20",
-     "text": "25: Let me ask my partner before we agree. We'd rather know the actual fee than guess."
+     "time": "8:25 PM",
+     "text": "Let me ask my partner before we agree. We'd rather know the actual fee than guess."
     },
     {
      "who": "Drew",
-     "time": "20",
-     "text": "28: I'll check it tomorrow. Nothing changes until we've both confirmed."
+     "time": "8:28 PM",
+     "text": "I'll check it tomorrow. Nothing changes until we've both confirmed."
     },
     {
      "who": "Isabel",
-     "time": "20",
-     "text": "30: Thanks for checking before we decide."
+     "time": "8:30 PM",
+     "text": "Thanks for checking before we decide."
     }
    ]
   },
