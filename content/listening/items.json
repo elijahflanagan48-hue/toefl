@@ -6964,7 +6964,7 @@
     "opts": [
      "Yes, it's a good charger, isn't it?",
      "That's okay. I have another one.",
-     "I forgot mine, too, last week at home.",
+     "They charged me twenty dollars for it.",
      "Please charge me a little less next time."
     ]
    }
@@ -6973,7 +6973,7 @@
    1
   ],
   "explain": [
-   "- A — *charger* повторено, но извинение не принято\n- C — не реагирует на извинение\n- D — *charge* повторено, смысл другой"
+   "Извиняются за забытую зарядку; собеседник успокаивает: у него есть другая."
   ],
   "qtypes": [
    "Choose a Response"
@@ -7001,7 +7001,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "Yes, please. Just with milk.",
-     "I like it in the morning.",
+     "She makes it every morning.",
      "No, I wasn't there.",
      "The café closes at six."
     ]
@@ -7231,7 +7231,7 @@
      "Yes, I parked it there this morning.",
      "The park is very big and quite green.",
      "In the lot behind the library.",
-     "I walk to school every day, actually."
+     "I'll meet you in the park after lunch."
     ]
    }
   ],
@@ -7239,7 +7239,7 @@
    2
   ],
   "explain": [
-   "- A — *Yes* не отвечает на *where*\n- B — *park* в другом значении\n- D — способ добирания, не место"
+   "Вопрос «где припарковался»: на стоянке за библиотекой."
   ],
   "qtypes": [
    "Choose a Response"
@@ -8824,7 +8824,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "Yes, the bus is usually quite late.",
+     "The bus ticket was only two dollars.",
      "I showed you the new schedule yesterday.",
      "No worries. We've only just started.",
      "Thanks for the ride to the station."
@@ -8835,7 +8835,7 @@
    2
   ],
   "explain": [
-   "- A — соглашается про автобус, но не реагирует на извинение\n- B — *showed* похоже на *showed up*, но смысл другой\n- D — благодарность за поездку, которой не было"
+   "Человек извиняется за опоздание; его успокаивают: ничего страшного, только начали."
   ],
   "qtypes": [
    "Choose a Response"
@@ -9052,9 +9052,9 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "I heard that too, but I'm not sure.",
+     "I can't hear you very well.",
      "Thanks! I still can't believe it.",
-     "No, I haven't heard anything yet.",
+     "The hospital is down the street.",
      "The internship lasts two months."
     ]
    }
@@ -9091,7 +9091,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "Not at all. It's pretty warm in here.",
-     "Yes, please do open it right now.",
+     "The window was quite expensive to repair.",
      "I opened it yesterday, in the evening.",
      "I don't have a window seat on this bus."
     ]
@@ -9101,7 +9101,7 @@
    0
   ],
   "explain": [
-   "- B — *Yes* на «Do you mind» значит «возражаю»\n- C — прошедшее время вместо согласия\n- D — *window* повторено, тема другая"
+   "Do you mind if — «вы не против, если». Not at all — «совсем не против»: окно можно открыть."
   ],
   "qtypes": [
    "Choose a Response"
@@ -9131,7 +9131,7 @@
      "Yes, the group was quite big, I think.",
      "I came to the study group on time.",
      "I had to work late. I should have called.",
-     "Because the group meets on Tuesday evenings."
+     "Yes, I'll come to your office on Tuesday."
     ]
    }
   ],
@@ -9139,7 +9139,7 @@
    2
   ],
   "explain": [
-   "- A — «Yes» не отвечает на «why»\n- B — противоречит вопросу\n- D — *Because* есть, но причина не названа"
+   "Вопрос «почему не пришёл»: пришлось работать допоздна, стоило позвонить."
   ],
   "qtypes": [
    "Choose a Response"
@@ -9318,7 +9318,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "Yes, I really need one, too, right now.",
+     "The third bus leaves at nine o'clock.",
      "The apartment needs a new roof this year.",
      "It's on the third floor, near the stairs.",
      "I might be interested. How much is the rent?"
@@ -9397,7 +9397,7 @@
      "Yes, the class finishes at noon today.",
      "Only half of it. It was really long.",
      "I read the sign on the door twice.",
-     "No, I'll be reading it later, too."
+     "He reads the news every day at breakfast."
     ]
    }
   ],
@@ -9405,7 +9405,7 @@
    1
   ],
   "explain": [
-   "- A — *finish* в другом значении\n- C — другой смысл *read*\n- D — не связано по времени"
+   "Спрашивают, прочитан ли текст: только половина, он очень длинный."
   ],
   "qtypes": [
    "Choose a Response"
@@ -9470,7 +9470,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "Yes, the airport is really far away.",
+     "The taxi driver was very friendly to us.",
      "I took a taxi there yesterday morning.",
      "No, I don't have a share in it.",
      "Sure, that'd save us both some money."
@@ -9481,7 +9481,7 @@
    3
   ],
   "explain": [
-   "- A — констатация, а не согласие\n- B — прошедшее время, не ответ\n- C — *share* повторено, но не ответ"
+   "Предлагают поехать на такси вместе; собеседник согласен: так дешевле обоим."
   ],
   "qtypes": [
    "Choose a Response"
@@ -9511,7 +9511,7 @@
      "Yes, I caught the bus this morning.",
      "It's Daniel. Nice to meet you.",
      "My name is on the list over there.",
-     "I forgot to tell you that earlier."
+     "He caught a bad cold last weekend."
     ]
    }
   ],
@@ -9519,7 +9519,7 @@
    1
   ],
   "explain": [
-   "- A — *caught* в другом значении\n- C — не называет имя\n- D — не отвечает на просьбу"
+   "I didn't catch your name — «я не расслышал имя». Собеседник называет его ещё раз."
   ],
   "qtypes": [
    "Choose a Response"
@@ -9699,7 +9699,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "Yes, I applied for a house last year.",
-     "The deadline was a long time ago.",
+     "The building has about sixty rooms.",
      "No, they extended it until next Friday.",
      "Housing is very expensive in this town."
     ]
@@ -9709,7 +9709,7 @@
    2
   ],
   "explain": [
-   "- A — не о сроке\n- B — противоречит вопросу\n- D — общее утверждение"
+   "Уточняют, не сегодня ли срок: нет, его продлили до следующей пятницы."
   ],
   "qtypes": [
    "Choose a Response"
@@ -9736,7 +9736,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "Yes, the new format is fine with me.",
+     "The exam room is on your left, near the stairs.",
      "Really? I'd better check the syllabus now.",
      "I turned in the exam an hour ago.",
      "Please turn it over and sign it."
@@ -11104,7 +11104,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "Yes, the chance is on Friday.",
+     "Yes, he gave me a second chance.",
      "The extended library hours are posted.",
      "I didn't know you had a deadline.",
      "I wouldn't count on it, but you can ask."
@@ -11115,7 +11115,7 @@
    3
   ],
   "explain": [
-   "- A — *chance* повторено, ответ бессмыслен\n- B — *extended* повторено, но про библиотеку\n- C — не отвечает на вопрос и звучит странно"
+   "Спрашивают, продлят ли срок; I wouldn't count on it — «я бы на это не рассчитывал», но спросить можно."
   ],
   "qtypes": [
    "Choose a Response"
@@ -11294,7 +11294,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "It's the same for me, thanks.",
+     "The rest of it is all gone.",
      "Present? I haven't received a gift.",
      "It's the same room as last time.",
      "No problem. I'll go first."
@@ -11411,7 +11411,7 @@
      "I reached the top of the hill by noon.",
      "Yes, the morning class was really great.",
      "Sorry, my phone died and I had no charger.",
-     "You should have tried a lot harder, then."
+     "I tried on the blue jacket this morning."
     ]
    }
   ],
@@ -11419,7 +11419,7 @@
    2
   ],
   "explain": [
-   "- A — *reach* в другом значении\n- B — повторение без смысла\n- D — упрёк вместо объяснения"
+   "Говорящий не мог дозвониться всё утро; собеседник объясняет: телефон разрядился."
   ],
   "qtypes": [
    "Choose a Response"
@@ -11447,9 +11447,9 @@
     "stem": "Choose the best response.",
     "opts": [
      "I know. I always sit by the window to charge mine.",
-     "Yes, they think about this library a lot.",
+     "I think they left about an hour ago.",
      "I bought these shoes at an outlet store.",
-     "I'd rather have a quiet room to study in."
+     "The library closes at ten o'clock tonight."
     ]
    }
   ],
@@ -11487,7 +11487,7 @@
      "Me neither. I'd rather get some work done.",
      "I skipped it last year, too, I think.",
      "The reception was held in the main hall.",
-     "Yes, I wouldn't mind it one bit at all."
+     "The receptionist was very helpful to me."
     ]
    }
   ],
@@ -11495,7 +11495,7 @@
    0
   ],
   "explain": [
-   "- B — не отвечает на смысл\n- C — место, а не мнение\n- D — логическое противоречие"
+   "I wouldn't mind skipping — «я бы не прочь пропустить». Собеседник согласен: он лучше поработает."
   ],
   "qtypes": [
    "Choose a Response"
@@ -11522,7 +11522,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "I realized it right away, actually, last week.",
+     "I work on the second floor of that building.",
      "The internship is in the town center.",
      "It's a lot, isn't it? I might cut back on classes.",
      "Yes, it works well for me, thank you."
@@ -11533,7 +11533,7 @@
    2
   ],
   "explain": [
-   "- A — противоположный смысл\n- B — место, а не реакция\n- D — другой смысл *work*"
+   "Говорящий не ожидал такой нагрузки; собеседник соглашается: работы много."
   ],
   "qtypes": [
    "Choose a Response"
@@ -23811,7 +23811,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "Not yet. Is it any good?",
-     "I couldn't find a place to sit down.",
+     "She placed the order online.",
      "I'll have it without cheese.",
      "Yes, put it over there."
     ]

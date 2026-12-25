@@ -1,5 +1,6 @@
 // E2E: full mock test — Reading M1 → M2 (by score) → Listening M1 → M2 → Writing (BaS, Email, Discussion) → Speaking.
 // UI path runs until the end of Listen and Repeat; the Interview and the final result are completed over the API (45 s answers are too slow for CI).
+// FULL=1 takes the Interview on the screen as well (about 4 minutes more).
 // MOCK=T6 node e2e/e2e-mock.cjs — the same run for a closed mock (needs its items and recordings in the local D1/R2, see content/private/pack.mjs).
 const { chromium } = require('playwright');
 const MOCK = process.env.MOCK || 'T1', CLOSED = Number(MOCK.slice(1)) >= 6;
@@ -105,6 +106,19 @@ const hash = p => p.evaluate(() => location.hash);
   ok(await until(s, () => /speak\/int/.test(location.hash), 150000), 'after the 7 sentences → Interview', await hash(s));
   ok(clips.filter(c => c.startsWith('200') && c.includes('SP-LR-')).length === 8 && (!CLOSED || clips.every(c => c.includes('/mocks/' + MOCK))), 'Listen and Repeat: 8 recorded clips loaded', clips.join(' | '));
   await s.screenshot({ path: OUT + '/speak-int.png' });
+
+  // FULL=1: the Interview is taken on the screen too (four answers of 45 s), the test must finish by itself
+  if (process.env.FULL) {
+    const fl = JSON.parse(await s.evaluate(() => sessionStorage.getItem('nt.mockflow')));
+    for (const act of ['s-mic', 's-go', 's-start']) { await until(s, `!!document.querySelector('[data-act="${act}"]') || !!document.querySelector('.rec')`, 6000); const e = await s.$(`[data-act="${act}"]`); if (e) await e.click().catch(() => {}); }
+    ok(await until(s, () => !/speak\/int/.test(location.hash), 330000), 'Interview: four answers recorded, the test goes on', await hash(s)); await s.waitForTimeout(4000);
+    await s.screenshot({ path: OUT + '/after-int.png' });
+    ok((await hash(s)).includes('mock/result/' + fl.attempt), 'the mock ends with the result page', await hash(s));
+    const f = await api(s, 'GET', `/attempts/${fl.attempt}/summary`);
+    ok(f.S.int && f.S.lrp && f.W.eml && f.W.dsc && f.bands.R != null && f.bands.L != null, 'all works of the mock are saved', JSON.stringify(f.bands));
+    ok(clips.filter(c => c.startsWith('200') && c.includes('SP-INT-')).length === 5, 'Interview: 5 recorded clips loaded', clips.join(' | '));
+    ok(errs.length === 0, 'no page errors', errs.join(' | ')); await b.close(); console.log(`\nmock e2e: ${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);
+  }
 
   // finish the rest over the API: interview submission → finish → summary → teacher ratings
   const flow = JSON.parse(await s.evaluate(() => sessionStorage.getItem('nt.mockflow')));
