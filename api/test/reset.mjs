@@ -18,6 +18,7 @@ export async function resetTests({ call, ok, T, code, tag }) {
     await sleep(400); ok(!got.length, 'nothing is sent to an unknown address');
     await call('POST', '/auth/forgot', { json: { email } }); await sleep(500); ok(!got.length, 'second request within a minute sends nothing');
     ok((await call('GET', '/me', { token })).status === 401, 'the link token is not a session');
+    ok((await call('POST', '/auth/reset/check', { json: { token } })).data.ok === true && (await call('POST', '/auth/reset/check', { json: { token: 'x' } })).data.ok === false, 'a link can be checked without using it up');
     ok((await call('POST', '/auth/reset', { json: { token, password: 'short' } })).status === 400, 'weak password rejected, link still alive');
     ok((await call('POST', '/auth/reset', { json: { token: token + 'x', password: 'new-pass-123' } })).data.error === 'bad_link', 'wrong link rejected');
     ok((await call('POST', '/auth/login', { json: { email, password: 'old-pass-123' } })).status === 200, 'old password works until the change');

@@ -74,10 +74,19 @@ export function forgot() {
     mount(root) {
       root.querySelector('#email').value = typedEmail;
       bindForm(root, async d => {
-        const r = await post('/auth/forgot', { email: d.email.trim() });
+        const email = d.email.trim(), r = await post('/auth/forgot', { email });
+        typedEmail = email;
         root.querySelector('.auth-form').outerHTML = r.via === 'mail'
-          ? `<div class="auth-form auth-sent" role="status"><p><b>Проверьте почту.</b> Если аккаунт с адресом ${esc(d.email.trim())} есть, мы отправили на него ссылку. Она действует 1 час.</p><p class="mut">Письма нет через пару минут? Загляните в «Спам» или попросите учителя сбросить пароль.</p></div>`
+          ? `<div class="auth-form auth-sent" role="status"><p><b>Проверьте почту.</b> Если аккаунт с адресом ${esc(d.email.trim())} есть, мы отправили на него ссылку. Она действует 1 час.</p><p class="mut">Письма нет через пару минут? Проверьте, нет ли опечатки в адресе, и загляните в «Спам».</p><button class="btn block" id="again" type="button" disabled></button><p class="auth-err" role="alert"></p></div>`
           : `<div class="auth-form auth-sent" role="status"><p><b>Напишите учителю.</b> Он сбросит пароль и пришлёт вам временный. С ним вы войдёте и сразу придумаете новый.</p><p class="mut">Если аккаунт с адресом ${esc(d.email.trim())} есть, учителю уже ушло уведомление.</p></div>`;
+        const b = root.querySelector('#again'); if (!b) return;
+        // the server accepts one request a minute
+        const wait = () => { let n = 60; b.disabled = true; const tick = () => { if (!b.isConnected) return; if (n <= 0) { b.disabled = false; b.textContent = 'Отправить ещё раз'; return; } b.textContent = `Отправить ещё раз через ${n--} с`; setTimeout(tick, 1000); }; tick(); };
+        b.addEventListener('click', async () => {
+          const err = root.querySelector('.auth-err'); err.textContent = ''; b.disabled = true;
+          try { await post('/auth/forgot', { email }); toast('Отправили ещё раз'); wait(); } catch (e) { err.textContent = e.message; b.disabled = false; }
+        });
+        wait();
       });
     }
   };
@@ -93,6 +102,11 @@ export function reset() {
       `<div class="auth-foot"><a href="#/forgot">${ic('repeat', 16)} Запросить новую ссылку</a></div>`),
     mount(root) {
       const token = new URLSearchParams(location.hash.split('?')[1] || '').get('token') || '';
+      post('/auth/reset/check', { token }).then(r => {
+        const f = root.querySelector('.auth-form'); if (r.ok || !f || !location.hash.startsWith('#/reset')) return;
+        root.querySelector('.auth-card .mut')?.remove();
+        f.outerHTML = '<div class="auth-form auth-sent" role="status"><p><b>Ссылка устарела или уже использована.</b> Она действует 1 час и срабатывает один раз. Запросите новую.</p></div>';
+      }).catch(() => { /* no connection: the form itself will say so */ });
       bindForm(root, async d => { const r = await post('/auth/reset', { token, password: d.password }); toast('Пароль сохранён'); await signedIn(r); });
     }
   };

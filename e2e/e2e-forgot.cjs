@@ -11,13 +11,13 @@ const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : ' 
     await p.fill('#email', email); await p.screenshot({ path: `/tmp/forgot-1-${w}.png` }); await p.click('a[href="#/forgot"]'); await p.waitForTimeout(500);
     ok(await p.inputValue('#email') === email, w + ': email is carried over');
     await p.click('button[type=submit]'); await p.waitForSelector('.auth-sent'); await p.waitForTimeout(700);
-    ok(/Проверьте почту/.test(await p.textContent('.auth-sent')), w + ': confirmation'); await p.screenshot({ path: `/tmp/forgot-2-${w}.png` });
+    ok(/Проверьте почту/.test(await p.textContent('.auth-sent')), w + ': confirmation'); ok(/через \d+ с/.test(await p.textContent('#again')) && await p.isDisabled('#again'), w + ': «ещё раз» after a minute'); await p.screenshot({ path: `/tmp/forgot-2-${w}.png` });
     const link = /#\/reset\?token=[\w-]+/.exec(got.shift()?.text || '')?.[0]; ok(!!link, w + ': letter sent');
     await p.goto(APP + link); await p.waitForTimeout(500); await p.fill('#password', 'brand-new-1'); await p.screenshot({ path: `/tmp/forgot-3-${w}.png` });
     await p.click('button[type=submit]'); await p.waitForTimeout(1800);
     ok(p.url().endsWith('#/' + home), w + ': signed in with the new password', p.url());
-    await p.goto(APP + link); await p.waitForTimeout(700); await p.fill('#password', 'brand-new-2'); await p.click('button[type=submit]'); await p.waitForTimeout(900);
-    ok(/устарела/.test(await p.textContent('.auth-err').catch(() => '')), w + ': a used link is refused, also when signed in', p.url());
+    await p.goto(APP + link); await p.waitForTimeout(700); await p.waitForTimeout(600);
+    ok(/устарела/.test(await p.textContent('.auth-sent').catch(() => '')), w + ': a used link is refused, also when signed in', p.url());
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), w + ': no horizontal scroll');
   }
   ok(!errs.length, 'no page errors', errs.join('|')); await b.close(); srv.close(); console.log(`${pass} passed, ${fail} failed`); process.exit(fail ? 1 : 0);

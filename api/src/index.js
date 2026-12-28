@@ -191,6 +191,12 @@ on('POST', '/auth/forgot', async ({ req, env, later }) => {
   return { ok: true, via: mailEnabled(env) ? 'mail' : 'teacher' };
 });
 
+/** the page of the letter asks first, so a stale link is explained before a password is typed; nothing is used up */
+on('POST', '/auth/reset/check', async ({ req, env }) => {
+  const s = await one(env, 'SELECT 1 AS x FROM sessions WHERE token_hash = ? AND expires_at > ?', 'reset:' + await sha256(String((await body(req)).token || '')), now());
+  return { ok: !!s };
+});
+
 on('POST', '/auth/reset', async ({ req, env }) => {
   const b = await body(req);
   const pw = validatePassword(b.password);

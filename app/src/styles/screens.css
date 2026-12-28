@@ -507,3 +507,5 @@ a.qb{color:inherit!important}
 .xr-ft .btn.pri .i{margin-left:2px}
 .sechead .sh-f span.na{color:var(--fade)}
 .rring .mid span{max-width:92px}
+
+.auth-sent{gap:12px}.auth-sent p{line-height:1.5}
