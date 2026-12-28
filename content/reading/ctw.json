@@ -15,7 +15,7 @@
   "id": "R-CTW-A-003",
   "level": "A",
   "topic": "History",
-  "text": "The first public libraries opened in the nineteenth century. Before that time, most books were expensive, and only wealthy families could own a large collection. Public libraries changed this situation by allowing anyone to borrow books for free. Workers could study in the evenings, and children could read stories that their parents could not afford. Over time, libraries added newspapers, music, and later computers. Today, they remain important places where people of all ages can learn new skills."
+  "text": "The first public libraries opened in the nineteenth century. In earlier times, most books were expensive, and only wealthy families could own a large collection. Public libraries changed this situation by allowing anyone to borrow books for free. Workers could study in the evenings, and children could read stories that their parents could not afford. Over time, libraries added newspapers, music, and later computers. Today, they remain important places where people of all ages can learn new skills."
  },
  {
   "id": "R-CTW-B-001",
@@ -629,7 +629,7 @@
   "level": "A",
   "topic": "History",
   "src": "claude",
-  "text": "In 1903, the American brothers Orville and Wilbur Wright made the first successful flight in a powered airplane. Before that, they had owned a bicycle shop and built bicycles by hand. They studied how birds turn in the air and tested many wing shapes. Their first flight lasted only twelve seconds and covered about thirty-seven meters. Later that day, they made longer flights. Few people believed the news at first. However, within a few years, airplanes were flying across countries and, later, across oceans."
+  "text": "In 1903, the American brothers Orville and Wilbur Wright made the first successful flight in a powered airplane. Before the flight, they had owned a bicycle shop and built bicycles by hand. They studied how birds turn in the air and tested many wing shapes. Their first flight lasted only twelve seconds and covered about thirty-seven meters. Later that day, they made longer flights. Few people believed the news at first. However, within a few years, airplanes were flying across countries and, later, across oceans."
  },
  {
   "id": "R-CTW-A-134",
@@ -741,7 +741,7 @@
   "level": "C",
   "topic": "Social sciences",
   "src": "claude",
-  "text": "The hypothesis of linguistic relativity holds that the language a person speaks influences the way he or she perceives and thinks about the world. Early versions of the idea claimed that language strictly determines thought, a position that most researchers now reject. More recent studies, however, have found subtler effects. Speakers of languages that distinguish two shades of blue with separate words, for instance, tend to discriminate between those shades slightly faster. Such findings suggest that language may shape attention and memory without imposing absolute limits on what people can conceive."
+  "text": "The hypothesis of linguistic relativity holds that the language a person speaks influences the way he or she perceives and thinks about the world. Early versions of the idea claimed that language strictly determines thought, a position that most researchers now reject. Newer studies, however, have found subtler effects. Speakers of languages that distinguish two shades of blue with separate words, for instance, tend to discriminate between those shades slightly faster. Such findings suggest that language may shape attention and memory without imposing absolute limits on what people can conceive."
  },
  {
   "id": "R-CTW-C-128",
@@ -832,7 +832,7 @@
   "level": "A",
   "topic": "History",
   "src": "claude",
-  "text": "The first postage stamp was used in Britain in 1840. Before that, the person who received a letter usually had to pay for it. The cost depended on the distance and the number of pages, so sending letters was often expensive. The new system was much simpler. People paid a small fixed price in advance and put a stamp on the letter. Soon, other countries copied the idea. Today, people send fewer letters, but many still collect stamps as a hobby."
+  "text": "The first postage stamp was used in Britain in 1840. Before the stamp existed, the person who received a letter usually had to pay for it. The cost depended on the distance and the number of pages, so sending letters was often expensive. The new system was much simpler. People paid a small fixed price in advance and put a stamp on the letter. Soon, other countries copied the idea. Today, people send fewer letters, but many still collect stamps as a hobby."
  },
  {
   "id": "R-CTW-A-143",
@@ -867,7 +867,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Sea turtles spend almost their whole lives in the ocean. Only the females come onto land, and they do this to lay their eggs in the sand. After about two months, the baby turtles come out of the eggs and move quickly toward the water. Many of them are eaten by birds and fish before they grow up. Amazingly, many females later return to the same beach where they were born to lay their own eggs. Scientists think they use the magnetic field of the Earth to find their way back."
+  "text": "Sea turtles spend almost their whole lives in the ocean. Only the females come onto land, and they do this to lay their eggs in the sand. After about eight weeks, the baby turtles come out of the eggs and move quickly toward the water. Many of them are eaten by birds and fish before they grow up. Amazingly, many females later return to the same beach where they were born to lay their own eggs. Scientists think they use the magnetic field of the Earth to find their way back."
  },
  {
   "id": "R-CTW-B-136",
@@ -1021,7 +1021,7 @@
   "level": "A",
   "topic": "History",
   "src": "claude",
-  "text": "The first paper money was used in China about one thousand years ago. Before that, people paid with coins made of metal. Coins were heavy, and it was hard to carry many of them on long trips. Paper notes were much lighter and easier to use. Later, the idea of paper money spread to other countries. Today, many people pay with cards and phones, but paper money is still common in most of the world."
+  "text": "The first paper money was used in China about one thousand years ago. In earlier times, people paid with coins made of metal. Coins were heavy, and it was hard to carry many of them on long trips. Paper notes were much lighter and easier to use. Later, the idea of paper money spread to other countries. Today, many people pay with cards and phones, but paper money is still common in most of the world."
  },
  {
   "id": "R-CTW-A-150",
@@ -1035,14 +1035,14 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Every autumn, millions of monarch butterflies fly south to spend the winter in warm forests. Some of them travel more than four thousand kilometers. This is a very long trip for such a small insect. The butterflies rest on trees in large groups to stay warm. In spring, they start to fly north again. No single butterfly makes the whole trip, so their young and grandchildren finish it for them."
+  "text": "Every autumn, millions of monarch butterflies fly south to spend the winter in warm forests. Some of them travel more than four thousand kilometers. It is a very long trip for such a small insect. The butterflies rest on trees in large groups to stay warm. In spring, they start to fly north again. No single butterfly makes the whole trip, so their young and grandchildren finish it for them."
  },
  {
   "id": "R-CTW-A-152",
   "level": "A",
   "topic": "History",
   "src": "claude",
-  "text": "Coffee was first used as a drink about six hundred years ago. At that time, people made a hot drink from roasted coffee beans. It helped them stay awake during long nights of prayer. Soon, coffee houses opened in many cities, and people met there to talk, read, and play games. Later, traders brought coffee to Europe. Today, it is one of the most popular drinks all over the world."
+  "text": "Coffee was first used as a drink about six hundred years ago. At the beginning, people made a hot drink from roasted coffee beans. It helped them stay awake during long nights of prayer. Soon, coffee houses opened in many cities, and people met there to talk, read, and play games. Later, traders brought coffee to Europe. Today, it is one of the most popular drinks all over the world."
  },
  {
   "id": "R-CTW-A-153",
@@ -1238,7 +1238,7 @@
   "level": "A",
   "topic": "Earth science",
   "src": "claude",
-  "text": "Lightning is a large spark of electricity in the sky. Inside a storm cloud, small pieces of ice hit each other again and again. This makes parts of the cloud electric. When the difference between two parts becomes too great, a bright flash moves through the air. The flash makes the air very hot, and the hot air grows quickly and makes the loud sound that we call thunder. Light travels faster than sound, so we see the flash first."
+  "text": "Lightning is a large spark of electricity in the sky. Inside a storm cloud, small pieces of ice hit each other again and again. They make parts of the cloud electric. When the difference between two parts becomes too great, a bright flash moves through the air. The flash makes the air very hot, and the hot air grows quickly and makes the loud sound that we call thunder. Light travels faster than sound, so we see the flash first."
  },
  {
   "id": "R-CTW-A-161",
@@ -1252,7 +1252,7 @@
   "level": "A",
   "topic": "History",
   "src": "claude",
-  "text": "Paper was invented in China about two thousand years ago. Before that time, people wrote on wood, bone, or silk. Wood was heavy, and silk cost too much money for most people. Workers found that they could mix old cloth and plants with water, press the mixture flat, and dry it in the sun. The new material was light and cheap. The skill of making paper slowly moved west, and it reached Europe about a thousand years later."
+  "text": "Paper was invented in China about two thousand years ago. In earlier times, people wrote on wood, bone, or silk. Wood was heavy, and silk cost too much money for most people. Workers found that they could mix old cloth and plants with water, press the mixture flat, and dry it in the sun. The new material was light and cheap. The skill of making paper slowly moved west, and it reached Europe about a thousand years later."
  },
  {
   "id": "R-CTW-A-163",
@@ -1378,7 +1378,7 @@
   "level": "C",
   "topic": "Social sciences",
   "src": "claude",
-  "text": "Bureaucracy is commonly associated with delay and frustration, yet it was once regarded as a major advance. In earlier systems, officials often obtained their posts through family connections and treated public money as their own. A bureaucracy, by contrast, assigns duties according to written rules and selects staff on the basis of qualifications. Such procedures promote consistency and limit personal favoritism. The same features can produce rigidity, however, when employees come to value the rules more highly than the purposes the rules were originally designed to serve."
+  "text": "Bureaucracy is commonly associated with delay and frustration, yet it was once regarded as a major advance. In earlier systems, officials often obtained their positions through family connections and treated public money as their own. A bureaucracy, by contrast, assigns duties according to written rules and selects staff on the basis of qualifications. Such procedures promote consistency and limit personal favoritism. The same features can produce rigidity, however, when employees come to value the rules more highly than the purposes the rules were originally designed to serve."
  },
  {
   "id": "R-CTW-C-159",
