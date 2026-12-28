@@ -20349,11 +20349,11 @@
   "task": "lco",
   "level": "A",
   "short": "CONV-077",
-  "status": "pretest",
+  "status": "active",
   "test": null,
   "audio": "audio/L/CONV-077.mp3",
-  "voices": "Narrator, Man = TOEFL AU-M2, Woman = TOEFL UK-F3",
-  "words": 67,
+  "voices": "Narrator, Man = TOEFL CA-M, Woman = TOEFL UK-F",
+  "words": 69,
   "transcript": [
    {
     "who": "Narrator",
@@ -20369,11 +20369,11 @@
    },
    {
     "who": "Man",
-    "text": "No, I've had it for about a week."
+    "text": "No, it isn't. I've had the cough for about a week."
    },
    {
     "who": "Woman",
-    "text": "Dr. Lopez has a free time tomorrow at ten, or Dr. Kim can see you this afternoon at three."
+    "text": "Dr. Lopez has an opening tomorrow at ten, or Dr. Kim can see you this afternoon at three."
    },
    {
     "who": "Man",
@@ -32217,11 +32217,11 @@
   "task": "lat",
   "level": "C",
   "short": "TALK-109",
-  "status": "pretest",
+  "status": "active",
   "test": null,
   "audio": "audio/L/TALK-109.mp3",
-  "voices": "Narrator, Man = TOEFL AU-M2",
-  "words": 184,
+  "voices": "Narrator, Man = TOEFL AU-M",
+  "words": 188,
   "transcript": [
    {
     "who": "Narrator",
@@ -32229,7 +32229,7 @@
    },
    {
     "who": "Man",
-    "text": "In this lecture, I want to discuss the relationship between trees and fungi. Most trees have a partner in the soil: a fungus called mycorrhiza. The fungus grows thin threads that extend far beyond the tree's roots. These threads absorb water and minerals, such as phosphorus, and pass them to the tree. In return, the tree gives the fungus sugar, which it produces through photosynthesis. Both sides benefit, which biologists call a mutualistic relationship. Scientists estimate that more than ninety percent of land plants have some form of this partnership. Some researchers have gone further. They have proposed that the fungal threads connect many trees into a network, sometimes nicknamed the wood wide web, and that older trees use it to send nutrients to young seedlings growing in the shade. This idea became very popular, but it is controversial. Critics point out that most evidence comes from laboratory studies, and that it is not clear whether seedlings in a real forest actually survive because of the network. Still, nobody disputes that the basic partnership exists, so the real question is how far it extends."
+    "text": "In this lecture, I want to discuss the relationship between trees and fungi. Most trees have a partner in the soil: a fungus. Their partnership is called mycorrhiza. The fungus grows thin threads that extend far beyond the tree's roots. These threads absorb water and minerals, such as phosphorus, and pass them to the tree. In return, the tree gives the fungus sugar, which it produces through photosynthesis. Both sides benefit, which biologists call a mutualistic relationship. Scientists estimate that about eighty to ninety percent of land plants have some form of this partnership. Some researchers have gone further. They have proposed that the fungal threads connect many trees into a network, sometimes nicknamed the wood wide web, and that older trees use it to send nutrients to young seedlings growing in the shade. This idea became very popular, but it is controversial. Critics point out that most evidence comes from laboratory studies, and that it is not clear whether seedlings in a real forest actually survive because of the network. Still, nobody disputes that the basic partnership exists, so the real question is how far it extends."
    }
   ],
   "qs": [
@@ -32277,7 +32277,7 @@
    2
   ],
   "explain": [
-   "*the relationship between trees and fungi*. B — фотосинтез упомянут лишь как деталь; C — тень упоминается только для саженцев; D — защита лесов от болезней не обсуждается. Уточнение: в науке *mycorrhiza* (микориза) — это не название гриба, а сам союз гриба с корнями растения.",
+   "*the relationship between trees and fungi*. B — фотосинтез упомянут лишь как деталь; C — тень упоминается только для саженцев; D — защита лесов от болезней не обсуждается.",
    "*These threads absorb water and minerals, such as phosphorus, and pass them to the tree*. A — сахар дерево само отдаёт грибу; C — о защите от насекомых речи нет; D — тень грибы не дают",
    "*it is not clear whether seedlings in a real forest actually survive because of the network*. B — вреда саженцам никто не доказывает; C — лаборатории не называют ненадёжными вообще; D — само партнёрство критики не оспаривают",
    "*This idea became very popular, but it is controversial*. A — о времени открытия речи нет; B — доказательств для каждого леса нет; D — сеть как раз образована нитями грибов"
@@ -36603,11 +36603,11 @@
   "task": "lat",
   "level": "B",
   "short": "TALK-122",
-  "status": "pretest",
+  "status": "active",
   "test": null,
   "audio": "audio/L/TALK-122.mp3",
-  "voices": "Narrator, Man = TOEFL US-M",
-  "words": 181,
+  "voices": "Narrator, Man = TOEFL US-M2",
+  "words": 189,
   "transcript": [
    {
     "who": "Narrator",
@@ -36615,7 +36615,7 @@
    },
    {
     "who": "Man",
-    "text": "Today we will look at where the alphabet we use came from. The first writing systems used pictures. In ancient Egypt, a drawing of a house meant house, and many hundreds of different signs were needed to write a language. Such a system was difficult to learn, so only trained scribes could read and write. Around four thousand years ago, workers in the Sinai desert, who spoke a different language from the Egyptians, borrowed some of the Egyptian pictures in a new way. They used each picture for the first sound of its name. A drawing of an ox, called aleph, stood for the sound a, and a house, called beth, stood for b. This idea, that a few signs can stand for sounds rather than whole words, is the key to every alphabet. The Phoenician traders spread this simple system around the Mediterranean, and the Greeks added signs for vowels. Later, the Romans changed the Greek letters a little, and these became the letters of English. Because a few dozen signs were enough, more ordinary people could learn to read."
+    "text": "Today we will look at where the alphabet we use came from. The first writing systems used pictures. In ancient Egypt, a drawing of a house meant house, and many hundreds of different signs were needed to write a language. Such a system was difficult to learn, so only trained scribes could read and write. Around four thousand years ago, workers in the Sinai desert, who spoke a different language from the Egyptians, borrowed some of the Egyptian pictures in a new way. They used each picture for the first sound of its name. A drawing of an ox, called aleph, stood for the first sound of that word, a catch in the throat, and a house, called beth, stood for b. This idea, that a few signs can stand for sounds rather than whole words, is the key to every alphabet. The Phoenician traders spread this simple system around the Mediterranean, and the Greeks added signs for vowels. Later, the Romans changed the Greek letters a little, and these became the letters of English. Because a few dozen signs were enough, more ordinary people could learn to read."
    }
   ],
   "qs": [
@@ -36665,7 +36665,7 @@
   "explain": [
    "*where the alphabet we use came from*. A — речь о письме, а не о происхождении языка; B — простую систему создали не писцы; C — английский не самый древний алфавит",
    "*many hundreds of different signs were needed to write a language. Such a system was difficult to learn*. A — секрет жрецов не упоминается; B — звуки многих языков не упоминаются; C — цена материалов не упоминается",
-   "*They used each picture for the first sound of its name.* B — целое предложение рисунком они не передавали; C — направление письма не обсуждается; D — не только рисунки животных. Уточнение: в лекции это упрощено — aleph обозначал согласный (гортанную смычку), а гласным «а» этот знак стал у греков.",
+   "*They used each picture for the first sound of its name.* B — целое предложение рисунком они не передавали; C — направление письма не обсуждается; D — не только рисунки животных.",
    "*the Greeks added signs for vowels*. A — названия aleph и beth уже были финикийскими; B — числа не обсуждаются; C — английские буквы пришли через римлян"
   ],
   "qtypes": [
@@ -37741,11 +37741,11 @@
   "task": "lco",
   "level": "C",
   "short": "CONV-145",
-  "status": "pretest",
+  "status": "active",
   "test": null,
   "audio": "audio/L/CONV-145.mp3",
-  "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL UK-M2",
-  "words": 98,
+  "voices": "Narrator, Woman = TOEFL UK-F, Man = TOEFL AU-M",
+  "words": 97,
   "transcript": [
    {
     "who": "Narrator",
@@ -37757,11 +37757,11 @@
    },
    {
     "who": "Man",
-    "text": "Let me look. You wrote that the experiment had a control group, but the instructions asked for a variable."
+    "text": "Let me look. You wrote that the temperature was a control, but the instructions asked for a variable."
    },
    {
     "who": "Woman",
-    "text": "I see, but I explained that the control group changes between trials, so it works as the variable."
+    "text": "I see, but I explained that I change the temperature between trials, so it works as the variable."
    },
    {
     "who": "Man",
@@ -37769,7 +37769,7 @@
    },
    {
     "who": "Woman",
-    "text": "Would you recommend that I write a short explanation?"
+    "text": "Do you think I should write a short explanation?"
    },
    {
     "who": "Man",
@@ -37801,12 +37801,12 @@
    1
   ],
   "explain": [
-   "*That's unusual, though logical.*",
+   "*That's unusual, though logical.* B — о чтении учебника речи нет; C — в задании просили назвать переменную, а она назвала контроль; D — длину объяснения он не обсуждает",
    "*I can't change the score myself, but I can pass it to Professor Hill.* A — в верности ответа он не уверен: называет объяснение необычным, хотя и логичным; C — кто писал вопрос, не говорится; D — срок не пропущен"
   ],
   "qtypes": [
    "Inference",
-   "Inference"
+   "Factual"
   ]
  },
  {

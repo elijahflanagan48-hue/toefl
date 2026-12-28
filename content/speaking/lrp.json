@@ -547,7 +547,7 @@
   "sentences": [
    "Wear gloves before you touch any plants.",
    "Water the seedlings every morning.",
-   "Please keep the greenhouse door closed to protect the temperature.",
+   "Please keep the greenhouse door closed so the temperature stays steady.",
    "Label each tray clearly so that visitors know what is growing.",
    "Tell the manager at once if you notice insects on the leaves.",
    "On Fridays, record the height of each plant in the notebook by the door.",
@@ -970,7 +970,7 @@
    "Greet every customer with a friendly smile.",
    "Write each order on a small paper card and give it to the cook.",
    "Keep the tables clean and wipe them after each guest leaves.",
-   "If the line is long, tell the customers the cafe is getting ready.",
+   "If the line is long, tell the customers that their orders are coming soon.",
    "At closing time, put the chairs on the tables and turn off the machines."
   ]
  },
@@ -1117,7 +1117,7 @@
   "sentences": [
    "Please wash your hands and put on a clean apron.",
    "Please turn on the coffee machine.",
-   "Fill the cups and napkins before the first customers come.",
+   "Set out the cups and napkins before the first customers come.",
    "Write today's special drink on the board near the coffee cart.",
    "Take each order carefully and say the price out loud.",
    "If the line is long, please smile and tell people it will only take a minute.",
