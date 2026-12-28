@@ -1183,5 +1183,95 @@
    "Please answer meal plan questions, but send billing questions to the housing office.",
    "At the end, thank everyone for coming and invite them to the welcome dinner."
   ]
+ },
+ {
+  "id": "S-LRP-A-080",
+  "level": "A",
+  "title": "Aquarium guide",
+  "scenario": "You have volunteered at a university aquarium. The director is training you to welcome visitors. Listen to the director and repeat what the director says.",
+  "sentences": [
+   "The sea turtles are in the main hall.",
+   "You can touch the starfish in this pool.",
+   "Our largest tank holds more than forty kinds of tropical fish.",
+   "The penguins are fed twice a day, at eleven and at three.",
+   "Please keep your voice low when you walk past the sleeping otters.",
+   "If you have a question about an animal, look for a guide in a blue shirt.",
+   "The gift shop near the exit sells books, posters, and toys made from recycled plastic."
+  ]
+ },
+ {
+  "id": "S-LRP-B-081",
+  "level": "B",
+  "title": "Observatory open night",
+  "scenario": "You are helping at an open night at the university observatory. The astronomer is teaching you to guide visitors. Listen to the astronomer and repeat what the astronomer says.",
+  "sentences": [
+   "The telescope is on the top floor.",
+   "Tonight we can see the rings of Saturn.",
+   "Your eyes need fifteen minutes to get used to the darkness.",
+   "Please use the red flashlights, since white light makes the stars hard to see.",
+   "The stairs are narrow, so hold the rail as you climb to the dome.",
+   "If clouds cover the sky, we will show a short film about the planets instead.",
+   "Visitors who want to take photographs should wait until the viewing is over."
+  ]
+ },
+ {
+  "id": "S-LRP-C-082",
+  "level": "C",
+  "title": "Botanical garden tour",
+  "scenario": "You have volunteered to lead tours of the university's botanical garden. The head gardener is training you. Listen to the gardener and repeat what the gardener says.",
+  "sentences": [
+   "The garden was founded by two botanists.",
+   "Most of these orchids bloom in early spring.",
+   "The greenhouse is kept warm and humid throughout the winter.",
+   "Several medicinal plants were donated by researchers.",
+   "The label gives the Latin name and country of origin.",
+   "Visitors are welcome to sketch the flowers, provided that they stay on the path.",
+   "The pond, which was restored last summer, now attracts frogs, dragonflies, and wild ducks."
+  ]
+ },
+ {
+  "id": "S-LRP-A-083",
+  "level": "A",
+  "title": "Shared kitchen",
+  "scenario": "You have moved into a residence hall. The manager is explaining how to use the shared kitchen. Listen to the manager and repeat what the manager says.",
+  "sentences": [
+   "The kitchen is open day and night.",
+   "The clean plates are in the tall cupboard.",
+   "Write your name and the date on any food you put in the fridge.",
+   "The large oven needs about ten minutes to become hot.",
+   "Never leave the room while something is cooking on the stove.",
+   "When you finish your meal, wash the dishes and wipe the table for the next person.",
+   "Paper and glass go into the green bins, but old food belongs in the brown one."
+  ]
+ },
+ {
+  "id": "S-LRP-B-084",
+  "level": "B",
+  "title": "Music practice center",
+  "scenario": "You have a part-time job at the music practice center. The manager is training you to help students. Listen to the manager and repeat what the manager says.",
+  "sentences": [
+   "The practice rooms are down this hallway.",
+   "Each room has a piano and a mirror.",
+   "You may reserve a room for two hours at a time online.",
+   "Guitars and violins can be borrowed from the front counter.",
+   "Please do not bring any food or drinks near the instruments.",
+   "If another student has booked the room, you will need to leave when your time is up.",
+   "Before you go, close the piano, turn off the lights, and bring the key to the desk."
+  ]
+ },
+ {
+  "id": "S-LRP-C-085",
+  "level": "C",
+  "title": "Concert hall backstage tour",
+  "scenario": "You are learning to give backstage tours of the university concert hall. The stage manager is training you. Listen to the stage manager and repeat what the stage manager says.",
+  "sentences": [
+   "The stage can be raised or lowered by motor.",
+   "These curtains absorb unwanted echoes.",
+   "Performers wait in the room behind the heavy red door.",
+   "Every microphone is tested an hour before the concert.",
+   "The wooden panels on the walls were designed to carry sound.",
+   "During a show, the crew talks through headsets so that the audience hears nothing.",
+   "Although the hall seats nine hundred people, even a whisper can reach the back row."
+  ]
  }
 ]

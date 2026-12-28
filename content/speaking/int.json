@@ -1066,5 +1066,77 @@
    "Some people think that cities should spend less on public spaces and more on housing. What do you think?",
    "Describe a public place in your community that you value, and explain why."
   ]
+ },
+ {
+  "id": "S-INT-A-090",
+  "level": "A",
+  "title": "Taking photos",
+  "scenario": "You have volunteered for a research study at your university about how people take and use photos. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "questions": [
+   "Thank you for joining our study. I'd like to ask you about photos. How often do you take photos, and what do you usually take pictures of?",
+   "Great. Could you describe one photo that matters to you, and explain why you like it?",
+   "I see. Some people take a lot of photos when they travel. Others prefer to just enjoy the moment. Which do you prefer, and why?",
+   "Good points. One last question. Do you think people will still print photos in the future? Why or why not?"
+  ]
+ },
+ {
+  "id": "S-INT-B-091",
+  "level": "B",
+  "title": "Secondhand shopping",
+  "scenario": "You have volunteered for a research study at your university about buying used things. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "questions": [
+   "Thanks for taking part today. I'd like to learn about your experience with used items. Have you ever bought or received something secondhand? What was it?",
+   "Interesting. Are there things you would never buy used? Why?",
+   "I see. Some people say that buying used clothes is the best way to help the environment. Do you agree or disagree? Why?",
+   "Good points. Here is my final question. Do you think secondhand shops will become more popular over the next ten years? What might influence this?"
+  ]
+ },
+ {
+  "id": "S-INT-C-092",
+  "level": "C",
+  "title": "Trusting experts",
+  "scenario": "You have volunteered for a research study at your university about how people decide whom to trust. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "questions": [
+   "Thank you for your time today. I'd like to hear how you find reliable advice. When you need to make an important decision, whose advice do you usually look for, and why?",
+   "That's helpful. Can you describe a time when you received advice that turned out to be wrong? What did you learn from it?",
+   "Interesting. Some people argue that the internet has made us trust experts less than we used to. Do you agree or disagree? Why?",
+   "Good points. One final question. Imagine that most people stopped listening to scientists. What problems might that cause for society?"
+  ]
+ },
+ {
+  "id": "S-INT-A-093",
+  "level": "A",
+  "title": "Helping at home",
+  "scenario": "You have volunteered for a research study at your university about work that people do at home. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "questions": [
+   "Hello, and thank you for helping us with this study. Let's talk about housework. What jobs do you usually do at home?",
+   "Great. Which job at home do you like the least? Why don't you like it?",
+   "I see. Some parents pay their children for helping at home. Do you think this is a good idea? Why or why not?",
+   "Good points. One last question. In the future, do you think robots will do most of the work in our homes? Would you like that?"
+  ]
+ },
+ {
+  "id": "S-INT-B-094",
+  "level": "B",
+  "title": "Podcasts and audiobooks",
+  "scenario": "You have volunteered for a research study at your university about the things people listen to. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "questions": [
+   "Thank you for speaking with me. I'd like to find out what you listen to. Do you ever listen to podcasts or audiobooks? Why or why not?",
+   "Great. When and where do you usually listen to something, and how does it change the way you feel?",
+   "Interesting. Some people believe that listening to a book is just as good as reading it. Do you agree or disagree? Why?",
+   "I see. One final question. If you could create your own podcast, what would it be about, and who would listen to it?"
+  ]
+ },
+ {
+  "id": "S-INT-C-095",
+  "level": "C",
+  "title": "Memory and note-taking",
+  "scenario": "You have volunteered for a research study at your university about memory and the way people store information. You will have a short online interview with a researcher. The researcher will ask you some questions.",
+  "questions": [
+   "Thanks for agreeing to talk with me. I'd like to learn how you remember things. What do you do when you have to memorize a large amount of information?",
+   "Interesting. Do you think people remember more when they write by hand or when they type? Why?",
+   "I see. Some people say that students no longer need to memorize facts, because everything can be found online. Do you agree or disagree? Why?",
+   "Good points. My last question is about the future. How might our memory change if we let our devices remember everything for us?"
+  ]
  }
 ]
