@@ -48990,7 +48990,7 @@
   ],
   "qtypes": [
    "Inference",
-   "Purpose"
+   "Inference"
   ]
  },
  {
@@ -49080,7 +49080,7 @@
   "status": "active",
   "test": null,
   "audio": "audio/L/CONV-173.mp3",
-  "voices": "Narrator, Woman = TOEFL AU-F2, Man = TOEFL CA-M2",
+  "voices": "Narrator, Woman = TOEFL UK-F, Man = TOEFL US-M2",
   "words": 76,
   "transcript": [
    {
@@ -49302,7 +49302,7 @@
   "status": "active",
   "test": null,
   "audio": "audio/L/CONV-176.mp3",
-  "voices": "Narrator, Man = TOEFL CA-M, Woman = TOEFL US-F",
+  "voices": "Narrator, Man = TOEFL CA-M, Woman = TOEFL UK-F",
   "words": 84,
   "transcript": [
    {
@@ -49380,7 +49380,7 @@
   "status": "active",
   "test": null,
   "audio": "audio/L/CONV-177.mp3",
-  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL UK-M",
+  "voices": "Narrator, Woman = TOEFL CA-F2, Man = TOEFL AU-M",
   "words": 81,
   "transcript": [
    {
@@ -49454,7 +49454,7 @@
   "status": "active",
   "test": null,
   "audio": "audio/L/CONV-178.mp3",
-  "voices": "Narrator, Man = TOEFL AU-M3, Woman = TOEFL US-F2",
+  "voices": "Narrator, Man = TOEFL AU-M3, Woman = TOEFL UK-F",
   "words": 96,
   "transcript": [
    {
@@ -49532,7 +49532,7 @@
   "status": "active",
   "test": null,
   "audio": "audio/L/CONV-179.mp3",
-  "voices": "Narrator, Woman = TOEFL UK-F3, Man = TOEFL US-M",
+  "voices": "Narrator, Woman = TOEFL UK-F3, Man = TOEFL US-M2",
   "words": 90,
   "transcript": [
    {
@@ -49795,21 +49795,21 @@
   "test": null,
   "audio": "audio/L/LCR-462.mp3",
   "voices": "Man = TOEFL CA-M",
-  "words": 6,
+  "words": 4,
   "transcript": [
    {
     "who": "Man",
-    "text": "What did you have for breakfast?"
+    "text": "What's in this sandwich?"
    }
   ],
   "qs": [
    {
     "stem": "Choose the best response.",
     "opts": [
-     "At about seven thirty.",
-     "In the dining hall, as usual.",
-     "No, I haven't had lunch yet.",
-     "Just some toast and coffee."
+     "It was about four dollars.",
+     "I had my lunch at noon.",
+     "No, I cut the bread already.",
+     "Cheese and tomato, I think."
     ]
    }
   ],
@@ -49817,7 +49817,7 @@
    3
   ],
   "explain": [
-   "- A — это «when»\n- B — это «where»\n- C — *No* не отвечает на «what», и речь об обеде"
+   "- A — это «how much»\n- B — это «when»\n- C — *No* не отвечает на «what»"
   ],
   "qtypes": [
    "Choose a Response"
@@ -49847,7 +49847,7 @@
      "It's a size medium.",
      "The jacket has two pockets.",
      "I think it's Daniel's.",
-     "No, I left mine at home."
+     "No, I'm not cold at all."
     ]
    }
   ],
@@ -49951,17 +49951,17 @@
   "transcript": [
    {
     "who": "Man",
-    "text": "Can you help me carry this table?"
+    "text": "Could you feed my cat this weekend?"
    }
   ],
   "qs": [
    {
     "stem": "Choose the best response.",
     "opts": [
-     "It's made of solid wood.",
-     "Sure, give me a second.",
-     "I always carry an umbrella.",
-     "A table for two, please."
+     "The cat is gray and white.",
+     "Sure. What does she eat?",
+     "It's a long weekend this year.",
+     "My feet hurt after the walk."
     ]
    }
   ],
@@ -49969,7 +49969,7 @@
    1
   ],
   "explain": [
-   "- A — описание стола, а не ответ на просьбу\n- C — путает «carry»: носить с собой\n- D — фраза для ресторана"
+   "- A — описание кошки, а не ответ на просьбу\n- C — повтор «weekend», но не о просьбе\n- D — созвучие «feed» и «feet»"
   ],
   "qtypes": [
    "Choose a Response"
@@ -50376,7 +50376,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "The instructor is on vacation this week.",
+     "The instructor speaks three languages.",
      "That club was formed ten years ago.",
      "I filled the glass right to the top.",
      "Want me to go through them with you?"
@@ -50644,7 +50644,7 @@
     "opts": [
      "The sound system needs repairs.",
      "She lives just outside the city.",
-     "I was pressed for time that day.",
+     "She pressed the wrong button.",
      "Then we'd better rework it."
     ]
    }
@@ -50955,7 +50955,7 @@
    0
   ],
   "explain": [
-   "от находки графита до смеси Конте: *We still make pencils this way today.* A — художники упомянуты один раз; C — о добыче подробно не говорят; D — война лишь объясняет нехватку графита",
+   "От находки графита до смеси Конте: *We still make pencils this way today.* A — художники упомянуты один раз; C — о добыче подробно не говорят; D — война лишь объясняет нехватку графита",
    "*They thought it was a kind of lead, because it was dark and shiny.* B — о месте добычи свинца не говорят; C — о весе не говорят; D — о продаже не говорят",
    "*pure graphite is soft, and it breaks easily, so people put it inside pieces of wood*. A — цвет линии зависит от глины; B — о тепле не говорят; D — о продаже не говорят",
    "*With more clay, the pencil was harder and the line was lighter.* B — свинца в карандашах нет; C — место производства не влияет; D — о количестве дерева не говорят"
