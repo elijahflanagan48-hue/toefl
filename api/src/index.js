@@ -9,7 +9,7 @@ import { derive } from './evidence.js';
 import { readinessRL, readinessWS } from './readiness.js';
 import { bandRL, bandWS, overall, route as routeOf, grade, cefr } from './scoring.js';
 import { calibrate, MIN_N } from './calibration.js';
-import { mailEnabled, sendMail, resetLetter } from './mail.js';
+import { mailEnabled, sendResetLetter } from './mail.js';
 import { notify, pushEnabled, validEndpoint, vapidKeys } from './push.js';
 
 const DEFAULT_SETTINGS = { route_threshold: 0.6 };
@@ -185,7 +185,7 @@ on('POST', '/auth/forgot', async ({ req, env, later }) => {
     if (c.n >= 5 || (c.last && t - c.last < 6e4)) return;
     const token = randomToken();
     await run(env, 'INSERT INTO sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)', 'reset:' + await sha256(token), u.id, t, t + RESET_MS);
-    const sent = await sendMail(env, { to: u.email, ...resetLetter(u.name, `${env.APP_URL}/#/reset?token=${token}`) });
+    const sent = await sendResetLetter(env, u.email, `${env.APP_URL}/#/reset?token=${token}`);
     if (!sent) await notifyTeacherOf(env, u, { title: 'Ученик забыл пароль', body: `${u.name}: откройте профиль и нажмите «Сбросить пароль»`, url: '#/t/student/' + u.id, tag: 'forgot-' + u.id });
   })());
   return { ok: true, via: mailEnabled(env) ? 'mail' : 'teacher' };

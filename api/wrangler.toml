@@ -15,9 +15,8 @@ SESSION_DAYS = "60"
 AUDIO_MAX_MB = "8"
 # Web Push: the VAPID key pair is created by the Worker itself on first use and kept in D1 (table push_keys)
 VAPID_SUBJECT = "https://toefl.noeon.org"
-# Password letters: on only when the secret RESEND_API_KEY is set (src/mail.js)
+# Password letters: on only when the secret MAIL_SCRIPT_URL is set (src/mail.js)
 APP_URL = "https://toefl.noeon.org"
-MAIL_FROM = "NOEON TOEFL <no-reply@noeon.org>"
 
 [[d1_databases]]
 binding = "DB"

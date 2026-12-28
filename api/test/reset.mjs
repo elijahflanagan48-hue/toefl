@@ -1,10 +1,17 @@
 // Forgotten password: a fake mail service on 127.0.0.1:8899 (see dev-vars.mjs) receives the letters.
 import http from 'node:http';
+import fs from 'node:fs';
+// the same rule as in the script: a link that Code.gs would refuse must fail here
+const LINK = new RegExp(/const LINK = \/(.+)\/;/.exec(fs.readFileSync(new URL('../gmail/Code.gs', import.meta.url), 'utf8'))[1]);
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 export async function resetTests({ call, ok, T, code, tag }) {
   console.log('\n— forgotten password');
   const got = []; let status = 200;
-  const srv = http.createServer((req, res) => { let b = ''; req.on('data', d => b += d); req.on('end', () => { got.push({ url: req.url, auth: req.headers.authorization, ...JSON.parse(b) }); res.writeHead(status); res.end('{}'); }); });
+  // like Google: runs the script, then redirects to its answer
+  const srv = http.createServer((req, res) => {
+    if (req.url === '/answer') { res.end(JSON.stringify({ ok: status === 200 })); return; }
+    let b = ''; req.on('data', d => b += d); req.on('end', () => { got.push(JSON.parse(b)); res.writeHead(302, { Location: '/answer' }); res.end(); });
+  });
   await new Promise(r => srv.listen(8899, '127.0.0.1', r));
   const take = async (ms = 4000) => { const t = Date.now(); while (!got.length && Date.now() - t < ms) await sleep(50); return got.shift(); };
   try {
@@ -13,8 +20,8 @@ export async function resetTests({ call, ok, T, code, tag }) {
     const old = r.data.token;
     const a = await call('POST', '/auth/forgot', { json: { email: email.toUpperCase() } }), n = await call('POST', '/auth/forgot', { json: { email: 'nobody-' + email } });
     ok(a.status === 200 && JSON.stringify(a.data) === JSON.stringify(n.data), 'same answer for a real and an unknown email');
-    const m = await take(), token = /#\/reset\?token=([\w-]+)/.exec(m?.text || '')?.[1];
-    ok(m?.to[0] === email && m.auth === 'Bearer test-key' && token?.length > 30 && !m.html.includes('<b>'), 'letter with a link goes to the owner');
+    const m = await take(), token = /#\/reset\?token=([\w-]+)/.exec(m?.link || '')?.[1];
+    ok(m?.to === email && token?.length > 30 && LINK.test(m.link), 'letter with a link goes to the owner');
     await sleep(400); ok(!got.length, 'nothing is sent to an unknown address');
     await call('POST', '/auth/forgot', { json: { email } }); await sleep(500); ok(!got.length, 'second request within a minute sends nothing');
     ok((await call('GET', '/me', { token })).status === 401, 'the link token is not a session');
@@ -37,7 +44,7 @@ export async function resetTests({ call, ok, T, code, tag }) {
     ok((await call('POST', '/auth/login', { json: { email, password: tmp } })).status === 401, 'temporary password no longer works');
     ok((await call('POST', '/auth/password', { token: r.data.token, json: { old: 'wrong', new: 'other-pass-1' } })).status === 401, 'an ordinary change still needs the current password');
     const te = (await call('GET', '/me', { token: T })).data.user.email;
-    await call('POST', '/auth/forgot', { json: { email: te } }); ok((await take())?.to[0] === te, 'the teacher can restore his own password');
+    await call('POST', '/auth/forgot', { json: { email: te } }); ok((await take())?.to === te, 'the teacher can restore his own password');
     ok((await call('GET', '/me', { token: T })).status === 200, 'asking for a letter signs nobody out');
   } finally { srv.close(); }
 }
