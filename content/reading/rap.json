@@ -4307,7 +4307,7 @@
   "level": "B",
   "src": "elijah",
   "topic": "History",
-  "title": "Preserving a Shipwreck underwater",
+  "title": "Preserving a Shipwreck Underwater",
   "paras": [
    [
     "A shipwreck can remain underwater for a long time, but seawater does not preserve every part equally.",
@@ -5382,7 +5382,7 @@
    [
     "To succeed, a firm must be able to separate customers into groups and prevent resale between them.",
     "Airlines achieve this partly through conditions attached to tickets.",
-    "Cheaper fares often require booking weeks ahead, conditions that leisure travelers accept more readily than business travelers, whose plans are less flexible.",
+    "Cheaper fares often require booking weeks ahead, a condition that leisure travelers accept more readily than business travelers, whose plans are less flexible.",
     "Because tickets carry the passenger's name, a traveler who bought cheaply cannot resell the seat to someone willing to pay more."
    ],
    [
@@ -5403,7 +5403,7 @@
      "Some of them receive lower-quality service."
     ],
     "a": 1,
-    "ex": "«…not because costs differ but because customers differ in how much they are willing to pay». Первый вариант — прямая ловушка."
+    "ex": "«…not because costs differ but because customers differ in how much they are willing to pay». Ответ про разную стоимость мест (cost different amounts) — прямая ловушка."
    },
    {
     "type": "Rhetorical Purpose",
@@ -5568,7 +5568,7 @@
    ],
    [
     "When water temperatures rise even one or two degrees above the usual summer maximum for several weeks, this partnership can break down.",
-    "Stressed algae may produce harmful chemicals, and the coral expels them, leaving its tissue transparent so that the white skeleton shows through.",
+    "Stressed algae may produce harmful chemicals, and the coral expels these algae, leaving its tissue transparent so that the white skeleton shows through.",
     "This process is known as bleaching.",
     "A bleached coral is not dead, but it is starving, and if conditions do not improve, it may die or become more vulnerable to disease."
    ],
@@ -6182,7 +6182,7 @@
     "A second factor is that the universe is expanding.",
     "As distant galaxies move away from us, the light they emit is stretched to longer wavelengths, shifting from visible light toward infrared and microwaves.",
     "Much of this energy is no longer visible to the human eye, even though it still reaches us.",
-    "In fact, it forms a faint glow of microwaves detected in every direction, which scientists regard as a remnant of the early universe."
+    "Even the glow of the hot early universe has been stretched in this way, and it now reaches us as faint microwaves from every direction."
    ]
   ],
   "insert": {
@@ -6465,7 +6465,7 @@
   "title": "Underground Partners",
   "paras": [
    [
-    "Beneath a forest floor lies a vast network of fine fungal threads that connect to the roots of nearly all plants.",
+    "Beneath a forest floor lies a vast network of fine fungal threads that connect to the roots of most plants.",
     "This partnership, known as a mycorrhiza, benefits both sides.",
     "The fungus extends the plant's reach into the soil, absorbing water and minerals such as phosphorus that roots could not easily gather alone.",
     "In exchange, the plant supplies the fungus with sugars produced through photosynthesis."
@@ -6780,7 +6780,7 @@
    ],
    [
     "Researchers think that similar effects occasionally occur in real cities.",
-    "In 2005, Seoul removed an elevated highway through the city center and replaced it with a stream and park, yet traffic in the area did not collapse as many had feared.",
+    "In the early 2000s, Seoul removed an elevated highway through the city center and replaced it with a stream and park, yet traffic in the area did not collapse as many had feared.",
     "Transportation planners are cautious about drawing general conclusions from such cases.",
     "Nevertheless, the idea reminds them that individual choices can produce results that nobody wants."
    ]
@@ -6849,10 +6849,10 @@
      "s": 1
     },
     "opts": [
-     "Seoul built a stream and park in 2005 because traffic had collapsed.",
-     "Many people feared that Seoul's elevated highway would collapse onto the stream in 2005.",
-     "Although many people feared a traffic collapse, Seoul's removal of a central elevated highway in 2005 did not cause one.",
-     "In 2005, traffic in Seoul improved because the elevated highway was removed."
+     "Seoul built a stream and park in the early 2000s because traffic had collapsed.",
+     "Many people feared that Seoul's elevated highway would collapse onto the stream in the early 2000s.",
+     "Although many people feared a traffic collapse, Seoul's removal of a central elevated highway in the early 2000s did not cause one.",
+     "In the early 2000s, traffic in Seoul improved because the elevated highway was removed."
     ],
     "a": 2,
     "ex": "Суть: опасения коллапса движения после сноса эстакады не оправдались. Вариант про улучшение движения утверждает больше, чем сказано в тексте."
@@ -6973,8 +6973,8 @@
   "title": "Why Leaves Change Color",
   "paras": [
    [
-    "In many countries, trees show beautiful red, orange, and yellow colors in autumn.",
-    "These colors are not new.",
+    "In many countries, trees show beautiful yellow, orange, and red colors in autumn.",
+    "The yellow and orange colors are not new.",
     "They are in the leaves all year, but in spring and summer we cannot see them.",
     "During those months, leaves are full of chlorophyll, a green substance that helps the tree make food from sunlight.",
     "The green is so strong that it hides the other colors."
@@ -7379,7 +7379,7 @@
   "title": "The Telegraph and the Speed of News",
   "paras": [
    [
-    "Before the 1840s, news could travel no faster than a person, a horse, or a ship.",
+    "Before the 1840s, news usually traveled no faster than a person, a horse, or a ship.",
     "A message from one city to another might take days, and a message across an ocean took weeks.",
     "Merchants, governments, and newspapers all depended on these slow channels, and decisions were often made using information that was already out of date."
    ],
@@ -7446,13 +7446,13 @@
     "type": "Reference",
     "stem": "The word \"them\" in paragraph 3 refers to",
     "opts": [
-     "prices",
+     "newspapers",
      "traders",
      "markets",
      "minutes"
     ],
     "a": 2,
-    "ex": "«Traders could compare prices in different markets… which reduced differences between them» — различия между рынками. Prices — ближайшее существительное, но различия сокращались между рынками.",
+    "ex": "«Traders could compare prices in different markets… which reduced differences between them» — различия между рынками. Телеграф сблизил цены на разных рынках.",
     "hl": {
      "p": 2,
      "s": 2,
@@ -7485,7 +7485,7 @@
    [
     "Psychologists call this feeling reciprocity, the tendency to return a favor.",
     "In one frequently cited experiment, participants who had been given a small gift by a stranger were later more willing to buy raffle tickets from that stranger than participants who had received nothing.",
-    "The size of the gift hardly mattered, and the effect appeared even when people disliked the person who gave it."
+    "The effect appeared even when people did not especially like the person who gave it."
    ],
    [
     "Reciprocity does not fully explain the success of samples, however.",
@@ -7529,7 +7529,7 @@
      "p": 1
     },
     "a": 2,
-    "ex": "Эффект проявлялся, «even when people disliked the person who gave it». Предыдущее предложение описывает эксперимент, но ничего не говорит о симпатии."
+    "ex": "Эффект проявлялся, «even when people did not especially like the person who gave it». Предыдущее предложение описывает эксперимент, но ничего не говорит о симпатии."
    },
    {
     "type": "Insert Text",
@@ -7600,7 +7600,7 @@
    "slots": [
     1,
     2,
-    4,
+    3,
     5
    ],
    "sentence": "The water that formed the cave therefore also decorates it."
@@ -7677,9 +7677,9 @@
   "title": "Why Crowds Can Be Wise",
   "paras": [
    [
-    "In 1906, the statistician Francis Galton attended a country fair where visitors were invited to guess the weight of an ox after it had been slaughtered and dressed.",
-    "Nearly eight hundred people entered, most of them with no special expertise.",
-    "When Galton calculated the middle value of all the guesses, he was surprised to find that it came remarkably close to the true weight, closer than almost any individual estimate, including those from experienced farmers and butchers."
+    "In 1906, the statistician Francis Galton attended a country fair where visitors were invited to guess how much an ox would weigh after it had been slaughtered and dressed.",
+    "Nearly eight hundred people entered, many of them with no special expertise.",
+    "When Galton calculated the middle value of all the guesses, he was surprised to find that it came remarkably close to the true weight, closer than almost any individual estimate."
    ],
    [
     "Later researchers have explained such results through a simple statistical idea.",
@@ -8465,7 +8465,7 @@
   "title": "The Invention of the Piano",
   "paras": [
    [
-    "Before the piano was invented, keyboard players had two main instruments: the harpsichord and the clavichord.",
+    "Before the piano was invented, players of stringed keyboards had two main instruments: the harpsichord and the clavichord.",
     "Each had an important limitation.",
     "On a harpsichord, the strings are plucked, so a player cannot change the loudness of a note by pressing harder or softer.",
     "The clavichord, in contrast, responds to touch, but its sound is so quiet that it is hard to hear in a large room."
@@ -8586,9 +8586,9 @@
   "insert": {
    "p": 1,
    "slots": [
-    0,
     1,
     2,
+    3,
     4
    ],
    "sentence": "This is why a battery that is not connected to anything keeps its charge for a long time."
@@ -8627,8 +8627,8 @@
     "type": "Insert Text",
     "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
     "insert": true,
-    "a": 1,
-    "ex": "Вставка объясняет, почему неподключённая батарея сохраняет заряд: реакция начинается только при подключении устройства. Она стоит после первого предложения абзаца. Перед ним слово «This» не имеет антецедента."
+    "a": 0,
+    "ex": "Вставка объясняет, почему неподключённая батарея сохраняет заряд: реакция начинается только при подключении устройства. Поэтому она стоит сразу после первого предложения. Дальше речь идёт уже о движении электронов."
    },
    {
     "type": "Select the Sentence",
@@ -10298,7 +10298,7 @@
    },
    {
     "type": "Vocabulary",
-    "stem": "The word \"takes in\" in the passage is closest in meaning to",
+    "stem": "The phrase \"takes in\" in the passage is closest in meaning to",
     "opts": [
      "understands",
      "tricks",
@@ -10413,7 +10413,7 @@
    },
    {
     "type": "Vocabulary",
-    "stem": "The word \"ahead of its time\" in the passage is closest in meaning to",
+    "stem": "The phrase \"ahead of its time\" in the passage is closest in meaning to",
     "opts": [
      "finished earlier than planned",
      "popular for only a short time",

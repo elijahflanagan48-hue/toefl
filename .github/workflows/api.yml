@@ -20,7 +20,7 @@ jobs:
         with: { node-version: 22, cache: npm, cache-dependency-path: api/package-lock.json }
       - run: npm ci
       - name: Validate content
-        run: node ../content/build.mjs
+        run: node ../content/quality/selftest.mjs && node ../content/build.mjs
       - name: Local database
         run: npx wrangler d1 migrations apply noeon-toefl --local
       - name: Test-only push keys (.dev.vars)

@@ -9,7 +9,7 @@
   "id": "R-CTW-A-002",
   "level": "A",
   "topic": "Social sciences",
-  "text": "Many cities are planting trees along their streets. Trees make neighborhoods more pleasant, but they also have practical benefits. In summer, their shade can lower the temperature of streets and buildings by several degrees. Leaves also catch dust from the air, which helps people breathe more easily. In addition, tree roots absorb rainwater, so streets are less likely to flood after a storm. For these reasons, city planners now see trees as an important part of urban design rather than simple decoration."
+  "text": "Many cities are planting trees along their streets. Trees make neighborhoods more pleasant, but they also have practical benefits. In summer, their shade can lower the temperature in streets and buildings by several degrees. Leaves also catch dust from the air, which helps people breathe more easily. In addition, tree roots absorb rainwater, so streets are less likely to flood after a storm. For these reasons, city planners now see trees as an important part of urban design rather than simple decoration."
  },
  {
   "id": "R-CTW-A-003",
@@ -27,7 +27,7 @@
   "id": "R-CTW-B-002",
   "level": "B",
   "topic": "Business and economics",
-  "text": "In the early twentieth century, many companies began to use assembly lines in their factories. On an assembly line, each worker performs a single task as the product moves from one station to the next. This method greatly increased the speed of production and lowered the cost of goods such as cars and household appliances. However, critics argued that repeating the same movement all day made work boring and tiring. Some managers later introduced job rotation to reduce these problems."
+  "text": "In the early twentieth century, many companies began to use assembly lines in their factories. On an assembly line, each worker performs a single task as the product moves from one station to the next. The method greatly increased the speed of production and lowered the cost of goods such as cars and household appliances. However, critics argued that repeating the same movement all day made work boring and tiring. Some managers later introduced job rotation to reduce these problems."
  },
  {
   "id": "R-CTW-B-003",
@@ -78,7 +78,7 @@
   "id": "R-CTW-A-104",
   "level": "A",
   "topic": "Campus life",
-  "text": "People on bicycles need to show others where they are going. They move their arms before turning and watch the road. Other people must be able to see each signal. These simple signals help drivers understand what the riders plan. A cycling teacher first practices the movements with students in an empty yard. Then the students try them while riding slowly. They learn to look behind them without losing control. Clear signals are useful, but riders must still check that a turn is safe before they make it.",
+  "text": "People on bicycles need to show others where they are going. They move their arms before turning and watch the road. Other people must be able to see each signal. The simple signals help drivers understand what the riders plan. A cycling teacher first practices the movements with students in an empty yard. Then the students try them while riding slowly. They learn to look behind them without losing control. Clear signals are useful, but riders must still check that a turn is safe before they make it.",
   "src": "elijah"
  },
  {
@@ -218,7 +218,7 @@
   "id": "R-CTW-B-104",
   "level": "B",
   "topic": "Business and economics",
-  "text": "A design student develops a backpack with parts that can be replaced. The removable straps attach with clips instead of permanent stitched connections. This arrangement allows owners to replace damaged sections without discarding everything. The student tests whether the clips remain secure when the bag is heavy. She also asks users whether they can make repairs without special tools. However, a product is not truly easy to repair if replacement parts are unavailable. Her project therefore includes a plan for supplying extra straps and clips to owners who need them.",
+  "text": "A design student develops a backpack with parts that can be replaced. The removable straps attach with clips instead of permanent stitched connections. The arrangement allows owners to replace damaged sections without discarding everything. The student tests whether the clips remain secure when the bag is heavy. She also asks users whether they can make repairs without special tools. However, a product is not truly easy to repair if replacement parts are unavailable. Her project therefore includes a plan for supplying extra straps and clips to owners who need them.",
   "src": "elijah"
  },
  {
@@ -260,7 +260,7 @@
   "id": "R-CTW-B-110",
   "level": "B",
   "topic": "History",
-  "text": "Students interview longtime residents to learn about changes in their town. They prepare open questions beforehand and invite speakers to describe specific experiences. Each recording preserves personal details that official records may not contain. However, memories can become less accurate over time, so students compare dates and events with other sources. They also ask permission before sharing a recording publicly. Later notes identify points that still need verification. The project treats an interview as one perspective on the past, valuable for its detail but still requiring thoughtful interpretation.",
+  "text": "Students interview longtime residents to learn about changes in their town. They write open questions beforehand and invite speakers to describe specific experiences. Each recording preserves personal details that official records may not contain. However, memories can become less accurate over time, so students compare dates and events with other sources. They also ask permission before sharing a recording publicly. Later notes identify points that still need verification. The project treats an interview as one perspective on the past, valuable for its detail but still requiring thoughtful interpretation.",
   "src": "elijah"
  },
  {
@@ -288,7 +288,7 @@
   "id": "R-CTW-B-114",
   "level": "B",
   "topic": "Life sciences",
-  "text": "A biology group studies a stream at three points near a village. Students collect water samples carefully and compare conditions at each sampling location. They record temperature, depth, and the amount of shade above the water. Sampling all three points on the same morning reduces some differences caused by weather. However, one visit cannot show how the stream changes during the year. Instead, they repeat the observations during another season. Changes over time can provide clues that one set of measurements would miss.",
+  "text": "A biology group studies a stream at three points near a village. Students collect water samples carefully and compare conditions at each sampling location. They record temperature, depth, and the amount of shade above the water. Sampling all three points on the same morning reduces some differences caused by weather. However, one visit cannot show how the stream changes during the year. Therefore, they repeat the observations during another season. Changes over time can provide clues that one set of measurements would miss.",
   "src": "elijah"
  },
  {
@@ -337,7 +337,7 @@
   "id": "R-CTW-C-101",
   "level": "C",
   "topic": "History",
-  "text": "An archive reflects decisions about what was considered worth preserving. Researchers examine surviving documents critically and consider whose experiences remain poorly represented. Catalogs show which items earlier staff gave special attention. The absence of records cannot automatically establish that an activity never occurred. Some groups produced fewer written documents and lacked institutions able to preserve them. Consequently, an apparently detailed collection may still provide an uneven account of the past. Historians strengthen their interpretations by comparing sources and acknowledging gaps, rather than treating survival as a neutral measure of historical importance.",
+  "text": "An archive reflects decisions about what was considered worth preserving. Researchers examine surviving documents critically and consider what experiences remain poorly represented. Catalogs show which items earlier staff gave special attention. The absence of records cannot automatically establish that an activity never occurred. Some groups produced fewer written documents and lacked institutions able to preserve them. Consequently, an apparently detailed collection may still provide an uneven account of the past. Historians strengthen their interpretations by comparing sources and acknowledging gaps, rather than treating survival as a neutral measure of historical importance.",
   "src": "elijah"
  },
  {
@@ -393,7 +393,7 @@
   "id": "R-CTW-C-109",
   "level": "C",
   "topic": "Life sciences",
-  "text": "Scientific classifications organize observations, but their boundaries may change as evidence accumulates. Specialists revise inherited categories gradually and distinguish practical conventions from claims about natural divisions. A familiar label can remain useful even when the objects it groups are more varied than once assumed. Revising that label may improve precision while complicating comparisons with older research. Scientists therefore need to explain both the reason for a change and its consequences. Consistent terminology supports communication, yet consistency alone cannot justify preserving a classification that obscures important differences.",
+  "text": "Scientific classifications organize observations, but their boundaries may change as evidence accumulates. Specialists adjust inherited categories gradually and distinguish practical conventions from claims about natural divisions. A familiar label can remain useful even when the objects it groups are more varied than once assumed. Revising that label may improve precision while complicating comparisons with older research. Scientists therefore need to explain both the reason for a change and its consequences. Consistent terminology supports communication, yet consistency alone cannot justify preserving a classification that obscures important differences.",
   "src": "elijah"
  },
  {
@@ -428,7 +428,7 @@
   "id": "R-CTW-C-114",
   "level": "C",
   "topic": "Business and economics",
-  "text": "An earlier decision can influence later choices even after its original justification has weakened. Organizations retain established systems partly because switching requires coordination across many interconnected activities. One familiar process may persist despite the availability of a more efficient alternative. Its continued use does not necessarily show that it is technically superior. Training, compatible equipment, and shared expectations can make replacement costly. Understanding this persistence requires examining the history of adoption alongside present conditions rather than evaluating each current choice as if it were made independently.",
+  "text": "An earlier decision can influence later choices even after its original justification has weakened. Organizations retain established systems partly because switching requires coordination across many interconnected activities. One familiar tool may persist despite the availability of a more efficient alternative. Its continued use does not necessarily show that it is technically superior. Training, compatible equipment, and shared expectations can make replacement costly. Understanding this persistence requires examining the history of adoption alongside present conditions rather than evaluating each current choice as if it were made independently.",
   "src": "elijah"
  },
  {
@@ -483,7 +483,7 @@
   "id": "R-CTW-A-122",
   "level": "A",
   "topic": "History",
-  "text": "Long ago, people did not have clocks in their homes. They used the sun to tell the time. A tall stick in the ground made a shadow, and the shadow moved during the day. Later, people made water clocks and candle clocks, which could work at night. The first mechanical clocks appeared in Europe about seven hundred years ago. They were very large and stood in towers in the middle of towns. Today, almost everyone has a small clock on a phone or on a wrist."
+  "text": "Long ago, people did not have clocks in their homes. They used the sun to tell the time. They put a stick in the ground, and its shadow moved during the day. Later, people made water clocks and candle clocks, which could work at night. The first mechanical clocks appeared in Europe about seven hundred years ago. They were very large and stood in towers in the middle of towns. Today, almost everyone has a small clock on a phone or on a wrist."
  },
  {
   "id": "R-CTW-A-123",
@@ -502,7 +502,7 @@
   "id": "R-CTW-B-122",
   "level": "B",
   "topic": "History",
-  "text": "In many medieval towns, craftsmen of the same trade lived on the same street. Bakers, tanners, and metalworkers each had their own area, and some street names still remind us of these trades. This arrangement had practical advantages. Customers knew where to find a particular product, and craftsmen could share tools and information with their neighbors. It also allowed town officials to inspect goods more easily. Over time, however, many industries moved out of the center because they needed more space.",
+  "text": "In many medieval towns, craftsmen of the same trade lived on the same street. Bakers, tanners, and metalworkers each had their own area, and some street names still remind us of such trades. The arrangement had practical advantages. Customers knew where to find a particular product, and craftsmen could share tools and information with their neighbors. It also allowed town officials to inspect goods more easily. Over time, however, many industries moved out of the center because they needed more space.",
   "src": "claude"
  },
  {
@@ -523,7 +523,7 @@
   "id": "R-CTW-C-122",
   "level": "C",
   "topic": "Physical sciences",
-  "text": "A scientific model is a simplified representation of a system that helps researchers predict its behavior. Because the real system is often too hard to describe completely, modelers must decide which features to keep and which to ignore. These choices are rarely neutral, and they reflect assumptions about what matters most. A model that predicts one phenomenon accurately may fail badly when applied to another. For that reason, scientists test models against new observations and revise them whenever the evidence demands it.",
+  "text": "A scientific model is a simplified representation of a system that helps researchers predict its behavior. Because the real system is often too hard to describe completely, researchers must decide which features to keep and which to ignore. These choices are rarely neutral, and they reflect assumptions about what matters most. A model that predicts one phenomenon accurately may fail badly when applied to another. For that reason, scientists test models against new observations and revise them whenever the evidence demands it.",
   "src": "claude"
  },
  {
@@ -594,7 +594,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Penguins are birds, but they cannot fly. Instead, they use their short wings to swim very fast under the water. Most penguins live in the southern half of the world, and some live in very cold places. Their thick feathers and a layer of fat keep them warm. Penguins eat fish and other small sea animals. Many of them travel long distances to find food for their young. Today, scientists watch penguin groups closely, because changes in the ocean can affect how much food they find."
+  "text": "Penguins are birds, but they cannot fly. Instead, they use their short wings to swim very fast under the water. Many penguins live in the southern half of the world, and some live in very cold places. Their thick feathers and a layer of fat keep them warm. Penguins eat fish and other small sea animals. Many of them travel long distances to find food for their young. Today, scientists watch penguin groups closely, because changes in the ocean can affect how much food they find."
  },
  {
   "id": "R-CTW-A-129",
@@ -650,7 +650,7 @@
   "level": "A",
   "topic": "History",
   "src": "claude",
-  "text": "Lighthouses have helped sailors find their way at night for more than two thousand years. They are usually built on high ground near rocks or dangerous coasts. In the past, the light came from a fire or from oil lamps, and a keeper lived in the lighthouse to look after it. Each lighthouse had its own pattern of flashes, so sailors could tell which one they were seeing. Today, most lighthouses work automatically, and ships also use satellite systems to know their position."
+  "text": "Lighthouses have helped sailors find their way at night for more than two thousand years. They are usually built on high ground near rocks and dangerous coasts. In the past, the light came from a fire or from oil lamps, and a keeper lived in the lighthouse to look after it. Each lighthouse had its own pattern of flashes, so sailors could tell which one they were seeing. Today, most lighthouses work automatically, and ships also use satellite systems to know their position."
  },
  {
   "id": "R-CTW-A-137",
@@ -664,7 +664,7 @@
   "level": "B",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Many animals that live in the deep ocean are able to produce their own light, a process known as bioluminescence. The light comes from a chemical reaction inside special cells, and it produces very little heat. Animals use this ability for different purposes. Some fish have glowing parts that attract smaller animals close enough to be eaten. Others release a sudden flash of light to confuse predators and escape. Because sunlight cannot reach the deepest parts of the sea, bioluminescence is one of the main sources of light there."
+  "text": "Many animals that live in the deep ocean are able to produce their own light, a process known as bioluminescence. The light comes from a chemical reaction inside special cells, and it produces very little heat. Animals use their ability for different purposes. Some fish have glowing parts that attract smaller animals close enough to be eaten. Others release a sudden flash of light to confuse predators and escape. Because sunlight cannot reach the deepest parts of the sea, bioluminescence is one of the main sources of light there."
  },
  {
   "id": "R-CTW-B-127",
@@ -692,7 +692,7 @@
   "level": "B",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Vaccines protect people by training the immune system to recognize a disease before a real infection occurs. Most vaccines contain a weakened or inactive form of a germ, or only one of its parts. When the body detects this material, it produces antibodies and special cells that remember the threat. If the person later meets the real germ, the immune system can respond much faster. Some vaccines provide protection for life, while others require booster doses because their effect becomes weaker over time."
+  "text": "Vaccines protect people by training the immune system to recognize a disease before a real infection occurs. Most vaccines contain a weakened or inactive form of a germ, or only one of its parts. When the body detects the material, it produces antibodies and special cells that remember the threat. If the person later meets the real germ, the immune system can respond much faster. Some vaccines provide protection for life, while others require booster doses because their effect becomes weaker over time."
  },
  {
   "id": "R-CTW-B-131",
@@ -713,7 +713,7 @@
   "level": "B",
   "topic": "Physical sciences",
   "src": "claude",
-  "text": "Solar panels convert sunlight directly into electricity. Each panel contains many cells made of silicon, a material that releases electrons when light strikes it. The movement of these electrons creates an electric current, which can be used immediately or stored in batteries. The amount of electricity a panel produces depends on its angle, the weather, and the length of the day. Although panels were once very expensive, their price has fallen sharply, and they are now common on homes and businesses around the world."
+  "text": "Solar panels convert sunlight directly into electricity. Each panel contains many cells made of silicon, a material that releases electrons when light strikes it. The movement of the electrons creates an electric current, which can be used immediately or stored in batteries. The amount of electricity a panel produces depends on its angle, the weather, and the length of the day. Although panels were once very expensive, their price has fallen sharply, and they are now common on homes and businesses around the world."
  },
  {
   "id": "R-CTW-B-134",
@@ -741,14 +741,14 @@
   "level": "C",
   "topic": "Social sciences",
   "src": "claude",
-  "text": "The hypothesis of linguistic relativity holds that the language a person speaks influences the way he or she perceives and thinks about the world. Early versions of the idea claimed that language strictly determines thought, a position that most researchers now reject. Newer studies, however, have found subtler effects. Speakers of languages that distinguish two shades of blue with separate words, for instance, tend to discriminate between those shades slightly faster. Such findings suggest that language may shape attention and memory without imposing absolute limits on what people can conceive."
+  "text": "The hypothesis of linguistic relativity holds that the language a person speaks influences the way he or she perceives and thinks about the world. Early versions of the idea claim that language strictly determines thought, a position that most researchers now reject. Newer studies, however, have found subtler effects. Speakers of languages that distinguish two shades of blue with separate words, for instance, tend to discriminate between those shades slightly faster. Such findings suggest that language may shape attention and memory without imposing absolute limits on what people can conceive."
  },
  {
   "id": "R-CTW-C-128",
   "level": "C",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Circadian rhythms are internal cycles of approximately twenty-four hours that regulate sleep, body temperature, hormone release, and other physiological processes. Although these rhythms are generated within the body, they are continuously adjusted by external signals, the most important of which is light. Exposure to bright light in the evening, for instance, can delay the release of melatonin, a hormone that promotes sleep. When daily schedules conflict with internal timing, as in shift work or rapid travel across time zones, people often experience fatigue, reduced concentration, and digestive problems."
+  "text": "Circadian rhythms are internal cycles of approximately twenty-four hours that regulate sleep, body temperature, hormone release, and other physiological processes. Although such rhythms are generated within the body, they are continuously adjusted by external signals, the most important of which is light. Exposure to bright light in the evening, for instance, can delay the release of melatonin, a hormone that promotes sleep. When daily schedules conflict with internal timing, as in shift work or rapid travel across time zones, people often experience fatigue, reduced concentration, and digestive problems."
  },
  {
   "id": "R-CTW-C-129",
@@ -783,7 +783,7 @@
   "level": "C",
   "topic": "Art and music",
   "src": "claude",
-  "text": "Minimalist music, which emerged in the United States during the 1960s, is built from short musical patterns repeated many times with gradual variation. Its composers deliberately rejected the complexity of much contemporary concert music in favor of steady pulses and clear harmonies. Listeners who expect constant development may initially find the repetition monotonous. Yet attentive listening often reveals subtle shifts, as patterns move slightly out of alignment and create new combinations. In this sense, the style invites a different kind of attention rather than simply requiring less of it."
+  "text": "Minimalist music, which emerged in the United States during the 1960s, is built from short musical patterns repeated many times with gradual variation. Its composers deliberately rejected the complexity of much contemporary concert music in favor of steady pulses and simple harmonies. Listeners who expect constant development may initially find the repetition monotonous. Yet attentive listening often reveals subtle shifts, as patterns move slightly out of alignment and create new combinations. In this sense, the style invites a different kind of attention rather than simply requiring less of it."
  },
  {
   "id": "R-CTW-C-134",
@@ -818,7 +818,7 @@
   "level": "A",
   "topic": "Earth science",
   "src": "claude",
-  "text": "Snowflakes form high in the sky when water freezes around tiny pieces of dust. As a snowflake falls, more water freezes onto it, and it slowly grows larger. Most snowflakes have six sides, because of the way water molecules join together when they freeze. The exact shape depends on the temperature and the amount of water in the air. Because each snowflake follows its own path through the clouds, no two of them grow in exactly the same way."
+  "text": "Snowflakes form high in the sky when water freezes around tiny pieces of dust. As a snowflake falls, more water freezes onto it, and it slowly grows larger. Typical snowflakes have six sides, because of the way water molecules join together when they freeze. The exact shape depends on the temperature and the amount of water in the air. Because each snowflake follows its own path through the clouds, no two of them grow in exactly the same way."
  },
  {
   "id": "R-CTW-A-141",
@@ -846,7 +846,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Spiders make silk inside their bodies. The silk comes out as a liquid and turns solid in the air. Spiders use it to build webs, to catch insects, and to protect their eggs. Some spiders also use long threads of silk to travel through the air on the wind. For its weight, spider silk is stronger than steel, and it can also stretch a lot before it breaks. For this reason, scientists are trying to make similar materials for clothes and medicine."
+  "text": "Spiders make silk inside their bodies. The silk comes out as a liquid and turns solid as it leaves the body. Spiders use it to build webs, to catch insects, and to protect their eggs. Some spiders also use long threads of silk to travel through the air on the wind. For its weight, spider silk is stronger than steel, and it can also stretch a lot before it breaks. For this reason, scientists are trying to make similar materials for clothes and medicine."
  },
  {
   "id": "R-CTW-A-145",
@@ -867,7 +867,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Sea turtles spend almost their whole lives in the ocean. Only the females come onto land, and they do this to lay their eggs in the sand. After about eight weeks, the baby turtles come out of the eggs and move quickly toward the water. Many of them are eaten by birds and fish before they grow up. Amazingly, many females later return to the same beach where they were born to lay their own eggs. Scientists think they use the magnetic field of the Earth to find their way back."
+  "text": "Sea turtles spend almost their whole lives in the ocean. Only the females come onto land, and they do so to lay their eggs in the sand. After about eight weeks, the baby turtles come out of the eggs and move quickly toward the water. Many of them are eaten by birds and fish before they grow up. Amazingly, many females later return to the same beach where they were born to lay their own eggs. Scientists think they use the magnetic field of the Earth to find their way back."
  },
  {
   "id": "R-CTW-B-136",
@@ -979,7 +979,7 @@
   "level": "C",
   "topic": "Earth science",
   "src": "claude",
-  "text": "The oceans absorb roughly a quarter of the carbon dioxide that human activities release into the atmosphere. Although this process slows the warming of the climate, it also changes the chemistry of seawater. When carbon dioxide dissolves, it forms a weak acid that lowers the pH of the ocean and reduces the availability of carbonate, a compound that many marine organisms need to build shells and skeletons. Corals, oysters, and some plankton are particularly vulnerable, and declines in these species could affect entire food webs."
+  "text": "The oceans absorb roughly a quarter of the carbon dioxide that human activities release into the atmosphere. Although the process slows the warming of the climate, it also changes the chemistry of seawater. When carbon dioxide dissolves, it forms a weak acid that lowers the pH of the ocean and reduces the availability of carbonate, a compound that many marine organisms need to build shells and skeletons. Corals, oysters, and some plankton are particularly vulnerable, and declines in these species could affect entire food webs."
  },
  {
   "id": "R-CTW-C-142",
@@ -1007,7 +1007,7 @@
   "level": "C",
   "topic": "Social sciences",
   "src": "claude",
-  "text": "Conventional economic thinking assumes that additional options can only benefit consumers, since anyone uninterested in them can simply ignore them. Some psychological research challenges this assumption. In one widely cited study, shoppers who saw a large display of jam flavors were more likely to stop and look but considerably less likely to make a purchase than those offered a small selection. Excessive choice, researchers argue, can increase anxiety and regret. However, later attempts to replicate such findings have produced mixed results, suggesting that the effect depends heavily on context."
+  "text": "Conventional economic thinking assumes that additional options can only benefit consumers, since anyone uninterested in them can simply ignore them. Some psychological studies challenge this assumption. In one widely cited study, shoppers who saw a large display of jam flavors were more likely to stop and look but considerably less likely to make a purchase than those offered a small selection. Excessive choice, researchers argue, can increase anxiety and regret. However, later attempts to replicate such findings have produced mixed results, suggesting that the effect depends heavily on context."
  },
  {
   "id": "R-CTW-A-148",
@@ -1035,7 +1035,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Every autumn, millions of monarch butterflies fly south to spend the winter in warm forests. Some of them travel more than four thousand kilometers. It is a very long trip for such a small insect. The butterflies rest on trees in large groups to stay warm. In spring, they start to fly north again. No single butterfly makes the whole trip, so their young and grandchildren finish it for them."
+  "text": "Every autumn, millions of monarch butterflies fly south to spend the winter in the mountain forests of Mexico. Some of them travel more than four thousand kilometers. It is a very long journey for such a small insect. The butterflies rest on trees in large groups to stay warm. In spring, they start to fly north again. No single butterfly makes the whole trip, so their children and grandchildren finish it for them."
  },
  {
   "id": "R-CTW-A-152",
@@ -1056,7 +1056,7 @@
   "level": "A",
   "topic": "History",
   "src": "claude",
-  "text": "People have made glass for more than four thousand years. To make glass, they heated sand until it became a hot liquid. When the liquid cooled, it turned hard and clear. At first, glass was used only for beads and small cups, and it was very expensive. Later, workers learned to blow air into hot glass to make bottles and bowls quickly. Much later, large flat pieces of glass were used for windows."
+  "text": "People have made glass for more than four thousand years. To make glass, they heated sand until it became a hot liquid. When the liquid cooled, it turned hard and smooth. At first, glass was used only for beads and small cups, and it was very expensive. Later, workers learned to blow air into hot glass to make bottles and bowls quickly. Much later, large flat pieces of glass were used for windows."
  },
  {
   "id": "R-CTW-A-155",
@@ -1091,7 +1091,7 @@
   "level": "B",
   "topic": "Art and music",
   "src": "claude",
-  "text": "Impressionism was an art movement that began in France in the late nineteenth century. Instead of painting carefully detailed scenes in their studios, these artists often worked outdoors to capture the changing effects of light. They used quick, visible brushstrokes and bright colors, which made their paintings look unfinished to many critics of the time. The artists were less interested in exact shapes than in the general impression a scene created. Today, their works are among the most popular in museums."
+  "text": "Impressionism was an art movement that began in France in the late nineteenth century. Instead of painting carefully detailed scenes in their studios, the artists often worked outdoors to capture the changing effects of light. They used quick, visible brushstrokes and bright colors, which made their paintings look unfinished to many critics of the time. The artists were less interested in exact shapes than in the general impression a scene created. Today, their works are among the most popular in museums."
  },
  {
   "id": "R-CTW-B-148",
@@ -1112,7 +1112,7 @@
   "level": "B",
   "topic": "History",
   "src": "claude",
-  "text": "Ancient Roman engineers built aqueducts to carry fresh water into their cities from distant sources. These structures relied entirely on gravity, so each one had to slope gently downward along its entire length. Most of an aqueduct actually ran underground, but where it crossed a valley, builders constructed tall stone bridges with rows of arches. The water supplied public baths, fountains, and private homes. Some of these channels were so well made that parts of them are still used today."
+  "text": "Ancient Roman engineers built aqueducts to carry fresh water into their cities from distant sources. These structures relied entirely on gravity, so each one had to slope gently toward the city along its entire length. Most of an aqueduct actually ran underground, but where it crossed a valley, builders constructed tall stone bridges with rows of arches. The water supplied public baths, fountains, and private homes. Some of these channels were so well made that parts of them are still used today."
  },
  {
   "id": "R-CTW-B-151",
@@ -1168,7 +1168,7 @@
   "level": "C",
   "topic": "Social sciences",
   "src": "claude",
-  "text": "The bystander effect describes the finding that individuals are less likely to help a person in need when other people are present. Researchers have proposed two main explanations for this pattern. First, responsibility appears to be divided among everyone present, so each person feels less personally obliged to act. Second, people often look to others to judge whether a situation is truly an emergency, and if no one else reacts, they may conclude that help is unnecessary. Awareness of the effect may reduce its influence."
+  "text": "The bystander effect describes the finding that individuals are less likely to help a person in need when other people are present. Researchers have often proposed two main explanations for the pattern. First, responsibility appears to be divided among everyone present, so each person feels less personally obliged to act. Second, people often look to others to judge whether a situation is truly an emergency, and if no one else reacts, they may conclude that help is unnecessary. Awareness of the effect may reduce its influence."
  },
  {
   "id": "R-CTW-C-149",
@@ -1266,7 +1266,7 @@
   "level": "A",
   "topic": "Physical sciences",
   "src": "claude",
-  "text": "Ice is lighter than water, so it floats. This is unusual, because most materials become heavier when they turn from a liquid into a solid. When water freezes, its smallest parts move apart and take up more space. For this reason, a full glass bottle can break in the freezer. Floating ice is also important for nature. In winter, it covers lakes like a blanket and keeps the water below warm enough for fish to live."
+  "text": "Ice is lighter than water, so it floats. This is unusual, because most materials take up less space when they turn from a liquid into a solid. When water freezes, its smallest parts move apart and take up more space. For this reason, a full glass bottle can break in the freezer. Floating ice is also important for nature. In winter, it covers lakes like a blanket and keeps the water below warm enough for fish to live."
  },
  {
   "id": "R-CTW-A-165",
@@ -1343,14 +1343,14 @@
   "level": "B",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "The human skeleton is far more active than it appears. Bones are living tissue, and they are constantly being broken down and rebuilt. This process allows them to repair small cracks and to adjust to the demands placed on them. When people exercise regularly, their bones become thicker and stronger. Astronauts face the opposite problem. Because they do not need to support their weight in space, their bones gradually lose strength, so they must follow a strict exercise program during long missions."
+  "text": "The human skeleton is far more active than it appears. Bones are living tissue, and they are constantly being broken down and rebuilt. The process allows them to repair small cracks and to adjust to the demands placed on them. When people exercise regularly, their bones become thicker and stronger. Astronauts face the opposite problem. Because they do not need to support their weight in space, their bones gradually lose strength, so they must follow a strict exercise program during long missions."
  },
  {
   "id": "R-CTW-B-164",
   "level": "B",
   "topic": "History",
   "src": "claude",
-  "text": "Before the invention of accurate clocks, sailors had great difficulty finding their position at sea. They could measure how far north or south they were by observing the sun, but there was no simple method for measuring east and west. Mistakes were common, and many ships were lost on unexpected rocks. In the eighteenth century, a clockmaker solved the problem by building a clock that kept accurate time on a moving ship. Sailors could then compare local time with the time at home and calculate their position."
+  "text": "Before the invention of accurate clocks, sailors had great difficulty finding their position at sea. They could measure how far north or south they were by observing the noon sun, but there was no simple method for measuring east and west. Mistakes were common, and many ships were lost on unexpected rocks. In the eighteenth century, a clockmaker solved the problem by building a clock that kept accurate time on a moving ship. Sailors could then compare local time with the time at home and calculate their position."
  },
  {
   "id": "R-CTW-B-165",

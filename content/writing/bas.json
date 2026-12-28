@@ -32,6 +32,8 @@
    "He is",
    null,
    null,
+   "beside",
+   null,
    null,
    null,
    "."
@@ -39,8 +41,9 @@
   "slots": [
    "waiting",
    "for us",
-   "beside",
-   "the main entrance"
+   "the",
+   "main",
+   "entrance"
   ],
   "extra": null,
   "ex": "Действие происходит сейчас: is waiting."
@@ -53,15 +56,18 @@
   "parts": [
    null,
    null,
+   "at",
    null,
    null,
-   "."
+   null,
+   "tomorrow morning."
   ],
   "slots": [
    "it",
    "starts",
-   "at half past nine",
-   "tomorrow morning"
+   "half",
+   "past",
+   "nine"
   ],
   "extra": null,
   "ex": "Точное время (at half past nine) обычно идёт перед более общим (tomorrow morning)."
@@ -75,7 +81,7 @@
    null,
    null,
    null,
-   null,
+   "until",
    null,
    null,
    "."
@@ -84,7 +90,6 @@
    "you",
    "can use",
    "mine",
-   "until",
    "your battery",
    "is full"
   ],
@@ -120,21 +125,18 @@
   "focus": "Повелительное наклонение",
   "a": "How do I reach the music room?",
   "parts": [
+   "Take",
    null,
    null,
    null,
    null,
-   null,
-   null,
-   "."
+   "and turn left."
   ],
   "slots": [
-   "take",
    "the stairs",
-   "and",
-   "turn left",
-   "on",
-   "the second floor"
+   "to",
+   "the second",
+   "floor"
   ],
   "extra": null,
   "ex": "Инструкция строится из двух команд: Take the stairs and turn left. Подлежащего нет."
@@ -213,21 +215,18 @@
   "focus": "Просьба с please",
   "a": "What should I bring to the picnic?",
   "parts": [
+   "Please",
    null,
    null,
    null,
    null,
-   null,
-   null,
-   "."
+   "and a cup for tea."
   ],
   "slots": [
-   "please",
    "bring",
-   "a cup",
-   "and",
    "something",
-   "to sit on"
+   "to",
+   "sit on"
   ],
   "extra": null,
   "ex": "Please + глагол в начальной форме (bring). Something to sit on — «на чём сидеть», предлог стоит в конце."
@@ -243,13 +242,13 @@
    null,
    null,
    null,
-   "."
+   "this morning."
   ],
   "slots": [
    "sent",
    "the final version",
-   "to my teacher",
-   "this morning"
+   "to",
+   "my teacher"
   ],
   "extra": null,
   "ex": "Глагол → что (the final version) → кому (to my teacher) → когда (this morning)."
@@ -264,36 +263,35 @@
    null,
    null,
    null,
-   null,
-   "."
+   "on the way here."
   ],
   "slots": [
    "her bicycle",
    "had",
-   "a flat tire",
-   "on",
-   "the way here"
+   "a flat",
+   "tire"
   ],
   "extra": null,
-  "ex": "Her bicycle had a flat tire — у велосипеда спустило колесо. On the way here — обстоятельство в конце."
+  "ex": "Her bicycle had a flat tire — у велосипеда спустило колесо. Порядок: подлежащее, глагол, дополнение."
  },
  {
   "id": "W-BAS-A-013",
   "level": "A",
   "focus": "Наречия частоты",
-  "a": "How often do you practice piano?",
+  "a": "How long do you practice piano?",
   "parts": [
+   "I",
    null,
    null,
    null,
    null,
-   "."
+   "before dinner."
   ],
   "slots": [
-   "I",
    "usually practice",
-   "for thirty minutes",
-   "before dinner"
+   "for",
+   "thirty",
+   "minutes"
   ],
   "extra": "practiced",
   "ex": "Usually ставится перед смысловым глаголом: I usually practice. Practiced не подходит — речь о привычке."
@@ -309,13 +307,13 @@
    null,
    null,
    null,
-   "."
+   "on my desk."
   ],
   "slots": [
    "inside",
-   "the blue folder",
-   "on",
-   "my desk"
+   "the",
+   "blue",
+   "folder"
   ],
   "extra": null,
   "ex": "Сначала ближайшее место (inside the blue folder), затем шире (on my desk)."
@@ -355,15 +353,13 @@
    null,
    null,
    null,
-   null,
-   "."
+   "for our neighbors."
   ],
   "slots": [
    "I",
    "am making",
-   "vegetable soup",
-   "for",
-   "our neighbors"
+   "vegetable",
+   "soup"
   ],
   "extra": null,
   "ex": "I am making — действие сейчас."
@@ -398,16 +394,17 @@
    null,
    null,
    null,
+   "if",
    null,
    null,
-   "."
+   "after lunch."
   ],
   "slots": [
    "Thursday",
-   "works well",
-   "if",
-   "we meet",
-   "after lunch"
+   "works",
+   "well",
+   "we",
+   "meet"
   ],
   "extra": null,
   "ex": "Thursday works well + if we meet after lunch. Придаточное с if стоит после главной части."
@@ -422,16 +419,16 @@
    null,
    null,
    null,
-   "."
+   "very clearly."
   ],
   "slots": [
    "the instructor",
    "explained",
-   "every step",
-   "very clearly"
+   "every",
+   "step"
   ],
   "extra": null,
-  "ex": "Explained — прошедшее время. Very clearly стоит в конце, после дополнения every step."
+  "ex": "Explained — прошедшее время. Порядок слов: кто, что сделал, что именно (every step)."
  },
  {
   "id": "W-BAS-A-020",
@@ -444,14 +441,14 @@
    null,
    null,
    null,
-   "."
+   "later this afternoon."
   ],
   "slots": [
    "the forecast",
    "says",
-   "it may rain",
-   "later",
-   "this afternoon"
+   "it",
+   "may",
+   "rain"
   ],
   "extra": null,
   "ex": "The forecast says (that) it may rain — после says идёт полное предложение с подлежащим it."
@@ -519,15 +516,13 @@
    null,
    null,
    null,
-   null,
-   "."
+   "is being painted."
   ],
   "slots": [
    "they",
    "are being moved",
    "because",
-   "the main room",
-   "is being painted"
+   "the main room"
   ],
   "extra": null,
   "ex": "Are being moved / is being painted — действие над предметом происходит сейчас."
@@ -561,21 +556,21 @@
   "focus": "Относительное придаточное с where",
   "a": "How did you find the missing file?",
   "parts": [
+   "I checked",
    null,
    null,
-   null,
+   "last year's records",
    null,
    null,
    null,
    "."
   ],
   "slots": [
-   "I",
-   "checked",
    "the folder",
    "where",
-   "last year's records",
-   "had been stored"
+   "had",
+   "been",
+   "stored"
   ],
   "extra": null,
   "ex": "The folder where … records had been stored. Past Perfect Passive — хранились до момента поиска."
@@ -589,18 +584,17 @@
    null,
    null,
    null,
+   "if his train",
    null,
    null,
-   null,
-   "."
+   "on time."
   ],
   "slots": [
    "he",
-   "would have come",
-   "if",
-   "his train",
-   "had arrived",
-   "on time"
+   "would have",
+   "come",
+   "had",
+   "arrived"
   ],
   "extra": null,
   "ex": "Would have come + if … had arrived — нереальное условие в прошлом."
@@ -732,13 +726,15 @@
    null,
    null,
    null,
-   "."
+   null,
+   "in the written update."
   ],
   "slots": [
-   "several questions",
-   "had already been answered",
-   "in",
-   "the written update"
+   "several",
+   "questions",
+   "had already",
+   "been",
+   "answered"
   ],
   "extra": null,
   "ex": "Had already been answered — на вопросы уже ответили до собрания."
@@ -828,7 +824,7 @@
    null,
    null,
    null,
-   null,
+   "until they found one that",
    null,
    null,
    "."
@@ -836,11 +832,10 @@
   "slots": [
    "they",
    "tested",
-   "each option",
-   "until",
-   "they found",
-   "one",
-   "that worked reliably"
+   "each",
+   "option",
+   "worked",
+   "reliably"
   ],
   "extra": null,
   "ex": "Until they found one that worked reliably."
@@ -854,15 +849,16 @@
    null,
    null,
    null,
+   "unless at least twelve",
    null,
    null,
    "."
   ],
   "slots": [
    "the course",
-   "may be canceled",
-   "unless",
-   "at least twelve students",
+   "may be",
+   "canceled",
+   "students",
    "register"
   ],
   "extra": null,
@@ -1012,21 +1008,17 @@
    null,
    null,
    null,
-   null,
-   null,
-   "."
+   "the original conclusion."
   ],
   "slots": [
    "several claims",
    "were softened",
    "because",
    "the data",
-   "did not support",
-   "the degree of certainty",
-   "originally implied"
+   "did not support"
   ],
-  "extra": "had supporting",
-  "ex": "Because the data did not support … — союз причины. Despite требует существительного, а не предложения."
+  "extra": null,
+  "ex": "Because вводит причину и требует полного предложения: because the data did not support the original conclusion."
  },
  {
   "id": "W-BAS-C-004",
@@ -1094,19 +1086,18 @@
    null,
    null,
    null,
+   "before committing",
    null,
    null,
-   null,
-   "."
+   "a permanent system."
   ],
   "slots": [
    "that",
    "the city",
    "expand",
    "the trial",
-   "before committing",
    "funds",
-   "to a permanent system"
+   "to"
   ],
   "extra": null,
   "ex": "Recommended that the city expand — глагол в начальной форме без -s."
@@ -1262,19 +1253,19 @@
    null,
    null,
    null,
-   "."
+   "without addressing the underlying dispute."
   ],
   "slots": [
    "they",
    "believed",
-   "that accepting it",
+   "that accepting",
+   "it",
    "would restrict",
-   "future options",
-   "without addressing",
-   "the underlying dispute"
+   "future",
+   "options"
   ],
   "extra": "restricting",
-  "ex": "That accepting it would restrict … without addressing … После without — -ing."
+  "ex": "That accepting it would restrict…: подлежащее — accepting it. Restricting не может стоять после would и не образует сказуемое."
  },
  {
   "id": "W-BAS-C-013",
@@ -1289,20 +1280,18 @@
    null,
    null,
    null,
-   null,
-   "."
+   "without exposing objects to direct airflow."
   ],
   "slots": [
    "were designed",
    "so that",
-   "temperature changes",
-   "could be controlled",
-   "without exposing",
-   "objects",
-   "to direct airflow"
+   "temperature",
+   "changes",
+   "could be",
+   "controlled"
   ],
   "extra": null,
-  "ex": "Because of не вводит предложение."
+  "ex": "So that вводит цель: so that temperature changes could be controlled. После without — форма на -ing."
  },
  {
   "id": "W-BAS-C-014",
@@ -1371,18 +1360,19 @@
    null,
    null,
    null,
+   "while acknowledging findings",
    null,
    null,
-   "."
+   "a different conclusion."
   ],
   "slots": [
    "should explain",
-   "which interpretation",
-   "they favor",
-   "while acknowledging",
-   "findings",
+   "which",
+   "interpretation",
+   "they",
+   "favor",
    "that point",
-   "to a different conclusion"
+   "to"
   ],
   "extra": null,
   "ex": "Explain which interpretation they favor while acknowledging findings that point…"
@@ -1465,8 +1455,8 @@
    "had reason",
    "to alter the facts"
   ],
-  "extra": "has conflicted",
-  "ex": "Although detailed, it conflicted with records… Despite требует существительного."
+  "extra": "conflicting",
+  "ex": "Although detailed, it conflicted with records… Conflicting без вспомогательного глагола не может быть сказуемым. Created before… — «созданными до того, как»."
  },
  {
   "id": "W-BAS-C-020",
@@ -1575,7 +1565,7 @@
    "on",
    "the table"
   ],
-  "extra": "There is",
+  "extra": "there is",
   "ex": "Some apples — множественное число, поэтому there are. There is подходит только к единственному числу."
  },
  {
@@ -1728,6 +1718,7 @@
   "focus": "Превосходная степень",
   "a": "Who is the tallest student in your class?",
   "parts": [
+   "Marco is",
    null,
    null,
    null,
@@ -1736,11 +1727,11 @@
    "."
   ],
   "slots": [
-   "Marco",
-   "is",
-   "the tallest",
+   "the",
+   "tallest",
    "boy",
-   "in our class"
+   "in",
+   "our class"
   ],
   "extra": null,
   "ex": "У коротких прилагательных превосходная степень образуется суффиксом -est: the tallest."
@@ -1756,14 +1747,14 @@
    null,
    null,
    null,
-   "."
+   "and click Next."
   ],
   "slots": [
    "enter",
-   "your ID",
-   "and",
-   "click",
-   "Next"
+   "your",
+   "ID",
+   "in",
+   "the box"
   ],
   "extra": null,
   "ex": "Инструкция — это повелительное наклонение: глагол без изменений."
@@ -1889,13 +1880,13 @@
    null,
    null,
    null,
-   "."
+   "and an apple."
   ],
   "slots": [
    "ate",
-   "a sandwich",
-   "and",
-   "an apple"
+   "a",
+   "cheese",
+   "sandwich"
   ],
   "extra": null,
   "ex": "Eat — неправильный глагол: ate. Артикль a перед согласным звуком, an — перед гласным."
@@ -1926,8 +1917,7 @@
   "focus": "Предлоги места",
   "a": "Where is the post office?",
   "parts": [
-   "It",
-   null,
+   "It is",
    null,
    null,
    null,
@@ -1935,14 +1925,13 @@
    "."
   ],
   "slots": [
-   "is",
-   "between",
-   "the bank",
-   "and",
+   "right",
+   "next",
+   "to",
    "the school"
   ],
   "extra": null,
-  "ex": "Between используется для двух объектов и требует and: between the bank and the school."
+  "ex": "Next to — «рядом с». Right усиливает предлог и стоит перед ним: right next to the school."
  },
  {
   "id": "W-BAS-A-042",
@@ -1994,6 +1983,7 @@
   "parts": [
    "Yes, I",
    null,
+   "there",
    null,
    null,
    null,
@@ -2001,9 +1991,9 @@
   ],
   "slots": [
    "was",
-   "there",
    "with",
-   "my cousin"
+   "my",
+   "cousin"
   ],
   "extra": null,
   "ex": "С местоимением I в прошедшем времени используется was."
@@ -2019,13 +2009,13 @@
    null,
    null,
    null,
-   "."
+   "with Sam."
   ],
   "slots": [
    "am going",
-   "to have",
-   "lunch",
-   "with Sam"
+   "to",
+   "have",
+   "lunch"
   ],
   "extra": null,
   "ex": "Намерение выражается am going to + инфинитив."
@@ -2038,6 +2028,7 @@
   "parts": [
    "No, I",
    null,
+   "never",
    null,
    null,
    null,
@@ -2045,9 +2036,9 @@
   ],
   "slots": [
    "have",
-   "never",
    "been",
-   "there"
+   "to",
+   "London"
   ],
   "extra": null,
   "ex": "Опыт выражается Present Perfect: have never been."
@@ -2171,13 +2162,13 @@
    null,
    null,
    null,
-   "."
+   "on Saturday."
   ],
   "slots": [
    "we",
-   "would play",
-   "the final",
-   "on Saturday"
+   "would",
+   "play",
+   "the final"
   ],
   "extra": null,
   "ex": "После said that идёт полное придаточное со сдвигом времён: we would play."
@@ -2193,13 +2184,13 @@
    null,
    null,
    null,
-   "."
+   "last night."
   ],
   "slots": [
    "was damaged",
    "by",
-   "a storm",
-   "last night"
+   "a",
+   "storm"
   ],
   "extra": "damaged",
   "ex": "Пассив: was damaged by a storm. Без was форма damaged не образует сказуемое."
@@ -2528,13 +2519,15 @@
    null,
    null,
    null,
-   "."
+   null,
+   "before."
   ],
   "slots": [
    "had never",
    "seen",
-   "such a large crowd",
-   "before"
+   "such a",
+   "large",
+   "crowd"
   ],
   "extra": "seeing",
   "ex": "Past Perfect: had never seen. Форма seeing без вспомогательного глагола не образует сказуемое."
@@ -2592,13 +2585,13 @@
    null,
    null,
    null,
-   "."
+   "on Saturday."
   ],
   "slots": [
    "suggest",
    "going",
-   "to the museum",
-   "on Saturday"
+   "to",
+   "the museum"
   ],
   "extra": null,
   "ex": "После suggest идёт герундий: suggest going. Инфинитив с to здесь неправилен."
@@ -2701,7 +2694,7 @@
    "Yes, it",
    null,
    null,
-   null,
+   "writing",
    null,
    null,
    "."
@@ -2709,7 +2702,6 @@
   "slots": [
    "teaches",
    "both",
-   "writing",
    "and",
    "speaking"
   ],
@@ -2728,14 +2720,14 @@
    null,
    null,
    null,
-   "."
+   "yet."
   ],
   "slots": [
    "hasn't",
    "decided",
    "whether",
-   "to accept it",
-   "yet"
+   "to",
+   "accept it"
   ],
   "extra": null,
   "ex": "Present Perfect: hasn't decided. После hasn't нужна форма третьей формы глагола, а не начальная."
@@ -3140,7 +3132,7 @@
   "focus": "Условное без if",
   "a": "Did the volunteers help a lot?",
   "parts": [
-   "Yes,",
+   "Yes, without",
    null,
    null,
    null,
@@ -3149,10 +3141,10 @@
    "."
   ],
   "slots": [
-   "without",
    "them",
    "the event",
-   "would have",
+   "would",
+   "have",
    "failed"
   ],
   "extra": null,
@@ -3166,18 +3158,19 @@
   "parts": [
    "I'd",
    null,
+   "walk",
    null,
    null,
    null,
    null,
-   "."
+   "in the rain."
   ],
   "slots": [
    "rather",
-   "walk",
    "than",
    "wait",
-   "in the rain"
+   "for",
+   "it"
   ],
   "extra": null,
   "ex": "Would rather + инфинитив без to: would rather walk than wait."
@@ -3240,14 +3233,15 @@
    null,
    null,
    null,
+   "this year",
    null,
    null,
    "."
   ],
   "slots": [
-   "fewer students",
+   "fewer",
+   "students",
    "enrolled",
-   "this year",
    "than",
    "last year"
   ],
@@ -3302,7 +3296,7 @@
   "id": "W-BAS-C-042",
   "level": "C",
   "focus": "Инверсия: Little did",
-  "a": "Did you know about the merger?",
+  "a": "Did you know the merger would cause so many problems?",
   "parts": [
    "No, little",
    null,
@@ -3332,16 +3326,14 @@
    null,
    null,
    null,
-   null,
-   "."
+   "ideas with a professor."
   ],
   "slots": [
    "a class",
-   "in which",
+   "in",
+   "which",
    "students",
-   "discuss",
-   "ideas",
-   "with a professor"
+   "discuss"
   ],
   "extra": null,
   "ex": "Предлог перед which: in which students discuss."
@@ -4029,15 +4021,16 @@
    null,
    null,
    null,
+   "finally",
    null,
-   "."
+   "the error."
   ],
   "slots": [
-   "the new engineer",
+   "the",
+   "new",
+   "engineer",
    "who",
-   "finally",
-   "fixed",
-   "the error"
+   "fixed"
   ],
   "extra": null,
   "ex": "Для человека в выделительной конструкции используется who."
@@ -4048,8 +4041,7 @@
   "focus": "Совершённое причастие",
   "a": "Why did she skip the meeting?",
   "parts": [
-   "Having",
-   null,
+   "Having already",
    null,
    null,
    ", she",
@@ -4059,7 +4051,6 @@
    "."
   ],
   "slots": [
-   "already",
    "read",
    "the report",
    "saw",
@@ -4079,7 +4070,7 @@
    null,
    null,
    null,
-   "than",
+   "than the audience",
    null,
    null,
    null,
@@ -4089,9 +4080,9 @@
    "had",
    "the band",
    "started",
-   "the audience",
    "began",
-   "to sing"
+   "to",
+   "sing"
   ],
   "extra": null,
   "ex": "Конструкция No sooner had … started than требует инверсии."
@@ -4105,20 +4096,16 @@
    "If I",
    null,
    null,
-   null,
-   ", I",
-   null,
+   "earlier, I",
    null,
    null,
-   "."
+   "late now."
   ],
   "slots": [
    "had",
    "left",
-   "earlier",
    "would",
-   "not be late",
-   "now"
+   "not be"
   ],
   "extra": null,
   "ex": "Смешанное условное: if + Past Perfect, would + инфинитив."
@@ -8138,7 +8125,7 @@
    "However",
    null,
    null,
-   null,
+   "may",
    null,
    ", you",
    null,
@@ -8149,7 +8136,6 @@
   "slots": [
    "hard",
    "it",
-   "may",
    "seem",
    "can",
    "finish",
@@ -8587,8 +8573,8 @@
    "should address",
    "your appeal"
   ],
-  "extra": "who",
-  "ex": "После предлога в относительном придаточном — whom: to whom you should address your appeal. Who после to не употребляется."
+  "extra": "which",
+  "ex": "После предлога о человеке — whom: to whom you should address your appeal. Which используется для предметов."
  },
  {
   "id": "W-BAS-C-124",
@@ -9141,6 +9127,7 @@
    "Not a single",
    null,
    null,
+   "the audience",
    null,
    null,
    null,
@@ -9149,9 +9136,9 @@
   "slots": [
    "question",
    "did",
-   "the audience",
    "ask",
-   "the speaker"
+   "the",
+   "speaker"
   ],
   "extra": null,
   "ex": "После отрицательного выражения Not a single question в начале — инверсия с did: did the audience ask."
@@ -9510,8 +9497,8 @@
    "."
   ],
   "slots": [
-   "the",
-   "best",
+   "the best",
+   "café",
    "in",
    "town"
   ],
@@ -9772,10 +9759,10 @@
    "."
   ],
   "slots": [
-   "the new building",
+   "the new",
+   "building",
    "opened",
-   "has",
-   "it",
+   "has it",
    "been",
    "so busy"
   ],
@@ -10240,18 +10227,18 @@
   "focus": "Определительное придаточное без who",
   "a": "Who told you about the scholarship?",
   "parts": [
-   "The woman",
+   "The",
    null,
    null,
    null,
    null,
-   "."
+   "at the fair."
   ],
   "slots": [
+   "woman",
    "I",
    "spoke",
-   "to",
-   "at the fair"
+   "to"
   ],
   "extra": null,
   "ex": "В придаточном объект уже выражен самим словом woman: the woman I spoke to."
@@ -10260,7 +10247,7 @@
   "id": "W-BAS-B-151",
   "level": "B",
   "focus": "Make + объект + инфинитив без to",
-  "a": "Why did you rewrite your whole essay?",
+  "a": "Why did you rewrite the end of your essay?",
   "parts": [
    "My teacher",
    null,
@@ -11195,7 +11182,7 @@
    null,
    null,
    null,
-   "."
+   "immediately."
   ],
   "slots": [
    "Should",
@@ -11203,8 +11190,8 @@
    "stop",
    "working",
    "raise",
-   "your hand",
-   "immediately"
+   "your",
+   "hand"
   ],
   "extra": "If",
   "ex": "Условие без if: Should your laptop stop working = If your laptop stops working. Если поставить If, глагол stop останется без окончания -s."
@@ -13418,16 +13405,14 @@
    null,
    null,
    null,
-   null,
-   "?"
+   "the library for me?"
   ],
   "slots": [
    "can",
    "you",
    "take",
    "them",
-   "to the library",
-   "for me"
+   "to"
   ],
   "extra": null,
   "ex": "Can + подлежащее + начальная форма: can you take. Take something to a place — «отнести куда-то»."
@@ -14827,6 +14812,7 @@
    null,
    null,
    null,
+   "as soon as",
    null,
    null,
    "?"
@@ -14836,8 +14822,8 @@
    "you",
    "call",
    "me",
-   "as soon as",
-   "you land"
+   "you",
+   "land"
   ],
   "extra": null,
   "ex": "As soon as + Present Simple о будущем: as soon as you land."
@@ -14971,7 +14957,7 @@
   "id": "W-BAS-B-238",
   "level": "B",
   "focus": "Past Continuous",
-  "a": "I heard the phone ring, but I didn't answer it.",
+  "a": "Sorry I missed your call last night.",
   "parts": [
    null,
    null,
@@ -15087,8 +15073,8 @@
    "to light",
    "a fire"
   ],
-  "extra": "does",
-  "ex": "Any of them — множественное число: do any of them know. How + инфинитив."
+  "extra": "knows",
+  "ex": "После do глагол стоит в начальной форме: do any of them know, а не knows. How + инфинитив."
  },
  {
   "id": "W-BAS-B-243",
@@ -15227,7 +15213,7 @@
    null,
    null,
    null,
-   null,
+   "if",
    null,
    null,
    "?"
@@ -15237,7 +15223,6 @@
    "will",
    "they",
    "do",
-   "if",
    "it",
    "rains"
   ],
@@ -15282,6 +15267,7 @@
    null,
    null,
    null,
+   "if",
    null,
    null,
    "?"
@@ -15292,8 +15278,8 @@
    "have",
    "gone",
    "there",
-   "if",
-   "you'd known"
+   "you'd",
+   "known"
   ],
   "extra": null,
   "ex": "Условие о прошлом: would you have gone, if you'd (had) known."
@@ -15518,14 +15504,12 @@
    null,
    null,
    null,
-   null,
    "?"
   ],
   "slots": [
    "does",
    "he",
-   "ever",
-   "regret",
+   "ever regret",
    "having",
    "sold",
    "it"
@@ -15795,7 +15779,7 @@
   "focus": "Косвенный вопрос после say",
   "a": "The architect called this morning.",
   "parts": [
-   null,
+   "Did",
    null,
    null,
    null,
@@ -15805,7 +15789,6 @@
    "?"
   ],
   "slots": [
-   "did",
    "she",
    "say",
    "when",
@@ -15955,7 +15938,7 @@
   "parts": [
    null,
    null,
-   null,
+   "if",
    null,
    null,
    null,
@@ -15965,14 +15948,13 @@
   "slots": [
    "what",
    "happens",
-   "if",
    "they",
    "don't",
    "approve",
    "it"
   ],
-  "extra": "won't",
-  "ex": "После if о будущем — настоящее время: if they don't approve it, а не won't."
+  "extra": "doesn't",
+  "ex": "После if о будущем — настоящее время: if they don't approve it. С they нужно don't, а не doesn't."
  },
  {
   "id": "W-BAS-C-230",
@@ -16169,21 +16151,20 @@
   "parts": [
    null,
    null,
+   "in",
    null,
    null,
    null,
    null,
-   null,
-   "?"
+   "nervous?"
   ],
   "slots": [
    "doesn't",
    "cycling",
-   "in",
-   "heavy traffic",
+   "heavy",
+   "traffic",
    "make",
-   "you",
-   "nervous"
+   "you"
   ],
   "extra": null,
   "ex": "Cycling in heavy traffic — подлежащее: doesn't … make you nervous."
@@ -16195,6 +16176,7 @@
   "a": "The lights in the theater are going down.",
   "parts": [
    null,
+   "the performance",
    null,
    null,
    null,
@@ -16205,9 +16187,9 @@
   ],
   "slots": [
    "is",
-   "the performance",
    "about",
-   "to begin",
+   "to",
+   "begin",
    "or",
    "are",
    "we"
@@ -16357,16 +16339,14 @@
    null,
    null,
    null,
-   null,
-   "?"
+   "in the end?"
   ],
   "slots": [
    "how",
    "did",
    "everything",
-   "turn out",
-   "in",
-   "the end"
+   "turn",
+   "out"
   ],
   "extra": "turned",
   "ex": "Did + подлежащее + начальная форма: did everything turn out — «чем всё кончилось»."
