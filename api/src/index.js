@@ -185,10 +185,17 @@ on('POST', '/auth/forgot', async ({ req, env, later }) => {
     if (c.n >= 5 || (c.last && t - c.last < 6e4)) return;
     const token = randomToken();
     await run(env, 'INSERT INTO sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)', 'reset:' + await sha256(token), u.id, t, t + RESET_MS);
-    const sent = await sendResetLetter(env, u.email, `${env.APP_URL}/#/reset?token=${token}`);
+    const sent = await sendResetLetter(env, token);
     if (!sent) await notifyTeacherOf(env, u, { title: 'Ученик забыл пароль', body: `${u.name}: откройте профиль и нажмите «Сбросить пароль»`, url: '#/t/student/' + u.id, tag: 'forgot-' + u.id });
   })());
   return { ok: true, via: mailEnabled(env) ? 'mail' : 'teacher' };
+});
+
+/** the Gmail script asks whom to write to: only for a link made in the last two minutes */
+on('POST', '/auth/letter', async ({ req, env }) => {
+  const s = await one(env, 'SELECT u.email FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ? AND s.created_at > ?', 'reset:' + await sha256(String((await body(req)).token || '')), now() - 12e4);
+  if (!s) throw notFound();
+  return { to: s.email };
 });
 
 /** the page of the letter asks first, so a stale link is explained before a password is typed; nothing is used up */

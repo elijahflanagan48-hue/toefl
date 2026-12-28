@@ -12,7 +12,7 @@ const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : ' 
     ok(await p.inputValue('#email') === email, w + ': email is carried over');
     await p.click('button[type=submit]'); await p.waitForSelector('.auth-sent'); await p.waitForTimeout(700);
     ok(/Проверьте почту/.test(await p.textContent('.auth-sent')), w + ': confirmation'); ok(/через \d+ с/.test(await p.textContent('#again')) && await p.isDisabled('#again'), w + ': «ещё раз» after a minute'); await p.screenshot({ path: `/tmp/forgot-2-${w}.png` });
-    const link = /#\/reset\?token=[\w-]+/.exec(got.shift()?.link || '')?.[0]; ok(!!link, w + ': letter sent');
+    const tk = got.shift()?.token, link = tk && '#/reset?token=' + tk; ok(!!link, w + ': letter sent');
     await p.goto(APP + link); await p.waitForTimeout(500); await p.fill('#password', 'brand-new-1'); await p.screenshot({ path: `/tmp/forgot-3-${w}.png` });
     await p.click('button[type=submit]'); await p.waitForTimeout(1800);
     ok(p.url().endsWith('#/' + home), w + ': signed in with the new password', p.url());
