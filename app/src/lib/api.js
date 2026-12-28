@@ -55,7 +55,7 @@ export async function api(method, path, data, { raw, type, headers = {} } = {}) 
   const ct = r.headers.get('Content-Type') || '';
   const out = ct.includes('json') ? await r.json().catch(() => ({})) : r;
   if (!r.ok) {
-    if (r.status === 401 && path !== '/auth/login') { session.set(null); session.user = null; dropStore(); }
+    if (r.status === 401 && out.error !== 'bad_credentials') { session.set(null); session.user = null; dropStore(); }
     throw new ApiError(r.status, out.error || 'error', out.message || 'Ошибка');
   }
   return out;

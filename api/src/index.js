@@ -145,7 +145,11 @@ on('POST', '/auth/login', async ({ req, env }) => {
   const email = String(b.email || '').trim().toLowerCase(), pw = String(b.password || '');
   const u = await one(env, 'SELECT * FROM users WHERE email = ?', email);
   // same work whether or not the user exists
-  const ok = u ? await verifyPassword(pw, u) : (await hashPassword(pw), false);
+  let ok = u ? await verifyPassword(pw, u) : (await hashPassword(pw), false);
+  if (!ok && u?.must_reset) { // a temporary password copied with spaces, in capitals or without the dash
+    const p = pw.toLowerCase().replace(/[^a-z0-9]/g, '');
+    if (p.length === 10) ok = await verifyPassword(p.slice(0, 5) + '-' + p.slice(5), u);
+  }
   if (!ok) throw new HttpError(401, 'bad_credentials', 'Неверный email или пароль');
   return { token: await createSession(env, u.id), user: publicUser(u) };
 });
@@ -159,7 +163,8 @@ on('POST', '/auth/logout', async ({ req, env, user }) => {
 on('POST', '/auth/password', async ({ req, env, user }) => {
   requireUser(user);
   const b = await body(req);
-  if (!(await verifyPassword(String(b.old || ''), user))) throw new HttpError(401, 'bad_credentials', 'Старый пароль неверный');
+  // must_reset: the temporary password was just typed to sign in (the reset had closed all other sessions), so it is not asked again
+  if (!user.must_reset && !(await verifyPassword(String(b.old || ''), user))) throw new HttpError(401, 'bad_credentials', 'Старый пароль неверный');
   const h = await hashPassword(validatePassword(b.new));
   await run(env, 'UPDATE users SET pass_hash = ?, pass_salt = ?, pass_iter = ?, must_reset = 0 WHERE id = ?', h.hash, h.salt, h.iter, user.id);
   await run(env, 'DELETE FROM sessions WHERE user_id = ? AND token_hash != ?', user.id, user.token_hash);

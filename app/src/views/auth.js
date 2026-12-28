@@ -132,14 +132,14 @@ export function password() {
   const forced = session.user?.must_reset;
   return {
     auth: true, title: 'Пароль',
-    html: shell(forced ? 'Новый пароль' : 'Смена пароля', forced ? 'Учитель выдал временный пароль. Придумайте свой.' : '',
-      `${field('old', forced ? 'Временный пароль' : 'Текущий пароль', 'password', 'autocomplete="current-password" required')}
+    html: shell(forced ? 'Новый пароль' : 'Смена пароля', forced ? 'Временный пароль подошёл. Теперь придумайте свой, с ним вы будете входить дальше.' : '',
+      `${forced ? '' : field('old', 'Текущий пароль', 'password', 'autocomplete="current-password" required')}
       ${field('new', 'Новый пароль · минимум 8 символов', 'password', 'autocomplete="new-password" minlength="8" required')}
       <button class="btn pri block" type="submit">Сохранить</button>`,
       forced ? '' : `<div class="auth-foot"><a href="#/profile">${ic('left', 16)} Назад</a></div>`),
     mount(root) {
       bindForm(root, async d => {
-        await post('/auth/password', { old: d.old, new: d.new });
+        await post('/auth/password', { old: d.old || '', new: d.new });
         await loadMe(true); toast('Пароль сохранён');
         location.hash = session.user.role === 'student' ? '#/today' : '#/t/home';
       });

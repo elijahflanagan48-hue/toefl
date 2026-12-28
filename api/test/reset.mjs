@@ -26,6 +26,15 @@ export async function resetTests({ call, ok, T, code, tag }) {
     ok((await call('GET', '/me', { token: old })).status === 401, 'other devices are signed out');
     ok((await call('POST', '/auth/login', { json: { email, password: 'old-pass-123' } })).status === 401 && (await call('POST', '/auth/login', { json: { email, password: 'new-pass-123' } })).status === 200, 'only the new password works');
     ok((await call('POST', '/auth/reset', { json: { token, password: 'third-pass-1' } })).data.error === 'bad_link', 'the link works once');
+    // the teacher's reset: temporary password, then the student's own
+    const uid = (await call('POST', '/auth/login', { json: { email, password: 'new-pass-123' } })).data;
+    const tmp = (await call('POST', `/teacher/students/${uid.user.id}/reset-password`, { token: T })).data.temp_password;
+    ok((await call('GET', '/me', { token: uid.token })).status === 401, 'teacher reset closes the sessions');
+    r = await call('POST', '/auth/login', { json: { email, password: ' ' + tmp.replace('-', '').toUpperCase() + ' ' } });
+    ok(r.status === 200 && r.data.user.must_reset, 'temporary password works without the dash and in capitals');
+    ok((await call('POST', '/auth/password', { token: r.data.token, json: { old: 'autofilled-old', new: 'own-pass-123' } })).status === 200, 'own password is set, the temporary one is not asked again');
+    ok((await call('POST', '/auth/login', { json: { email, password: tmp } })).status === 401, 'temporary password no longer works');
+    ok((await call('POST', '/auth/password', { token: r.data.token, json: { old: 'wrong', new: 'other-pass-1' } })).status === 401, 'an ordinary change still needs the current password');
     const te = (await call('GET', '/me', { token: T })).data.user.email;
     await call('POST', '/auth/forgot', { json: { email: te } }); ok((await take())?.to[0] === te, 'the teacher can restore his own password');
     ok((await call('GET', '/me', { token: T })).status === 200, 'asking for a letter signs nobody out');
