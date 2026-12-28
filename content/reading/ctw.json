@@ -1218,5 +1218,215 @@
   "topic": "Life sciences",
   "src": "claude",
   "text": "For much of the twentieth century, scientists believed that the adult brain was essentially fixed and that lost nerve cells could not be replaced. Research over recent decades has overturned this view. The brain is now understood to possess considerable plasticity, meaning that it can reorganize its connections in response to experience, learning, or injury. Patients recovering from a stroke, for example, may regain abilities as undamaged regions gradually take over functions previously performed by the affected areas."
+ },
+ {
+  "id": "R-CTW-A-158",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Giraffes are the tallest animals in the world. Their long necks help them reach leaves that other animals cannot eat. A giraffe also has a very long tongue, which it uses to pull leaves from trees with sharp thorns. Because it is so tall, a giraffe can see danger from far away. Drinking is more difficult, however. The animal must open its front legs wide to bring its head down to the water, so it drinks only every few days."
+ },
+ {
+  "id": "R-CTW-A-159",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "The first bridges were probably trees that fell across small rivers. People saw that they could walk on the wood and stay dry. Later, they learned to build stronger bridges from stone. These bridges lasted for a long time, but they were heavy and took many years to finish. In the 1700s, builders began to use iron, and later they used steel. Today, some steel bridges are more than a kilometer long and carry thousands of cars every day."
+ },
+ {
+  "id": "R-CTW-A-160",
+  "level": "A",
+  "topic": "Earth science",
+  "src": "claude",
+  "text": "Lightning is a large spark of electricity in the sky. Inside a storm cloud, small pieces of ice hit each other again and again. This makes parts of the cloud electric. When the difference between two parts becomes too great, a bright flash moves through the air. The flash makes the air very hot, and the hot air grows quickly and makes the loud sound that we call thunder. Light travels faster than sound, so we see the flash first."
+ },
+ {
+  "id": "R-CTW-A-161",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Kangaroos are large animals that live in Australia. They have strong back legs and move by jumping. A long tail helps them keep their balance when they jump. A baby kangaroo is very small when it is born, only about two centimeters long. It climbs into a warm pocket on the front of its mother's body and drinks milk there. The young animal stays in the pocket for several months, until it is big enough to live outside."
+ },
+ {
+  "id": "R-CTW-A-162",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "Paper was invented in China about two thousand years ago. Before that time, people wrote on wood, bone, or silk. Wood was heavy, and silk cost too much money for most people. Workers found that they could mix old cloth and plants with water, press the mixture flat, and dry it in the sun. The new material was light and cheap. The skill of making paper slowly moved west, and it reached Europe about a thousand years later."
+ },
+ {
+  "id": "R-CTW-A-163",
+  "level": "A",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "The blue whale is the largest animal that has ever lived on Earth. It can grow to about thirty meters long and weigh more than twenty elephants. Its tongue alone can be as heavy as a small elephant. This huge animal eats some of the smallest food in the sea, tiny animals called krill. A blue whale takes a large amount of water into its mouth, pushes the water out, and keeps the food inside. It can eat several tons in one day."
+ },
+ {
+  "id": "R-CTW-A-164",
+  "level": "A",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "Ice is lighter than water, so it floats. This is unusual, because most materials become heavier when they turn from a liquid into a solid. When water freezes, its smallest parts move apart and take up more space. For this reason, a full glass bottle can break in the freezer. Floating ice is also important for nature. In winter, it covers lakes like a blanket and keeps the water below warm enough for fish to live."
+ },
+ {
+  "id": "R-CTW-A-165",
+  "level": "A",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Children learn a lot when they play. When they build a house from blocks, they learn to think and solve small problems. When they play with others, they learn to share and to wait for their turn. Games with rules teach them that everyone must follow the same rules. Even playing alone is useful, because children use their imagination and make their own stories. For these reasons, many experts believe that young children need free time to play every day."
+ },
+ {
+  "id": "R-CTW-A-166",
+  "level": "A",
+  "topic": "History",
+  "src": "claude",
+  "text": "The first maps were very simple. People drew them on stone, clay, or animal skin to show rivers, roads, and good places to hunt. Many early maps showed only the area near the home of the person who made them. Later, sailors needed better maps to travel across the sea. They measured the land and drew the coast with more care. Today, satellites take pictures of the whole planet, and a phone can show us where we are in seconds."
+ },
+ {
+  "id": "R-CTW-A-167",
+  "level": "A",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "A brand is the name and picture that help people know a product. When buyers have a good experience with a product, they often choose the same name again. This saves them time, because they do not need to compare everything in the store. For this reason, companies spend a lot of money to make their names famous. A famous name can also be a problem, though. If one product is bad, people may stop buying all the others."
+ },
+ {
+  "id": "R-CTW-B-156",
+  "level": "B",
+  "topic": "Earth science",
+  "src": "claude",
+  "text": "Deserts are defined by how little rain they receive, not by how hot they are. Some of the driest places in the world are actually cold for most of the year. Antarctica, for example, receives so little snow and rain that scientists consider it a desert. Many deserts lie behind mountain ranges, where the air has already lost its moisture on the other side. Although these regions may look empty, they often support a surprising variety of plants, insects, and small mammals."
+ },
+ {
+  "id": "R-CTW-B-157",
+  "level": "B",
+  "topic": "History",
+  "src": "claude",
+  "text": "For most of human history, people had no reliable way to keep food cold. Wealthy families sometimes stored winter ice in deep underground rooms and used it during the summer. In the nineteenth century, ships carried large blocks of ice from cold lakes to cities in warm countries. This trade became very profitable, but it soon declined after machines that could produce ice were developed. By the middle of the twentieth century, electric refrigerators had become common in homes, changing the way families shopped and cooked."
+ },
+ {
+  "id": "R-CTW-B-158",
+  "level": "B",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Migration is not limited to birds; many fish also travel remarkable distances. Salmon are born in rivers, but they spend most of their adult lives in the ocean. After several years, they return to the same river to lay their eggs. Scientists believe that the fish remember the smell of the water where they were born. The journey is exhausting, since they must swim against strong currents and jump over rocks, and most of them die soon after they have produced their young."
+ },
+ {
+  "id": "R-CTW-B-159",
+  "level": "B",
+  "topic": "Art and music",
+  "src": "claude",
+  "text": "Opera combines music, acting, and stage design in a single performance. The form appeared in Italy around the year 1600, when a group of writers and musicians tried to recreate the drama of ancient Greece. At first, operas were performed only for wealthy guests at private events. Public opera houses soon opened, however, and ordinary people could buy tickets. Composers responded by writing more exciting plots and more difficult songs, and the best singers became as famous as film stars are today."
+ },
+ {
+  "id": "R-CTW-B-160",
+  "level": "B",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "A franchise is a business that sells the right to use its name and methods to independent owners. The owner pays a fee and agrees to follow detailed rules about products, prices, and service. In return, the owner receives training and the support of a well-known company. This arrangement allows a business to expand quickly without paying for every new location itself. For customers, the main advantage is that they know what to expect, whether they visit a restaurant in one city or another."
+ },
+ {
+  "id": "R-CTW-B-161",
+  "level": "B",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Urban parks offer benefits that go far beyond a pleasant place to walk. Studies have shown that people who live near green spaces tend to exercise more and report lower levels of stress. Trees also cool the surrounding streets and remove some pollution from the air. In addition, parks bring together neighbors who might otherwise never meet. These advantages are not shared equally, however. In many cities, wealthier districts have far more green space than poorer ones, and planners are now trying to correct this imbalance."
+ },
+ {
+  "id": "R-CTW-B-162",
+  "level": "B",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "A telescope allows astronomers to look not only far into space but also back in time. Light moves extremely fast, but the distances between stars are so great that it may travel for thousands of years before it reaches us. When we observe a distant star, we therefore see it as it was when the light began its journey. Some of the stars that appear in the night sky may have changed completely since then, although their old light is still arriving."
+ },
+ {
+  "id": "R-CTW-B-163",
+  "level": "B",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "The human skeleton is far more active than it appears. Bones are living tissue, and they are constantly being broken down and rebuilt. This process allows them to repair small cracks and to adjust to the demands placed on them. When people exercise regularly, their bones become thicker and stronger. Astronauts face the opposite problem. Because they do not need to support their weight in space, their bones gradually lose strength, so they must follow a strict exercise program during long missions."
+ },
+ {
+  "id": "R-CTW-B-164",
+  "level": "B",
+  "topic": "History",
+  "src": "claude",
+  "text": "Before the invention of accurate clocks, sailors had great difficulty finding their position at sea. They could measure how far north or south they were by observing the sun, but there was no simple method for measuring east and west. Mistakes were common, and many ships were lost on unexpected rocks. In the eighteenth century, a clockmaker solved the problem by building a clock that kept accurate time on a moving ship. Sailors could then compare local time with the time at home and calculate their position."
+ },
+ {
+  "id": "R-CTW-B-165",
+  "level": "B",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "People often remember the first and last items on a list better than those in the middle. The first items receive more attention, so they have a better chance of entering long-term memory. The last items are still fresh in the mind when the list ends. This pattern has practical uses. Speakers are often advised to present their strongest arguments at the beginning and at the end of a talk. Advertisers also prefer these positions, since viewers tend to forget commercials shown in the middle of a break."
+ },
+ {
+  "id": "R-CTW-C-156",
+  "level": "C",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "Economists distinguish between goods that are used up when consumed and goods that are not. When one person eats an apple, nobody else can enjoy it, but a street light benefits everyone who passes beneath it at no additional cost. Because it is difficult to exclude those who refuse to pay, private companies have little incentive to supply such goods. Governments therefore tend to finance them through taxation. Deciding how much to provide remains problematic, however, since individuals have reasons to conceal how highly they value a service."
+ },
+ {
+  "id": "R-CTW-C-157",
+  "level": "C",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Some plants defend themselves by producing chemicals that discourage hungry insects. When a caterpillar begins to feed on certain leaves, the damaged tissue releases compounds into the air. Neighboring plants that detect these signals may strengthen their own defenses before they are attacked. In some cases, the same chemicals attract wasps that prey on caterpillars, so the plant in effect summons help from its enemy's enemies. Whether such exchanges should be described as communication is debated, since the plants may simply be responding to one another's injuries."
+ },
+ {
+  "id": "R-CTW-C-158",
+  "level": "C",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Bureaucracy is commonly associated with delay and frustration, yet it was once regarded as a major advance. In earlier systems, officials often obtained their posts through family connections and treated public money as their own. A bureaucracy, by contrast, assigns duties according to written rules and selects staff on the basis of qualifications. Such procedures promote consistency and limit personal favoritism. The same features can produce rigidity, however, when employees come to value the rules more highly than the purposes the rules were originally designed to serve."
+ },
+ {
+  "id": "R-CTW-C-159",
+  "level": "C",
+  "topic": "Art and music",
+  "src": "claude",
+  "text": "The rise of abstract painting in the early twentieth century raised fundamental questions about the purpose of art. If a picture no longer needed to represent visible objects, what gave it meaning? Some painters compared their work to music, which can move listeners deeply without describing anything in particular. Others argued that lines and colors possess an expressive force of their own. Critics initially dismissed such works as decoration, but the movement ultimately transformed not only painting but also architecture, furniture, and graphic design throughout the century."
+ },
+ {
+  "id": "R-CTW-C-160",
+  "level": "C",
+  "topic": "Physical sciences",
+  "src": "claude",
+  "text": "Friction is often treated as an obstacle, but much of everyday life would be impossible without it. Shoes grip the ground and brakes stop vehicles only because surfaces resist sliding past one another. At the microscopic level, even polished metal is covered with tiny ridges that touch at relatively few points. Pressing two surfaces together increases the area of real contact and therefore the resistance. Engineers seek to reduce friction in engines, where it wastes energy, while deliberately increasing it in tires, whose performance depends on a secure grip."
+ },
+ {
+  "id": "R-CTW-C-161",
+  "level": "C",
+  "topic": "History",
+  "src": "claude",
+  "text": "The introduction of street lighting altered the rhythm of urban life in the nineteenth century. Until then, most residents had stayed indoors after dark, partly from fear of crime and partly because the streets were difficult to navigate. Gas lamps extended the hours available for work, shopping, and entertainment, and theaters and restaurants flourished as a result. Not everyone welcomed the change. Some critics complained that artificial light disturbed sleep and encouraged immoral behavior, while others noted that wealthy districts were lit long before poorer ones."
+ },
+ {
+  "id": "R-CTW-C-162",
+  "level": "C",
+  "topic": "Earth science",
+  "src": "claude",
+  "text": "Soil is frequently overlooked as a natural resource, although nearly all agriculture depends on it. It forms so slowly that a layer only a few centimeters thick may take several centuries to develop. The same layer can be lost within decades when forests are cleared or fields are left bare, since roots no longer hold the particles in place. Wind and rain then carry the most fertile material away. Farmers can limit such losses by planting cover crops and by plowing along the contours of a slope rather than down it."
+ },
+ {
+  "id": "R-CTW-C-163",
+  "level": "C",
+  "topic": "Social sciences",
+  "src": "claude",
+  "text": "Social mobility refers to the movement of individuals or families between different levels of a society. Researchers often measure it by comparing the income of adults with that of their parents at a similar age. Where the two are closely linked, a person's prospects depend heavily on family background. Access to education is widely considered the most effective means of weakening this link, but its influence is not automatic. If wealthy families can purchase better schooling for their children, educational expansion may preserve existing inequalities instead of reducing them."
+ },
+ {
+  "id": "R-CTW-C-164",
+  "level": "C",
+  "topic": "Life sciences",
+  "src": "claude",
+  "text": "Biologists once assumed that sunlight was the ultimate source of energy for all living communities. This assumption was challenged in 1977, when researchers exploring the deep ocean discovered dense populations of animals around hot springs on the sea floor. In total darkness, certain bacteria obtain energy from chemicals dissolved in the heated water and use it to manufacture food. Many of the larger animals either feed on these bacteria or shelter them within their own bodies. The discovery broadened scientific thinking about where life might exist beyond our own planet."
+ },
+ {
+  "id": "R-CTW-C-165",
+  "level": "C",
+  "topic": "Business and economics",
+  "src": "claude",
+  "text": "When a company outsources a task, it pays an outside supplier to do work that its own employees could perform. The decision is rarely a simple matter of comparing wages. Finding a supplier, negotiating a contract, and monitoring the results all involve costs that are easily underestimated. Economists have argued that these hidden expenses explain why large firms exist at all: when dealing with outsiders becomes too costly, it is more efficient to organize activities internally. As communication technology lowers such costs, the boundaries of the firm tend to shift."
  }
 ]

@@ -10039,5 +10039,1220 @@
     "ex": "Критики говорят о трудности смены отрасли, уязвимости при узкой специализации и неравном распределении выгод. Что торговля уменьшает общее производство, они не утверждают — теория говорит обратное."
    }
   ]
+ },
+ {
+  "id": "R-RAP-A-213",
+  "level": "A",
+  "src": "claude",
+  "topic": "Life sciences",
+  "title": "Why Flamingos Are Pink",
+  "paras": [
+   [
+    "Flamingos are famous for their bright pink feathers, but they are not born with this color.",
+    "Young flamingos are gray, and it takes them a few years to turn pink.",
+    "The color comes from the food they eat."
+   ],
+   [
+    "Flamingos live near shallow lakes, where they feed on tiny plants called algae and on small animals such as shrimp.",
+    "These foods contain natural pigments called carotenoids, which are also found in carrots and tomatoes.",
+    "When a flamingo eats, its body breaks down the pigments and stores them in its skin and feathers.",
+    "A bird that eats more of these foods becomes a deeper pink.",
+    "In the past, flamingos in zoos often lost their color because their food was different.",
+    "Today, zoos add carotenoids to the birds' meals."
+   ],
+   [
+    "The color is more than decoration.",
+    "A bright bird is usually healthy and good at finding food, so other flamingos may prefer it as a partner.",
+    "Some flamingos even spread colored oil from their bodies over their feathers, almost like makeup.",
+    "After their eggs hatch, however, many parents become pale.",
+    "They are busy feeding their young and have less time to care for their own feathers.",
+    "When the young birds can feed themselves, the parents slowly become pink again."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "sentence": "As a result, visitors sometimes saw birds that were almost white."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "According to the passage, how are young flamingos different from adults?",
+    "opts": [
+     "They live in much deeper lakes.",
+     "They are a different color.",
+     "They eat only carrots and tomatoes.",
+     "They have no feathers for a few years."
+    ],
+    "a": 1,
+    "ex": "В первом абзаце: птенцы серые («Young flamingos are gray») и розовеют только через несколько лет."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention carrots and tomatoes?",
+    "opts": [
+     "To explain what flamingos in zoos were given to eat in the past",
+     "To show that flamingos can eat many kinds of vegetables",
+     "To give familiar examples of foods with the same pigments",
+     "To compare the taste of algae with that of common foods"
+    ],
+    "a": 2,
+    "ex": "Морковь и помидоры названы как знакомые продукты, где есть те же пигменты: «which are also found in carrots and tomatoes». Фламинго их не едят."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"deeper\" in the passage is closest in meaning to",
+    "opts": [
+     "lower in the water",
+     "more serious",
+     "harder to see",
+     "stronger in color"
+    ],
+    "a": 3,
+    "ex": "Deeper pink — более насыщенный розовый. Значение «глубже в воде» у слова есть, но здесь речь о цвете.",
+    "hl": {
+     "p": 1,
+     "s": 3,
+     "w": "deeper"
+    }
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about a pale flamingo standing near its young?",
+    "opts": [
+     "It has probably been busy caring for them.",
+     "It is probably too old to have more young birds.",
+     "It has probably moved to a lake that has no algae.",
+     "It is probably using oil to change its color."
+    ],
+    "a": 0,
+    "ex": "В третьем абзаце: многие родители бледнеют, потому что заняты кормлением птенцов и меньше заботятся о своих перьях."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 3,
+    "ex": "«As a result» — следствие того, что фламинго в зоопарках теряли цвет из-за другой еды. Вставка в прошедшем времени стоит сразу после этого предложения и перед «Today, zoos add carotenoids». В других местах о посетителях и потере цвета ещё не говорилось."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-A-214",
+  "level": "A",
+  "src": "claude",
+  "topic": "History",
+  "title": "The Story of the Pencil",
+  "paras": [
+   [
+    "In the 1500s, people in the north of England found a large amount of a soft, dark material in the ground.",
+    "It left a clear black mark, so local farmers used it to mark their sheep.",
+    "People thought it was a kind of lead, but it was really graphite, a form of carbon.",
+    "Even today, many people call the inside of a pencil \"lead,\" although it contains no lead at all."
+   ],
+   [
+    "Graphite was excellent for writing and drawing, but it was soft and dirty to hold.",
+    "At first, people wrapped pieces of it in string or animal skin.",
+    "Later, they put thin sticks of graphite between two pieces of wood, and the modern pencil began to take shape."
+   ],
+   [
+    "Pure graphite of this quality was rare, and in the 1790s, during a war, France could not buy it from England.",
+    "A French inventor named Nicolas-Jacques Conté solved the problem.",
+    "He mixed graphite powder with clay and baked the mixture in an oven.",
+    "This method had another advantage.",
+    "By changing the amount of clay, he could make pencils that were harder or softer.",
+    "Pencil makers still use the same basic method, and the letters and numbers on a pencil show how hard it is."
+   ]
+  ],
+  "insert": {
+   "p": 2,
+   "slots": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "sentence": "More clay made a harder pencil with a lighter line, while less clay made a softer, darker one."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What mistake did people make about the material found in England?",
+    "opts": [
+     "They believed it could not be used for writing.",
+     "They believed it was a type of lead.",
+     "They thought it was dangerous for their sheep.",
+     "They thought it was a kind of dark clay."
+    ],
+    "a": 1,
+    "ex": "В первом абзаце: «People thought it was a kind of lead, but it was really graphite»."
+   },
+   {
+    "type": "Factual",
+    "stem": "Why did people wrap graphite in string or animal skin?",
+    "opts": [
+     "To make its marks darker on paper",
+     "To hide it from other people",
+     "To keep their hands clean and hold it more easily",
+     "To sell it to buyers in France"
+    ],
+    "a": 2,
+    "ex": "Графит был «soft and dirty to hold» — мягкий и пачкал руки, поэтому его обматывали."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about Conté's method?",
+    "opts": [
+     "It was first used by farmers in the north of England.",
+     "It made pencils more expensive than they had been before the war.",
+     "It was forgotten soon after the war with England was over.",
+     "It allowed France to make pencils with less pure graphite."
+    ],
+    "a": 3,
+    "ex": "Франция не могла купить чистый графит, и Конте решил проблему, смешав графитовый порошок с глиной. Значит, чистых кусков больше не требовалось. Метод используют до сих пор."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"basic\" in the passage is closest in meaning to",
+    "opts": [
+     "main",
+     "easy",
+     "early",
+     "cheap"
+    ],
+    "a": 0,
+    "ex": "The same basic method — тот же в своей основе метод. Basic здесь значит «основной», а не «лёгкий» или «дешёвый».",
+    "hl": {
+     "p": 2,
+     "s": 5,
+     "w": "basic"
+    }
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 3 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 3,
+    "ex": "Вставка уточняет, как именно количество глины меняет карандаш, поэтому стоит после «By changing the amount of clay, he could make pencils that were harder or softer». Раньше о твёрдости карандашей речи не было."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-A-215",
+  "level": "A",
+  "src": "claude",
+  "topic": "Earth science",
+  "title": "Why the Sea Is Salty",
+  "paras": [
+   [
+    "Every liter of sea water contains about 35 grams of salt.",
+    "Most of this salt came from rocks on land.",
+    "Rain takes in a gas from the air, which makes the water slightly acidic.",
+    "When the rain falls on rocks, it slowly breaks them down and carries away small amounts of minerals.",
+    "Rivers then bring these minerals to the sea."
+   ],
+   [
+    "River water does not taste salty, because it contains very little salt.",
+    "So why is the sea different?",
+    "The answer is that water leaves the sea, but salt does not.",
+    "The sun heats the surface, and water rises into the air as a gas.",
+    "Over millions of years, the salt that stayed behind became more and more concentrated.",
+    "Some minerals also enter the sea through hot openings in the ocean floor."
+   ],
+   [
+    "Not all seas are equally salty.",
+    "In hot, dry places, water leaves the surface quickly, so the sea there is saltier than average.",
+    "In cold areas with many rivers, such as the Baltic Sea, the water contains much less salt.",
+    "The same process can be seen in some lakes.",
+    "The Dead Sea, for example, has no river flowing out of it, so its salt cannot escape.",
+    "It is now almost ten times saltier than the ocean, and people can float on it easily."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "sentence": "This water later falls as rain, but the salt remains in the sea."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "According to the passage, where did most of the salt in the sea come from?",
+    "opts": [
+     "Plants in the ocean",
+     "Rocks on land",
+     "Gas in the air",
+     "The Dead Sea"
+    ],
+    "a": 1,
+    "ex": "В первом абзаце: «Most of this salt came from rocks on land». Газ из воздуха лишь делает дождь слегка кислым."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"takes in\" in the passage is closest in meaning to",
+    "opts": [
+     "understands",
+     "tricks",
+     "absorbs",
+     "releases"
+    ],
+    "a": 2,
+    "ex": "Takes in a gas — впитывает, поглощает газ. У фразового глагола есть значения «понять» и «обмануть», но к дождю они не подходят, а «releases» — противоположность.",
+    "hl": {
+     "p": 0,
+     "s": 2,
+     "w": "takes in"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "Why does the sea become salty although river water is not?",
+    "opts": [
+     "Rivers lose their salt before they reach the sea.",
+     "Salt is carried from the air into the sea by the wind.",
+     "Sea animals add more salt to the water every year.",
+     "Water leaves the sea, but the salt stays there."
+    ],
+    "a": 3,
+    "ex": "Во втором абзаце: «water leaves the sea, but salt does not» — вода испаряется, а соль накапливается."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention the Dead Sea?",
+    "opts": [
+     "To give an example of a lake where salt has collected",
+     "To explain why most lakes in dry places have no fish or plants",
+     "To show that the ocean is saltier than any lake",
+     "To describe a lake that has many rivers flowing out of it"
+    ],
+    "a": 0,
+    "ex": "Мёртвое море — пример озера без стока: соль не уходит и накапливается. Оно солёнее океана почти в десять раз."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 2,
+    "ex": "«This water» — это вода, которая поднялась в воздух как газ. Поэтому вставка стоит сразу после «water rises into the air as a gas» и перед предложением о соли, которая осталась и накопилась."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-A-216",
+  "level": "A",
+  "src": "claude",
+  "topic": "Business and economics",
+  "title": "The Lines That Changed Shopping",
+  "paras": [
+   [
+    "In the past, paying at a large store was slow.",
+    "A worker had to read the price on every product and type it by hand.",
+    "Mistakes were common, and the lines were long.",
+    "Store owners also had no quick way to know what they had sold."
+   ],
+   [
+    "In the late 1940s, a young American inventor, Norman Joseph Woodland, was thinking about this problem on a beach.",
+    "He knew Morse code, which uses dots and dashes to send messages.",
+    "He drew some dots and dashes in the sand and then pulled them down with his fingers to make long lines.",
+    "This gave him the idea for the barcode, a group of thin and thick lines that a machine can read.",
+    "However, the idea was ahead of its time.",
+    "The computers and lights needed to read the code were too large and expensive for stores."
+   ],
+   [
+    "In 1974, a store in Ohio finally scanned the first product with a modern barcode, a pack of chewing gum.",
+    "At first, few stores wanted to buy the new machines.",
+    "They changed their minds when they saw the results.",
+    "Customers paid faster, and there were fewer mistakes.",
+    "The biggest advantage, though, was information.",
+    "Each time a product was scanned, a computer recorded the sale, so managers knew exactly when to order more."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "sentence": "More than twenty years passed before the technology was ready."
+  },
+  "qs": [
+   {
+    "type": "Negative Factual",
+    "stem": "According to the passage, all of the following were problems in stores before barcodes EXCEPT:",
+    "opts": [
+     "Customers had to wait in long lines.",
+     "Products were often stolen by workers.",
+     "Workers sometimes made mistakes with prices.",
+     "Owners could not quickly see what they had sold."
+    ],
+    "a": 1,
+    "ex": "Очереди, ошибки и отсутствие данных о продажах названы в первом абзаце. О кражах в тексте ничего нет."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention Morse code?",
+    "opts": [
+     "To show how messages were sent between large stores",
+     "To give an example of a code that is difficult to learn",
+     "To explain where the idea for the barcode came from",
+     "To describe the first machine that could read lines"
+    ],
+    "a": 2,
+    "ex": "Вудленд вытянул точки и тире азбуки Морзе в линии на песке — так появилась идея штрихкода."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"ahead of its time\" in the passage is closest in meaning to",
+    "opts": [
+     "finished earlier than planned",
+     "popular for only a short time",
+     "older than most people thought",
+     "too modern to be used then"
+    ],
+    "a": 3,
+    "ex": "Ahead of its time — опередила своё время: компьютеры для чтения кода были ещё слишком большими и дорогими.",
+    "hl": {
+     "p": 1,
+     "s": 4,
+     "w": "ahead of its time"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "According to the passage, what was the most important benefit of barcodes for stores?",
+    "opts": [
+     "They gave managers exact information about sales.",
+     "They allowed stores to sell products at higher prices.",
+     "They helped customers find products on the shelves.",
+     "They made it possible to hire workers with less training."
+    ],
+    "a": 0,
+    "ex": "В третьем абзаце: «The biggest advantage, though, was information» — компьютер записывал каждую продажу."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 3,
+    "ex": "Вставка говорит, что технология была готова лишь через двадцать с лишним лет. Она завершает мысль о слишком больших и дорогих компьютерах и ведёт к 1974 году в следующем абзаце. Раньше о нехватке технологий не говорилось."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-218",
+  "level": "B",
+  "src": "claude",
+  "topic": "Life sciences",
+  "title": "How Chameleons Change Color",
+  "paras": [
+   [
+    "Chameleons are widely believed to change color in order to match whatever they are standing on.",
+    "In fact, their normal colors already hide them well among leaves and branches.",
+    "The dramatic changes that people find so impressive usually serve other purposes, above all communication."
+   ],
+   [
+    "When two males compete, for example, each may quickly turn bright yellow or red to appear stronger.",
+    "The male that loses often becomes dark, which signals that he has given up and prevents a fight.",
+    "Females use color as well, to show whether they are interested in a male.",
+    "Temperature also plays a role.",
+    "A cold chameleon may darken its skin, since dark surfaces absorb more heat from the sun."
+   ],
+   [
+    "For a long time, scientists assumed that chameleons changed color by moving pigments around inside their skin cells.",
+    "Research published in 2015 revealed a more surprising mechanism.",
+    "A layer of the skin contains tiny crystals arranged in a regular pattern, and the distance between them determines which color of light they reflect.",
+    "When the animal is calm, the crystals are close together and reflect mostly blue light, which combines with yellow pigment to look green.",
+    "When it becomes excited, the crystals move apart and reflect longer wavelengths, such as yellow and red.",
+    "The skin therefore works less like paint and more like an adjustable mirror."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "sentence": "Such signals benefit both animals, since even the winner could be injured."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What does the passage say about the common belief described in paragraph 1?",
+    "opts": [
+     "It is true only of chameleons that live among leaves.",
+     "It is wrong about the main reason for color changes.",
+     "It was first suggested by research published in 2015.",
+     "It explains why females change color more than males do."
+    ],
+    "a": 1,
+    "ex": "Считается, что хамелеон подстраивается под фон, но автор возражает («In fact»): яркие изменения служат другим целям, прежде всего общению."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about a male chameleon that turns dark during a contest?",
+    "opts": [
+     "He is trying to become warmer before the fight continues.",
+     "He is hiding from the other male among the branches.",
+     "He is unlikely to be attacked further.",
+     "He is about to turn bright red and win the contest."
+    ],
+    "a": 2,
+    "ex": "Тёмный цвет сообщает, что самец сдался, и это «prevents a fight». Ловушка — нагревание: тёмная кожа помогает согреться, но в споре самцов это сигнал."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"determines\" in the passage is closest in meaning to",
+    "opts": [
+     "discovers",
+     "hides",
+     "intends",
+     "controls"
+    ],
+    "a": 3,
+    "ex": "Determines which color — определяет, от чего зависит цвет. Значение «выяснить» (discovers) у глагола есть, но расстояние ничего не выясняет.",
+    "hl": {
+     "p": 2,
+     "s": 2,
+     "w": "determines"
+    }
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author compare the skin to an adjustable mirror?",
+    "opts": [
+     "To stress that the color depends on how the skin reflects light",
+     "To show that the skin reflects nearby objects",
+     "To suggest that the skin is smooth and shiny",
+     "To argue that pigment has no effect on color"
+    ],
+    "a": 0,
+    "ex": "Кристаллы сдвигаются и отражают разный свет, поэтому кожа похожа на регулируемое зеркало, а не на краску. Но жёлтый пигмент тоже участвует, поэтому вариант о том, что пигмент не влияет на цвет, неверен."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«Such signals» — сигнал проигравшего, что он сдался. «Both animals» — двое самцов. Вставка стоит сразу после предложения о проигравшем, который предотвращает драку, и перед переходом к самкам."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-219",
+  "level": "B",
+  "src": "claude",
+  "topic": "History",
+  "title": "The Invention of Canned Food",
+  "paras": [
+   [
+    "At the end of the eighteenth century, the French government had a serious problem: its armies were growing, but there was no reliable way to keep food fresh over long distances.",
+    "Drying and salting preserved some foods, but they changed the taste and removed much of the nutritional value.",
+    "In 1795, the government offered a large prize to anyone who could find a better method."
+   ],
+   [
+    "A French cook named Nicolas Appert spent more than ten years on the challenge.",
+    "He placed food in glass jars, sealed them tightly with cork and wax, and heated them in boiling water for hours.",
+    "Food treated in this way remained edible for months.",
+    "Appert received the prize in 1810, although he could not explain why his method worked.",
+    "He believed that removing the air was the key.",
+    "Only half a century later did Louis Pasteur show that heat kills the microorganisms that cause food to spoil."
+   ],
+   [
+    "Glass, however, was heavy and broke easily.",
+    "In the same year that Appert won his prize, an English merchant obtained a patent for using metal containers coated with tin.",
+    "Early cans were made by hand, and a skilled worker could produce only a few each hour.",
+    "They were also so thick that soldiers sometimes opened them with knives or even rocks.",
+    "Surprisingly, a practical can opener did not appear until the 1850s, more than forty years after the can itself."
+   ]
+  ],
+  "insert": {
+   "p": 2,
+   "slots": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "sentence": "For this reason, canned food was at first too expensive for ordinary families."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why did the French government offer a prize?",
+    "opts": [
+     "It wanted to replace the glass jars used by French cooks.",
+     "It needed a better way to supply its armies with food.",
+     "It hoped to sell preserved food to other countries in Europe.",
+     "It wanted scientists to explain why food becomes spoiled."
+    ],
+    "a": 1,
+    "ex": "Армии росли, а надёжного способа сохранять еду на больших расстояниях не было."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"edible\" in the passage is closest in meaning to",
+    "opts": [
+     "easy to carry",
+     "pleasantly warm",
+     "safe to eat",
+     "tightly closed"
+    ],
+    "a": 2,
+    "ex": "Edible — съедобный: обработанную еду можно было есть спустя месяцы.",
+    "hl": {
+     "p": 1,
+     "s": 2,
+     "w": "edible"
+    }
+   },
+   {
+    "type": "Inference",
+    "stem": "What does the passage suggest about Appert's explanation of his method?",
+    "opts": [
+     "It helped him win a second prize from the government.",
+     "It was later proved to be correct by Louis Pasteur.",
+     "It was kept secret so that others could not copy it.",
+     "It was mistaken about the real reason for his success."
+    ],
+    "a": 3,
+    "ex": "Аппер считал, что дело в удалении воздуха, а Пастер позже показал, что решающую роль играет нагревание, убивающее микроорганизмы."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention knives and rocks?",
+    "opts": [
+     "To show how difficult early cans were to open",
+     "To describe the tools that were used to make the first cans",
+     "To explain why soldiers preferred food in glass jars",
+     "To suggest that soldiers often had no food to eat"
+    ],
+    "a": 0,
+    "ex": "Банки были такими толстыми, что солдаты открывали их ножами и камнями, а открывалка появилась лишь через сорок с лишним лет."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 3 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 2,
+    "ex": "«For this reason» — потому что банки делали вручную, по несколько штук в час. Отсюда высокая цена. Вставка стоит сразу после этого предложения; в других местах причины для дороговизны ещё нет."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-220",
+  "level": "B",
+  "src": "claude",
+  "topic": "Earth science",
+  "title": "Life on Frozen Ground",
+  "paras": [
+   [
+    "In the far north, much of the ground stays frozen all year.",
+    "Scientists use the term permafrost for ground that remains at or below zero degrees Celsius for at least two years in a row.",
+    "In some parts of Siberia, it reaches more than a kilometer below the surface.",
+    "Only a thin upper layer, known as the active layer, thaws each summer, and it is here that plants grow."
+   ],
+   [
+    "Building on permafrost requires special care.",
+    "A heated house can slowly melt the ice in the ground beneath it, causing the structure to sink or lean.",
+    "To prevent this, engineers often raise buildings on long posts so that cold air can move freely underneath.",
+    "Pipelines are lifted above the surface for the same reason."
+   ],
+   [
+    "Permafrost also matters far beyond the Arctic.",
+    "It holds the remains of plants and animals that never fully decayed because the cold slowed the process almost completely.",
+    "As a result, frozen soils store roughly twice as much carbon as the atmosphere contains.",
+    "As the climate warms, permafrost is beginning to thaw in many regions.",
+    "Microorganisms then become active and break down the ancient material, releasing carbon dioxide and methane.",
+    "These gases trap heat in the atmosphere, which may lead to further thawing.",
+    "How quickly this will happen, however, is still uncertain."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "sentence": "The damage can be severe enough to make a building unusable within a few years."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "According to the passage, what is true of the active layer?",
+    "opts": [
+     "It is found only in some parts of Siberia.",
+     "It melts during the warm season.",
+     "It stays frozen for at least two years in a row.",
+     "It extends more than a kilometer below the surface."
+    ],
+    "a": 1,
+    "ex": "Активный слой — тонкий верхний слой, который «thaws each summer». Два года подряд и километр глубины относятся к самой вечной мерзлоте."
+   },
+   {
+    "type": "Inference",
+    "stem": "Why are pipelines in permafrost regions probably raised above the ground?",
+    "opts": [
+     "Cold air could break the metal if it moved around them.",
+     "Animals need to be able to dig in the soil under them.",
+     "Their warmth could melt the ice in the soil.",
+     "Workers could not see them under the deep snow."
+    ],
+    "a": 2,
+    "ex": "Трубопроводы поднимают «for the same reason», что и дома: тепло растопило бы лёд в грунте, и конструкция просела бы."
+   },
+   {
+    "type": "Factual",
+    "stem": "Why does permafrost contain so much carbon?",
+    "opts": [
+     "It takes in carbon dioxide directly from the cold air.",
+     "Microorganisms carry carbon into it every summer.",
+     "It was formed from rocks that are rich in carbon.",
+     "Dead plants and animals in it have hardly decayed."
+    ],
+    "a": 3,
+    "ex": "Холод почти остановил разложение остатков растений и животных, поэтому углерод остался в почве."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"trap\" in the passage is closest in meaning to",
+    "opts": [
+     "hold",
+     "trick",
+     "measure",
+     "reduce"
+    ],
+    "a": 0,
+    "ex": "Trap heat — удерживать тепло. «Trick» связано с другим значением слова (ловушка, обман).",
+    "hl": {
+     "p": 2,
+     "s": 5,
+     "w": "trap"
+    }
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 2,
+    "ex": "«The damage» — это оседание или наклон дома из-за таяния льда. Вставка стоит после «causing the structure to sink or lean» и перед «To prevent this». В начале абзаца о повреждениях ещё не сказано."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-221",
+  "level": "B",
+  "src": "claude",
+  "topic": "Social sciences",
+  "title": "How Questions Change Memory",
+  "paras": [
+   [
+    "Many people think of memory as a kind of video recording that can be played back whenever it is needed.",
+    "Psychological research suggests a different picture.",
+    "Each time we recall an event, we rebuild it from pieces, and information learned later can become part of the memory."
+   ],
+   [
+    "A well-known experiment from the 1970s illustrates this.",
+    "Participants watched a short film of a car accident and were then asked how fast the cars were going.",
+    "The researchers changed only one word in the question.",
+    "Some participants were asked about the speed when the cars \"smashed into\" each other, while others heard a milder word, such as \"hit\" or \"contacted.\"",
+    "Those who heard \"smashed\" gave higher estimates.",
+    "A week later, they were also more likely to report having seen broken glass, although there was none in the film."
+   ],
+   [
+    "Findings like these have had practical consequences.",
+    "In court, the confident statement of an eyewitness can be highly persuasive, yet confidence is not always a sign of accuracy.",
+    "Police in several countries are now trained to ask open questions, such as \"What happened next?\", instead of questions that suggest an answer.",
+    "They are also advised to interview witnesses separately and as soon as possible.",
+    "These measures cannot make memory perfect, but they reduce the risk that an investigation will change what a witness remembers."
+   ]
+  ],
+  "insert": {
+   "p": 2,
+   "slots": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "sentence": "Otherwise, people may unknowingly add details they have heard from one another."
+  },
+  "qs": [
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention a video recording?",
+    "opts": [
+     "To describe the equipment that was used in a famous experiment",
+     "To present a common idea about memory that research questions",
+     "To explain how eyewitness statements are stored by the police",
+     "To show that films are remembered better than real events"
+    ],
+    "a": 1,
+    "ex": "Сравнение с видеозаписью — распространённое представление, а дальше: «Psychological research suggests a different picture»."
+   },
+   {
+    "type": "Factual",
+    "stem": "In the experiment, what was different for the groups of participants?",
+    "opts": [
+     "The speed of the cars in the film",
+     "The length of the film they watched",
+     "The wording of a question",
+     "The amount of broken glass they saw"
+    ],
+    "a": 2,
+    "ex": "«The researchers changed only one word in the question». Фильм был одинаковым, а стекла в нём не было вовсе."
+   },
+   {
+    "type": "Inference",
+    "stem": "What do the reports of broken glass suggest?",
+    "opts": [
+     "People notice objects better than speed.",
+     "The participants had not watched the film carefully.",
+     "Memories become more accurate after a week.",
+     "A question can lead people to remember things that did not happen."
+    ],
+    "a": 3,
+    "ex": "Стекла в фильме не было, но слово «smashed» привело к тому, что люди его «вспомнили». Значит, вопрос изменил воспоминание."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"persuasive\" in the passage is closest in meaning to",
+    "opts": [
+     "convincing",
+     "detailed",
+     "surprising",
+     "dishonest"
+    ],
+    "a": 0,
+    "ex": "Persuasive — убедительный: уверенным показаниям легко поверить, даже если они неточны.",
+    "hl": {
+     "p": 2,
+     "s": 1,
+     "w": "persuasive"
+    }
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 3 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 2,
+    "ex": "«Otherwise» — иначе, если свидетелей не опрашивать отдельно, они перенимают детали друг у друга. Вставка подходит только после «interview witnesses separately and as soon as possible»."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-223",
+  "level": "C",
+  "src": "claude",
+  "topic": "Life sciences",
+  "title": "Different Ancestors, Similar Solutions",
+  "paras": [
+   [
+    "Dolphins are mammals, sharks are fish, and ichthyosaurs were marine reptiles that vanished some ninety million years ago.",
+    "Despite their distant relationship, all three possess streamlined bodies, fins, and powerful tails.",
+    "Biologists attribute such resemblances to convergent evolution, the process by which unrelated lineages independently arrive at similar features because they face similar demands.",
+    "Water resists movement so strongly that any fast swimmer benefits from much the same shape."
+   ],
+   [
+    "Convergence can extend to remarkably intricate organs.",
+    "Octopuses and vertebrates both have eyes with a lens that focuses light onto a sensitive layer of cells, yet their last common ancestor probably had little more than simple patches able to detect light.",
+    "The two designs also differ in a revealing way.",
+    "In vertebrates, nerve fibers run in front of the light-sensitive cells and must exit through a gap, creating a blind spot.",
+    "In octopuses, the fibers lie behind the cells, so no such gap exists."
+   ],
+   [
+    "These cases pose a practical difficulty for biologists who reconstruct evolutionary history.",
+    "Physical similarity may indicate shared ancestry, but it may equally reflect a shared way of life.",
+    "Early naturalists sometimes grouped species together on the basis of features that later proved misleading.",
+    "Comparisons of DNA now help to separate the two possibilities, since genetic sequences accumulate many changes that have no connection with an animal's surroundings."
+   ]
+  ],
+  "insert": {
+   "p": 2,
+   "slots": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "sentence": "New World and Old World vultures, for instance, were long placed in a single family, although their resemblance stems largely from feeding on dead animals."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "According to the passage, why do dolphins, sharks, and ichthyosaurs have similar bodies?",
+    "opts": [
+     "They inherited their shape from a recent common ancestor.",
+     "They adapted to the same physical conditions.",
+     "They competed with one another for the same kinds of food.",
+     "They all developed from reptiles that returned to the sea."
+    ],
+    "a": 1,
+    "ex": "Сходство объясняется конвергентной эволюцией: быстрым пловцам в плотной воде выгодна одна и та же форма."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"intricate\" in the passage is closest in meaning to",
+    "opts": [
+     "fragile",
+     "useful",
+     "complex",
+     "unusual"
+    ],
+    "a": 2,
+    "ex": "Intricate — сложно устроенный. Дальше приводится пример глаза с линзой и светочувствительным слоем.",
+    "hl": {
+     "p": 1,
+     "s": 0,
+     "w": "intricate"
+    }
+   },
+   {
+    "type": "Inference",
+    "stem": "What does the difference between octopus and vertebrate eyes suggest?",
+    "opts": [
+     "Octopuses are more closely related to vertebrates than was thought.",
+     "Vertebrates once had eyes without a blind spot but later lost them.",
+     "Octopuses cannot see as well as most vertebrates that live in water.",
+     "The two kinds of eyes developed separately."
+    ],
+    "a": 3,
+    "ex": "Нервные волокна расположены по-разному, а общий предок имел лишь простые светочувствительные пятна. Значит, сложный глаз возник независимо."
+   },
+   {
+    "type": "Factual",
+    "stem": "According to the passage, why is DNA useful in reconstructing evolutionary history?",
+    "opts": [
+     "Many of its changes are unrelated to how an animal lives.",
+     "It changes only when an animal moves to a new environment.",
+     "It shows which physical features were most useful to early species.",
+     "It remains the same in all species that share a way of life."
+    ],
+    "a": 0,
+    "ex": "Последнее предложение: в ДНК накапливаются изменения, которые «have no connection with an animal's surroundings», поэтому они не вводят в заблуждение, как внешнее сходство."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 3 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 2,
+    "ex": "«For instance» вводит пример к мысли о ранних натуралистах, которые объединяли виды по обманчивым признакам: грифов Старого и Нового Света относили к одному семейству. В начале абзаца о таких ошибках ещё не сказано, а в конце речь уже идёт о ДНК."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-224",
+  "level": "C",
+  "src": "claude",
+  "topic": "Business and economics",
+  "title": "The Winner's Curse",
+  "paras": [
+   [
+    "In 1971, three petroleum engineers published an explanation for a puzzling trend: companies that won auctions for the right to drill for oil in the Gulf of Mexico were earning surprisingly low returns.",
+    "The engineers argued that the problem lay not in the oil fields but in the logic of the auctions themselves."
+   ],
+   [
+    "The value of an oil field is roughly the same for every bidder, but nobody knows it in advance.",
+    "Each company must therefore rely on its own estimate.",
+    "Some estimates will be too low and others too high, and even if they are accurate on average, the highest bid tends to come from the company that has made the most optimistic error.",
+    "Winning is thus a form of bad news, for it reveals that every competitor believed the field to be worth less.",
+    "Economists call this phenomenon the winner's curse."
+   ],
+   [
+    "Experiments have reproduced the effect with objects as simple as a jar of coins, whose contents bidders must guess.",
+    "The winner frequently pays more than the coins are worth.",
+    "Rational bidders can protect themselves by offering less than their estimate, and the adjustment should grow as the number of rivals increases.",
+    "This advice is counterintuitive, since most people respond to stronger competition by raising their bids.",
+    "The curse is weaker when buyers value an object for personal reasons.",
+    "A collector who pays a high price for a beloved painting has not necessarily made a mistake."
+   ]
+  ],
+  "insert": {
+   "p": 2,
+   "slots": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "sentence": "The more participants there are, the more extreme the highest estimate is likely to be."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What did the three engineers conclude about the low returns?",
+    "opts": [
+     "They were caused by a lack of oil in the Gulf of Mexico.",
+     "They resulted from the way auctions work.",
+     "They showed that drilling methods were out of date.",
+     "They were due to dishonest bidding by rival companies."
+    ],
+    "a": 1,
+    "ex": "«The problem lay not in the oil fields but in the logic of the auctions themselves» — причина в самой логике аукционов."
+   },
+   {
+    "type": "Inference",
+    "stem": "Why does the passage describe winning as \"a form of bad news\"?",
+    "opts": [
+     "It means that the winner must share the profits with its competitors.",
+     "It shows that the other companies had more experience with drilling for oil.",
+     "It suggests that the winner has probably overestimated the value.",
+     "It forces the winner to take part in further auctions at higher prices."
+    ],
+    "a": 2,
+    "ex": "Победа означает, что все остальные оценили месторождение ниже, то есть победитель, скорее всего, переоценил его."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"counterintuitive\" in the passage is closest in meaning to",
+    "opts": [
+     "impossible for most bidders to follow",
+     "supported by very little evidence",
+     "useful only in certain situations",
+     "contrary to what one would expect"
+    ],
+    "a": 3,
+    "ex": "Counterintuitive — противоречащий интуиции: при сильной конкуренции люди обычно повышают ставки, а совет — снижать.",
+    "hl": {
+     "p": 2,
+     "s": 3,
+     "w": "counterintuitive"
+    }
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention a collector and a painting?",
+    "opts": [
+     "To illustrate a situation in which a high bid may be reasonable",
+     "To show that works of art are usually underpriced",
+     "To prove that collectors understand auctions well",
+     "To give another example of the winner's curse"
+    ],
+    "a": 0,
+    "ex": "Коллекционер ценит картину по личным причинам, поэтому высокая цена не обязательно ошибка: здесь «проклятие» слабее."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 3 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "Вставка объясняет, почему поправка должна расти с числом соперников: чем больше участников, тем сильнее завышена самая высокая оценка. Она стоит после «the adjustment should grow as the number of rivals increases» и перед «This advice». Раньше число участников не обсуждалось, а после «raising their bids» речь уже о реакции людей."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-225",
+  "level": "C",
+  "src": "claude",
+  "topic": "Physical sciences",
+  "title": "An Element Found in the Sun",
+  "paras": [
+   [
+    "Helium is the second most common element in the universe, yet it was detected in the Sun almost three decades before anyone identified it on Earth.",
+    "The discovery depended on spectroscopy, a technique that separates light into its component colors.",
+    "Each element, when heated, emits light at a characteristic set of wavelengths, which appear as bright lines and serve as a kind of fingerprint."
+   ],
+   [
+    "During a solar eclipse in 1868, astronomers examined the light from the glowing gas at the edge of the Sun.",
+    "Among the lines they recorded was a brilliant yellow one, close to the position associated with sodium.",
+    "Careful measurement showed that the two did not coincide.",
+    "The English astronomer Norman Lockyer concluded that the line must belong to an unknown element, which came to be named after the Greek word for the Sun.",
+    "Many chemists were skeptical.",
+    "They suspected that a familiar substance, exposed to conditions that could not be created in a laboratory, might produce unfamiliar lines."
+   ],
+   [
+    "The question was settled in 1895, when the chemist William Ramsay analyzed gas released from a mineral containing uranium and found the same yellow line.",
+    "Helium's long absence from terrestrial laboratories is easily explained.",
+    "It rarely combines with other elements, and it is so light that it escapes from the atmosphere into space.",
+    "The supplies used today were formed underground over immense periods by the decay of radioactive elements."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "sentence": "At first, sodium therefore seemed to be the obvious explanation."
+  },
+  "qs": [
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author use the word \"fingerprint\"?",
+    "opts": [
+     "To suggest that the lines are very small",
+     "To indicate that the lines can be used to identify an element",
+     "To emphasize that the lines were recorded by hand",
+     "To show that the lines change with each heating"
+    ],
+    "a": 1,
+    "ex": "Набор линий у каждого элемента свой, поэтому, как отпечаток пальца, он позволяет опознать элемент."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"coincide\" in the passage is closest in meaning to",
+    "opts": [
+     "remain visible",
+     "move apart",
+     "match exactly",
+     "become brighter"
+    ],
+    "a": 2,
+    "ex": "Coincide — совпадать. Жёлтая линия оказалась рядом с линией натрия, но не на том же месте.",
+    "hl": {
+     "p": 1,
+     "s": 2,
+     "w": "coincide"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "Why did many chemists doubt Lockyer's conclusion?",
+    "opts": [
+     "They believed that the eclipse had been too short to study.",
+     "They had already found the same line in a mineral on Earth.",
+     "They considered spectroscopy useful only for studying metals.",
+     "They thought a known substance could be responsible."
+    ],
+    "a": 3,
+    "ex": "Химики подозревали, что необычные линии даёт «a familiar substance» в условиях, которые нельзя создать в лаборатории."
+   },
+   {
+    "type": "Negative Factual",
+    "stem": "According to the passage, all of the following are true of helium EXCEPT:",
+    "opts": [
+     "It readily forms compounds with other elements.",
+     "It can escape from Earth's atmosphere into space.",
+     "It is produced by the decay of radioactive elements.",
+     "It is one of the most common elements in the universe."
+    ],
+    "a": 0,
+    "ex": "В тексте обратное: «It rarely combines with other elements». Остальные утверждения прямо сказаны."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«Therefore» опирается на то, что линия лежала близко к линии натрия. Вставка стоит сразу после этого и перед измерением, которое показало, что линии не совпадают. Раньше натрий не упоминался, а позже это объяснение уже отвергнуто."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-226",
+  "level": "C",
+  "src": "claude",
+  "topic": "Art and music",
+  "title": "The Colors of Ancient Statues",
+  "paras": [
+   [
+    "The gleaming white marble figure has long been regarded as the essence of ancient Greek and Roman art.",
+    "Yet most of these statues were originally painted, often in vivid reds, blues, and yellows.",
+    "Ancient writers refer to the practice, and traces of pigment were noticed by excavators as early as the eighteenth century."
+   ],
+   [
+    "How, then, did the image of whiteness become so firmly established?",
+    "Part of the answer is physical.",
+    "Paint exposed to sun and rain disappears far sooner than stone, and statues recovered from the soil were often scrubbed clean by dealers and restorers.",
+    "Taste also played a part.",
+    "Renaissance sculptors, who knew ancient works only in their faded state, imitated them in bare marble, and later critics praised the purity of form that the absence of color seemed to reveal.",
+    "Evidence to the contrary was frequently dismissed as exceptional."
+   ],
+   [
+    "Modern techniques have made such evidence difficult to ignore.",
+    "Ultraviolet light can expose patterns invisible to the naked eye, and chemical analysis can identify pigments from microscopic remains.",
+    "On the basis of these results, researchers have produced painted replicas, some of which strike viewers as garish.",
+    "Scholars caution, however, that the replicas are hypotheses rather than exact copies.",
+    "Analysis may reveal which pigment was applied first, but not always how ancient painters layered and shaded their colors."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "sentence": "In the process, whatever color had survived was often lost."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What does paragraph 1 indicate about the painting of ancient statues?",
+    "opts": [
+     "It was limited to statues that were made in Rome.",
+     "It was mentioned in texts from the period.",
+     "It was unknown to anyone before the twentieth century.",
+     "It was done mainly in order to protect the marble."
+    ],
+    "a": 1,
+    "ex": "«Ancient writers refer to the practice» — о раскраске писали сами древние авторы, а следы краски замечали уже в XVIII веке."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about Renaissance sculptors?",
+    "opts": [
+     "They removed the paint from statues in order to sell them to dealers.",
+     "They disliked the ancient works that they were asked to imitate.",
+     "They misunderstood how ancient statues had originally looked.",
+     "They had access to better-preserved statues than modern scholars do."
+    ],
+    "a": 2,
+    "ex": "Они знали античные статуи только «in their faded state» и подражали им в голом мраморе, то есть приняли утрату краски за замысел."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"dismissed\" in the passage is closest in meaning to",
+    "opts": [
+     "sent away for study",
+     "kept hidden from view",
+     "praised as remarkable",
+     "rejected as unimportant"
+    ],
+    "a": 3,
+    "ex": "Dismissed as exceptional — от доказательств отмахивались, считая их исключением. Значение «отпустить, отослать» здесь не подходит.",
+    "hl": {
+     "p": 1,
+     "s": 5,
+     "w": "dismissed"
+    }
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention the way ancient painters layered and shaded their colors?",
+    "opts": [
+     "To explain why modern replicas may not be fully accurate",
+     "To argue that ancient painters were highly skilled",
+     "To show what ultraviolet light can reveal",
+     "To describe a technique used by modern artists"
+    ],
+    "a": 0,
+    "ex": "Анализ показывает пигмент, но не всегда то, как краски накладывали и оттеняли. Поэтому копии — гипотезы, а не точное воспроизведение."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«In the process» — в процессе чистки: статуи «were often scrubbed clean by dealers and restorers». Вставка стоит сразу после этого предложения и перед переходом к вкусам («Taste also played a part»)."
+   }
+  ]
  }
 ]
