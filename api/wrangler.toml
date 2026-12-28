@@ -16,7 +16,7 @@ AUDIO_MAX_MB = "8"
 # Web Push: the VAPID key pair is created by the Worker itself on first use and kept in D1 (table push_keys)
 VAPID_SUBJECT = "https://toefl.noeon.org"
 # Password letters: Google Apps Script web app in Ilya's account (gmail/Code.gs). Not a secret. Empty = off
-MAIL_SCRIPT_URL = ""
+MAIL_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbysv8oKeG1IerVkX1YQTgdt7LJT1l3ChD9t2bwn6RLcU-6uFLX9I7bY6Nlr0mJQnNRE/exec"
 
 [[d1_databases]]
 binding = "DB"
