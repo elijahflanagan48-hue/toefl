@@ -47,16 +47,53 @@ function bindForm(root, fn) {
 
 const demoLink = `<button class="btn ghost block" data-act="demo">${ic('play', 16)} Посмотреть демо без входа</button>`;
 
+let typedEmail = ''; // carried over from the sign-in form
 export function login() {
   return {
     auth: true, title: 'Вход',
     html: shell('Вход', '', `${field('email', 'Email', 'email', 'autocomplete="email" required')}
       ${field('password', 'Пароль', 'password', 'autocomplete="current-password" required')}
       <button class="btn pri block" type="submit">Войти</button>`,
-    `<div class="auth-foot"><a href="#/join">${ic('link', 16)} У меня есть код приглашения</a>${demoLink}</div>`),
+    `<div class="auth-foot"><a href="#/forgot">${ic('lock', 16)} Забыли пароль?</a><a href="#/join">${ic('link', 16)} У меня есть код приглашения</a>${demoLink}</div>`),
     async mount(root) {
       try { const s = await get('/auth/status'); if (s.needs_setup) { location.replace('#/setup'); return; } } catch (e) { /* offline: stay */ }
+      const em = root.querySelector('#email'); if (!em) return; // already on another screen
+      em.addEventListener('input', () => { typedEmail = em.value; });
       bindForm(root, async d => signedIn(await post('/auth/login', { email: d.email, password: d.password })));
+    }
+  };
+}
+
+export function forgot() {
+  return {
+    auth: true, title: 'Восстановление пароля',
+    html: shell('Забыли пароль?', 'Введите email, с которым вы регистрировались.',
+      `${field('email', 'Email', 'email', 'autocomplete="email" required')}
+      <button class="btn pri block" type="submit">Восстановить</button>`,
+      `<div class="auth-foot"><a href="#/login">${ic('left', 16)} Вернуться ко входу</a></div>`),
+    mount(root) {
+      root.querySelector('#email').value = typedEmail;
+      bindForm(root, async d => {
+        const r = await post('/auth/forgot', { email: d.email.trim() });
+        root.querySelector('.auth-form').outerHTML = r.via === 'mail'
+          ? `<div class="auth-form auth-sent" role="status"><p><b>Проверьте почту.</b> Если аккаунт с адресом ${esc(d.email.trim())} есть, мы отправили на него ссылку. Она действует 1 час.</p><p class="mut">Письма нет через пару минут? Загляните в «Спам» или попросите учителя сбросить пароль.</p></div>`
+          : `<div class="auth-form auth-sent" role="status"><p><b>Напишите учителю.</b> Он сбросит пароль и пришлёт вам временный. С ним вы войдёте и сразу придумаете новый.</p><p class="mut">Если аккаунт с адресом ${esc(d.email.trim())} есть, учителю уже ушло уведомление.</p></div>`;
+      });
+    }
+  };
+}
+
+/** opened from the letter: #/reset?token=… */
+export function reset() {
+  return {
+    auth: true, title: 'Новый пароль',
+    html: shell('Новый пароль', 'Придумайте пароль и сразу войдёте. На других устройствах нужно будет войти заново.',
+      `${field('password', 'Новый пароль · минимум 8 символов', 'password', 'autocomplete="new-password" minlength="8" required')}
+      <button class="btn pri block" type="submit">Сохранить и войти</button>`,
+      `<div class="auth-foot"><a href="#/forgot">${ic('repeat', 16)} Запросить новую ссылку</a></div>`),
+    mount(root) {
+      const token = new URLSearchParams(location.hash.split('?')[1] || '').get('token') || '';
+      bindForm(root, async d => { const r = await post('/auth/reset', { token, password: d.password }); toast('Пароль сохранён'); await signedIn(r); });
     }
   };
 }

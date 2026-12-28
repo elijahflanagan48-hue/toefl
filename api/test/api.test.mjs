@@ -1,6 +1,7 @@
 // Integration tests against a running Worker (default: wrangler dev on :8787 with a fresh local D1).
 // Run: npm run migrate:local && npm run dev   (other terminal)   then   npm test
 import { pushTests } from './push.mjs';
+import { resetTests } from './reset.mjs';
 const BASE = process.env.API || 'http://127.0.0.1:8787';
 let pass = 0, fail = 0;
 const ok = (cond, name, extra = '') => { if (cond) { pass++; console.log('  ✓', name); } else { fail++; console.log('  ✗', name, extra); } };
@@ -428,6 +429,8 @@ ok(!pre2.headers.get('Access-Control-Allow-Origin'), 'other origins get no CORS 
   } else ok(false, 'teacher can start a mock', JSON.stringify(at));
   ok((await call('GET', `/teacher/students/${uidT}/mocks`, { token: S3 })).status === 403, 'students cannot read other people\'s mocks');
 }
+
+await resetTests({ call, ok, T, code, tag });
 
 r = await call('POST', '/auth/logout', { token: S3 });
 r = await call('GET', '/me', { token: S3 });

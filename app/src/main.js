@@ -23,16 +23,16 @@ import speak from './views/speak.js';
 import listen from './views/listen.js';
 import { studentLog, studentHistory, studentMocks } from './views/slog.js';
 import { studentCard, assignView, bankView, assignResults, calibrationView } from './views/tcab.js';
-import { login, join, setup, password } from './views/auth.js';
+import { login, join, setup, password, forgot, reset } from './views/auth.js';
 
 /* ---------- routes ---------- */
 const ROUTES = {
   today, train, mock, progress, profile,
   't/home': tHome, 't/students': studentsView, 't/review': reviewList, 't/content': content, 't/assign': assignView, 't/bank': bankView, 't/calibration': calibrationView,
   'exam/reading': examReading, 'mock/next': mockNext,
-  login, join, setup, password
+  login, join, setup, password, forgot, reset
 };
-const PUBLIC = new Set(['login', 'join', 'setup']);
+const PUBLIC = new Set(['login', 'join', 'setup', 'forgot', 'reset']);
 const PARAM_ROUTES = [['mock/result/', mockResult], ['train/', train], ['t/review/', reviewItem], ['practice/', practice], ['write/', write], ['speak/', speak], ['listen/', listen], ['t/student/', params => (params[1] === 'mocks' ? studentMocks(params) : params[1] === 'history' ? studentHistory(params) : params[1] === 'log' || params[1] === 'attempt' ? studentLog(params) : studentCard(params))], ['t/assign/', assignResults], ['work/', work]];
 
 const NAV = {
@@ -129,7 +129,8 @@ async function route() {
     }
     if (!isLive() && !PUBLIC.has(path)) { location.replace('#/login'); return; }
     if (isLive() && session.user?.must_reset && path !== 'password') { location.replace('#/password'); return; }
-    if (isLive() && PUBLIC.has(path)) { location.replace('#/' + home()); return; }
+    if (isLive() && PUBLIC.has(path) && path !== 'reset') { // a link from the letter works on a signed-in device too
+      location.replace('#/' + home()); return; }
     if (isLive() && pushSynced !== session.token) { pushSynced = session.token; pushSync(); } // this device ↔ the signed-in account
   }
   const back = misplaced(); if (back) { location.replace(back); return; } // a finished part of a mock cannot be reopened

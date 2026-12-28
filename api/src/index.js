@@ -3,12 +3,13 @@
 import { HttpError, bad, forbidden, notFound, corsHeaders, json, body, str, num, now, parse } from './http.js';
 import {
   hashPassword, verifyPassword, createSession, currentUser, requireUser, requireTeacher,
-  publicUser, inviteCode, tempPassword, sha256
+  publicUser, inviteCode, tempPassword, randomToken, sha256
 } from './auth.js';
 import { derive } from './evidence.js';
 import { readinessRL, readinessWS } from './readiness.js';
 import { bandRL, bandWS, overall, route as routeOf, grade, cefr } from './scoring.js';
 import { calibrate, MIN_N } from './calibration.js';
+import { mailEnabled, sendMail, resetLetter } from './mail.js';
 import { notify, pushEnabled, validEndpoint, vapidKeys } from './push.js';
 
 const DEFAULT_SETTINGS = { route_threshold: 0.6 };
@@ -106,7 +107,7 @@ on('GET', '/health', () => ({ ok: true, time: now() }));
 
 on('GET', '/auth/status', async ({ env }) => {
   const c = await one(env, 'SELECT COUNT(*) AS n FROM users');
-  return { needs_setup: c.n === 0 };
+  return { needs_setup: c.n === 0, mail: mailEnabled(env) };
 });
 
 /** First account ever becomes the admin-teacher. Closed once any user exists. */
@@ -163,6 +164,39 @@ on('POST', '/auth/password', async ({ req, env, user }) => {
   await run(env, 'UPDATE users SET pass_hash = ?, pass_salt = ?, pass_iter = ?, must_reset = 0 WHERE id = ?', h.hash, h.salt, h.iter, user.id);
   await run(env, 'DELETE FROM sessions WHERE user_id = ? AND token_hash != ?', user.id, user.token_hash);
   return { ok: true };
+});
+
+/* Forgotten password. The one-time link lives in `sessions` as 'reset:' + sha256(token): a bearer token can never match such a row.
+   The answer is the same whether or not the account exists. At most one request a minute and five a day per account. */
+const RESET_MS = 36e5;
+on('POST', '/auth/forgot', async ({ req, env, later }) => {
+  const email = validateEmail(await body(req));
+  later((async () => {
+    const u = await one(env, 'SELECT * FROM users WHERE email = ?', email);
+    if (!u) return;
+    const t = now();
+    await run(env, "DELETE FROM sessions WHERE user_id = ? AND token_hash LIKE 'reset:%' AND created_at < ?", u.id, t - 864e5);
+    const c = await one(env, "SELECT COUNT(*) AS n, MAX(created_at) AS last FROM sessions WHERE user_id = ? AND token_hash LIKE 'reset:%'", u.id);
+    if (c.n >= 5 || (c.last && t - c.last < 6e4)) return;
+    const token = randomToken();
+    await run(env, 'INSERT INTO sessions (token_hash, user_id, created_at, expires_at) VALUES (?, ?, ?, ?)', 'reset:' + await sha256(token), u.id, t, t + RESET_MS);
+    const sent = await sendMail(env, { to: u.email, ...resetLetter(u.name, `${env.APP_URL}/#/reset?token=${token}`) });
+    if (!sent) await notifyTeacherOf(env, u, { title: 'Ученик забыл пароль', body: `${u.name}: откройте профиль и нажмите «Сбросить пароль»`, url: '#/t/student/' + u.id, tag: 'forgot-' + u.id });
+  })());
+  return { ok: true, via: mailEnabled(env) ? 'mail' : 'teacher' };
+});
+
+on('POST', '/auth/reset', async ({ req, env }) => {
+  const b = await body(req);
+  const pw = validatePassword(b.password);
+  const key = 'reset:' + await sha256(String(b.token || ''));
+  const s = await one(env, 'SELECT user_id FROM sessions WHERE token_hash = ? AND expires_at > ?', key, now());
+  const del = s && await run(env, 'DELETE FROM sessions WHERE token_hash = ?', key); // the link works once, even for two clicks at the same moment
+  if (!s || !del.meta.changes) throw bad('bad_link', 'Ссылка устарела или уже использована. Запросите новую');
+  const h = await hashPassword(pw);
+  await run(env, 'UPDATE users SET pass_hash = ?, pass_salt = ?, pass_iter = ?, must_reset = 0 WHERE id = ?', h.hash, h.salt, h.iter, s.user_id);
+  await run(env, 'DELETE FROM sessions WHERE user_id = ?', s.user_id); // signed out everywhere
+  return { token: await createSession(env, s.user_id), user: publicUser(await one(env, 'SELECT * FROM users WHERE id = ?', s.user_id)) };
 });
 
 /* ------------------------------------------------------------------ me */
