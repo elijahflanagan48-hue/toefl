@@ -12,5 +12,8 @@ const q = { type: 'Factual', stem: 'What is true?', opts: ['aa', 'bb', 'cc', 'dd
 t('explanation by option place', 'rdl', { id: 'R-RDL-A-999', doc: { kind: 'notice', head: 'X', paras: ['y'] }, qs: [q] }, /by its place/);
 t('duplicate sentence', 'bas', { ...bank.bas[0], id: 'W-BAS-A-999' }, /same sentence/);
 const x = structuredClone(bank.rdl[0]), h = fingerprint('rdl', x); x.qs[0].opts[0] += ' now';
+import { topicPairs } from './lib.mjs';
+const dup = topicPairs([{ id: 'a', t: 'Should cities make public buses free?' }, { id: 'b', t: 'Do you think public buses in cities should be free?' }], x => x.t, 0.4);
+if (!dup.length) { bad++; console.log('✗ repeated topic not found'); } else console.log('✓ repeated topic');
 if (fingerprint('rdl', x) === h) { bad++; console.log('✗ an edited option must change the fingerprint'); } else console.log('✓ an edited option needs a new review');
 process.exit(bad ? 1 : 0);

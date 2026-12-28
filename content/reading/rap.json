@@ -11254,5 +11254,1215 @@
     "ex": "«In the process» — в процессе чистки: статуи «were often scrubbed clean by dealers and restorers». Вставка стоит сразу после этого предложения и перед переходом к вкусам («Taste also played a part»)."
    }
   ]
+ },
+ {
+  "id": "R-RAP-A-217",
+  "level": "A",
+  "src": "claude",
+  "topic": "Physical sciences",
+  "title": "Why Onions Make People Cry",
+  "paras": [
+   [
+    "Many cooks have the same problem: when they cut an onion, their eyes begin to sting and fill with tears.",
+    "The onion does not want to make people sad, of course.",
+    "It is protecting itself.",
+    "The burning feeling probably stops insects and other animals from eating the plant."
+   ],
+   [
+    "A whole onion does not hurt our eyes, because the substances that cause the problem are kept apart inside its cells.",
+    "When a knife cuts the cells open, these substances mix, and a chain of chemical reactions begins.",
+    "In less than a minute, the reactions produce a gas that quickly spreads through the air.",
+    "Some of it reaches the eyes.",
+    "There, it mixes with the water that covers them and bothers the nerves.",
+    "The brain then tells the eyes to make tears, which wash the gas away."
+   ],
+   [
+    "People have many ideas about how to stop the tears, and some of them work.",
+    "A sharp knife helps because it damages fewer cells than a dull one.",
+    "Putting the onion in the refrigerator before cutting it slows down the reactions.",
+    "Cooking also changes the substances, so a fried onion does not make anyone cry.",
+    "Scientists in Japan have even developed an onion that causes almost no tears."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "sentence": "This is why a person can hold an uncut onion without any trouble."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "According to the passage, why does an onion cause a burning feeling?",
+    "opts": [
+     "To keep its cells full of water",
+     "To protect itself from being eaten",
+     "To grow faster than other plants",
+     "To stop its skin from drying out"
+    ],
+    "a": 1,
+    "ex": "В первом абзаце: «It is protecting itself» — жжение, вероятно, отпугивает насекомых и других животных."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"apart\" in the passage is closest in meaning to",
+    "opts": [
+     "safe",
+     "hidden",
+     "separate",
+     "cold"
+    ],
+    "a": 2,
+    "ex": "Kept apart — хранятся раздельно. Когда нож разрезает клетки, вещества смешиваются, значит, до этого они были разделены.",
+    "hl": {
+     "p": 1,
+     "s": 0,
+     "w": "apart"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "What is the purpose of the tears?",
+    "opts": [
+     "To help the cook see the onion better",
+     "To stop the reactions inside the onion",
+     "To warn the brain about the knife",
+     "To remove the gas from the eyes"
+    ],
+    "a": 3,
+    "ex": "В конце второго абзаца: слёзы «wash the gas away» — смывают газ. Реакции внутри лука слёзы не останавливают."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about a cook who uses a dull knife?",
+    "opts": [
+     "She will probably cry more than with a sharp one.",
+     "She will need to cook the onion for a longer time.",
+     "She will not damage any of the cells in the onion.",
+     "She should keep the knife in the refrigerator."
+    ],
+    "a": 0,
+    "ex": "Острый нож повреждает меньше клеток, чем тупой. Значит, от тупого ножа газа больше и слёз больше."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 0,
+    "ex": "«This is why» объясняет, почему целый лук безопасен: вещества в нём разделены. Поэтому вставка стоит сразу после первого предложения. Дальше речь идёт уже о разрезанном луке."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-A-218",
+  "level": "A",
+  "src": "claude",
+  "topic": "History",
+  "title": "The First Underground Railway",
+  "paras": [
+   [
+    "In the middle of the nineteenth century, London was the largest city in the world, and its streets were full.",
+    "Carts, carriages, and horses moved so slowly that walking was often faster.",
+    "Big railway stations stood around the edge of the center, but passengers still had to cross the crowded city by road.",
+    "A lawyer named Charles Pearson supported a surprising idea: put the trains under the streets."
+   ],
+   [
+    "Work began in 1860.",
+    "The builders did not dig a deep tunnel.",
+    "Instead, they cut a long trench along the road, built brick walls and a roof inside it, and then covered it with earth.",
+    "The method was simple, but it closed streets for months and destroyed many homes.",
+    "The line, called the Metropolitan Railway, opened in January 1863, and more than thirty thousand people used it on the first day."
+   ],
+   [
+    "The trains were pulled by steam engines, so the tunnels quickly filled with smoke.",
+    "Some passengers complained, but many accepted the dirty air because the trip was fast.",
+    "In 1890, a new line was opened much deeper under the city.",
+    "Its trains used electricity, so smoke was no longer a problem.",
+    "Soon, other cities, such as Paris and New York, had underground railways of their own."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "sentence": "Sadly, Pearson had died a few months before that day."
+  },
+  "qs": [
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention walking in paragraph 1?",
+    "opts": [
+     "To explain why most people in London were healthy",
+     "To show how slow the traffic was",
+     "To say that the stations were close to each other",
+     "To describe how Pearson traveled to work"
+    ],
+    "a": 1,
+    "ex": "Экипажи двигались «so slowly that walking was often faster» — так автор показывает, насколько медленным было движение."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"trench\" in the passage is closest in meaning to",
+    "opts": [
+     "strong metal line",
+     "high brick wall",
+     "long hole in the ground",
+     "wide open field"
+    ],
+    "a": 2,
+    "ex": "Trench — траншея: строители вырыли её вдоль дороги, построили внутри стены и крышу и засыпали землёй.",
+    "hl": {
+     "p": 1,
+     "s": 2,
+     "w": "trench"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "What was one disadvantage of the building method?",
+    "opts": [
+     "It needed expensive machines.",
+     "It was too difficult for the workers.",
+     "The tunnels often fell down.",
+     "Many people lost their homes."
+    ],
+    "a": 3,
+    "ex": "Во втором абзаце: метод «closed streets for months and destroyed many homes». Сам метод назван простым."
+   },
+   {
+    "type": "Inference",
+    "stem": "What is suggested about the line that opened in 1890?",
+    "opts": [
+     "The air in it was cleaner than on the first line.",
+     "It was cheaper to build than the first line.",
+     "It carried fewer passengers than the first line.",
+     "It was built with the same method as the first line."
+    ],
+    "a": 0,
+    "ex": "Поезда новой линии работали на электричестве, «so smoke was no longer a problem». Она шла намного глубже, поэтому траншеей её построить не могли."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 3,
+    "ex": "«That day» — день открытия, когда линией воспользовались более тридцати тысяч человек. Он назван только в последнем предложении абзаца, поэтому вставка стоит после него."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-A-219",
+  "level": "A",
+  "src": "claude",
+  "topic": "Earth science",
+  "title": "The Toys That Crossed the Ocean",
+  "paras": [
+   [
+    "In January 1992, a ship was carrying goods from Hong Kong to the United States when it met a storm in the North Pacific.",
+    "Several large containers fell into the sea, and one of them broke open.",
+    "It was full of plastic bath toys: yellow ducks, red beavers, blue turtles, and green frogs.",
+    "Nearly 29,000 toys began to float away."
+   ],
+   [
+    "For most people, this was just a funny story, but for scientists who study the ocean, it was a gift.",
+    "They sometimes learn about currents by putting bottles into the water and waiting for people to find them.",
+    "Usually, only a small number of these bottles are ever found.",
+    "Now there were thousands of bright toys that had all started from one known place on one known day.",
+    "The toys had no holes, so they did not fill with water and sink."
+   ],
+   [
+    "Later that year, the first toys reached beaches in Alaska, more than 3,000 kilometers away.",
+    "People who found them reported the place and the date, and the scientists compared these reports with a computer model.",
+    "Some toys traveled in a great circle around the North Pacific and passed the same coast again a few years later.",
+    "The reports helped the scientists to improve their model.",
+    "Today, such models can be used to search for lost boats or to follow oil and plastic trash at sea."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "sentence": "With so little information, it is hard to draw a clear map."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why did the toys end up in the sea?",
+    "opts": [
+     "Scientists dropped them into the water.",
+     "A storm knocked them off a ship.",
+     "Children lost them on a beach in Alaska.",
+     "The company threw away old products."
+    ],
+    "a": 1,
+    "ex": "В первом абзаце: корабль попал в шторм, и контейнеры упали в море. Учёные бросали в воду бутылки, а не игрушки."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The phrase \"a gift\" in the passage is closest in meaning to",
+    "opts": [
+     "something free of charge",
+     "a natural ability",
+     "something very useful",
+     "a present for children"
+    ],
+    "a": 2,
+    "ex": "Для учёных это была удача: тысячи ярких предметов с известным местом и датой старта. Речь не о подарке в прямом смысле.",
+    "hl": {
+     "p": 1,
+     "s": 0,
+     "w": "a gift"
+    }
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention that the toys had no holes?",
+    "opts": [
+     "To show that they were safe for small children",
+     "To suggest that they were made very cheaply",
+     "To describe why the container broke open",
+     "To explain how they could float for so long"
+    ],
+    "a": 3,
+    "ex": "В игрушках не было отверстий, поэтому они «did not fill with water and sink» — не тонули и могли плыть долго."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about the scientists' work with the toys?",
+    "opts": [
+     "It depended on help from ordinary people.",
+     "It was finished before the toys reached land.",
+     "It was paid for by the owner of the ship.",
+     "It proved that the computer model was perfect."
+    ],
+    "a": 0,
+    "ex": "Люди, находившие игрушки, сообщали место и дату, и учёные сравнивали эти сообщения с моделью. Без них данных бы не было. Модель улучшили, значит, идеальной она не была."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«So little information» — потому что находят лишь малую часть бутылок. Вставка стоит сразу после этого предложения и перед «Now there were thousands of bright toys», где положение меняется."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-A-220",
+  "level": "A",
+  "src": "claude",
+  "topic": "Life sciences",
+  "title": "How Cats Land on Their Feet",
+  "paras": [
+   [
+    "When a cat falls from a tree or a shelf, it usually lands on its feet.",
+    "It can do this even if it starts to fall upside down.",
+    "For a long time, scientists could not explain how an animal could turn over in the air with nothing to push against."
+   ],
+   [
+    "In 1894, a French scientist named Étienne-Jules Marey photographed a falling cat with a special camera that took many pictures every second.",
+    "His pictures showed that a cat does not turn its whole body at once.",
+    "First, it bends in the middle and twists the front half of its body toward the ground.",
+    "Then the back half follows.",
+    "The cat can do this because its back is very flexible.",
+    "A part of its inner ear, which helps with balance, tells it which way is down."
+   ],
+   [
+    "Cats are not born with this skill.",
+    "It appears when they are three or four weeks old, and a few weeks later it works well.",
+    "Cats also have other ways to make a landing softer.",
+    "In a long fall, they spread their legs, which makes them fall more slowly.",
+    "When they reach the ground, they bend their legs like springs.",
+    "Still, a fall can hurt a cat badly.",
+    "People who live in tall buildings should make sure that their cats cannot get out of an open window."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "sentence": "The whole movement takes less than a second."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "What did scientists find difficult to understand?",
+    "opts": [
+     "Why cats like to climb trees and shelves",
+     "How a cat could turn without pushing on anything",
+     "How high a cat can jump from the ground",
+     "Why some cats are afraid of falling"
+    ],
+    "a": 1,
+    "ex": "В первом абзаце: учёные не могли объяснить, как животное переворачивается в воздухе, когда оттолкнуться не от чего («with nothing to push against»)."
+   },
+   {
+    "type": "Factual",
+    "stem": "What did Marey's pictures show?",
+    "opts": [
+     "The cat turns its whole body in one movement.",
+     "The cat uses its tail to push against the air.",
+     "The two halves of the cat turn at different times.",
+     "The cat closes its eyes when it starts to fall."
+    ],
+    "a": 2,
+    "ex": "Сначала поворачивается передняя половина, затем задняя. Вариант про одно движение всего тела — прямая противоположность."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"flexible\" in the passage is closest in meaning to",
+    "opts": [
+     "strong and heavy",
+     "covered with thick hair",
+     "able to feel pain",
+     "able to bend easily"
+    ],
+    "a": 3,
+    "ex": "Flexible — гибкий: кошка изгибается посередине и закручивает тело, потому что её спина легко гнётся.",
+    "hl": {
+     "p": 1,
+     "s": 4,
+     "w": "flexible"
+    }
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about a cat that is only one week old?",
+    "opts": [
+     "It probably cannot turn over during a fall.",
+     "It probably falls more slowly than an adult cat.",
+     "It probably bends its legs like springs.",
+     "It probably knows how to open a window."
+    ],
+    "a": 0,
+    "ex": "Навык появляется в три-четыре недели («Cats are not born with this skill»), поэтому недельный котёнок перевернуться ещё не сможет."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 3,
+    "ex": "«The whole movement» — весь поворот: сначала передняя половина, затем задняя. Он описан полностью только после «Then the back half follows», поэтому вставка стоит там."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-222",
+  "level": "B",
+  "src": "claude",
+  "topic": "Life sciences",
+  "title": "Why Zebras Have Stripes",
+  "paras": [
+   [
+    "Few animals are as easy to recognize as the zebra, yet biologists have argued about its stripes for well over a century.",
+    "Some suggested that stripes hide zebras in tall grass or confuse lions when a herd runs.",
+    "Others proposed that they keep the animals cool or help them recognize one another.",
+    "When these ideas were tested carefully, however, the evidence for most of them turned out to be weak."
+   ],
+   [
+    "A less glamorous explanation has gained support: stripes protect zebras from biting flies.",
+    "In a study published in 2019, researchers on a farm in Britain filmed horseflies near zebras and near horses.",
+    "The flies approached both animals about equally often, but they landed on the zebras far less frequently.",
+    "Many flew past or bumped into them instead of slowing down.",
+    "The team then dressed horses in coats that were black, white, or striped.",
+    "Far fewer flies settled on the striped coats than on the others, while the uncovered heads of the same horses attracted flies as usual."
+   ],
+   [
+    "The finding matters because flies in Africa carry diseases that can kill members of the horse family.",
+    "Zebras have short hair, so flies can reach their skin easily.",
+    "What remains unclear is how the pattern works.",
+    "From a distance, the flies do not seem to be affected by the stripes at all.",
+    "At close range, the sharp contrast may disturb their vision at the very moment when they need to control their landing."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "sentence": "Since the same horses had worn each coat, only the pattern could explain the difference."
+  },
+  "qs": [
+   {
+    "type": "Negative Factual",
+    "stem": "According to paragraph 1, all of the following have been proposed as functions of stripes EXCEPT:",
+    "opts": [
+     "making zebras hard to see",
+     "helping zebras run faster",
+     "keeping zebras cool",
+     "helping zebras identify each other"
+    ],
+    "a": 1,
+    "ex": "Маскировка, охлаждение и узнавание друг друга названы в первом абзаце. О скорости бега не сказано: в тексте лишь то, что бегущее стадо может сбивать львов с толку."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"glamorous\" in the passage is closest in meaning to",
+    "opts": [
+     "expensive",
+     "convincing",
+     "exciting",
+     "complicated"
+    ],
+    "a": 2,
+    "ex": "Less glamorous — менее эффектное объяснение: защита от мух звучит не так захватывающе, как обман львов. При этом именно оно получило поддержку, поэтому «убедительный» не подходит.",
+    "hl": {
+     "p": 1,
+     "s": 0,
+     "w": "glamorous"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "How did flies behave differently around zebras in the study?",
+    "opts": [
+     "They stayed farther away from them.",
+     "They approached them more slowly.",
+     "They bit them mainly on the head.",
+     "They often failed to land on them."
+    ],
+    "a": 3,
+    "ex": "Мухи подлетали к обоим животным примерно одинаково часто, но на зебр садились гораздо реже: пролетали мимо или ударялись о них."
+   },
+   {
+    "type": "Inference",
+    "stem": "What does paragraph 3 suggest about zebras without stripes?",
+    "opts": [
+     "They would be more likely to become ill.",
+     "They would have to grow longer hair.",
+     "They would have to move to a much colder climate.",
+     "They would be ignored by biting flies."
+    ],
+    "a": 0,
+    "ex": "Мухи в Африке переносят смертельные болезни и легко достают до кожи зебр. Без полос мух садилось бы больше, и риск заболеть был бы выше."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 3,
+    "ex": "«The same horses» — одни и те же лошади в разных попонах. Вывод о рисунке возможен только после результата с полосатыми попонами, то есть в конце абзаца. В первом опыте сравнивали разных животных."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-223",
+  "level": "B",
+  "src": "claude",
+  "topic": "History",
+  "title": "Reading the Rosetta Stone",
+  "paras": [
+   [
+    "For well over a thousand years, nobody could read the hieroglyphs carved on the temples of ancient Egypt.",
+    "Many scholars assumed that the signs were symbols that expressed whole ideas rather than the sounds of a language.",
+    "The best chance to test this belief came in 1799, when French soldiers working on a fort near the town of Rosetta noticed a dark stone covered with writing."
+   ],
+   [
+    "The stone carried the same message, a decree issued in 196 BCE, in three scripts.",
+    "The top section was in hieroglyphs, the middle in a simpler Egyptian script used for everyday documents, and the bottom in ancient Greek.",
+    "Since scholars could read Greek, they knew what the Egyptian sections had to say.",
+    "Matching the texts was slow and difficult.",
+    "The stone was broken, and much of the hieroglyphic part was missing.",
+    "The English scientist Thomas Young made important progress when he linked the signs inside an oval frame to the name of King Ptolemy."
+   ],
+   [
+    "The main breakthrough came in 1822, and it belonged to Jean-François Champollion, a French scholar who had studied Coptic, a late form of the Egyptian language.",
+    "By comparing royal names, he showed that hieroglyphs combined signs for sounds with signs for meanings.",
+    "His knowledge of Coptic then helped him recognize actual Egyptian words.",
+    "In the following decades, scholars learned to read letters, laws, and stories that had been silent for centuries."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "sentence": "In a sense, they had the answers but not the method."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Before 1799, what did many scholars believe about hieroglyphs?",
+    "opts": [
+     "They were copied from ancient Greek.",
+     "They stood for ideas instead of sounds.",
+     "They were used only as decoration.",
+     "They had been invented by soldiers."
+    ],
+    "a": 1,
+    "ex": "В первом абзаце: считалось, что знаки выражают целые идеи, «rather than the sounds of a language»."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention that the stone was broken?",
+    "opts": [
+     "To show that the soldiers had been careless",
+     "To suggest that the message was unimportant",
+     "To explain why comparing the texts was hard",
+     "To argue that the Greek text was incorrect"
+    ],
+    "a": 2,
+    "ex": "Перед этим сказано: «Matching the texts was slow and difficult». Утраченная часть иероглифов — одна из причин."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"breakthrough\" in the passage is closest in meaning to",
+    "opts": [
+     "serious disagreement",
+     "official announcement",
+     "unexpected delay",
+     "important discovery"
+    ],
+    "a": 3,
+    "ex": "Breakthrough — прорыв, важное открытие: Шампольон показал, как устроены иероглифы.",
+    "hl": {
+     "p": 2,
+     "s": 0,
+     "w": "breakthrough"
+    }
+   },
+   {
+    "type": "Inference",
+    "stem": "What is suggested about Champollion's study of Coptic?",
+    "opts": [
+     "It gave him an advantage in reading hieroglyphs.",
+     "It prevented him from learning ancient Greek.",
+     "It began after he had finished work on the stone.",
+     "It convinced him that the signs were only symbols."
+    ],
+    "a": 0,
+    "ex": "Коптский — поздняя форма египетского, и его знание помогло Шампольону узнавать египетские слова. Он доказал, что знаки передавали и звуки."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«They» — учёные, которые по греческому тексту знали содержание остальных частей, но не умели читать знаки. Вставка стоит после «they knew what the Egyptian sections had to say» и ведёт к мысли о трудностях."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-224",
+  "level": "B",
+  "src": "claude",
+  "topic": "Business and economics",
+  "title": "The Decoy Effect",
+  "paras": [
+   [
+    "Imagine that a café sells a small coffee for three dollars and a large one for six.",
+    "Many customers will hesitate, because each choice has a clear advantage.",
+    "Now suppose that the café adds a medium cup for five dollars and fifty cents.",
+    "Few people buy it, yet its presence may increase sales of the large cup.",
+    "Next to the medium, the large suddenly looks like a bargain."
+   ],
+   [
+    "Researchers call this the decoy effect and first demonstrated it in the early 1980s.",
+    "A decoy is an option that is clearly less attractive than one of the other choices but not clearly less attractive than the rest.",
+    "People often find it hard to judge what a product is worth on its own.",
+    "A decoy gives them an easy comparison, and that comparison can shape the whole decision.",
+    "The result is difficult to explain if buyers are perfectly rational, since an option that nobody wants should not affect the choice between the others."
+   ],
+   [
+    "How strong the effect is outside the laboratory is less certain.",
+    "In many experiments, the options were described only by numbers, such as a price and a quality score.",
+    "Some later studies found that the effect shrank or disappeared when people were shown pictures or could try the products themselves.",
+    "Shoppers also have habits and favorite brands.",
+    "For a business, then, a decoy may be a useful tool, but it is hardly a magic one."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "sentence": "For this reason, they look for something similar to measure it against."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "In the example, what is the purpose of adding a medium cup?",
+    "opts": [
+     "To attract customers with less money",
+     "To make the large cup seem better",
+     "To replace the small cup on the menu",
+     "To help customers who cannot decide between two sizes save money"
+    ],
+    "a": 1,
+    "ex": "Средний стакан почти никто не покупает, но рядом с ним большой «suddenly looks like a bargain»."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"bargain\" in the passage is closest in meaning to",
+    "opts": [
+     "difficult choice",
+     "healthy drink",
+     "good deal",
+     "clever trick"
+    ],
+    "a": 2,
+    "ex": "Bargain — выгодная покупка: всего на пятьдесят центов дороже среднего, а кофе больше.",
+    "hl": {
+     "p": 0,
+     "s": 4,
+     "w": "bargain"
+    }
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention \"perfectly rational\" buyers?",
+    "opts": [
+     "To recommend that customers should make faster decisions",
+     "To describe the people who took part in the first study",
+     "To explain why cafés never use this method",
+     "To show that the effect conflicts with a common assumption"
+    ],
+    "a": 3,
+    "ex": "Для полностью рационального покупателя ненужный вариант не должен влиять на выбор между остальными. Эффект этому противоречит."
+   },
+   {
+    "type": "Factual",
+    "stem": "What did some later studies show about the decoy effect?",
+    "opts": [
+     "It was weaker when people saw or tried the products.",
+     "It was stronger when people already had a favorite brand.",
+     "It appeared only when prices were extremely high.",
+     "It lasted longer outside the laboratory than inside it."
+    ],
+    "a": 0,
+    "ex": "В третьем абзаце: эффект ослабевал или исчезал, когда людям показывали изображения или давали попробовать товар."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«For this reason» — потому что трудно оценить товар сам по себе. «It» — товар. Вставка стоит сразу после этой мысли и ведёт к предложению о том, что приманка даёт лёгкое сравнение."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-B-225",
+  "level": "B",
+  "src": "claude",
+  "topic": "Earth science",
+  "title": "Listening to the Inside of the Earth",
+  "paras": [
+   [
+    "The center of the Earth lies more than 6,000 kilometers beneath our feet, yet the deepest hole ever drilled is only about twelve kilometers deep.",
+    "What scientists know about the interior comes mostly from earthquakes.",
+    "A strong earthquake sends waves through the whole planet, and instruments called seismographs record them when they return to the surface."
+   ],
+   [
+    "Two kinds of waves are especially useful.",
+    "P waves can pass through both solids and liquids, although they change speed and direction when they move from one material to another.",
+    "S waves travel only through solids.",
+    "Early in the twentieth century, researchers noticed that S waves did not arrive at stations on the opposite side of the Earth from an earthquake.",
+    "The best explanation was that the planet has a liquid core."
+   ],
+   [
+    "This picture left one detail unexplained.",
+    "After a large earthquake near New Zealand in 1929, weak P waves were recorded in places that they should not have reached if the core were completely liquid.",
+    "The Danish scientist Inge Lehmann studied the records for years.",
+    "In 1936, she suggested that the waves had been turned aside by a separate inner core within the liquid.",
+    "Other researchers soon supported her idea, and later studies showed that this inner core, a ball somewhat smaller than the Moon, is solid."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "sentence": "Something deep inside seemed to be blocking them."
+  },
+  "qs": [
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention the deepest hole ever drilled?",
+    "opts": [
+     "To explain how seismographs are placed underground",
+     "To show that the core cannot be studied directly",
+     "To suggest that drilling can cause earthquakes",
+     "To compare the work of two groups of scientists"
+    ],
+    "a": 1,
+    "ex": "Двенадцать километров против шести тысяч: до ядра не добраться, поэтому о нём узнают по землетрясениям."
+   },
+   {
+    "type": "Factual",
+    "stem": "According to paragraph 2, how do S waves differ from P waves?",
+    "opts": [
+     "They are produced only by strong earthquakes.",
+     "They change direction more often.",
+     "They cannot move through liquids.",
+     "They were discovered much later."
+    ],
+    "a": 2,
+    "ex": "«S waves travel only through solids», а P-волны проходят и через твёрдые, и через жидкие вещества."
+   },
+   {
+    "type": "Inference",
+    "stem": "What can be inferred about scientists' view of the core before 1936?",
+    "opts": [
+     "They believed that it was larger than the Moon.",
+     "They doubted that earthquakes could reach it.",
+     "They agreed that it had a solid center.",
+     "They generally thought that all of it was liquid."
+    ],
+    "a": 3,
+    "ex": "Данные 1929 года не сходились с «completely liquid» ядром. Значит, до гипотезы Леман ядро считали полностью жидким."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The phrase \"turned aside\" in the passage is closest in meaning to",
+    "opts": [
+     "made to change direction",
+     "reduced in number",
+     "completely stopped",
+     "sent out earlier"
+    ],
+    "a": 0,
+    "ex": "Turned aside — отклонены в сторону. Волны не остановились: их записали там, где не ждали.",
+    "hl": {
+     "p": 2,
+     "s": 3,
+     "w": "turned aside"
+    }
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 2,
+    "ex": "«Them» — S-волны, которые не дошли до противоположной стороны Земли. Вставка стоит после этого наблюдения и перед его объяснением — жидким ядром."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-227",
+  "level": "C",
+  "src": "claude",
+  "topic": "Business and economics",
+  "title": "Tulip Mania Reconsidered",
+  "paras": [
+   [
+    "In the winter of 1636 and 1637, the price of certain tulip bulbs in the Netherlands climbed to astonishing heights, and in February it collapsed.",
+    "The episode is routinely cited as the first great speculative bubble.",
+    "According to the familiar version, people of every class risked all they had on bulbs, and the crash ruined thousands and crippled the Dutch economy."
+   ],
+   [
+    "Much of this account can be traced to a single book, published in 1841 by the Scottish journalist Charles Mackay.",
+    "Mackay's sources led back to pamphlets that had appeared shortly after the crash.",
+    "The authors of these pamphlets were less interested in accuracy than in warning readers against greed.",
+    "Vivid details, such as the sailor who mistook a costly bulb for an onion and ate it, passed from one writer to the next without being verified."
+   ],
+   [
+    "When the historian Anne Goldgar examined contracts, court records, and letters from the period, a more modest picture emerged.",
+    "She identified about 350 people who had taken part in the trade, many of them prosperous merchants and craftsmen connected to one another.",
+    "Few appear to have been ruined, partly because bulbs were often sold while still in the ground, with payment due only when they were dug up in summer.",
+    "The wider economy was scarcely affected.",
+    "What the crash did damage, she argues, was trust, since buyers refused to honor agreements they had made."
+   ]
+  ],
+  "insert": {
+   "p": 2,
+   "slots": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "sentence": "Many of those who had promised to pay high prices therefore never handed over any money."
+  },
+  "qs": [
+   {
+    "type": "Inference",
+    "stem": "What does the phrase \"According to the familiar version\" suggest?",
+    "opts": [
+     "The author knew people who had lived through the events.",
+     "The author does not fully accept the account that follows.",
+     "The author expects readers to be surprised by the account.",
+     "The author considers the account too well known to discuss."
+    ],
+    "a": 1,
+    "ex": "Автор пересказывает «привычную версию», а затем показывает, откуда она взялась и почему архивы рисуют более скромную картину."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention the sailor who ate a bulb?",
+    "opts": [
+     "To show how popular tulips were among the poor",
+     "To prove that Mackay invented most of his sources",
+     "To give an example of a story that nobody checked",
+     "To explain why bulbs became so expensive"
+    ],
+    "a": 2,
+    "ex": "История о моряке — пример ярких подробностей, которые переходили от автора к автору «without being verified»."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"due\" in the passage is closest in meaning to",
+    "opts": [
+     "reduced",
+     "refused",
+     "expected to rise",
+     "required"
+    ],
+    "a": 3,
+    "ex": "Payment due — платёж, который нужно внести к определённому сроку. Срок наступал летом, уже после обвала.",
+    "hl": {
+     "p": 2,
+     "s": 2,
+     "w": "due"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "According to Goldgar, what was the main harm caused by the crash?",
+    "opts": [
+     "People became less willing to rely on one another.",
+     "Merchants stopped growing flowers of any kind.",
+     "The Dutch government lost most of its income.",
+     "Craftsmen were forced to leave the cities."
+    ],
+    "a": 0,
+    "ex": "«What the crash did damage, she argues, was trust» — пострадало доверие, ведь покупатели отказались выполнять договорённости. Экономика почти не пострадала."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 3 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 2,
+    "ex": "«Therefore» опирается на то, что платить нужно было только летом: к этому времени цены уже упали. Вставка стоит сразу после предложения о сроке оплаты. В других местах «therefore» не из чего вывести."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-228",
+  "level": "C",
+  "src": "claude",
+  "topic": "Social sciences",
+  "title": "Looking without Seeing",
+  "paras": [
+   [
+    "We tend to assume that anything conspicuous in front of us will be noticed.",
+    "A celebrated experiment published in 1999 challenged this intuition.",
+    "Participants watched a video of two teams passing a basketball and counted the passes made by one of them.",
+    "Midway through, a person in a gorilla costume walked into the scene, faced the camera, and walked off.",
+    "Roughly half of the viewers, absorbed in counting, never saw it."
+   ],
+   [
+    "The phenomenon is called inattentional blindness.",
+    "It is not a failure of the eyes, since recordings of eye movements reveal that people may look directly at an unexpected object without becoming aware of it.",
+    "Attention is limited, and what falls outside it may never reach consciousness.",
+    "The more demanding the task, the more likely people are to miss the unexpected."
+   ],
+   [
+    "Expertise offers no guarantee of protection.",
+    "In one study, radiologists were asked to search lung scans for small signs of cancer, and a picture of a gorilla was inserted into one of the scans.",
+    "More than 80 percent failed to report it, although it was many times larger than the signs they were seeking.",
+    "Such findings do not imply that focused attention is a defect, because the ability to ignore the irrelevant is precisely what makes complex work possible.",
+    "They do suggest that when safety is at stake, it may be unwise to rely on a single observer, however skilled."
+   ]
+  ],
+  "insert": {
+   "p": 0,
+   "slots": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "sentence": "When told about it afterward, some insisted that they must have been shown a different video."
+  },
+  "qs": [
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"conspicuous\" in the passage is closest in meaning to",
+    "opts": [
+     "very large",
+     "easy to see",
+     "completely new",
+     "dangerous"
+    ],
+    "a": 1,
+    "ex": "Conspicuous — бросающийся в глаза. Размер не важен: предмет может быть заметным и из-за цвета или необычного вида.",
+    "hl": {
+     "p": 0,
+     "s": 0,
+     "w": "conspicuous"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "What do recordings of eye movements show?",
+    "opts": [
+     "People move their eyes faster when they are counting.",
+     "People with poor eyesight miss more unexpected objects.",
+     "People can look at something without being aware of it.",
+     "People avoid looking directly at unexpected objects."
+    ],
+    "a": 2,
+    "ex": "Люди могут смотреть прямо на предмет, «without becoming aware of it». Поэтому дело не в глазах, а во внимании."
+   },
+   {
+    "type": "Inference",
+    "stem": "According to paragraph 2, who would be most likely to miss an unexpected object?",
+    "opts": [
+     "A person resting on a park bench",
+     "A person who has been warned about the object",
+     "A person looking around without any task",
+     "A person doing a difficult calculation"
+    ],
+    "a": 3,
+    "ex": "«The more demanding the task, the more likely people are to miss the unexpected» — чем сложнее задача, тем легче не заметить неожиданное."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author say that focused attention is not a defect?",
+    "opts": [
+     "To prevent readers from drawing the wrong conclusion",
+     "To criticize the methods used in the radiology study",
+     "To argue that experts should ignore unusual objects",
+     "To introduce a new explanation of the phenomenon"
+    ],
+    "a": 0,
+    "ex": "Из результатов можно решить, что сосредоточенность вредна. Автор предупреждает этот вывод: умение отсекать лишнее необходимо для сложной работы."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 1 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 3,
+    "ex": "«It» — человек в костюме гориллы, «some» — те, кто его не заметил. О них сказано только в последнем предложении, поэтому вставка стоит в конце абзаца."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-229",
+  "level": "C",
+  "src": "claude",
+  "topic": "Earth science",
+  "title": "When Oxygen Changed the Planet",
+  "paras": [
+   [
+    "For roughly the first half of its history, the Earth had almost no free oxygen in its atmosphere.",
+    "The gas was introduced by cyanobacteria, microscopic organisms that use sunlight to split water and release oxygen as waste.",
+    "The change was far from immediate.",
+    "Oxygen reacts readily with other substances, and for a very long time it was consumed by volcanic gases and by iron dissolved in the oceans."
+   ],
+   [
+    "Evidence of this long delay is preserved in rock.",
+    "When oxygen combined with dissolved iron, the iron formed rust-like minerals and sank to the sea floor, where it built up in reddish layers.",
+    "These banded iron formations, which supply most of the iron ore mined today, are most abundant in rocks older than about 2.4 billion years.",
+    "In much younger rocks they are rare, which implies that conditions had changed."
+   ],
+   [
+    "As the substances that consumed it became scarcer, oxygen began to accumulate in the air, a transition known as the Great Oxidation Event.",
+    "The consequences were double-edged.",
+    "For many existing microbes, oxygen was poisonous, and some survived only in places it could not reach.",
+    "At the same time, a layer of ozone formed high in the atmosphere and began to shield the surface from harmful radiation.",
+    "Oxygen also permitted a far more efficient way of extracting energy from food, without which large, active animals could hardly have evolved."
+   ]
+  ],
+  "insert": {
+   "p": 2,
+   "slots": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "sentence": "Their descendants still live in deep mud and in the intestines of animals."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why did oxygen not build up in the atmosphere at first?",
+    "opts": [
+     "Cyanobacteria produced it only in deep water.",
+     "It was used up in reactions with other substances.",
+     "Sunlight broke it down before it could spread.",
+     "Volcanoes repeatedly destroyed most of the cyanobacteria."
+    ],
+    "a": 1,
+    "ex": "Кислород легко вступает в реакции: его поглощали вулканические газы и растворённое в океане железо."
+   },
+   {
+    "type": "Inference",
+    "stem": "What does the scarcity of banded iron formations in younger rocks suggest?",
+    "opts": [
+     "Cyanobacteria had stopped producing oxygen.",
+     "Most of these rocks had already been mined for their iron.",
+     "The oceans contained less dissolved iron than before.",
+     "Iron no longer reacted with oxygen in water."
+    ],
+    "a": 2,
+    "ex": "Слои возникали, когда кислород соединялся с растворённым железом. Если их почти не стало, значит, железа в воде осталось мало — «conditions had changed»."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"double-edged\" in the passage is closest in meaning to",
+    "opts": [
+     "sudden and unexpected",
+     "impossible to measure",
+     "limited to two regions",
+     "both harmful and beneficial"
+    ],
+    "a": 3,
+    "ex": "Double-edged — «обоюдоострый»: кислород отравлял одни организмы, но дал озоновый слой и более эффективное получение энергии.",
+    "hl": {
+     "p": 2,
+     "s": 1,
+     "w": "double-edged"
+    }
+   },
+   {
+    "type": "Factual",
+    "stem": "According to the passage, how did oxygen make large animals possible?",
+    "opts": [
+     "It allowed more energy to be obtained from food.",
+     "It reduced the number of harmful microbes.",
+     "It made the oceans warmer, calmer, and less salty.",
+     "It caused iron to collect in their bodies."
+    ],
+    "a": 0,
+    "ex": "В последнем предложении: кислород сделал возможным «a far more efficient way of extracting energy from food»."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 3 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«Their descendants» — потомки микробов, уцелевших там, куда кислород не проникал. Вставка стоит сразу после предложения об этих микробах; ил и кишечник — примеры таких мест."
+   }
+  ]
+ },
+ {
+  "id": "R-RAP-C-230",
+  "level": "C",
+  "src": "claude",
+  "topic": "Art and music",
+  "title": "The Horse in Motion",
+  "paras": [
+   [
+    "Until the late nineteenth century, painters usually showed a galloping horse with its front legs stretched forward and its hind legs stretched back, as if it were flying.",
+    "Whether all four hooves ever left the ground at once was a matter of lively dispute, because the movement is too fast for the unaided eye to follow."
+   ],
+   [
+    "In the 1870s, the American railroad magnate Leland Stanford hired the photographer Eadweard Muybridge to settle the question.",
+    "Exposure times of the period were so long that moving objects normally appeared as a blur.",
+    "Muybridge devised faster shutters and, in June 1878, placed a row of cameras beside a track in California, each triggered as the horse passed.",
+    "The resulting sequence proved that a galloping horse is indeed airborne for an instant.",
+    "Yet this happens when its legs are gathered beneath the body, not when they are extended."
+   ],
+   [
+    "The pictures circulated widely and unsettled many artists.",
+    "Some, including the French painter Ernest Meissonier, changed the way they depicted horses.",
+    "The sculptor Auguste Rodin objected, maintaining that it is the photograph that lies, since in reality time does not stop.",
+    "The dispute raised a question that has outlived it: should art record what a machine can measure, or what a person perceives?",
+    "Muybridge, meanwhile, projected his images in rapid succession, creating an illusion of movement that anticipated the cinema."
+   ]
+  ],
+  "insert": {
+   "p": 1,
+   "slots": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "sentence": "This made ordinary photography useless for studying rapid motion."
+  },
+  "qs": [
+   {
+    "type": "Factual",
+    "stem": "Why was there a dispute about galloping horses?",
+    "opts": [
+     "Painters had never tried to show it.",
+     "People could not see the movement clearly.",
+     "Different kinds of horses run differently.",
+     "Photographs of it had been lost."
+    ],
+    "a": 1,
+    "ex": "Движение «too fast for the unaided eye to follow», поэтому люди спорили, отрываются ли от земли все четыре копыта."
+   },
+   {
+    "type": "Vocabulary",
+    "stem": "The word \"airborne\" in the passage is closest in meaning to",
+    "opts": [
+     "out of control",
+     "perfectly still",
+     "off the ground",
+     "at full speed"
+    ],
+    "a": 2,
+    "ex": "Airborne — в воздухе: все четыре копыта на мгновение отрываются от земли. Это и был предмет спора.",
+    "hl": {
+     "p": 1,
+     "s": 3,
+     "w": "airborne"
+    }
+   },
+   {
+    "type": "Inference",
+    "stem": "What does the passage suggest about the traditional way of painting a galloping horse?",
+    "opts": [
+     "It was based on early photographs of horses in California.",
+     "It was invented in order to please wealthy owners of horses.",
+     "It was accurate about the legs but not about the height of the jump.",
+     "It showed the legs in a position that does not occur in a gallop."
+    ],
+    "a": 3,
+    "ex": "Художники вытягивали ноги вперёд и назад, «as if it were flying». Снимки показали, что в воздухе ноги собраны под корпусом, а не вытянуты."
+   },
+   {
+    "type": "Rhetorical Purpose",
+    "stem": "Why does the author mention Rodin?",
+    "opts": [
+     "To present a different view of truth in art",
+     "To give an example of an artist who used Muybridge's pictures",
+     "To show that sculptors understood horses better than painters",
+     "To explain how the illusion of movement was created"
+    ],
+    "a": 0,
+    "ex": "Роден возражал: лжёт фотография, ведь время не останавливается. Это другой взгляд на правду в искусстве, в отличие от Мейссонье, который изменил свои изображения."
+   },
+   {
+    "type": "Insert Text",
+    "stem": "Look at the four squares [■] in paragraph 2 that indicate where the following sentence could be added to the passage. Where would the sentence best fit?",
+    "insert": true,
+    "a": 1,
+    "ex": "«This» — длинная выдержка, из-за которой движущиеся предметы получались размытыми. Вставка стоит сразу после этого предложения, а следующее рассказывает, как Мейбридж решил проблему."
+   }
+  ]
  }
 ]

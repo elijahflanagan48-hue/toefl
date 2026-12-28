@@ -74,3 +74,15 @@ export function riskCheck(fresh, bank) {
   }
   return { errors, warns };
 }
+
+/** open tasks (Email, Discussion): the same topic must not come twice. Compares the content words of the question / situation. */
+const STOP = new Set('should would could think which what with that this their them they have from about your more most some many people students student university universities better idea explain opinion view position other others because into than when where between being also does very much only just there these those will were been good allow allowed require required choose'.split(' '));
+const stem = w => w.replace(/(ing|ed|es|s)$/, '');
+const bag = t => new Set((t.toLowerCase().match(/[a-z]{4,}/g) || []).filter(w => !STOP.has(w)).map(stem));
+const sim = (a, b) => { const n = [...a].filter(x => b.has(x)).length; return n / Math.max(1, Math.min(a.size, b.size)); };
+export function topicPairs(list, text, min) {
+  const b = list.map(x => [x.id, bag(text(x))]), out = [];
+  for (let i = 0; i < b.length; i++) for (let j = 0; j < i; j++) { const s = sim(b[i][1], b[j][1]); if (s >= min && [...b[i][1]].filter(w => b[j][1].has(w)).length >= 2) out.push([b[j][0], b[i][0], +s.toFixed(2)]); }
+  return out.sort((x, y) => y[2] - x[2]);
+}
+export const discussionQuestion = x => (x.professor.text.match(/[^.!?]*\?/g) || []).filter(q => !/^\s*why/i.test(q)).join(' ');

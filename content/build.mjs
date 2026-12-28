@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { makeCtw } from '../app/src/lib/ctw.js';
-import { GATED, loadBank, loadReviewed, fingerprint, riskCheck } from './quality/lib.mjs';
+import { GATED, loadBank, loadReviewed, fingerprint, riskCheck, topicPairs, discussionQuestion } from './quality/lib.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -235,6 +235,11 @@ for (const [t, m] of Object.entries(MOCKS)) {
 /* ---------- quality gate (content/quality): a new or changed item reaches students only after a blind review ---------- */
 const bank = loadBank(), reviewed = loadReviewed(), fresh = [];
 for (const task of GATED) for (const x of bank[task]) if (!reserved.has(x.id) && reviewed[x.id] !== fingerprint(task, x)) fresh.push({ task, x, isNew: !reviewed[x.id] });
+// open tasks: the same topic twice (checked by hand pairs are listed in quality/topics-ok.json)
+{ const okPairs = new Set(read('content/quality/topics-ok.json')), live = f => read(f).filter(x => !reserved.has(x.id));
+  const dsc = live('content/writing/discussion.json'), eml = live('content/writing/email.json');
+  for (const [a, b, s] of [...topicPairs(dsc, discussionQuestion, 0.4), ...topicPairs(dsc, x => x.professor.text, 0.42), ...topicPairs(eml, x => `${x.subject} ${x.situation}`, 0.4)])
+    if (!okPairs.has(`${a}|${b}`)) err(b, `topic is close to ${a} (${s}): change it, or add "${a}|${b}" to content/quality/topics-ok.json if the topics differ`); }
 const unreviewed = new Set(fresh.map(f => f.x.id));
 { const r = riskCheck(fresh, bank); r.errors.forEach(([id, m]) => err(id, m)); r.warns.forEach(([id, m]) => warn(id, m)); }
 if (unreviewed.size) console.log(`QUALITY GATE: ${unreviewed.size} items are not reviewed and stay hidden from students (pretest): ${[...unreviewed].slice(0, 12).join(', ')}${unreviewed.size > 12 ? ' …' : ''}\n  → node content/quality/export.mjs, blind review, node content/quality/accept.mjs (see content/quality/README.md)`);
