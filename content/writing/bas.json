@@ -139,7 +139,7 @@
    "floor"
   ],
   "extra": null,
-  "ex": "Инструкция строится из двух команд: Take the stairs and turn left. Подлежащего нет."
+  "ex": "Инструкция строится из двух команд: Take the stairs … and turn left. Подлежащего нет."
  },
  {
   "id": "W-BAS-A-007",
@@ -478,7 +478,7 @@
    "before registering"
   ],
   "extra": "did",
-  "ex": "После explained порядок прямой: why students must submit… Did не нужен — в косвенном вопросе нет вспомогательного глагола."
+  "ex": "После explained порядок прямой: why students must submit… Did не нужен: в косвенном вопросе вспомогательный do не добавляется."
  },
  {
   "id": "W-BAS-B-002",
@@ -620,7 +620,7 @@
    "more practical activities"
   ],
   "extra": "include",
-  "ex": "Classes that included … — that вводит определение. Include без that не согласуется."
+  "ex": "Classes that included … — that вводит определение. Include здесь лишнее: нужная форма included (прошедшее время, как preferred) уже есть в блоке that included."
  },
  {
   "id": "W-BAS-B-008",
@@ -641,7 +641,7 @@
    "may enter"
   ],
   "extra": "entered",
-  "ex": "Only visitors who have completed the training — подлежащее с определением, затем may enter."
+  "ex": "Only visitors who have completed the safety training — подлежащее с определением, затем may enter."
  },
  {
   "id": "W-BAS-B-009",
@@ -862,7 +862,7 @@
    "register"
   ],
   "extra": null,
-  "ex": "May be canceled unless … register."
+  "ex": "May be canceled — пассив с модальным глаголом. Unless означает «если не» и не требует ещё одного отрицания: unless at least twelve students register."
  },
  {
   "id": "W-BAS-B-018",
@@ -967,7 +967,7 @@
    "was drafted"
   ],
   "extra": null,
-  "ex": "Wanted members to review evidence that had not been available when the proposal was drafted."
+  "ex": "Want + объект + to-инфинитив: wanted members to review evidence. Придаточное that had not been available уточняет evidence; Past Perfect показывает, что тогда этих данных ещё не было."
  },
  {
   "id": "W-BAS-C-002",
@@ -1073,7 +1073,7 @@
    "the current criteria"
   ],
   "extra": null,
-  "ex": "Applicants whose schools offer … may be disadvantaged. Whose — «чьи», which здесь не подходит."
+  "ex": "Whose показывает принадлежность: applicants whose schools offer … — «абитуриенты, чьи школы предлагают…». Сказуемое главного предложения — may be disadvantaged."
  },
  {
   "id": "W-BAS-C-006",
@@ -1346,7 +1346,7 @@
    "their choices"
   ],
   "extra": null,
-  "ex": "Asks respondents what they prefer … constraints that shape their choices."
+  "ex": "Ask + кого + что: asks respondents what they prefer (прямой порядок слов). После without — форма на -ing: without examining the constraints that shape their choices."
  },
  {
   "id": "W-BAS-C-016",
@@ -1428,7 +1428,7 @@
    "effectively"
   ],
   "extra": "operating",
-  "ex": "Spread so thinly that none … can operate. Too здесь не сочетается с that."
+  "ex": "Spread so thinly that none of the new services can operate: so + наречие + that выражает следствие. После can нужна начальная форма operate, поэтому operating здесь лишнее."
  },
  {
   "id": "W-BAS-C-019",
@@ -2730,7 +2730,7 @@
    "accept it"
   ],
   "extra": null,
-  "ex": "Present Perfect: hasn't decided. После hasn't нужна форма третьей формы глагола, а не начальная."
+  "ex": "Present Perfect: hasn't decided. После hasn't нужна третья форма глагола, а не начальная."
  },
  {
   "id": "W-BAS-B-048",
@@ -2752,7 +2752,7 @@
    "the holiday"
   ],
   "extra": null,
-  "ex": "Present Perfect образуется с причастием gone. Form went — это Past Simple."
+  "ex": "Present Perfect образуется с have и третьей формой глагола: have gone home — студенты уехали домой и сейчас отсутствуют."
  },
  {
   "id": "W-BAS-B-049",
@@ -2826,7 +2826,7 @@
    "failed"
   ],
   "extra": "when",
-  "ex": "No sooner … than вызывает инверсию: had the lecture begun. With when конструкция неправильна: нужен than."
+  "ex": "No sooner … than вызывает инверсию: had the lecture begun. С when конструкция неправильна: нужен than."
  },
  {
   "id": "W-BAS-C-022",
@@ -3891,7 +3891,7 @@
    "the 1990s"
   ],
   "extra": null,
-  "ex": "Пассив прошедшего времени: was built. Build — начальная форма, а не причастие."
+  "ex": "Пассив прошедшего времени: was + третья форма глагола (was built)."
  },
  {
   "id": "W-BAS-B-059",
@@ -4058,7 +4058,7 @@
    "to attend"
   ],
   "extra": "reading",
-  "ex": "Having read — действие предшествует главному и означает «прочитав». Reading передало бы одновременность."
+  "ex": "Having read — действие предшествует главному и означает «прочитав». После having нужна третья форма глагола, поэтому reading не подходит."
  },
  {
   "id": "W-BAS-C-056",
@@ -4449,7 +4449,7 @@
    "want to join"
   ],
   "extra": "does",
-  "ex": "Порядок в вопросе: вопросительное слово + do + подлежащее + глагол. После you вспомогательный глагол do, а не does."
+  "ex": "Порядок в вопросе: вопросительное слово + do + подлежащее + глагол. С подлежащим you нужен вспомогательный глагол do, а не does."
  },
  {
   "id": "W-BAS-A-074",
@@ -4554,7 +4554,7 @@
    "today"
   ],
   "extra": null,
-  "ex": "Have to + инфинитив без to-частицы после него: have to hand in."
+  "ex": "Have to + глагол в начальной форме: have to hand in — «должен сдать»."
  },
  {
   "id": "W-BAS-A-079",
@@ -5478,7 +5478,7 @@
   "id": "W-BAS-A-081",
   "level": "A",
   "focus": "Вопрос с how often",
-  "a": "I study in the library every day.",
+  "a": "I like studying in the library.",
   "parts": [
    "How",
    null,
@@ -6086,7 +6086,7 @@
    "took notice"
   ],
   "extra": null,
-  "ex": "Расщеплённая конструкция в пассиве: after the results were published."
+  "ex": "Расщеплённая конструкция It was only after … that … выделяет время. Внутри выделенной части — пассив: after the results were published."
  },
  {
   "id": "W-BAS-C-089",
@@ -6527,7 +6527,7 @@
    "read"
   ],
   "extra": "it",
-  "ex": "Объектное придаточное можно присоединить без that: the best book I have ever read. Лишнее it повторяет дополнение — в английском так нельзя."
+  "ex": "Это определительное придаточное, в котором опущено that: the best book (that) I have ever read. Дополнение уже выражено словом book, поэтому it лишнее."
  },
  {
   "id": "W-BAS-B-099",
@@ -7870,7 +7870,7 @@
    "since"
   ],
   "extra": null,
-  "ex": "Состояние с прошлого до настоящего — Present Perfect: have known since."
+  "ex": "Состояние с прошлого до настоящего — Present Perfect: have known each other since high school."
  },
  {
   "id": "W-BAS-B-118",
@@ -8168,7 +8168,7 @@
    "in an hour"
   ],
   "extra": "were",
-  "ex": "Такая инверсия согласуется с the demand (единственное число): Such was the demand. Were не согласуется с подлежащим."
+  "ex": "В инверсии Such was … глагол согласуется с подлежащим the demand (единственное число): Such was the demand. Were здесь не подходит."
  },
  {
   "id": "W-BAS-C-120",
@@ -8346,7 +8346,7 @@
    "so early"
   ],
   "extra": null,
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: why it closed so early."
+  "ex": "В косвенном вопросе прямой порядок слов, и вспомогательный did не добавляется: why it closed so early."
  },
  {
   "id": "W-BAS-B-122",
@@ -9263,7 +9263,7 @@
    "too expensive"
   ],
   "extra": null,
-  "ex": "Книжная причина — on the grounds that + придаточное."
+  "ex": "Формальный (книжный) способ указать причину — on the grounds that + придаточное."
  },
  {
   "id": "W-BAS-C-135",
@@ -9503,7 +9503,7 @@
    "town"
   ],
   "extra": null,
-  "ex": "Выделяем одно из многих — превосходная степень: the best in town."
+  "ex": "Выделяем одно из многих — превосходная степень: the best café in town."
  },
  {
   "id": "W-BAS-A-146",
@@ -11439,7 +11439,7 @@
   "id": "W-BAS-A-171",
   "level": "A",
   "focus": "Вопрос с can и where",
-  "a": "I need to buy a notebook before class.",
+  "a": "These notebooks are really useful for class.",
   "parts": [
    "Where",
    null,
@@ -11583,7 +11583,7 @@
    "holds"
   ],
   "extra": null,
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: how many students the room holds."
+  "ex": "В косвенном вопросе прямой порядок слов, и вспомогательный does не добавляется: how many students the room holds."
  },
  {
   "id": "W-BAS-B-170",
@@ -13244,7 +13244,7 @@
    "talk about"
   ],
   "extra": null,
-  "ex": "В косвенном вопросе прямой порядок слов и без вспомогательного глагола: what she wants to talk about."
+  "ex": "В косвенном вопросе прямой порядок слов, и вспомогательный does не добавляется: what she wants to talk about."
  },
  {
   "id": "W-BAS-C-191",

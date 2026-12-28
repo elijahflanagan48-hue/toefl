@@ -15,7 +15,7 @@
   "id": "R-CTW-A-003",
   "level": "A",
   "topic": "History",
-  "text": "The first public libraries opened in the nineteenth century. In earlier times, most books were expensive, and only wealthy families could own a large collection. Public libraries changed this situation by allowing anyone to borrow books for free. Workers could study in the evenings, and children could read stories that their parents could not afford. Over time, libraries added newspapers, music, and later computers. Today, they remain important places where people of all ages can learn new skills."
+  "text": "Free public libraries became common in the nineteenth century. In earlier times, most books were expensive, and only wealthy families could own a large collection. Public libraries changed this situation by allowing anyone to borrow books for free. Workers could study in the evenings, and children could read stories that their parents could not afford. Over time, libraries added newspapers, music, and later computers. Today, they remain important places where people of all ages can learn new skills."
  },
  {
   "id": "R-CTW-B-001",
@@ -99,7 +99,7 @@
   "id": "R-CTW-A-107",
   "level": "A",
   "topic": "Campus life",
-  "text": "A school changes its lunch queue to make service easier. Workers place clear signs above counters and show the choices. Pictures help younger students recognize the different dishes. Students can read the menu before reaching the serving area. This gives them time to decide what they want. There is also a separate place to collect drinking water. Students who only need water do not have to join the food queue. The changes are small, but they help many people move through the room without getting in each other's way.",
+  "text": "A school changes its lunch queue to make service easier. Workers place clear signs above the counters to show the choices. Pictures help younger students recognize the different dishes. Students can read the menu before reaching the serving area. This gives them time to decide what they want. There is also a separate place to collect drinking water. Students who only need water do not have to join the food queue. The changes are small, but they help many people move through the room without getting in each other's way.",
   "src": "elijah"
  },
  {
@@ -120,7 +120,7 @@
   "id": "R-CTW-A-110",
   "level": "A",
   "topic": "Campus life",
-  "text": "A campus map uses letters and numbers to identify buildings. Visitors match these labels with signs beside the main entrances. Large letters make the signs readable from a distance. They follow colored lines that lead towards different campus areas. A blue line goes to the science buildings, while a yellow line leads to the sports center. The map also marks steps and routes without steps. New students practice finding one classroom before their first day. Learning a route early can make a large campus feel easier to understand.",
+  "text": "A campus map uses letters and numbers to identify buildings. Visitors match these labels with signs beside the main entrances. Large letters make the signs readable from a distance. Visitors also follow colored lines that lead towards different campus areas. A blue line goes to the science buildings, while a yellow line leads to the sports center. The map also marks steps and routes without steps. New students practice finding one classroom before their first day. Learning a route early can make a large campus feel easier to understand.",
   "src": "elijah"
  },
  {
@@ -169,7 +169,7 @@
   "id": "R-CTW-A-117",
   "level": "A",
   "topic": "Art and music",
-  "text": "An art class makes a window display from colored paper. Students cut different shapes carefully and place them against the glass. Large shapes go up before smaller pieces fill gaps. The sunlight passes through thin paper and makes the colors bright. They move the shapes around before attaching them. Some shapes overlap, creating areas that look darker. The class takes a picture of the finished display in the morning and another in the afternoon. Comparing the pictures shows how changing light can affect the same piece of art.",
+  "text": "An art class makes a window display from colored paper. Students cut different shapes carefully and place them against the glass. Large shapes go up before smaller pieces fill gaps. The sunlight passes through thin paper and makes the colors bright. The students move the shapes around before attaching them. Some shapes overlap, creating areas that look darker. The class takes a picture of the finished display in the morning and another in the afternoon. Comparing the pictures shows how changing light can affect the same piece of art.",
   "src": "elijah"
  },
  {
@@ -183,7 +183,7 @@
   "id": "R-CTW-A-119",
   "level": "A",
   "topic": "Life sciences",
-  "text": "A packet of bean seeds gives useful information to a new gardener. Readers find simple instructions there about planting depth and spacing. The instructions suggest leaving space for roots to spread. They also learn when young plants should appear above ground. A picture shows what the beans will look like when ready to pick. The gardener keeps the empty packet beside a notebook. Later, it helps explain which kind of bean was planted. Reading the packet before starting can prevent mistakes that are harder to correct after the seeds are in the soil.",
+  "text": "A packet of bean seeds gives useful information to a new gardener. Readers find simple instructions there about planting depth and spacing. The instructions suggest leaving space for roots to spread. Readers also learn when young plants should appear above ground. A picture shows what the beans will look like when ready to pick. The gardener keeps the empty packet beside a notebook. Later, it helps explain which kind of bean was planted. Reading the packet before starting can prevent mistakes that are harder to correct after the seeds are in the soil.",
   "src": "elijah"
  },
  {
@@ -358,7 +358,7 @@
   "id": "R-CTW-C-104",
   "level": "C",
   "topic": "Physical sciences",
-  "text": "A scientific model simplifies a system in order to make it understandable. Researchers choose particular assumptions deliberately and evaluate how strongly results depend on them. One useful prediction may become unreliable if conditions change beyond the model's original scope. Testing several plausible assumptions can reveal which conclusions remain stable and which are sensitive to uncertainty. This process does not eliminate the need for judgment. Independent observations provide another check on the model's usefulness. It helps distinguish robust patterns from results that owe much of their apparent precision to an untested choice.",
+  "text": "A scientific model simplifies a system in order to make it understandable. Researchers choose particular assumptions deliberately and evaluate how strongly results depend on them. One useful prediction may become unreliable if conditions change beyond the model's original scope. Testing several plausible assumptions can reveal which conclusions remain stable and which are sensitive to uncertainty. This process does not eliminate the need for judgment. Independent observations provide another check on the model's usefulness. Such testing helps distinguish robust patterns from results that owe much of their apparent precision to an untested choice.",
   "src": "elijah"
  },
  {
@@ -594,7 +594,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Penguins are birds, but they cannot fly. Instead, they use their short wings to swim very fast under the water. Many penguins live in the southern half of the world, and some live in very cold places. Their thick feathers and a layer of fat keep them warm. Penguins eat fish and other small sea animals. Many of them travel long distances to find food for their young. Today, scientists watch penguin groups closely, because changes in the ocean can affect how much food they find."
+  "text": "Penguins are birds, but they cannot fly. Instead, they use their short wings to swim very fast under the water. Almost all penguins live in the southern half of the world, and some live in very cold places. Their thick feathers and a layer of fat keep them warm. Penguins eat fish and other small sea animals. Many of them travel long distances to find food for their young. Today, scientists watch penguin groups closely, because changes in the ocean can affect how much food they find."
  },
  {
   "id": "R-CTW-A-129",
@@ -846,7 +846,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Spiders make silk inside their bodies. The silk comes out as a liquid and turns solid as it leaves the body. Spiders use it to build webs, to catch insects, and to protect their eggs. Some spiders also use long threads of silk to travel through the air on the wind. For its weight, spider silk is stronger than steel, and it can also stretch a lot before it breaks. For this reason, scientists are trying to make similar materials for clothes and medicine."
+  "text": "Spiders make silk inside their bodies. The silk is a liquid inside the body and turns solid as it is pulled out. Spiders use it to build webs, to catch insects, and to protect their eggs. Some spiders also use long threads of silk to travel through the air on the wind. For its weight, spider silk is stronger than steel, and it can also stretch a lot before it breaks. For this reason, scientists are trying to make similar materials for clothes and medicine."
  },
  {
   "id": "R-CTW-A-145",
@@ -1014,7 +1014,7 @@
   "level": "A",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "Rainforests are thick forests that grow in warm places with a lot of rain. They cover only a small part of the land on our planet, but more than half of all kinds of plants and animals live in them. The tallest trees form a roof of leaves high above the ground. Below this roof, the air is dark and wet. Many animals never come down from the trees, because they can find all the food they need there."
+  "text": "Rainforests are thick forests that grow in warm places with a lot of rain. They cover only a small part of the land on our planet, but more than half of all kinds of plants and animals live in them. The tallest trees form a roof of leaves high above the ground. Below this roof, it is dark and damp. Many animals never come down from the trees, because they can find all the food they need there."
  },
  {
   "id": "R-CTW-A-149",
@@ -1028,7 +1028,7 @@
   "level": "A",
   "topic": "Physical sciences",
   "src": "claude",
-  "text": "A rainbow appears when sunlight shines through drops of water in the air. Sunlight looks white, but it is really a mix of many colors. When the light enters a drop of water, it bends, and the colors separate from each other. Each color bends a little differently, so they spread out into a curved band. You can only see a rainbow when the sun is behind you and the rain is in front of you."
+  "text": "A rainbow appears when sunlight shines through drops of water in the air. Sunlight looks white, but it is really a mix of many colors. When the light enters a drop of water, it bends, and the colors separate from each other. Each color bends a little differently, so they spread out into a band of colors that we see as a curve. You can only see a rainbow when the sun is behind you and the rain is in front of you."
  },
  {
   "id": "R-CTW-A-151",
@@ -1217,7 +1217,7 @@
   "level": "C",
   "topic": "Life sciences",
   "src": "claude",
-  "text": "For much of the twentieth century, scientists believed that the adult brain was essentially fixed and that lost nerve cells could not be replaced. Research over recent decades has overturned this view. The brain is now understood to possess considerable plasticity, meaning that it can reorganize its connections in response to experience, learning, or injury. Patients recovering from a stroke, for example, may regain abilities as undamaged regions gradually take over functions previously performed by the affected areas."
+  "text": "For much of the twentieth century, scientists believed that the adult brain was essentially fixed and unable to reorganize itself. Research over recent decades has overturned this view. The brain is now understood to possess considerable plasticity, meaning that it can reorganize its connections in response to experience, learning, or injury. Patients recovering from a stroke, for example, may regain abilities as undamaged regions gradually take over functions previously performed by the affected areas."
  },
  {
   "id": "R-CTW-A-158",
@@ -1238,7 +1238,7 @@
   "level": "A",
   "topic": "Earth science",
   "src": "claude",
-  "text": "Lightning is a large spark of electricity in the sky. Inside a storm cloud, small pieces of ice hit each other again and again. They make parts of the cloud electric. When the difference between two parts becomes too great, a bright flash moves through the air. The flash makes the air very hot, and the hot air grows quickly and makes the loud sound that we call thunder. Light travels faster than sound, so we see the flash first."
+  "text": "Lightning is a large spark of electricity in the sky. Inside a storm cloud, small pieces of ice hit each other again and again. They make parts of the cloud electric. When the difference between two parts becomes too great, a bright flash moves through the air. The flash makes the air very hot, and the hot air spreads out quickly and makes the loud sound that we call thunder. Light travels faster than sound, so we see the flash first."
  },
  {
   "id": "R-CTW-A-161",
@@ -1336,7 +1336,7 @@
   "level": "B",
   "topic": "Physical sciences",
   "src": "claude",
-  "text": "A telescope allows astronomers to look not only far into space but also back in time. Light moves extremely fast, but the distances between stars are so great that it may travel for thousands of years before it reaches us. When we observe a distant star, we therefore see it as it was when the light began its journey. Some of the stars that appear in the night sky may have changed completely since then, although their old light is still arriving."
+  "text": "A telescope allows astronomers to look not only far into space but also back in time. Light moves extremely fast, but the distances between stars are so great that it may travel for thousands of years before it reaches us. When we observe a distant star, we therefore see it as it was when the light began its journey. Some stars in very distant galaxies may no longer exist, although their old light is still arriving."
  },
  {
   "id": "R-CTW-B-163",

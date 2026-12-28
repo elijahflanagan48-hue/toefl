@@ -44,7 +44,7 @@
      "He has to finish work first."
     ],
     "a": 3,
-    "ex": "Лео пишет: «My shift at the café ends at 6» — у него смена в кафе. Про автобус и закрытую библиотеку в переписке ничего нет, а заметки он только спрашивает, нужно ли брать."
+    "ex": "Лео пишет: «My shift at the café ends at 6» — он задержится, потому что его смена в кафе заканчивается только в 6. Про автобус и закрытую библиотеку в переписке ничего нет, а про заметки Майя пишет лишь, что их нужно взять с собой."
    },
    {
     "type": "Factual",
@@ -765,7 +765,7 @@
      "Two digital pictures"
     ],
     "a": 3,
-    "ex": "«…costs $15 and includes two digital pictures sent by email». Альбома, переноски и экскурсии в цену не входит."
+    "ex": "«…costs $15 and includes two digital pictures sent by email». Альбом, переноска и экскурсия в цену не входят."
    },
    {
     "type": "Factual",
@@ -1175,7 +1175,7 @@
      "Tessa's classmate"
     ],
     "a": 0,
-    "ex": "Джон оставит тетрадь дома и предупредит сестру: «Could you leave it with your sister?» — «She'll be home then». Отдаст сестра."
+    "ex": "Тесса просит: «Could you leave it with your sister?», а Джон отвечает: «She'll be home then» — он положит тетрадь на стол в прихожей и предупредит сестру. Отдаст тетрадь она."
    }
   ]
  },
@@ -2246,7 +2246,7 @@
      "An unused, uncut wristband returned with the receipt on time"
     ],
     "a": 3,
-    "ex": "Нужны все условия сразу: браслет не использован и не разрезан, есть чек, возврат до четверга 6 p.m. В остальных вариантах нарушено одно из них."
+    "ex": "Нужны все условия сразу: браслет не использован, не разрезан и не надевался, есть чек, возврат до четверга 6 p.m. В остальных вариантах нарушено одно из них."
    },
    {
     "type": "Factual",
@@ -2479,7 +2479,7 @@
      "A camera for recording faces"
     ],
     "a": 1,
-    "ex": "«Each pair needs one phone with a timer and one clipboard; clipboards will be supplied». Планшеты выдадут, а телефон нужен свой."
+    "ex": "«Each pair needs one phone with a timer and one clipboard; clipboards will be supplied». Планшеты с зажимом для бумаги (clipboards) выдадут, а телефон с таймером пара берёт свой."
    },
    {
     "type": "Inference",
@@ -3022,7 +3022,7 @@
      "One who tells performers but never contacts the hall"
     ],
     "a": 2,
-    "ex": "Без сбора можно отменить, если бронь сделана до сегодняшнего письма и связаться с залом «within seven days». Новые брони льготы не получают."
+    "ex": "Отменить без сбора можно, если бронь сделана до сегодняшнего письма и организатор свяжется с залом «within seven days». На новые брони эта льгота не распространяется."
    },
    {
     "type": "Factual",
@@ -3239,7 +3239,7 @@
      "To avoid emailing the organizer"
     ],
     "a": 0,
-    "ex": "Передать место можно до четверга, полдня. Алме нужен запас, чтобы при отказе Виктора успеть предложить место кузине: «so I can still meet the transfer deadline»."
+    "ex": "Передать место можно до полудня четверга. Алме нужен запас времени, чтобы при отказе Виктора успеть предложить место другому человеку (my cousin): «so I can still meet the transfer deadline»."
    },
    {
     "type": "Vocabulary",
@@ -4728,7 +4728,7 @@
      "The shuttle also runs on weekends."
     ],
     "a": 0,
-    "ex": "В неделю экзаменов маршрут от библиотеки идёт до 1:00 — значит, студенты остаются в библиотеке допоздна. О выходных в этот период ничего не сказано."
+    "ex": "В неделю экзаменов маршрут от библиотеки идёт до 1:00 — значит, студенты могут заниматься в библиотеке допоздна. Вариант про выходные неверен: «There is no shuttle service on weekends», а для экзаменационной недели продлены только часы работы."
    }
   ]
  },
@@ -5091,7 +5091,7 @@
      "Students must use the phone."
     ],
     "a": 1,
-    "ex": "Floor 3 — «silent study area»: «No phones. No talking.» Остальные варианты в тексте не встречаются."
+    "ex": "Floor 3 — «silent study area»: «No phones. No talking.», то есть нужно соблюдать тишину. Телефонами пользоваться, наоборот, нельзя, а 8 a.m. — время открытия, а не время, когда нужно уходить. Про занятия в парах ничего не сказано."
    }
   ]
  },
@@ -5334,7 +5334,7 @@
      "The day"
     ],
     "a": 2,
-    "ex": "Лаборатория теперь в Room 12, а не в Room 8. Время осталось прежним — «The time is the same»."
+    "ex": "Лабораторная теперь в Room 12, а не в Room 8. Время осталось прежним — «The time is the same»."
    },
    {
     "type": "Factual",
@@ -5693,7 +5693,7 @@
     "opts": [
      "To wait for the rain to stop",
      "To cancel the trip",
-     "To hike on Sunday",
+     "To go on Sunday",
      "To start at noon on Saturday"
     ],
     "a": 2,
@@ -5709,7 +5709,7 @@
      "To show that waiting is a risky plan"
     ],
     "a": 3,
-    "ex": "Мая приводит прошлый случай как довод: ожидание улучшения погоды раньше закончилось отменой. Это аргумент против плана Джона.",
+    "ex": "Майя приводит прошлый случай как довод: ожидание улучшения погоды раньше закончилось отменой. Это аргумент против плана Джона.",
     "hlw": "Last time we waited and ended up canceling at 1"
    },
    {
@@ -6642,7 +6642,7 @@
      "Fines that block an account"
     ],
     "a": 2,
-    "ex": "Исключение: «replacement charges for items reported lost». Остальные случаи — возврат на любом отделении, в ящик и снятие блокировки — под амнистию попадают."
+    "ex": "Исключение: «replacement charges for items reported lost». Остальные случаи — возврат в любом отделении или через ящик и снятие блокировки — под амнистию попадают."
    },
    {
     "type": "Vocabulary",
@@ -6737,16 +6737,16 @@
     "ex": "«Ask at the main office» — вещи забирают в главном офисе. Room 204 — место, где их нашли, а не где их выдают."
    },
    {
-    "type": "Inference",
+    "type": "Factual",
     "stem": "What will probably happen to an umbrella that nobody collects by Friday?",
     "opts": [
      "It will be thrown away with the trash.",
-     "Someone else will receive it for free.",
+     "It will be given to a charity.",
      "It will stay in Room 204 until summer.",
      "It will be sold at the main office."
     ],
     "a": 1,
-    "ex": "Несобранные к пятнице вещи «will be given to charity» — их бесплатно отдадут другим людям. Про продажу и выбрасывание в тексте нет."
+    "ex": "Несобранные к пятнице вещи «will be given to charity» — их передадут благотворительной организации. Про то, что зонт выбросят, оставят в Room 204 или будут продавать в главном офисе, в тексте ничего нет."
    }
   ]
  },
@@ -6848,7 +6848,7 @@
      "She took the wrong bus this morning."
     ],
     "a": 0,
-    "ex": "Мая пишет: «I can't find my keys!» — она не может найти ключи. Про будильник и другой автобус речи нет."
+    "ex": "Майя пишет: «I can't find my keys!» — она не может найти ключи. Про будильник, ожидание звонка и поездку не на том автобусе речи нет."
    },
    {
     "type": "Inference",
@@ -6860,7 +6860,7 @@
      "On foot with a friend"
     ],
     "a": 1,
-    "ex": "Мая отвечает: «Go without me. I'll take the next one» — она поедет следующим автобусом, то есть позже Лео."
+    "ex": "Майя отвечает: «Go without me. I'll take the next one» — она поедет следующим автобусом, то есть позже Лео."
    },
    {
     "type": "Vocabulary",
@@ -6872,7 +6872,7 @@
      "He will fix a broken seat for her."
     ],
     "a": 2,
-    "ex": "Save someone a seat — занять место для кого-то, чтобы оно осталось свободным. Лео придержит место для Маи на занятии.",
+    "ex": "Save someone a seat — занять место для кого-то, чтобы оно осталось свободным. Лео придержит место для Майи на занятии.",
     "hlw": "save you a seat"
    }
   ]
@@ -8080,7 +8080,7 @@
      "He plans to join the board in March."
     ],
     "a": 0,
-    "ex": "Моро надеется, что совет «take the students' voice seriously», то есть учтёт мнение студентов и не станет повышать сбор."
+    "ex": "Морено надеется, что попечительский совет «take the students' voice seriously», то есть учтёт мнение студентов и не станет повышать сбор."
    }
   ]
  },
@@ -10821,7 +10821,7 @@
    },
    {
     "type": "Negative Factual",
-    "stem": "According to the page, all of the following are free EXCEPT:",
+    "stem": "According to the page, Campus Recreation provides all of the following EXCEPT:",
     "opts": [
      "Climbing shoes",
      "Harnesses",
@@ -10829,7 +10829,7 @@
      "Chalk"
     ],
     "a": 3,
-    "ex": "Обувь и страховочные системы выдают «at no cost», ориентация тоже бесплатная. А мел не выдают: «Chalk is not provided»."
+    "ex": "Обувь и страховочные системы можно бесплатно взять на стойке, а инструктаж по безопасности проводят каждый день в 4 p.m. Мел же не выдают: «Chalk is not provided» — при желании его приносят с собой."
    },
    {
     "type": "Inference",
@@ -11646,7 +11646,7 @@
      "To finish the project before the deadline"
     ],
     "a": 2,
-    "ex": "Софья предлагает «From now on» работать в общем файле, чтобы такая потеря не повторилась."
+    "ex": "София предлагает «From now on» работать в общем файле, чтобы такая потеря не повторилась."
    }
   ]
  },
@@ -11673,7 +11673,7 @@
      "It is close to where classes are held."
     ],
     "a": 3,
-    "ex": "«Its biggest advantage is its location» — пять минут пешком до учебных корпусов."
+    "ex": "«Westgate's biggest advantage is its location» — пять минут пешком до учебных корпусов."
    },
    {
     "type": "Vocabulary",
@@ -12813,7 +12813,7 @@
      "His supervisor will be contacted at once."
     ],
     "a": 0,
-    "ex": "Логи без подписи вернут, и это «may delay your credit» — зачёт может задержаться."
+    "ex": "Табели без подписи вернут, и это «may delay your credit» — зачёт может задержаться."
    },
    {
     "type": "Factual",
@@ -14261,7 +14261,7 @@
      "Many people move at that time."
     ],
     "a": 3,
-    "ex": "Даже за три недели оставалось последнее свободное время — спрос в конце августа большой."
+    "ex": "Даже за три недели до переезда оставалось только одно свободное время — значит, спрос в конце августа большой."
    },
    {
     "type": "Vocabulary",
@@ -14605,7 +14605,7 @@
      "With great care"
     ],
     "a": 2,
-    "ex": "On the spot — сразу, не откладывая. Буквальное значение «на месте» здесь не о комнате.",
+    "ex": "On the spot — сразу, не откладывая. Речь не о каком-то конкретном месте, а о том, что ошибку исправят тут же.",
     "hlw": "on the spot"
    }
   ]

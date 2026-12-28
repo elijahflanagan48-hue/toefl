@@ -175,6 +175,11 @@ for (const it of read('content/listening/items.json')) {
   if (ids.has(it.id)) err(it.id, 'duplicate id'); ids.add(it.id);
   if (it.qs.length !== NQ[it.task]) err(it.id, `needs ${NQ[it.task]} question(s)`);
   it.qs.forEach((q, k) => { if (!q.stem || q.opts.length !== 4 || q.opts.some(o => !o)) err(it.id, `q${k + 1}: stem + 4 options`); if (!(it.key[k] >= 0 && it.key[k] <= 3)) err(it.id, `q${k + 1}: key`); if (!it.explain[k] || it.explain[k].length < 15) err(it.id, `q${k + 1}: explanation`); });
+  // a quotation in the explanation must be in the recording's text; padded option endings ("in the end", "by itself") give the key away
+  const nq = s => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[“”"]/g, '').replace(/[—–]/g, '-').replace(/\s+/g, ' ').replace(/[.,;:!?]+$/, '').trim(), said = nq(it.transcript.map(t => t.text).join(' '));
+  if (it.status === 'active') it.qs.forEach((q, k) => {
+    for (const m of (it.explain?.[k] || '').matchAll(/\*([^*]+)\*/g)) for (const part of m[1].split(/…|\.\.\./)) { const p = nq(part); if (p.split(' ').length >= 4 && !/[а-я]/i.test(p) && !said.includes(p) && !q.opts.some(o => nq(o).includes(p)) && !/^what say we/.test(p)) err(it.id, `q${k + 1}: the explanation quotes words that are not in the recording: ${part.trim()}`); }
+    if (q.opts.filter(o => /\b(in the end|by itself|at that time|in most cases|for most people)\.?$/.test(o)).length > 1) err(it.id, `q${k + 1}: padded option endings (in the end / by itself / at that time…)`); });
   it.qs.forEach((q, k) => { const L = q.opts.map(o => o.length), kk = it.key[k], oth = L.filter((_, i) => i !== kk); if (L[kk] > 1.25 * Math.max(...oth)) warn(it.id, `q${k + 1}: correct option is much longer than all distractors (length bias)`); });
   if (it.status !== 'draft' && !(it.audio && existsSync(join(ROOT, 'app/public', it.audio)))) err(it.id, 'audio file missing');
   lisItems.push({ id: it.id, section: 'L', task: it.task, level: it.level, b: B[it.level], status: it.status,

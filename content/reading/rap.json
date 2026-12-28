@@ -14,7 +14,7 @@
     "Cats sometimes purr when they are injured, when they are giving birth, or even when they are close to death.",
     "These observations suggest that purring is not simply a sign of pleasure.",
     "One theory proposes that the low vibrations of a purr help bones and muscles heal.",
-    "Studies have shown that sounds at similar frequencies can make bones stronger in humans."
+    "Some studies have found that vibrations at similar frequencies can help make bones stronger."
    ],
    [
     "Another explanation focuses on communication.",
@@ -43,7 +43,7 @@
      "p": 1
     },
     "a": 3,
-    "ex": "Теорию о заживлении вводит третье предложение, а доказательство даёт четвёртое: исследования показали, что звуки похожей частоты укрепляют кости у людей. Ищем именно evidence, а не саму теорию."
+    "ex": "Теорию о заживлении вводит третье предложение, а доказательство даёт четвёртое: по данным некоторых исследований, вибрации похожей частоты помогают укреплять кости. Ищем именно evidence, а не саму теорию."
    },
    {
     "type": "Vocabulary",
@@ -436,7 +436,7 @@
      "obvious"
     ],
     "a": 0,
-    "ex": "Intriguing — интригующий, очень интересный. Confusing — ловушка по созвучию смысла «загадочный», но слово описывает интерес, а не путаницу."
+    "ex": "Intriguing — интригующий, вызывающий большой интерес. Confusing — ловушка: «загадочное» может казаться «запутанным», но intriguing говорит об интересе, а не о путанице."
    },
    {
     "type": "Inference",
@@ -856,7 +856,7 @@
      "To identify the only correct lyrics"
     ],
     "a": 1,
-    "ex": "Певец может вставить название местного места — это пример того, как песню приспосабливают к ситуации."
+    "ex": "Певец может изменить несколько слов, чтобы упомянуть какое-то местное место, — это пример того, как песню приспосабливают к ситуации."
    },
    {
     "type": "Inference",
@@ -1451,15 +1451,15 @@
    },
    {
     "type": "Inference",
-    "stem": "What is insufficient to establish effective pollination?",
+    "stem": "What does the author suggest about a flower that many insects visit?",
     "opts": [
-     "Evidence of pollen on insects",
-     "Observation of contact with flower parts",
-     "A high number of insect visits alone",
-     "Information about visiting behavior"
+     "It produces more seeds than any other flower.",
+     "It has probably run out of nectar and pollen.",
+     "It may still not be pollinated effectively.",
+     "It must have a deep and colorful shape."
     ],
     "a": 2,
-    "ex": "«A busy flower is not necessarily receiving effective pollen transfer» — одного количества визитов недостаточно."
+    "ex": "«A busy flower is not necessarily receiving effective pollen transfer» — много визитов ещё не значит, что опыление успешно."
    }
   ]
  },
@@ -1851,7 +1851,7 @@
      "The places where stream food material collects"
     ],
     "a": 3,
-    "ex": "«Removing every fallen branch… also change where organic material remains»."
+    "ex": "«Removing every fallen branch may make a stream look tidier but also change where organic material remains» — удаление веток может изменить места, где задерживается органический материал."
    }
   ]
  },
@@ -2607,7 +2607,7 @@
      "easily noticed"
     ],
     "a": 3,
-    "ex": "Conspicuous — бросающийся в глаза, заметный. Противопоставление: заметный на выставке, но эффективный в природе.",
+    "ex": "Conspicuous — бросающийся в глаза, заметный. Противопоставление в тексте: окраска, которая кажется заметной, когда её показывают отдельно от фона, может быть эффективной в естественной среде.",
     "hl": {
      "p": 2,
      "s": 4,
@@ -3757,7 +3757,7 @@
     "ex": "Плотина меняет движение наносов по всей речной системе, а не только поток воды."
    },
    {
-    "type": "Rhetorical Purpose",
+    "type": "Factual",
     "stem": "Why does sediment settle in a reservoir?",
     "opts": [
      "All river sediment dissolves instantly",
@@ -4082,7 +4082,7 @@
     }
    },
    {
-    "type": "Factual",
+    "type": "Rhetorical Purpose",
     "stem": "Why contrast speech and musical performance?",
     "opts": [
      "To show acoustic goals depend on the activity",
@@ -4298,7 +4298,7 @@
      "An assumption that every sequence is identical"
     ],
     "a": 1,
-    "ex": "«Organisms… contribute organic material. Weathering and particles… help create small pockets in which other organisms may settle»."
+    "ex": "«As organisms grow and die, they can contribute organic material. Weathering and particles… help create small pockets in which other organisms may settle» — новый материал и «карманы» позволяют поселиться другим организмам."
    }
   ]
  },
@@ -5221,7 +5221,7 @@
      "the season of the year"
     ],
     "a": 3,
-    "ex": "Форма бассейнов, глубина и очертания берегов названы в тексте. О сезоне в абзаце 3 ничего нет, а в абзаце 2 прямо сказано, что spring tides с временем года не связаны."
+    "ex": "Форма бассейнов, глубина и очертания берегов названы в тексте. О сезоне в абзаце 3 ничего нет, а в абзаце 2 прямо сказано, что spring tides со временем года не связаны."
    },
    {
     "type": "Vocabulary",
@@ -6258,7 +6258,7 @@
      "Looking in different directions from Earth would show stars that have existed for different lengths of time."
     ],
     "a": 1,
-    "ex": "Суть: в бесконечной вечной Вселенной любой луч зрения упирался бы в звезду. Другие варианты меняют условие и следствие местами."
+    "ex": "Суть: в бесконечной вечной Вселенной, заполненной звёздами, любой луч зрения упирался бы в звезду. A меняет местами условие и следствие, C неверно понимает «line of sight» (будто сама Земля окажется на звезде), D говорит о возрасте звёзд, чего в предложении нет."
    }
   ]
  },
@@ -6754,7 +6754,7 @@
      "In 1816, the whole Northern Hemisphere became colder by one degree, which stopped all farming."
     ],
     "a": 1,
-    "ex": "Суть: в 1816 году в ряде северных регионов температура упала почти на градус, чего хватило, чтобы нарушить сезон выращивания. Другие варианты меняют знак изменения или преувеличивают."
+    "ex": "Суть: в 1816 году в ряде северных регионов температура упала на величину до одного градуса, чего хватило, чтобы нарушить вегетационный период растений. Другие варианты меняют направление или результат изменения либо преувеличивают."
    }
   ]
  },
@@ -7926,7 +7926,7 @@
      "species"
     ],
     "a": 1,
-    "ex": "«Using antibiotics when they are not needed» — не нужны именно антибиотики. Infections — ближайшее существительное, но оно не подходит по смыслу.",
+    "ex": "«Using antibiotics when they are not needed» — «they» заменяет antibiotics: не нужны именно антибиотики, например при вирусных инфекциях. Bacteria не подходит по смыслу: речь о ненужном применении лекарств.",
     "hl": {
      "p": 1,
      "s": 2,
@@ -8202,7 +8202,7 @@
      "Ice melted and uncovered mountains."
     ],
     "a": 1,
-    "ex": "В конце первого абзаца: лава многих извержений накапливалась, пока гора не поднялась над водой. Волны, ледники и распад континента в тексте не упоминаются."
+    "ex": "В конце первого абзаца: лава многих извержений накапливалась, пока гора не поднялась над водой. Ни волны, ни таяние льда, ни распад континента не названы в тексте причиной образования этих островов."
    },
    {
     "type": "Insert Text",
@@ -8242,7 +8242,7 @@
    },
    {
     "type": "Vocabulary",
-    "stem": "The word \"worn down\" in the passage is closest in meaning to",
+    "stem": "The phrase \"worn down\" in the passage is closest in meaning to",
     "opts": [
      "gradually made smaller",
      "suddenly broken into many small pieces",
@@ -8250,7 +8250,7 @@
      "covered with soil"
     ],
     "a": 0,
-    "ex": "Волны и дождь постепенно уменьшают старые острова. Worn down = gradually made smaller; слово «quickly» неверно, потому что процесс идёт миллионы лет.",
+    "ex": "Волны и дождь постепенно уменьшают старые острова. Worn down = gradually made smaller. Suddenly broken неверно: процесс идёт миллионы лет.",
     "hl": {
      "p": 2,
      "s": 1,
@@ -8775,7 +8775,7 @@
     "In one of their experiments, participants believed they were talking with other students over an intercom system.",
     "During the conversation, one of the students appeared to have a medical emergency.",
     "When participants thought they were the only listener, most of them left the room to get help.",
-    "When they believed that four other people could also hear the emergency, fewer than half reported it.",
+    "When they believed that four other people could also hear the emergency, fewer than half reported it while it was still going on.",
     "The researchers called this pattern the bystander effect."
    ],
    [
@@ -8797,7 +8797,7 @@
      "They waited for the experiment to end."
     ],
     "a": 1,
-    "ex": "Третье предложение абзаца: когда участники считали себя единственными слушателями, почти все выходили из комнаты за помощью."
+    "ex": "Третье предложение абзаца: когда участники считали себя единственными слушателями, большинство из них выходило из комнаты за помощью."
    },
    {
     "type": "Sentence Simplification",
@@ -9112,7 +9112,7 @@
      "better"
     ],
     "a": 3,
-    "ex": "Слабые конкуренты могут предлагать технически лучшие варианты, но рынок всё равно достаётся одной компании. Superior = better по качеству.",
+    "ex": "Даже если конкуренты предлагают технически более совершенные варианты, рынок всё равно может достаться одной компании. Superior = better (лучший по качеству).",
     "hl": {
      "p": 0,
      "s": 3,
@@ -9152,7 +9152,7 @@
      "Dominant firms may later lower quality."
     ],
     "a": 1,
-    "ex": "Критики говорят о том, что стратегии отпугивают конкурентов и что лидеры могут повысить цены или снизить качество. Мысль о том, что новые технологии могут вытеснить лидера, принадлежит защитникам, и они утверждают обратное."
+    "ex": "Критики говорят, что такие стратегии отпугивают конкурентов и что позже лидеры могут повысить цены или снизить качество. О новых технологиях говорят не критики, а защитники, и мысль у них обратная: технологии могут вытеснить лидера."
    }
   ]
  },
@@ -10586,7 +10586,7 @@
     3,
     5
    ],
-   "sentence": "For this reason, canned food was at first too expensive for ordinary families."
+   "sentence": "For this reason, the first cans were too expensive for ordinary families."
   },
   "qs": [
    {

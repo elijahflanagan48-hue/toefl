@@ -22,3 +22,8 @@ Listening проверяется отдельно и через этот фил�
 - Скрипт не видит повторов, сказанных другими словами. Поэтому новую партию вместе со списком всех тем читает отдельный проверяющий: повторы по смыслу,
   ясность задания, противоположные позиции двух студентов, факты, уровень лексики.
 - Повтор, который уже был на сайте, не переписывать: его id добавить в `content/mocks/old.json`, новой теме дать новый номер.
+
+## Listening, Speaking, explanations (28.12.2026)
+- Every active Listening item was solved blind (1428 questions, 0 disagreements with the keys); all Russian explanations of the bank were audited against the keys.
+- `content/build.mjs` stops when an active Listening explanation quotes words that are not in the transcript, or when two or more options of a question end in padding ("in the end", "by itself", "at that time", "in most cases", "for most people").
+- An item whose RECORDING has a mistake is hidden (Listening: `status: "pretest"`, Speaking: `content/mocks/old.json`) until it is recorded again: L-CONV-A-077, L-CONV-C-145, L-TALK-C-109, L-TALK-B-122, S-LRP-A-065, S-LRP-A-075, S-LRP-B-037.

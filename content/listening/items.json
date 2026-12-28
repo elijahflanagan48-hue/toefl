@@ -477,7 +477,7 @@
    3
   ],
   "explain": [
-   "*On Fridays, it will close at five*. A — пн–чт; B — выходные; C — не упоминается",
+   "*On Fridays, it will close at five*. A — это пн–чт; B — это закрытие в выходные; C — в полдень лаборатория открывается в выходные",
    "*Please bring your own paper.* Пять центов стоит страница."
   ],
   "qtypes": [
@@ -1179,7 +1179,7 @@
    2
   ],
   "explain": [
-   "*The annual career fair will take place*. A — компании сами будут; B — сотрудники не упоминаются; C — объявление не учит писать",
+   "*The annual career fair will take place*. A — это не реклама одной компании: на ярмарке их будет более шестидесяти; B — сотрудники не упоминаются; C — объявление не учит писать резюме",
    "*the career center offers free appointments this week*. A — ярмарка — на следующей неделе; B — не упоминается; D — не упоминается"
   ],
   "qtypes": [
@@ -1221,7 +1221,7 @@
    {
     "stem": "What can be inferred about Lot F?",
     "opts": [
-     "It is farther from campus than Lot C",
+     "It is not close to the main campus",
      "It is closed for repaving this week",
      "It costs extra for commuters to use",
      "It is reserved for faculty and staff"
@@ -1287,8 +1287,8 @@
    2
   ],
   "explain": [
-   "*pleased to announce its spring lecture series*. A — курс не упоминается; C — докладчик — гость; D — расписание не меняется",
-   "*writing a short response to any lecture*. A — место ограничено, но кредит не даёт; B — не упоминается; D — не упоминается"
+   "*pleased to announce its spring lecture series*. A — курс не упоминается; C — нового преподавателя не представляют; D — расписание не меняется.",
+   "*writing a short response to any lecture*. A — прийти пораньше советуют из-за нехватки мест, баллов за это нет; B — не упоминается; D — не упоминается."
   ],
   "qtypes": [
    "Purpose",
@@ -1450,7 +1450,7 @@
   ],
   "explain": [
    "*blood drive*; призыв записаться. A — класса нет; C — футболка — подарок; D — проблемы нет",
-   "*eat a good meal and drink plenty of water beforehand*. A — проверка проходит на месте; C — запись — отдельное; D — не упоминается"
+   "*eat a good meal and drink plenty of water beforehand*. A — проверка здоровья входит в саму процедуру; C — сайт нужен для записи, а не для чтения правил; D — не упоминается"
   ],
   "qtypes": [
    "Purpose",
@@ -1611,7 +1611,7 @@
    0
   ],
   "explain": [
-   "*gather in the parking lot*. A — комнаты проверят; B — лифты отключены; C — звонок не просят",
+   "*gather in the parking lot*. A — комнаты проверят; B — лифты отключены; C — звонить не просят.",
    "*fire drill*. B — длительность не указана; C — частота не указана; D — касается жильцов"
   ],
   "qtypes": [
@@ -2421,7 +2421,7 @@
    0
   ],
   "explain": [
-   "*annual check to ensure that alerts are delivered quickly*. A — срочности нет; B — не упоминается; D — не упоминается",
+   "*annual check to ensure that alerts are delivered quickly*. A — настоящей чрезвычайной ситуации нет; B — не упоминается; D — не упоминается",
    "*update their contact information on the safety website*. B — звонок не упоминается; C — визит не упоминается; D — не упоминается"
   ],
   "qtypes": [
@@ -2452,11 +2452,11 @@
   ],
   "qs": [
    {
-    "stem": "What can be inferred about a student who applies in the fifth week?",
+    "stem": "What can be inferred about a request made in the fifth week?",
     "opts": [
      "It will be accepted with a fee",
      "It will be reviewed by a professor",
-     "The request will be refused",
+     "It will be refused by the office",
      "It must be approved by the major department"
     ]
    },
@@ -2530,7 +2530,7 @@
   ],
   "explain": [
    "*Due to ongoing construction*. A — размер не обсуждается; B — оборудование не упоминается; D — отмен нет",
-   "*laboratory sessions will continue in their current rooms*. A — переезжают; B — переезжают; C — переезд — в это здание"
+   "*laboratory sessions will continue in their current rooms*. A — переезжают; B — переезжают; C — о лекциях по гуманитарным наукам не говорят: в Humanities Building переезжают другие занятия."
   ],
   "qtypes": [
    "Factual",
@@ -2922,7 +2922,7 @@
   ],
   "explain": [
    "Мужчина подтверждает: высокое кирпичное здание у фонтана.",
-   "*The office closes at four*. B — здание рядом; C — не упоминается; D — не упоминается"
+   "*The office closes at four*. B — о расстоянии не говорят; C — дождь не упоминается; D — о закрытии фонтана речи нет"
   ],
   "qtypes": [
    "Factual",
@@ -3291,7 +3291,7 @@
    1
   ],
   "explain": [
-   "*I saw your poster for the chess club*. A — не покупает; B — не учит; D — не терялся",
+   "*I saw your poster for the chess club*. A — не покупает; B — не учит; D — о пропаже плаката речи нет",
    "*No, it's free*. A — есть и новички; C — по средам; D — бесплатно"
   ],
   "qtypes": [
@@ -3416,7 +3416,7 @@
     "stem": "What will the man bring?",
     "opts": [
      "A cake",
-     "A gift for the park",
+     "A wrapped gift",
      "A card",
      "Some pizza"
     ]
@@ -3428,7 +3428,7 @@
   ],
   "explain": [
    "*It's Anna's birthday*. A — экзамен не упоминается; C — игра не упоминается; D — парк — лишь место рядом",
-   "*Just a card. I already bought a cake*. A — торт купила она; B — не упоминается; D — пиццу заказывают в ресторане"
+   "*Just a card. I already bought a cake*. A — торт купила она; B — подарок не нужен, хватит открытки; D — пиццу заказывают в ресторане"
   ],
   "qtypes": [
    "Main Idea",
@@ -5163,7 +5163,7 @@
    2
   ],
   "explain": [
-   "*Could you study in the common room?* A — лампа не мешает; B — спать не просит; C — экзамен не обсуждается",
+   "*Could you study in the common room?* A — мешает не лампа, а клавиатура; B — спать он не просит; C — перенести экзамен он не предлагает",
    "*I should have thought of that*. A — не злится; B — продолжает заниматься; D — предпочтения не упоминаются"
   ],
   "qtypes": [
@@ -5296,7 +5296,7 @@
   ],
   "explain": [
    "*I've heard the equipment is expensive*: он предупреждает о расходах.",
-   "*Writing doesn't cost anything*. A — сложность не обсуждается; B — друг советует фото; C — время не обсуждается"
+   "*Writing doesn't cost anything*. A — сложность не обсуждается; B — о совете друга речи нет; C — время не обсуждается"
   ],
   "qtypes": [
    "Purpose",
@@ -6328,7 +6328,7 @@
   ],
   "explain": [
    "*My scholarship ends after eight semesters*. B — не упоминается; C — не упоминается; D — не упоминается",
-   "*consider a minor instead … recognized specialization*. A — ценность признана; B — 5 курсов — меньше; C — не «каждого»"
+   "*consider a minor instead … recognized specialization*. A — ценность признана; B — 5 курсов — это меньше; C — с другими вариантами она так не сравнивает"
   ],
   "qtypes": [
    "Factual",
@@ -9774,7 +9774,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "Yes, I teach statistics.",
+     "Yes, statistics is hard for me.",
      "I heard it's Professor Kim.",
      "The course is on Tuesdays.",
      "I know a lot of statistics."
@@ -9785,7 +9785,7 @@
    1
   ],
   "explain": [
-   "- A — говорящий не преподаёт\n- C — время, а не имя\n- D — *know* в другом смысле"
+   "Спрашивают, кто ведёт курс: собеседник слышал, что профессор Ким.\n- A — о трудности предмета, а не о преподавателе\n- C — время, а не имя\n- D — *know* в другом смысле"
   ],
   "qtypes": [
    "Choose a Response"
@@ -10051,7 +10051,7 @@
    1
   ],
   "explain": [
-   "- A — не о сроке\n- C — *posted* в другом смысле\n- D — *Yes* не отвечает на «when»"
+   "- A — не о сроке\n- C — *posted* в другом смысле\n- D — объясняет, какой день конец недели, а не говорит, когда будут оценки"
   ],
   "qtypes": [
    "Choose a Response"
@@ -10241,7 +10241,7 @@
    3
   ],
   "explain": [
-   "- A — повтор слов\n- B — *work out* в другом смысле\n- C — повтор слов"
+   "*How's … working out?* — «Как вам живётся с новым соседом, ладите?» Довольно хорошо, много общего. A — повтор слов *new* и *room*; B — *work out* в значении «тренироваться»; C — повтор слов."
   ],
   "qtypes": [
    "Choose a Response"
@@ -10279,7 +10279,7 @@
    2
   ],
   "explain": [
-   "- A — не даёт направление\n- B — прошедшее время\n- D — материал, не путь"
+   "- A — не объясняет дорогу\n- B — о прошлой поездке, а не о маршруте\n- D — факт о здании, а не путь к нему"
   ],
   "qtypes": [
    "Choose a Response"
@@ -10498,7 +10498,7 @@
     "opts": [
      "Yes, the café is closed on Sundays.",
      "No way. Where will we study now?",
-     "I heard it last month from a friend.",
+     "I can't hear the music from here.",
      "The month is almost over now, isn't it?"
     ]
    }
@@ -10507,7 +10507,7 @@
    1
   ],
   "explain": [
-   "- A — не реакция на новость\n- C — другой срок\n- D — не по теме"
+   "Новость о закрытии кафе: *No way* — удивление («Не может быть!»), затем логичный вопрос, где теперь заниматься. A — не реакция на новость; C — *hear* в другом смысле; D — не по теме"
   ],
   "qtypes": [
    "Choose a Response"
@@ -10849,7 +10849,7 @@
    2
   ],
   "explain": [
-   "- A — повтор слов\n- B — не по смыслу\n- D — путает смысл"
+   "Говорящий думал, что лаборатория на втором этаже; ответ объясняет: её перенесли на третий. A и B — повторяют слова «floor» и «second floor», но не проясняют, где лаборатория; D — о длительности, а не о месте."
   ],
   "qtypes": [
    "Choose a Response"
@@ -10955,7 +10955,7 @@
      "I turned the light off already. It was late.",
      "My mind was on something else.",
      "Please have a seat in the hall.",
-     "Not at all. Where would you like to sit?"
+     "Not at all. Which one is yours?"
     ]
    }
   ],
@@ -12093,7 +12093,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "I'm afraid of driving in the snow.",
-     "Then I'd better finish tonight, even if tired.",
+     "Then I'd better finish tonight, even if I'm tired.",
      "She accepted the job offer yesterday.",
      "The professor has written three books on the subject."
     ]
@@ -12217,7 +12217,7 @@
    2
   ],
   "explain": [
-   "Говорящий не ожидал десятой главы; собеседник тоже её лишь просмотрел."
+   "Говорящий не ожидал, что десятая глава будет на экзамене; собеседник тоже не ожидал: он эту главу лишь просмотрел."
   ],
   "qtypes": [
    "Choose a Response"
@@ -12625,7 +12625,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "I didn't sleep very well last night.",
-     "I know. The library closes when I get going.",
+     "I know. The library closes just as I get going.",
      "She accepted the job they offered her.",
      "There's too much furniture in this room, I'm afraid."
     ]
@@ -12978,7 +12978,7 @@
   ],
   "explain": [
    "Процесс переработки бумаги. B — деревья — лишь аргумент; C — печать не обсуждается; D — газеты — пример",
-   "*a soft, wet mixture called pulp*. A — чернила удаляют; B — машина — другая; D — пластик удаляют",
+   "*a soft, wet mixture called pulp*. A — чернила удаляют; B — машина лишь смешивает бумагу с водой, а pulp — это сама смесь; D — пластик удаляют",
    "*the fibers become shorter and weaker*. A — не упоминается; B — чернила удаляют; D — не причина",
    "*we should also try to use less paper in the first place*. A — противоположно; B — противоположно; D — не упоминается"
   ],
@@ -13055,9 +13055,9 @@
    3
   ],
   "explain": [
-   "Как строили пирамиду. A — будет на следующей неделе; B — не упоминается; C — еда — деталь",
+   "Как строили пирамиду. A — о том, почему фараоны жили в Гизе, не говорят (на следующей неделе — зачем им были такие большие гробницы); B — не упоминается; C — еда — деталь",
    "*wet sand is much less difficult to pull a sled over*. B — не упоминается; C — не упоминается; D — не упоминается",
-   "*paid laborers, who lived in towns nearby*. B — старое мнение; C — старое мнение; D — не упоминается",
+   "*paid laborers, who lived in towns nearby*. B — старое мнение; C — о земле в награду не говорится, рабочие были оплачиваемыми; D — не упоминается",
    "*For a long time, people believed… However, discoveries*. A — не упоминается; B — противоположно; C — не объясняет"
   ],
   "qtypes": [
@@ -13370,7 +13370,7 @@
    "Образование и движение ледников. B — климат — лишь деталь; C — долины режет ледник; D — вода — лишь деталь",
    "*The weight of the new snow presses on the old snow*. B — тает меньше, чем выпадает; C — ветер не упоминается; D — камни переносит ледник",
    "*cut deep valleys, like the ones you can see in Switzerland and Norway*. A — ледники там не растут; B — население не обсуждается; C — снег не сравнивается",
-   "*look at some photographs of the same glacier taken one hundred years apart*. A — измеряют учёные; B — поездка не планируется; C — письмо не упоминается"
+   "*look at some photographs of the same glacier taken one hundred years apart*. A — измеряют учёные; B — поездка не планируется; C — письменный отчёт не упоминается"
   ],
   "qtypes": [
    "Main Idea",
@@ -13445,9 +13445,9 @@
    3
   ],
   "explain": [
-   "Жизненный цикл бабочки. B — цветы — лишь деталь; C — листья — лишь стадия; D — крылья — лишь деталь",
+   "Жизненный цикл бабочки. B — цветы — лишь деталь; C — поедание листьев — только одна из стадий; D — крылья — лишь деталь",
    "*inside the shell, the body is changing completely*. A — это стадия до; B — это после выхода; D — это первая стадия",
-   "*eats leaves all day and grows very fast*. A — полёт не обсуждается; C — сравнения с взрослой нет; D — яйцо мелкое",
+   "*eats leaves all day and grows very fast*. A — полёт не обсуждается; C — сравнения со взрослой бабочкой нет; D — речь о росте гусеницы, а не о яйце",
    "*look for butterfly eggs*. A — рисунок не просят; B — кормить не просят; C — коллекции нет"
   ],
   "qtypes": [
@@ -13525,7 +13525,7 @@
   "explain": [
    "Звук и его распространение. A — радио — лишь пример; B — мозг — лишь деталь; D — стены — лишь пример",
    "*These vibrations push the air around them*. B — не упоминается; C — волна уходит от горла; D — температура не упоминается",
-   "*In space, there is no air*. A — это следствие, не цель; B — скорость радио не обсуждается; D — металл — другая тема",
+   "*In space, there is no air*. A — астронавты здесь говорят по радио друг с другом, и цель примера не связь с Землёй; B — скорость радио не обсуждается; D — металл — другая тема",
    "*Put a hand on your throat and say a word*. A — радио не просит; B — запись не просит; D — скорость не измеряют"
   ],
   "qtypes": [
@@ -14147,7 +14147,7 @@
    2
   ],
   "explain": [
-   "*faster and much cheaper*. A — красота не упоминается; B — языки не упоминаются; C — ограничение по группе нет",
+   "*faster and much cheaper*. A — красота не упоминается; B — языки не упоминаются; C — о пользе только для учёных не говорится.",
    "*cheap books would spread dangerous ideas*. B — книги дешёвые; C — налоги не упоминаются; D — не упоминается",
    "*both changed how quickly information moves*. A — не упоминается; B — не утверждается; D — не утверждается",
    "*ask yourself who gained and who lost*. A — не просит; B — иллюстрация, не задание; D — не просит"
@@ -14225,7 +14225,7 @@
    1
   ],
   "explain": [
-   "Рэлеевское рассеяние объясняет синий цвет. B — облака — на четверг; C — тема лекции; D — состав атмосферы лишь фон",
+   "Рэлеевское рассеяние объясняет синий цвет неба. B — о фотографировании закатов не говорят; C — облака будут темой в четверг; D — состав атмосферы лишь фон",
    "*two reasons*: меньше фиолетового и глаза менее чувствительны. B — облака не упоминаются; C — входит; D — рассеивается больше",
    "*sunlight travels through much more atmosphere*. A — не доказывает; B — облака — другая тема; C — температура не обсуждается",
    "*short wavelengths… are scattered much more than long*. A — красный виден; C — не только на закате; D — не сравнивается по силе"
@@ -14461,7 +14461,7 @@
   "explain": [
    "*home to about a quarter of all marine species*. B — не причина; C — не утверждается; D — не упоминается",
    "*new polyps grow on top*. A — водоросли дают пищу; B — не упоминается; C — не упоминается",
-   "*grow only in clear, shallow water, where sunlight can reach*. A — не упоминается; B — не упоминается; C — не упоминается",
+   "*grow only in clear, shallow water, where sunlight can reach*. Речь о рифах, где кораллы живут вместе с водорослями (холодноводные кораллы без них растут и на глубине). A — не упоминается; B — не упоминается; C — не упоминается",
    "*a major concern for scientists today*. A — не безразлична; B — не смешно; D — сомнений нет"
   ],
   "qtypes": [
@@ -14515,7 +14515,7 @@
     "stem": "Why does the professor mention Elisha Gray?",
     "opts": [
      "To explain who first invented the telegraph system",
-     "To show that another inventor filed a similar patent",
+     "To show that another inventor had a similar idea",
      "To show that Bell worked alone on the invention",
      "To describe a telephone company that Gray founded"
     ]
@@ -14693,8 +14693,8 @@
    3
   ],
   "explain": [
-   "*A habit has three parts*. B — лекция говорит обратное; C — утро — лишь пример; D — привычки экономят решения",
-   "*the brain saves energy when it does not have to make a decision*. B — память не упоминается; C — сила воли не нужна; D — награда прежняя",
+   "*A habit has three parts*. B — лекция говорит обратное; C — утро — лишь пример; D — привычки, наоборот, избавляют мозг от лишних решений",
+   "*the brain saves energy when it does not have to make a decision*. B — память не упоминается; C — об усилении силы воли речи нет; D — об усилении награды речи нет",
    "*replace the routine… try a short walk instead*. A — награда — другое; B — сигнал — другое; C — скука — сигнал",
    "*the average is closer to two months*. A — исследования показывают иное; B — в среднем два месяца; C — плохие привычки не упоминаются"
   ],
@@ -14771,7 +14771,7 @@
    1
   ],
   "explain": [
-   "Цикл углерода и влияние людей. A — фотосинтез — лишь часть; B — нагрев океана — лишь следствие; D — ископаемое топливо — лишь деталь",
+   "Цикл углерода и влияние людей. A — фотосинтез — лишь часть; B — о нагреве и подъёме океана не говорится; D — ископаемое топливо — лишь деталь",
    "*when plants and animals breathe, or when they die and decay*. A — не упоминается; B — растения поглощают; C — ракушки хранят углерод",
    "*stored for millions of years… in just a few centuries*. A — возраст Земли не обсуждается; C — сравнения нет; D — камни — другая деталь",
    "*cannot absorb it fast enough*. A — океаны не успевают; C — растения поглощают; D — он удерживает тепло"
@@ -15709,8 +15709,8 @@
   "explain": [
    "Критический/сензитивный период. A — работа не обсуждается; B — преподавание не обсуждается; C — акценты — лишь деталь",
    "*her isolation also involved severe neglect*. A — она не выучила; C — помощь была; D — возраст не причина",
-   "*arrived … as young children reached native-like grammar*. B — противоположно; C — не только акценты; D — «regardless of how many years»",
-   "*Adults can still become fluent*. A — противоречит; B — не утверждается; C — «rarely» не «never»"
+   "*arrived … as young children reached native-like grammar*. B — противоположно; C — о том, что все сохранили сильный акцент, не говорится; D — «regardless of how many years»",
+   "*Adults can still become fluent*. A — противоречит; B — не утверждается; C — сказано «rarely», а не «never»"
   ],
   "qtypes": [
    "Main Idea",
@@ -15822,8 +15822,8 @@
    {
     "stem": "What is the main purpose of the lecture?",
     "opts": [
-     "To compare the economies of several countries",
-     "To show why interest rates should always be low",
+     "To compare how the economies of several countries grew",
+     "To show why interest rates should always be kept very low",
      "To explain what inflation is, why it occurs, and how it is handled",
      "To describe how prices are recorded in shops"
     ]
@@ -15865,8 +15865,8 @@
   "explain": [
    "Определение, причины и меры против инфляции. A — Германия — лишь пример; B — низкие ставки не защищаются; D — корзина товаров — лишь деталь",
    "*want to buy more than the economy can produce*. A — это cost-push; B — издержки не снижаются; D — не упоминается",
-   "*In extreme cases, called hyperinflation… Germany… a famous example*. A — умеренная инфляция — другой пример; B — центробанки не описываются; D — занятость не упоминается",
-   "*this policy has a cost, because it can also reduce employment*. B — «immediately» не сказано; C — используется «mainly»; D — траты замедляются"
+   "*In extreme cases, called hyperinflation… Germany… a famous example*. A — Германия не связана с умеренной инфляцией; B — о центробанках говорится дальше, но не на примере Германии; D — занятость в связи с Германией не упоминается",
+   "*this policy has a cost, because it can also reduce employment*. B — «immediately» не сказано; C — наоборот, это главный инструмент центробанков (*mainly*); D — траты замедляются"
   ],
   "qtypes": [
    "Main Idea",
@@ -15943,7 +15943,7 @@
   "explain": [
    "Образование чёрных дыр и их обнаружение. A — Солнце не станет чёрной дырой; B — телескопы — лишь деталь; C — орбиты — лишь признак",
    "*Once something crosses this boundary, it cannot return*. A — топливо закончилось; B — светится газ вокруг; D — тень — отдельный факт",
-   "*A common misconception… the planets would continue to orbit*. A — топливо — другая тема; C — планеты продолжают орбиту; D — опасность Солнца не обсуждается",
+   "*A common misconception… the planets would continue to orbit*. A — топливо — другая тема; C — планеты как раз продолжают двигаться по орбитам; D — опасность Солнца не обсуждается",
    "*detect them indirectly, by observing how a black hole affects its surroundings*. A — чёрные дыры не излучают свет; C — прямые измерения невозможны; D — это ложное представление"
   ],
   "qtypes": [
@@ -16056,7 +16056,7 @@
    {
     "stem": "What is the main idea of the lecture?",
     "opts": [
-     "The oceans are warming faster than the land is",
+     "The oceans are now warming much faster than the land is",
      "Shellfish farms will soon need much less water",
      "Fish are the most important animals in the sea",
      "Carbon dioxide makes oceans more acidic and harms sea life"
@@ -16098,7 +16098,7 @@
   ],
   "explain": [
    "*ocean acidification*. A — потепление — не главный предмет; B — фермы — лишь пример; C — рыба — лишь звено",
-   "*In more acidic water, this material dissolves more easily and is more difficult to produce*. A — потепление — другой процесс; B — корм — следствие позже; D — рост не упоминается",
+   "*In more acidic water, this material dissolves more easily and is more difficult to produce*. A — потепление — другой процесс; B — о корме устриц не говорится; D — рост не упоминается",
    "*important food for fish… spread through the entire food web*. A — сравнения нет; C — побережье — про устриц; D — построение раковин — другой пункт",
    "*separate processes, but they have the same cause*. A — процессы разные; C — причина общая; D — решение общее — сокращение выбросов"
   ],
@@ -16263,7 +16263,7 @@
    2
   ],
   "explain": [
-   "*application... signatures from fifty classmates*. A — речи — на вторник и необязательно как условие; B — ссылку присылает университет; C — голосование — не условие",
+   "*application... signatures from fifty classmates*. A — речи произносят уже кандидаты, и это не способ стать кандидатом; B — ссылку присылает университет; C — голосование не является условием",
    "Речи проходят до выборов. A — для голосования не нужны; B — они до выборов; D — по почте идёт ссылка"
   ],
   "qtypes": [
@@ -16718,7 +16718,7 @@
   ],
   "explain": [
    "*I rarely eat dinner on campus*. A — вкус не обсуждается; C — переезд не упоминается; D — он хочет сменить большой план на меньший",
-   "*No fee until the end of the second week*. A — срок длиннее; B — срок короче; C — после срока есть плата"
+   "*No fee until the end of the second week*. A — бесплатный период дольше, чем один первый день; B — весь семестр — это слишком долго; C — после второй недели берут небольшую плату"
   ],
   "qtypes": [
    "Purpose",
@@ -17024,7 +17024,7 @@
    "Сердце: устройство и работа. A — врачи — лишь пример; B — лёгкие — лишь деталь; D — спортсмены — лишь пример",
    "*blood moves in only one direction*. B — это делают нижние камеры; C — кислород несёт кровь; D — размер не обсуждается",
    "Сильное сердце → более редкий пульс. A — размер не обсуждается; C — число клапанов не обсуждается; D — усталость не упоминается",
-   "*measure our heartbeat before and after exercise*. A — лекцию не засекают; B — запись результатов не упоминается; D — врач не упоминается"
+   "*measure our heartbeat before and after exercise*. A — лекцию не засекают; B — о записи результатов не говорят; D — время врача проверять не нужно"
   ],
   "qtypes": [
    "Main Idea",
@@ -17100,9 +17100,9 @@
   ],
   "explain": [
    "Принцип работы солнечных панелей и их ограничения. A — спутники — лишь пример; B — кремний — лишь деталь; D — цены — лишь одна тема",
-   "*factories have learned to make them in huge numbers*. A — кремний и вода не сравниваются; B — спутники не платят; C — свет нужен прежний",
-   "Пример альтернативы батареям. A — устройство панели не связано; B — вода не нужна фермам; D — сравнение с ГЭС не делается",
-   "*cost is no longer the main obstacle... store and share*. A — цена уже не главная проблема; B — облачные страны не упоминаются; D — батареи как раз нужны"
+   "*factories have learned to make them in huge numbers*. A — кремний и вода не сравниваются; B — спутники не платят; C — о том, что элементам нужно меньше света, не говорится",
+   "Пример альтернативы батареям. A — устройство панели не связано; B — о том, что фермам нужно много воды, не говорится: воду качают, чтобы запасти энергию; D — сравнение с ГЭС не делается",
+   "*The cost of solar is no longer the main obstacle. The real question is how to store and share the energy*. A — цена уже не главная проблема; B — облачные страны не упоминаются; D — батареи как раз нужны"
   ],
   "qtypes": [
    "Main Idea",
@@ -17136,7 +17136,7 @@
    {
     "stem": "What is the main point of the talk?",
     "opts": [
-     "Short-term memory is stronger than long-term memory",
+     "Short-term memory is usually much stronger than long-term memory",
      "Most people can remember only about seven facts",
      "Meaningful learning builds long-term memory better than repetition",
      "Sleep is the most important thing for every exam"
@@ -17179,7 +17179,7 @@
   "explain": [
    "Осмысление лучше простого повторения. A — сравнения силы нет; B — семь элементов — деталь; D — сон — тема следующего занятия",
    "*connect each word to a personal experience*. A — так делала первая группа; B — карточки не упоминаются; C — зубрёжка — иной пример",
-   "Зубрёжка → информация быстро исчезает. B — числа не упоминаются; C — наоборот: остаётся в кратковременной; D — срок в неделю — из эксперимента",
+   "Зубрёжка → информация быстро исчезает. B — о том, что зубрёжка помогает запоминать числа, не говорится; C — наоборот: факты остаются в кратковременной памяти; D — срок в неделю — из эксперимента",
    "*why sleep is so important for memory*. A — размер уже упомянут; B — эксперимент уже был; C — номера телефонов — пример"
   ],
   "qtypes": [
@@ -17336,7 +17336,7 @@
    "Исчезновение языков и его значение. A — единый язык — лишь вопрос; C — изучение детьми — лишь деталь; D — сложность не обсуждается",
    "*families gradually choose the language that offers more economic opportunity*. A — запрет не является причиной; B — школьное чтение не упоминается; D — переезд не упоминается",
    "Пример знания, которое теряется вместе с языком. B — простота не обсуждается; C — поведение рыб — лишь деталь; D — языковые семьи не сравниваются",
-   "*requires more than classes... daily life*. A — рост числа говорящих — успех; B — детсады упомянуты; D — большинство не утверждается"
+   "*requires more than classes... daily life*. A — рост числа молодых носителей говорит об успехе; B — язык преподают в детских садах; D — о том, что на нём говорит большинство новозеландцев, речи нет"
   ],
   "qtypes": [
    "Main Idea",
@@ -17499,7 +17499,7 @@
    2
   ],
   "explain": [
-   "*schedule a short interview in advance*. A — пропускать ярмарку нельзя; C — не упоминается; D — резюме загружают сами",
+   "*schedule a short interview in advance*. A — о подаче заявки вместо посещения ярмарки не говорят; C — визиты компаний в общежития не упоминаются; D — о бесплатной проверке резюме речи нет",
    "*Business clothing is recommended*. A — ярмарка днём; B — не только технологии; D — один день"
   ],
   "qtypes": [
@@ -17608,7 +17608,7 @@
   ],
   "explain": [
    "Единые правила вместо решений преподавателей. A — пропуски занятий не обсуждаются; C — сроки остаются; D — оплата не упоминается",
-   "Позже 48 часов — без зачёта, если нет продления. B — 10% — для сдачи в течение 48 часов; C — штрафа не будет — неверно; D — регистратор лишь публикует текст"
+   "Позже 48 часов — без зачёта, если продление не одобрено заранее (кроме подтверждённых медицинских случаев). B — 10% снимают за сдачу в течение 48 часов; C — без штрафа такую работу не оценят; D — регистратор не упоминается"
   ],
   "qtypes": [
    "Main Idea",
@@ -17661,7 +17661,7 @@
    2
   ],
   "explain": [
-   "*research involving human participants*. B — речь о студентах-магистрантах и аспирантах; C — бакалавры не упоминаются; D — данные из публикаций не упоминаются",
+   "*research involving human participants*. B — требование касается тех, кто сам проводит такие исследования, а не всех научных руководителей; C — бакалавры не упоминаются; D — работа только с опубликованными данными не упоминается",
    "*data without proper consent forms*. A — популярность не упоминается; B — срок три года; D — просьбы студентов не упоминаются"
   ],
   "qtypes": [
@@ -17731,7 +17731,7 @@
    2
   ],
   "explain": [
-   "*my teacher changed the textbook*. A — книга как новая; C — цена не обсуждается; D — день покупки не обсуждается",
+   "*my teacher changed the textbook*. A — книга как новая; C — цена не обсуждается; D — чек у него есть: *Yes, here it is*",
    "*It looks new, so that's fine*. A — не старая; B — цена не упоминается; D — она есть у мужчины"
   ],
   "qtypes": [
@@ -17949,8 +17949,8 @@
    0
   ],
   "explain": [
-   "*running out of time*. A — занятия не обсуждаются; C — работа у него есть; D — чтение не забывает",
-   "Фиксированное время и сложная задача первой. B — отказ от курса не предлагается; C — выходные не упоминаются; D — работа не обсуждается"
+   "*running out of time*. A — о нелюбви к занятиям он не говорит; C — работа у него уже есть; D — о том, что он забывает читать, речи нет",
+   "*set fixed times for each subject*; *begin with the hardest task*. B — отказаться от курса она не предлагает; C — о выходных речи нет; D — сокращать часы работы она не предлагает"
   ],
   "qtypes": [
    "Main Idea",
@@ -18023,7 +18023,7 @@
    3
   ],
   "explain": [
-   "*several claims lacked evidence*. A — аргумент интересен; B — длина не обсуждается; D — срок не обсуждается",
+   "*several claims lacked evidence*. A — аргумент интересен; B — длина не обсуждается; D — о сдаче с опозданием речи нет.",
    "*nothing is assumed*. A — она не права; B — профессоров не касается; C — улучшения нет"
   ],
   "qtypes": [
@@ -18252,7 +18252,7 @@
    "Подъёмная сила крыла. A — двигатели — лишь деталь; C — посадка не обсуждается; D — разбег — лишь деталь",
    "*air above the wing moves faster*. A — тяжесть не упоминается; B — не останавливается; C — вверх толкает воздух снизу",
    "Крылья продолжают создавать подъёмную силу. A — падение не мгновенное; C — скорость не растёт; D — крылья остаются",
-   "*make a simple model of a wing*. A — теста нет; B — пилот не упоминается; D — давление не измеряют"
+   "*make a simple model of a wing*. A — теста нет; B — рисовать пилота не просят; D — давление не измеряют"
   ],
   "qtypes": [
    "Main Idea",
@@ -18406,7 +18406,7 @@
   ],
   "explain": [
    "Промышленная революция. B — ручное ткачество — фон; C — реки — лишь деталь; D — фермы — лишь деталь",
-   "*power that did not depend on rivers or wind*. B — дети работали много; C — жильё ухудшилось; D — не все мастерские исчезли",
+   "*power that did not depend on rivers or wind*. B — дети работали много; C — с жильём стало хуже; D — о замене всех мастерских не говорится",
    "Пример тяжёлых условий. A — новизна фабрик — иная мысль; C — производство нити — не цель; D — сравнения стран нет",
    "*historians still debate*. A — условия были тяжёлыми; B — они изучают и жизнь людей; C — реформы были важны"
   ],
@@ -18485,7 +18485,7 @@
   "explain": [
    "Нейропластичность и роль усилий. A — это устаревшая точка зрения; B — восстановление возможно; C — лёгкость не утверждается",
    "Области зрения используются для звука и осязания. A — слух у них лучше; B — значение зрения не оспаривается; C — жонглирование — другой пример",
-   "*chronic pain... pathways reinforced too strongly*. A — при инсульте плюс; B — внимание не ослабляет; C — языки — пример пассивного воздействия",
+   "*Chronic pain… may result from nerve pathways that have been reinforced too strongly*. A — после инсульта пластичность как раз помогает; B — об ослаблении внимания не говорится; C — языки — пример пассивного воздействия.",
    "Пассивное воздействие даёт меньше. B — результат слабый; C — лучше активная практика; D — вред не упоминается"
   ],
   "qtypes": [
@@ -18520,7 +18520,7 @@
    {
     "stem": "What is the professor's main point?",
     "opts": [
-     "People always make rational choices",
+     "People nearly always make rational choices about money",
      "Small changes in presentation can strongly affect decisions",
      "Organ donation should be forbidden by law",
      "Expensive items usually sell the best"
@@ -18727,7 +18727,7 @@
    0
   ],
   "explain": [
-   "*making new lines on the ground*. A — здание не строят; C — уборка не упоминается; D — поле — другая парковка",
+   "*making new lines on the ground*. A — здание не строят; C — уборка не упоминается; D — спортивное поле упомянуто только как ориентир для Lot D",
    "*use Lot D... free shuttle bus*. B — Lot B закрыта; C — поездка из дома не предлагается; D — пешком идти не предлагают"
   ],
   "qtypes": [
@@ -19248,7 +19248,7 @@
   ],
   "explain": [
    "*I won't be able to finish the paper on time*. B — тема не обсуждается; C — оценка не обсуждается; D — пропуск занятия не упоминается",
-   "*until Monday, but nothing after that*. A — он не сердится; B — штраф за оценку не упоминается; D — он как раз переносит срок"
+   "*I can give you until Monday, but I won't accept anything after that.* A — он не сердится; B — о снижении оценки не говорится; D — он как раз переносит срок."
   ],
   "qtypes": [
    "Purpose",
@@ -19309,9 +19309,9 @@
    {
     "stem": "What does the professor imply about changing topics completely?",
     "opts": [
-     "It would waste work he has done",
+     "It would waste the work he has already done",
      "It would be impossible this year",
-     "It would improve his grade chances",
+     "It would improve his chances of a good grade",
      "It would please the department"
     ]
    }
@@ -19321,7 +19321,7 @@
    0
   ],
   "explain": [
-   "*more interested in public transportation*. A — данные как раз богаче в новой теме; B — профессор не требовала смены; D — обзор литературы уже готов",
+   "*I've become more interested in how public transportation shapes where people choose to live*. A — о данных речи нет; B — профессор не требовала смены; D — обзор литературы уже готов",
    "*you'd be starting over*. B — невозможным она не называет; C — оценки не обсуждаются; D — кафедра не упоминается"
   ],
   "qtypes": [
@@ -19397,7 +19397,7 @@
   "explain": [
    "Фотосинтез. A — осенняя окраска не обсуждается; C — корни — лишь деталь; D — кислород — лишь следствие",
    "*catches the light from the sun*. A — воду берут корни; C — углекислый газ проходит через отверстия; D — сахар не превращается в кислород",
-   "*Without light, it cannot make sugar*. B — зелёный цвет — другое объяснение; C — корни не обсуждаются; D — сравнения с животными нет",
+   "*Without light, it cannot make sugar*. B — зелёный цвет — другое объяснение; C — корни не обсуждаются; D — пример с тёмной комнатой не сравнивает растения с животными",
    "*one plant near a window and one in a closet*. A — сад не упоминается; B — кислород не измеряют; C — посадка семян не упоминается"
   ],
   "qtypes": [
@@ -19433,7 +19433,7 @@
     "stem": "What is the talk mainly about?",
     "opts": [
      "Why earthquakes happen and how people prepare",
-     "How scientists predict the exact time of one",
+     "How scientists predict the exact time of an earthquake",
      "Why Japan has so many strong buildings",
      "How plates move slowly across the ocean"
     ]
@@ -19450,10 +19450,10 @@
    {
     "stem": "Why does the professor mention Japan?",
     "opts": [
-     "To show where the strongest one happened",
+     "To show where the strongest earthquake happened",
      "To give an example of earthquake-proof buildings",
      "To explain why the plates get stuck",
-     "To explain why the plates get stuck often"
+     "To compare the plates of two countries"
     ]
    },
    {
@@ -19475,7 +19475,7 @@
   "explain": [
    "Причины землетрясений и подготовка. B — точное время предсказать нельзя; C — Япония — лишь пример; D — движение плит — лишь причина",
    "*the point on the surface above it*. A — это очаг (focus); C — размер измеряют магнитудой; D — волны — энергия",
-   "*buildings are made to bend a little*. A — сильнейшее землетрясение не упоминается; C — причина застревания плит не связана; D — волны не сравниваются",
+   "*buildings are made to bend a little*. A — о самом сильном землетрясении не говорят; C — застревание плит с Японией не связано; D — плиты двух стран не сравниваются",
    "*simple habit has saved many lives*. B — не только Япония; C — не только слабые; D — описана как простая"
   ],
   "qtypes": [
@@ -19709,8 +19709,8 @@
   "explain": [
    "Причины и навигация миграции. A — крачка — лишь пример; C — дальность не обсуждается; D — здания — лишь опасность",
    "*insects disappear and the ground freezes*. A — дни зимой короткие; B — птенцов выводят летом на севере; C — бури — опасность в пути",
-   "*sun... stars... magnetic field*. A — следование за животными не упоминается; B — берег не единственный ориентир; C — звуки земли не упоминаются",
-   "*helped reduce collisions*. A — зрение ночью не объясняется; B — насекомые не упоминаются; C — закон не упоминается"
+   "*sun... stars... magnetic field*. A — следование за животными не упоминается; B — о побережье не говорится; C — звуки земли не упоминаются.",
+   "*helped reduce collisions*. A — зрение ночью не объясняется; B — насекомые в городах не обсуждаются; C — закон не упоминается."
   ],
   "qtypes": [
    "Main Idea",
@@ -19787,8 +19787,8 @@
   "explain": [
    "Трагедия общин и возражение Остром. A — Остром оспаривает это; B — фермеры — лишь пример; D — госконтроль — не единственное решение",
    "*the pasture is overgrazed... everyone loses*. B — справедливой прибыли в примере нет; C — разведение коров не обсуждается; D — рост травы не главный пункт",
-   "*clear rules, local monitoring, and fair penalties*. A — она не подтвердила частную собственность; B — внешний контроль не нужен; D — сообщества не терпели неудачу",
-   "*Ostrom challenged this view*. A — они иногда работают; B — не все учёные отвергли; C — не только деревни"
+   "*clear rules, local monitoring, and fair penalties*. A — о том, что частные собственники справляются лучше, она не говорит; B — многие сообщества обходились без сильного внешнего контроля; D — о провале большинства речи нет, напротив, многие справлялись поколениями",
+   "*Ostrom challenged this view*. A — о том, что эти решения никогда не работают, не говорится; B — о том, что их отвергли все учёные, речи нет; C — они не ограничены деревнями"
   ],
   "qtypes": [
    "Main Idea",
@@ -20349,7 +20349,7 @@
   "task": "lco",
   "level": "A",
   "short": "CONV-077",
-  "status": "active",
+  "status": "pretest",
   "test": null,
   "audio": "audio/L/CONV-077.mp3",
   "voices": "Narrator, Man = TOEFL AU-M2, Woman = TOEFL UK-F3",
@@ -20872,7 +20872,7 @@
    "*Thousands of years ago... Later... Today*. A — золото и серебро не сравниваются; B — банки не обсуждаются; C — страны-производители монет не обсуждаются",
    "*both people must want what the other person has*. B — тяжесть товаров не упоминается; C — сапожники не отказывались от денег; D — число животных не упоминается",
    "*because carrying many heavy coins was difficult*. B — нехватка золота не упоминается; C — изображения были на монетах Лидии; D — цена бумаги не упоминается",
-   "*most money is not paper or metal at all. It is just numbers on a computer screen*. A — новый металл не упоминается; B — ракушки и соль были раньше; D — лёгкость обмена не сравнивается"
+   "*most money is not paper or metal at all. It is just numbers on a computer screen*. A — новый металл не упоминается; B — ракушки и соль были раньше; D — инструменты упомянуты лишь как форма древних китайских монет"
   ],
   "qtypes": [
    "Main Idea",
@@ -21025,9 +21025,9 @@
    3
   ],
   "explain": [
-   "*Today we will look at how they survive*. A — рост пустынь не обсуждается; B — путешествия людей не обсуждаются; C — скорость животных не обсуждается",
+   "*Today we will see how they survive*. A — рост пустынь не обсуждается; B — путешествия людей не обсуждаются; C — скорость животных не обсуждается",
    "*It gets the water it needs from the seeds it eats*. A — лужи не упоминаются; C — роса не упоминается; D — холодный воздух не упоминается",
-   "*the camel's hump does not store water. It stores fat, which gives the camel energy*. A — воду горб не хранит; B — защита от солнца не упоминается; C — скорость не упоминается",
+   "*The camel's hump does not store water. It stores fat, and the fat gives the camel energy*. A — воду горб не хранит; B — защита от солнца не упоминается; C — скорость не упоминается",
    "*huge ears, and these help the fox lose heat from its body*. A — слух и поиск еды не упоминаются; B — сон под землёй не связан с ушами; C — сравнение с мышами не упоминается"
   ],
   "qtypes": [
@@ -25085,7 +25085,7 @@
     ]
    },
    {
-    "stem": "What benefit do students get if they come early?",
+    "stem": "What do students get for an early resume review?",
     "opts": [
      "A longer appointment with a reviewer",
      "Priority entry to the fair",
@@ -25100,7 +25100,7 @@
   ],
   "explain": [
    "*a free resume review*. A — жильё не упоминается; B — собеседования не упоминаются; D — визитки не упоминаются",
-   "*a priority entry ticket to the fair*. A — длительность одинакова — twenty minutes; C — печать резюме нужно принести самим; D — парковка не упоминается"
+   "*a priority entry ticket to the fair*. A — все встречи длятся двадцать минут; C — распечатанное резюме студенты приносят сами; D — парковка не упоминается"
   ],
   "qtypes": [
    "Main Idea",
@@ -25262,7 +25262,7 @@
   ],
   "explain": [
    "*free for students who show a valid student ID*. A — сотрудники — по страховке; B — страховка — для сотрудников; D — запись не нужна",
-   "*takes about two weeks to become fully effective*. A — клиника работает два дня, но это не причина; B — про очереди позже не сказано; C — страховка не упоминается"
+   "*takes about two weeks to become fully effective*. A — клиника работает два дня, но это не причина; B — про очереди позже не сказано; C — об изменении страховых планов не говорится"
   ],
   "qtypes": [
    "Factual",
@@ -25496,7 +25496,7 @@
   ],
   "explain": [
    "*I have a class in thirty minutes*, а ремонт займёт около часа.",
-   "*I'll come back at four*. A — час — время ремонта, не возвращения; C — после занятий он не говорит; D — возвращается сегодня"
+   "*I'll come back at four*. A — час — время ремонта, не возвращения; C — о возвращении сразу после занятий он не говорит; D — возвращается сегодня"
   ],
   "qtypes": [
    "Factual",
@@ -25652,7 +25652,7 @@
   ],
   "explain": [
    "*write a recommendation letter*. B — данные она не проверяет; C — стипендию он уже выбрал; D — ноутбук не упоминается",
-   "*Send me the details* и *Send me your resume*. A — предложение она не просит; B — старое письмо не упоминается; C — график выплат не упоминается"
+   "*Send me the details* и *Send me your resume*. A — проект исследования она не просит; B — старое письмо не упоминается; C — график выплат не упоминается."
   ],
   "qtypes": [
    "Purpose",
@@ -25803,9 +25803,9 @@
    0
   ],
   "explain": [
-   "*a lichen is not one organism but two*, и *a simple, cheap way to monitor the environment*. A — медицина не упоминается; C — про быстрый рост водорослей не сказано, лишения растут медленно; D — удаление загрязнения не обсуждается",
+   "*a lichen is not one organism but two*, и *a simple, cheap way to monitor the environment*. A — медицина не упоминается; C — про быстрый рост водорослей не сказано, лишайники растут медленно; D — удаление загрязнения не обсуждается",
    "*The alga, in return, makes food from sunlight*. A — защиту даёт гриб; C — воду держит гриб; D — структуру даёт гриб",
-   "*Lichens also absorb substances directly from the air*. A — медленный рост — другой факт; B — вода не упоминается; C — у лишайника гриб есть",
+   "*Lichens also absorb substances directly from the air*. A — медленный рост — другой факт; B — о потребности в очень чистой воде не говорится; C — у лишайника гриб есть",
    "*researchers often take it as a warning that the air quality is getting worse*. B — медленный рост упомянут отдельно; C — посадка деревьев не обсуждается; D — сравнения с водорослями нет"
   ],
   "qtypes": [
@@ -25882,8 +25882,8 @@
   ],
   "explain": [
    "*give a precise date to a piece of wood using only its rings*. A — долгожительство деревьев не обсуждается; C — церкви — лишь пример; D — защита зданий не обсуждается",
-   "*in a dry year it is narrow*. A — возраст не по ширине; B — мокрый год даёт широкое кольцо; C — время рубки не по ширине",
-   "*matching the inner rings of a young tree with the outer rings of an older one*. A — одно дерево живёт лишь несколько сотен лет; B — толщина балок не используется; C — камень датировать этим методом нельзя",
+   "*in a dry year it is narrow*. A — возраст по ширине кольца не определяют; B — влажный год даёт широкое кольцо; C — время рубки по ширине не определяют",
+   "*matching the inner rings of a young tree with the outer rings of an older one*. A — одного дерева для такой шкалы мало; B — толщина балок не используется; C — камень датировать этим методом нельзя",
    "*it can only date wood, not stone or metal*. B — древние деревья не нужны; C — нужны чёткие сезоны; D — здания как раз датируют"
   ],
   "qtypes": [
@@ -26038,9 +26038,9 @@
   ],
   "explain": [
    "Лекция о приспособлениях, пользе и исчезновении мангров. A — они растут там, где пресная вода встречается с морем; B — фермы разрушают почву; C — лектор приводит доводы за леса, а не стены",
-   "*some release extra salt through their leaves*. A — корни фильтруют, а не накапливают; B — ил не поглощает соль; D — отлив не упомянут в этой связи",
+   "*some release extra salt through their leaves*. A — корни фильтруют соль, а не накапливают; B — поглощение соли из ила не называют способом борьбы с ней; D — отлив в связи с солью не упомянут",
    "*many commercial fisheries depend on healthy mangroves, even though the fish are caught far away*. A — крабы как раз упомянуты; B — стены не упоминаются; D — вывод противоположный",
-   "*cleared for shrimp farms*. A — защита рыбы — другой пункт; B — бизнес оказался неудачным; D — сравнения с стенами о фермах нет"
+   "*cleared for shrimp farms*. A — защита рыбы — другой пункт; B — бизнес оказался неудачным; D — фермы со стенами не сравниваются"
   ],
   "qtypes": [
    "Main Idea",
@@ -26196,7 +26196,7 @@
    "*it is impossible to flatten a sphere without distorting something*. A — Меркатор искажает размеры; B — про современных моряков не сказано; D — Африка намного больше",
    "*a straight line on the map keeps a constant compass direction*. B — размеры искажены; C — разрезание — другие проекции; D — печать не упоминается",
    "*areas near the poles look much larger than they really are*. A — близость к Африке не причина; B — это не ошибка измерения, а свойство проекции; D — форма не меняется ради моря",
-   "*mapmakers choose the one that fits their purpose*. A — избегать проекций невозможно; C — точные карты нужны и учителям; D — идеальной проекции нет"
+   "*mapmakers choose the projection that fits their purpose*. A — избегать проекций невозможно; C — точные карты нужны и учителям; D — идеальной проекции нет"
   ],
   "qtypes": [
    "Main Idea",
@@ -26521,7 +26521,7 @@
    1
   ],
   "explain": [
-   "*submit the group's names together before Wednesday at noon*. B — номера приходят по почте; C — присутствовать на лотерее не нужно; D — форма не упоминается",
+   "*submit the group's names together before Wednesday at noon*. B — номера приходят по электронной почте; C — присутствовать на лотерее не нужно; D — форма не упоминается",
    "*placed in a random room after the lottery ends*. A — права на жильё они не теряют; C — выбирают не первыми; D — вне кампуса жить не обязаны"
   ],
   "qtypes": [
@@ -26982,7 +26982,7 @@
   ],
   "explain": [
    "*questions about leases*. B — общежитие он не просит; C — жалоб нет; D — оплату он не вносит",
-   "*make an appointment before you sign*. A — друзья не упоминаются; C — предоплата не упоминается; D — он ищет жильё вне кампуса"
+   "*make an appointment before you sign*. A — друзья не упоминаются; C — предоплата не упоминается; D — жильё вне кампуса он уже нашёл"
   ],
   "qtypes": [
    "Purpose",
@@ -27188,7 +27188,7 @@
    {
     "stem": "Why do shorter trails become stronger?",
     "opts": [
-     "Ants move faster there, so more scent builds up",
+     "Trips take less time, so more scent builds up",
      "Ants always prefer to walk in straight lines",
      "The scent lasts much longer on short paths",
      "Fewer ants try to use the long paths"
@@ -27212,8 +27212,8 @@
   ],
   "explain": [
    "Лекция о коллективном поведении муравьёв. A — размер мозга — деталь; C — гнёзда — лишь пример; D — разные усилия не обсуждаются",
-   "*leaves a trail of pheromones*. A — карты нет; B — переносить они не умеют; C — звук не упоминается",
-   "*The shorter the path, the faster ants travel along it, so shorter trails collect more pheromones*. B — прямые линии не упоминаются; C — стойкость запаха не упоминается; D — число муравьёв не объясняет",
+   "*leaves a trail of pheromones*. A — карты нет; B — о переноске других муравьёв речи нет; C — звук не упоминается",
+   "*The shorter the path, the faster ants travel along it, so shorter trails collect more pheromones*. B — прямые линии не упоминаются; C — о том, что на коротких путях запах держится дольше, не говорится; D — причина не в том, что на длинные пути идёт меньше муравьёв",
    "*Engineers have even borrowed the idea*. A — муравьи не используют компьютеры; C — измерение не упоминается; D — сравнения квалификации нет"
   ],
   "qtypes": [
@@ -27719,7 +27719,7 @@
    0
   ],
   "explain": [
-   "*you will receive a code on your phone, which you must type*. B — помощь нужна только при настройке; C — смена пароля не упоминается; D — карта в библиотеке не нужна",
+   "*you will receive a code on your phone, which you must type*. B — о визитах в службу поддержки речи нет; C — смена пароля не упоминается; D — карта в библиотеке не нужна",
    "*intended to protect personal information from unauthorized access*. B — вход, наоборот, станет дольше; C — систему почты не заменяют; D — учёт занятий не упоминается"
   ],
   "qtypes": [
@@ -27999,7 +27999,7 @@
    1
   ],
   "explain": [
-   "*reserved for music majors during the day*. A — ремонт не упоминается; B — цена не упоминается; C — комнаты работают, просто по времени",
+   "*reserved for music majors during the day*. A — ремонт не упоминается; B — цена не упоминается; C — комнаты не закрыты на семестр: после шести ими могут пользоваться и другие студенты",
    "*Monday is free, but Wednesday is full... Thursday is fine*. A — среда занята; C — смена специальности не обсуждается; D — днём ему нельзя"
   ],
   "qtypes": [
@@ -28066,7 +28066,7 @@
     "stem": "What does the man say about the woman's scholarship?",
     "opts": [
      "It will be canceled for the whole time of her leave",
-     "It is paused if she tells financial aid early",
+     "It will be paused while she is away",
      "It will keep being paid to her every month",
      "It will be increased when she returns to classes"
     ]
@@ -28229,7 +28229,7 @@
    3
   ],
   "explain": [
-   "*a clearer explanation of your method*. B — результаты как раз сильные; C — тема не критикуется; D — постер ещё не сделан",
+   "*a clearer explanation of your method*. B — результаты как раз сильные; C — тема не критикуется; D — о длине постера речи нет",
    "*I'll send you a draft by Tuesday*. A — срок не гибкий, продления не просят; B — репетицию лишь советуют, это не обещание; C — тему менять не собираются"
   ],
   "qtypes": [
@@ -28303,7 +28303,7 @@
    2
   ],
   "explain": [
-   "*Today we're going to talk about fossils*. B — вымирание динозавров не обсуждается; C — датировка слоёв не обсуждается; D — изучать «самых удобных» животных не предлагают",
+   "*Today we're going to talk about fossils*. B — вымирание динозавров не обсуждается; C — датировка слоёв не обсуждается; D — о том, каких животных проще изучать, речи нет",
    "*protects the body from scavengers and from oxygen, which would speed up decay*. A — минералы как раз нужны позже; C — твёрдость грязи не обсуждается; D — поиск учёными не упоминается",
    "*They are valuable because they show how animals behaved*. A — превращение кости в камень объясняется иначе; C — вывод о стаях лишь пример возможностей; D — возраст следов не обсуждается",
    "*Soft-bodied animals, such as jellyfish, rarely become fossils*. A — порядок появления видов не обсуждается; B — лабораторные исследования не упоминаются; D — следы и норы у них не упомянуты"
@@ -28460,7 +28460,7 @@
   ],
   "explain": [
    "*The key to solving this puzzle was a stone slab*. A — памятники царей не обсуждаются; C — солдаты упомянуты лишь как первооткрыватели; D — родство языков не обсуждается",
-   "*Because scholars could read Greek, they had a starting point*. A — возраст письменности не обсуждается; C — имена царей объяснил Юнг иначе; D — авторство жрецов не упоминается",
+   "*Because scholars could read Greek, they had a starting point*. A — возраст письменности не обсуждается; C — об объяснении имён греческим текстом не говорится (царские имена в овальных рамках заметил Юнг); D — авторство жрецов не упоминается",
    "*some symbols represented sounds, while others represented whole ideas*. A — это прежнее заблуждение учёных; B — сходства с греческим нет; D — только звуки — тоже неверно",
    "*groups of symbols, enclosed in oval frames, were royal names*. B — камень нашли французские солдаты; C — греческий текст читали и раньше; D — с коптским связан Шампольон"
   ],
@@ -29309,7 +29309,7 @@
    3
   ],
   "explain": [
-   "*I'll be back in an hour.* *Out of milk* — закончилось молоко.",
+   "*I'll be back in an hour.* Мужчина вернётся через час.",
    "*I think we still have enough*. A — яйца закончились, их купят; B — хлеб нужен; C — яблоки попросила купить соседка"
   ],
   "qtypes": [
@@ -29383,7 +29383,7 @@
    3
   ],
   "explain": [
-   "*I'd like to open a bank account*. A — кредит не упоминается; B — чек от родителей не упоминается; C — оплата комнаты не обсуждается",
+   "*I want to open a bank account*. A — кредит не упоминается; B — чек от родителей не упоминается; C — оплата комнаты не обсуждается.",
    "*You can bring it tomorrow*. A — паспорт у неё уже с собой; B — двадцать долларов нужны сегодня; C — письмо из школы не упоминается"
   ],
   "qtypes": [
@@ -29614,9 +29614,9 @@
   ],
   "explain": [
    "*the history of the bicycle*. A — сравнения с машинами нет; B — советов по безопасной езде нет; D — изобретатель педали — лишь деталь",
-   "*It had two wheels, but it had no pedals*. A — колёса у неё были; B — рама была деревянная; C — всадники сидели на раме",
+   "*It had two wheels, but it had no pedals*. A — колёса у неё были; B — рама была деревянная; C — ездоки сидели на раме",
    "*riders sat high above the ground, and many people fell*. B — заднее колесо было маленьким; C — педали у неё были; D — она была быстрой",
-   "*The safety bicycle was easy to ride, and for the first time many women could ride*. B — первого изобретателя профессор не называет через женщин; C — других транспортных средств он не сравнивает; D — проблемы ранних моделей описаны раньше"
+   "*The safety bicycle was easy to ride, and for the first time many women could ride*. B — упоминание о женщинах не связано с тем, кто сделал первый велосипед; C — с другими видами транспорта он не сравнивает; D — проблемы ранних моделей описаны раньше"
   ],
   "qtypes": [
    "Main Idea",
@@ -29694,7 +29694,7 @@
    "*Today we will talk about snowflakes ... how does it form?* A — причины зимнего холода не обсуждаются; B — образование облаков — лишь фон; C — прогноз бурь не рассматривается",
    "*freeze around very small pieces of dust*. A — кусочки льда образуются позже; B — капли дождя не названы; C — соль не упоминается",
    "*each crystal travels along a different path through the clouds*. B — у всех кристаллов шесть сторон; C — скорость падения не причина; D — сезоны не упоминаются",
-   "*If the air near the ground is warm, the snow melts and falls as rain*. A — в тёплом воздухе хлопья не растут; C — твёрдых шариков не будет; D — пыль образуется в облаке, а не после таяния"
+   "*If the air near the ground is warm, the snow melts and falls as rain*. A — в тёплом воздухе хлопья не растут, а тают; C — о твёрдых шариках речи нет; D — в пыль снег не превращается: пылинки — лишь центр, вокруг которого замерзает капля"
   ],
   "qtypes": [
    "Main Idea",
@@ -29770,8 +29770,8 @@
   ],
   "explain": [
    "*how a refrigerator keeps food cold*. B — бактерии упомянуты лишь как причина охлаждения; C — старые способы — лишь пример в конце; D — материалы не обсуждаются",
-   "*it absorbs heat from the food and the air*. A — профессор говорит, что холодный воздух не создаётся; B — о чистке труб ничего нет; D — температуру измеряет термостат",
-   "*the gas gives off its heat to the room*. A — термостат только измеряет температуру; B — температура комнаты не причина; C — льда в трубах нет",
+   "*it absorbs heat from the food and the air*. A — профессор говорит, что холодный воздух не создаётся; B — о чистке труб ничего нет; D — температуру измеряет термостат, причём внутри холодильника, а не в комнате",
+   "*the gas gives off its heat to the room*. A — термостат измеряет температуру и выключает компрессор, но трубы не греет; B — температура комнаты не причина; C — льда в трубах нет",
    "*Before refrigerators, people kept food cold with blocks of ice*. A — компрессор объясняется раньше; C — опасность льда не обсуждается; D — о цене электричества речи нет"
   ],
   "qtypes": [
@@ -29847,7 +29847,7 @@
    3
   ],
   "explain": [
-   "*A rainbow appears when sunlight meets drops of water in the air*. A — цвет неба не обсуждается; B — как создаётся белый свет, не объясняется; C — грозы лета не рассматриваются",
+   "*A rainbow appears when sunlight meets drops of water in the air*. A — цвет неба не обсуждается; B — как создаётся белый свет, не объясняется; C — летние грозы не рассматриваются.",
    "*stand with the sun behind you and look at the rain in front of you*. A — лицом к солнцу радугу не увидеть; C — облако не упоминается; D — озеро не упоминается",
    "*In the second rainbow, the colors are in the opposite order*. B — вторая радуга бледнее, а не ярче; C — время суток не названо; D — число цветов не меняется",
    "*Two people never see light from exactly the same drops of water*. A — каждый видит чуть иную радугу; B — место стояния у них разное; C — вторую радугу видят не всегда"
@@ -29926,9 +29926,9 @@
   ],
   "explain": [
    "*the history of coffee*. A — бодрость упомянута лишь в легенде; C — современное выращивание — лишь конец; D — первого владельца кофейни профессор не называет",
-   "*The monks made a drink from the berries*. B — коз кормил пастух; C — лекарство не упоминается; D — продажа путникам не упоминается",
+   "*The monks made a drink from the berries*. B — ягоды ели сами козы пастуха, монахи их не кормили; C — лекарство не упоминается; D — продажа путникам не упоминается",
    "*people listened to music, played games, and talked about news and ideas*. B — школой кофейни лишь назвали; C — растения там не продавали; D — молитвы были в монастыре",
-   "*Scientists are not sure that this story is true*. A — действие происходило в Эфиопии; B — историю знают как старую легенду; D — профессор приводит и другие факты"
+   "*Scientists are not sure that this story is true*. A — действие происходило в Эфиопии; B — историю знают как старую легенду; D — профессор приводит и другие факты. Уточнение: в Эфиопии кофе рос в диком виде, а выращивать его начали, насколько известно, в Йемене."
   ],
   "qtypes": [
    "Main Idea",
@@ -29984,7 +29984,7 @@
   ],
   "explain": [
    "*download the campus app and scan the code on the bike*. B — карту в библиотеке не нужно показывать; C — залог в спортзале не упоминается; D — звонить по номеру не нужно",
-   "*The first thirty minutes of each ride are free, and after that, the cost is one dollar per hour*. B — бесплатны только первые 30 минут; C — шлем можно взять напрокат; D — автоблокировка не упоминается"
+   "*The first thirty minutes of each ride are free, and after that, the cost is one dollar per hour*. B — бесплатны только первые 30 минут; C — шлем можно одолжить в спортзале, покупать не нужно; D — автоблокировка не упоминается"
   ],
   "qtypes": [
    "Factual",
@@ -30070,7 +30070,7 @@
    {
     "stem": "Who is the workshop mainly for?",
     "opts": [
-     "International students with campus jobs",
+     "International students filing tax forms",
      "Students who plan to study abroad next year",
      "Accounting majors who are looking for jobs",
      "Students who live in the dormitories"
@@ -30091,7 +30091,7 @@
    0
   ],
   "explain": [
-   "*workshop on filing tax forms ... International Student Office ... income statements from on-campus jobs*. B — учёба за границей не обсуждается; C — это не карьерная встреча для бухгалтеров; D — проживание в общежитии не при чём",
+   "*International Student Office is hosting a free workshop on filing tax forms*. B — учёба за границей не обсуждается; C — это не карьерная встреча для бухгалтеров; D — проживание в общежитии ни при чём",
    "*Please bring your passport, your visa documents, and any income statements*. B — ноутбук и программа не нужны; C — чеки за учебники не упоминаются; D — письмо от арендодателя не нужно"
   ],
   "qtypes": [
@@ -30396,7 +30396,7 @@
      "So she can change the time of the woman's class",
      "So she can ask how much the repair costs",
      "So she can get a new key to the apartment",
-     "So he can tell her when the repair person arrives"
+     "So she can learn when the repair person arrives"
     ]
    }
   ],
@@ -30484,7 +30484,7 @@
   ],
   "explain": [
    "*Finals start next week, and I still haven't made a study plan*. A — курсы следующего семестра не обсуждаются; B — покупка книг не упоминается; C — плохих оценок за тест нет",
-   "*Last time, we talked more than we worked.. A — слишком долго они не занимались; B — книги не упоминаются; D — о раннем окончании речи нет"
+   "*Last time, we talked more than we worked.* A — о том, что они занимались слишком долго, не говорится; B — книги не упоминаются; D — о раннем окончании речи нет"
   ],
   "qtypes": [
    "Main Idea",
@@ -30721,7 +30721,7 @@
    2
   ],
   "explain": [
-   "*It is unpaid, but it would look great on my graduate school applications.*",
+   "*The research position is unpaid, but it would look great on my graduate school applications.*",
    "*ask Dr. Patel whether the position can start in the fall, when you can work part-time*. A — закрытие магазина не упоминается; B — оплата лаборатории не меняется; D — сроки подачи в аспирантуру не названы"
   ],
   "qtypes": [
@@ -30876,7 +30876,7 @@
    "*Auroras begin at the sun*. A — магнитное поле Солнца не объясняется; B — прогноз погоды на полюсах — не тема; C — состав атмосферы — лишь деталь",
    "*the particles collide with gas atoms, and the atoms release energy as light*. A — частицы в газ не превращаются; B — магнитное поле не исчезает; D — атомы не падают на землю",
    "*some particles follow the magnetic field lines toward the poles*. A — активность Солнца от места не зависит; C — кислород есть везде; D — яркость неба не упоминается",
-   "*auroras also occur on other planets, such as Jupiter, which has a strong magnetic field of its own*. A — частицы Солнца до Юпитера доходят, иначе сияний не было бы; C — сравнения силы сияний нет; D — состав атмосферы Юпитера не назван"
+   "*auroras also occur on other planets, such as Jupiter, which has a strong magnetic field of its own*. A — о том, что частицы до Юпитера не доходят, не говорится; C — сравнения силы сияний нет; D — состав атмосферы Юпитера не назван"
   ],
   "qtypes": [
    "Main Idea",
@@ -31032,7 +31032,7 @@
    "*Most tsunamis are caused by large earthquakes under the ocean floor ... a wall of water that can be many meters high*. A — системы оповещения — лишь часть лекции; B — частота ударов по странам не обсуждается; C — как судам обходить цунами — не тема",
    "*In deep water, a tsunami may be only a meter high*. A — в глубокой воде волна как раз очень быстрая; B — корабль медленнее волны; C — дно волну не поглощает",
    "*the sea often pulls back from the shore just before the wave arrives*. A — острые камни не упоминаются; C — мягкость дна не упоминается; D — повторные землетрясения не упоминаются",
-   "*you should move to high ground immediately, without waiting for an official warning*. B — ложные тревоги не упоминаются; C — только большинство цунами вызвано землетрясениями; D — системы как раз обнаруживают подводные землетрясения"
+   "*you should move to high ground immediately, without waiting for an official warning*. B — ложные тревоги не упоминаются; C — о том, что любое землетрясение вызывает цунами, не говорится; D — системы как раз обнаруживают подводные землетрясения"
   ],
   "qtypes": [
    "Main Idea",
@@ -31153,7 +31153,7 @@
    {
     "stem": "According to the professor, why do companies use robots?",
     "opts": [
-     "They cost less to buy than human workers",
+     "They cost less than hiring human workers",
      "They can learn new skills without training",
      "They work precisely in dangerous places",
      "They need fewer repairs than other machines"
@@ -31186,7 +31186,7 @@
   ],
   "explain": [
    "*the use of robots in manufacturing ... what happens to workers?* B — история завода — лишь деталь; C — программирование окраски не объясняется; D — наём пожилых работников не обсуждается",
-   "*they improve quality because they repeat the same action precisely, they work safely in dangerous conditions*. A — о цене покупки роботов не говорится; B — обучение роботов без подготовки не упоминается; D — ремонт роботов называется отдельной работой",
+   "*they improve quality because they repeat the same action precisely, they work safely in dangerous conditions*. A — о цене покупки роботов не говорится; B — о том, что роботы сами осваивают новые навыки, речи нет; D — о том, что роботы реже ломаются, речи нет",
    "*When farming was mechanized, many farm workers lost their jobs, but new industries grew*. A — работа роботов в сельском хозяйстве не обсуждается; B — цены на еду не упоминаются; D — зарплаты не сравниваются",
    "*governments and companies should invest in retraining programs, so that workers can move into the new roles*. A — стоимость программ не обсуждается; C — новые профессии требуют других навыков; D — роботов заменять никто не предлагает"
   ],
@@ -31665,8 +31665,8 @@
    0
   ],
   "explain": [
-   "*I'm torn between Introduction to Film and Environmental Ethics*. A — подходящее по времени занятие он не ищет; B — регистрация закрывается только завтра; C — про кино он как раз склоняется",
-   "*Eight? I'm not a morning person. I think I'll take the film class*. B — чтения в киноклассе много; C — женщина ничего не советует, а лишь описывает; D — в киноклассе есть итоговая работа"
+   "*I'm torn between Introduction to Film and Environmental Ethics*. A — подходящее по времени занятие он не ищет; B — регистрация закрывается только завтра; C — вопрос не только о кино: он выбирает между двумя курсами",
+   "*Eight? I'm not a morning person. I think I'll take the film class*. B — на курсе по кино много чтения; C — женщина ничего не советует, а лишь описывает; D — на курсе по кино есть итоговая работа"
   ],
   "qtypes": [
    "Main Idea",
@@ -31813,7 +31813,7 @@
    3
   ],
   "explain": [
-   "*Would you be willing to supervise it?* A — новый курс он вести не должен; B — об инструментах речи нет; C — о работе на лето речи нет",
+   "*Would you supervise it?* A — вести курс его не просят; B — об инструментах речи нет; C — о работе на лето речи нет",
    "*Collecting data takes time, and the growing season is short*. A — запрета на исследования в садах нет; B — дело не в лёгкости темы; C — о поиске видов почвы речи нет"
   ],
   "qtypes": [
@@ -31891,8 +31891,8 @@
    2
   ],
   "explain": [
-   "*If participants knew the purpose beforehand, they might change their behavior*. A — результаты они готовят не в это время; C — участники сами не просят объяснений; D — объяснение как раз делает занятие длиннее",
-   "*I'll sign up for the sleep one, then. Short and simple*. A — ему ещё нужны все четыре часа; B — о собственных занятиях про сон речи нет; D — про игру ему только рассказала девушка"
+   "*If participants knew the purpose beforehand, they might change their behavior*. A — о подготовке результатов не говорится; C — участники сами не просят объяснений; D — объяснение как раз делает занятие длиннее.",
+   "*I'll sign up for the sleep one. Short and simple*. A — ему ещё нужны все четыре часа; B — о собственных занятиях про сон речи нет; D — про игру ему только рассказала девушка."
   ],
   "qtypes": [
    "Factual",
@@ -32217,7 +32217,7 @@
   "task": "lat",
   "level": "C",
   "short": "TALK-109",
-  "status": "active",
+  "status": "pretest",
   "test": null,
   "audio": "audio/L/TALK-109.mp3",
   "voices": "Narrator, Man = TOEFL AU-M2",
@@ -32277,7 +32277,7 @@
    2
   ],
   "explain": [
-   "*the relationship between trees and fungi*. B — фотосинтез упомянут лишь как деталь; C — тень упоминается только для саженцев; D — защита лесов от болезней не обсуждается",
+   "*the relationship between trees and fungi*. B — фотосинтез упомянут лишь как деталь; C — тень упоминается только для саженцев; D — защита лесов от болезней не обсуждается. Уточнение: в науке *mycorrhiza* (микориза) — это не название гриба, а сам союз гриба с корнями растения.",
    "*These threads absorb water and minerals, such as phosphorus, and pass them to the tree*. A — сахар дерево само отдаёт грибу; C — о защите от насекомых речи нет; D — тень грибы не дают",
    "*it is not clear whether seedlings in a real forest actually survive because of the network*. B — вреда саженцам никто не доказывает; C — лаборатории не называют ненадёжными вообще; D — само партнёрство критики не оспаривают",
    "*This idea became very popular, but it is controversial*. A — о времени открытия речи нет; B — доказательств для каждого леса нет; D — сеть как раз образована нитями грибов"
@@ -32433,9 +32433,9 @@
    2
   ],
   "explain": [
-   "*when people act only in their own interest, the outcome can be worse for everyone*. A — отношение преступников к полиции не обсуждается; B — молчание выгодно только при общем выборе; D — длина приговоров не связана с признанием",
+   "*when people act only in their own interest, the outcome can be worse for everyone*. A — отношение преступников к полиции не обсуждается; B — молчание выгодно только при общем выборе; D — о том, что более короткие сроки ведут к признаниям, не говорится",
    "*If both confess, each receives a medium sentence*. A — короткий приговор при общем молчании; B — на свободу выходит тот, кто признался, а партнёр молчит; C — долгий срок получает молчащий при признании партнёра",
-   "*The same pattern appears outside of crime*. A — приговоры полиция не назначает; B — о вреде любой конкуренции речи нет; C — это тот же самый пример, а не другая игра",
+   "*The same pattern appears outside of crime*. A — пример с компаниями не о приговорах; B — о вреде любой конкуренции речи нет; C — это не другая игра, а та же дилемма в бизнесе",
    "*players can reward or punish each other's earlier choices*. A — доверие к полиции не обсуждается; B — приговоры от повторов не сокращаются; D — разговоры перед раундом не упоминаются"
   ],
   "qtypes": [
@@ -32492,7 +32492,7 @@
   ],
   "explain": [
    "*The campus cafe has new vending machines*. A — уборка кафе не обсуждается; B — часы кафе не меняются; C — о картах говорится лишь вскользь",
-   "*please send an email to the cafe office*. A — здание науки — лишь место автоматов; C — платить другой картой не предлагают; D — ждать до завтра не предлагают"
+   "*please send an email to the cafe office*. A — научный корпус — лишь место, где стоят автоматы; C — платить другой картой не предлагают; D — ждать до завтра не предлагают"
   ],
   "qtypes": [
    "Main Idea",
@@ -32580,7 +32580,7 @@
     "opts": [
      "Pay a fee at the front door",
      "Come to the student center early",
-     "Tell a professor before Wednesday",
+     "Sign up with Professor Davis",
      "Bring music for the performance"
     ]
    },
@@ -32707,7 +32707,7 @@
    0
   ],
   "explain": [
-   "*The campus garden is looking for volunteers*. A — овощи не продают, а отдают на кухню; B — урока готовки нет; D — новое здание — лишь ориентир",
+   "*The campus garden is looking for volunteers*. A — овощи не продают, а отдают на кухню; B — урока готовки нет; D — здание упомянуто лишь как ориентир, о новом здании речи нет",
    "*We will have gloves, water, and a light lunch*. B — шляпу и одежду приносят сами; C — овощи идут на кухню; D — про музыкальное шоу речи нет"
   ],
   "qtypes": [
@@ -32909,7 +32909,7 @@
    0
   ],
   "explain": [
-   "*I can make a big salad. Should I bring a blanket, too?* — *Yes, please.* A — сэндвичи и сок несёт мужчина; C — шляпу ей лишь напомнили, камеры нет; D — про фрукты речи нет",
+   "*I can make a big salad. Should I bring a blanket, too?* — *Yes, please.* A — сэндвичи и сок несёт мужчина; C — о шляпе ей лишь напомнили, камеры нет; D — про фрукты речи нет",
    "*See you at the main gate at eleven thirty.* В полдень — сильное солнце."
   ],
   "qtypes": [
@@ -33053,7 +33053,7 @@
    2
   ],
   "explain": [
-   "*is this the table for the poetry club?* B — продавать стихи он не собирается; C — комнату 12 ему называет женщина; D — руководитель клуба — женщина",
+   "*is this the table for the poetry club?* B — продавать стихи он не собирается; C — он ищет стол клуба, а не комнату; D — он только хочет вступить, клуб представляет женщина",
    "*Bring one short poem, or just listen.* A — стихотворение короткое и по желанию; B — встречи по вторникам; D — застенчивые были лишь в начале, приходить могут все"
   ],
   "qtypes": [
@@ -33918,7 +33918,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "I left it at home.",
+     "I usually work from home.",
      "Almost. I have one question left.",
      "The work is hard.",
      "I finished my dinner about an hour ago."
@@ -34299,7 +34299,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "Sure. Where do you want it?",
-     "I hurt my hand yesterday.",
+     "She shook my hand politely.",
      "I gave it to the teacher.",
      "She has very small hands."
     ]
@@ -34982,7 +34982,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "The book costs forty dollars.",
+     "This book came out last year.",
      "We split up last year.",
      "That works for me. Half each?",
      "I left the textbook in class."
@@ -35639,7 +35639,7 @@
   "explain": [
    "*Today we will talk about eyeglasses.* A — устройство глаза не объясняют; B — мастера не называют по имени; D — печатный станок упомянут лишь как причина спроса",
    "*only monks and scholars wore glasses, because they read and copied books every day*. A — мастера делали линзы, но не обязательно носили очки; B — фермеры не упоминаются; C — XVIII век — это появление дужек",
-   "*Then the printing press arrived, and many more people learned to read. Suddenly, there was a huge demand for glasses*. B — цены и ручную работу он не связывает с печатью; C — монахи не бросали переписывание по тексту; D — Италия не прекращала производство",
+   "*Then the printing press arrived, and many more people learned to read. Suddenly, there was a huge demand for glasses*. B — цены и ручную работу он не связывает с печатью; C — о том, что монахи перестали переписывать книги, не говорится; D — о прекращении производства линз в Италии не говорится",
    "*two round lenses held together by a small frame, and they sat on the nose*. A — дужки изобрели позже; C — пластик не упоминается; D — очки были дорогими"
   ],
   "qtypes": [
@@ -35716,9 +35716,9 @@
   ],
   "explain": [
    "*Their bodies are built for the cold.* B — невозможность летать — лишь факт; C — сравнения с рыбами нет; D — место добычи пищи не обсуждается",
-   "*they use their wings like flippers to swim*. A — жир нужен для тепла; B — масло на перьях держит воду, не на лапах; C — про групповое плавание не говорится",
+   "*they use their wings like flippers to swim*. A — жир нужен для тепла; B — перья в масле не пропускают воду к коже, а о лапах тут речи нет; C — про групповое плавание не говорится",
    "*the male keeps it warm on his feet for about two months. During this time, he eats nothing.* A — за едой уходит самка; B — гнездо изо льда не упоминается; C — самка уходит, а не он",
-   "*they take turns moving to the warm center. This teamwork helps the whole group survive the freezing winds.* A — защита от птиц не упоминается; B — плавать птенцов не учат; C — самки возвращаются независимо"
+   "*they take turns moving to the warm center… This teamwork helps the whole group survive the freezing winds.* A — защита от птиц не упоминается; B — плавать птенцов не учат; C — самки возвращаются позже с едой, но в группу самцы собираются не ради этого, а ради тепла"
   ],
   "qtypes": [
    "Main Idea",
@@ -36008,7 +36008,7 @@
   ],
   "explain": [
    "*starting a language exchange program*. A — новый курс для начинающих не объявляется; B — преподавать бесплатно не просят; C — об обучении за границей не говорится",
-   "*fill out the short form on the office website before Friday*. A — встреча с партнёром будет позже; B — письмо ждут от офиса, а не от студентов; D — язык они выбирают в форме, а не заранее"
+   "*fill out the short form on the office website before Friday*. A — встреча с партнёром будет позже; B — письмо ждут от офиса, а не от студентов; D — отдельно выбирать язык не просят"
   ],
   "qtypes": [
    "Main Idea",
@@ -36170,7 +36170,7 @@
   ],
   "explain": [
    "*Previously, students completed six hours… The new requirement is four hours.*",
-   "*few students were taking part in the experiments that need them most*. A — жалоб на шесть часов нет; C — система записи будет описана позже; D — места в лаборатории не упоминаются"
+   "*few students were taking part in the experiments that need them most*. A — жалоб на шесть часов нет; C — о сбоях системы записи не говорят; D — места в лаборатории не упоминаются."
   ],
   "qtypes": [
    "Factual",
@@ -36203,7 +36203,7 @@
     "stem": "What does the speaker imply about paper stickers?",
     "opts": [
      "They will become more expensive.",
-     "They have to be placed on the windshield.",
+     "They will be moved to the rear window.",
      "Drivers will no longer need them.",
      "They will be sent to drivers by mail."
     ]
@@ -36224,7 +36224,7 @@
   ],
   "explain": [
    "*Nothing needs to be displayed on your windshield.*",
-   "*they must update their account online before the end of December*; *register the plate of every vehicle*. A — повторно платить не нужно; B — возврат наклеек не упоминается; C — камеры стоят на въездах"
+   "*must update their account online before the end of December*; *register the plate of every vehicle*. A — повторно платить не нужно; B — возврат наклеек не упоминается; C — камеры стоят на въездах"
   ],
   "qtypes": [
    "Inference",
@@ -36277,7 +36277,7 @@
    2
   ],
   "explain": [
-   "*Several applicants reported problems with the online portal*. A — мало заявок не упоминается; C — комитету время нужно после даты писем; D — профессора просили не о продлении",
+   "*Several applicants reported problems with the online portal*. A — мало заявок не упоминается; C — комитету нужно время на письма, поэтому их срок не сдвинут; D — о просьбах профессоров не говорится",
    "*Recommendation letters must still arrive by the original date*; *remind them this week*. A — новая дата для писем не назначена; B — повторная подача не нужна; D — ранний просмотр не предлагается"
   ],
   "qtypes": [
@@ -36429,9 +36429,9 @@
    1
   ],
   "explain": [
-   "*how whales communicate*. A — причины миграций не обсуждаются; B — корабли не ищут китов; D — совместная охота не обсуждается",
+   "*how whales communicate*. A — причины миграций не обсуждаются; B — о том, как корабли находят китов, не говорится; D — совместная охота не обсуждается",
    "*Sound travels much farther in water than light does*. B — размер глаз не упоминается; C — темнота на всех глубинах не утверждается; D — сравнения с шумом кораблей нет",
-   "*the song slowly changes from year to year*. A — поют только самцы; B — киты в районе поют почти одинаково; D — песни слышны далеко, а не тихие",
+   "*the song slowly changes from year to year*. A — поют только самцы; B — киты в одном районе поют почти одинаково; D — о том, что песни слишком тихие, не говорится",
    "*a new song even spreads across a whole ocean, from one group of whales to the next, a bit like a popular tune among people*. A — удовольствие китов не обсуждается; C — выбор самок здесь не объясняется; D — песни длинные, до двадцати минут"
   ],
   "qtypes": [
@@ -36586,9 +36586,9 @@
   ],
   "explain": [
    "*Two inventions made the difference.* A — история конкретного города не обсуждается; C — стоимость строительства не обсуждается; D — речь о высотках, а не о домах",
-   "*the taller the building, the thicker the lower walls had to be*. A — крыши они выдерживали; C — про стекло говорится о каркасе; D — про покраску ничего нет",
+   "*the taller the building, the thicker the lower walls had to be*. A — о слабости крыши речи нет; C — стекло упоминают в связи со стальным каркасом, и это не названо проблемой старых стен; D — про покраску ничего нет",
    "*few people wanted to climb more than five or six floors*; after Otis, *the top floors became the most valuable*. A — чистота воздуха не упоминается; B — размер комнат не упоминается; C — прочность каркаса не связана с ценой",
-   "*many skyscrapers carry a giant weight near the top to keep them steady*. B — лифты предохраняют иные устройства; C — стекло к грузу не относится; D — груз вверху, а не внизу"
+   "*many skyscrapers carry a giant weight near the top to keep them steady*. B — груз не связан с безопасностью лифтов; C — стекло к грузу не относится; D — груз находится вверху и не служит опорой каркасу снизу"
   ],
   "qtypes": [
    "Main Idea",
@@ -36603,7 +36603,7 @@
   "task": "lat",
   "level": "B",
   "short": "TALK-122",
-  "status": "active",
+  "status": "pretest",
   "test": null,
   "audio": "audio/L/TALK-122.mp3",
   "voices": "Narrator, Man = TOEFL US-M",
@@ -36665,7 +36665,7 @@
   "explain": [
    "*where the alphabet we use came from*. A — речь о письме, а не о происхождении языка; B — простую систему создали не писцы; C — английский не самый древний алфавит",
    "*many hundreds of different signs were needed to write a language. Such a system was difficult to learn*. A — секрет жрецов не упоминается; B — звуки многих языков не упоминаются; C — цена материалов не упоминается",
-   "*They used each picture for the first sound of its name.* B — целое предложение рисунком они не передавали; C — направление письма не обсуждается; D — не только рисунки животных",
+   "*They used each picture for the first sound of its name.* B — целое предложение рисунком они не передавали; C — направление письма не обсуждается; D — не только рисунки животных. Уточнение: в лекции это упрощено — aleph обозначал согласный (гортанную смычку), а гласным «а» этот знак стал у греков.",
    "*the Greeks added signs for vowels*. A — названия aleph и beth уже были финикийскими; B — числа не обсуждаются; C — английские буквы пришли через римлян"
   ],
   "qtypes": [
@@ -36718,19 +36718,19 @@
    {
     "stem": "In a second-price auction, why is there no benefit in bidding below your true valuation?",
     "opts": [
-     "The winner is chosen by lottery in the end",
+     "The winner is chosen by a random lottery",
      "Your bid does not affect the price you pay",
-     "Other bidders can see your bid in the end",
-     "The seller sets a minimum price in the end"
+     "Other bidders can see how much you bid",
+     "The seller sets a secret minimum price"
     ]
    },
    {
     "stem": "What does the professor say about the seller's income in a second-price auction?",
     "opts": [
      "It is often similar to that of a conventional auction",
-     "It is usually much lower than the first bid by itself",
+     "It is usually much lower than in other auctions",
      "It depends entirely on the number of bidders",
-     "It is higher only for online sales in most cases"
+     "It is higher only when the sale takes place online"
     ]
    }
   ],
@@ -36778,19 +36778,19 @@
    {
     "stem": "What is the lecture mainly about?",
     "opts": [
-     "Why elections have always been fair for most people",
-     "How ancient Athens was defeated at that time",
+     "Why elections have always been fair to all voters",
+     "How ancient Athens was defeated in a major war",
      "The use of random selection in democratic government",
-     "The best way to campaign for office in the end"
+     "The best way to campaign for public office"
     ]
    },
    {
     "stem": "Why did the Athenians distrust voting?",
     "opts": [
-     "It took too much time each year by itself",
+     "It took too much of the citizens' time",
      "It excluded the people from the cities",
      "It tended to benefit people with money and fame",
-     "It allowed foreigners to hold power in the end"
+     "It allowed foreigners to gain political power"
     ]
    },
    {
@@ -36806,9 +36806,9 @@
     "stem": "What can be inferred about the critics' main concern?",
     "opts": [
      "A small random group may not speak for the population",
-     "Assemblies are too expensive to organize at that time",
+     "Assemblies are far too expensive to organize",
      "Politicians will refuse to listen to experts",
-     "Citizens do not want to take part in them by itself"
+     "Citizens do not want to take part in them"
     ]
    }
   ],
@@ -36821,8 +36821,8 @@
   "explain": [
    "*many public offices were filled by lot*, and *a similar method has returned*. A — выборы названы выгодными богатым; B — поражение Афин не обсуждается; D — кампании упомянуты лишь как преимущество богатых",
    "*voting was actually thought to favor the wealthy and well known*. A — затраты времени не упоминаются; B — исключение жителей городов не упоминается; D — иностранцы не упоминаются",
-   "*they have no need to please voters in order to keep their jobs, so they can consider long-term consequences*. A — знания специалистов дают эксперты; B — оплата не упоминается; D — выбор случайный, а не по мнениям",
-   "*members are not accountable to anyone and a small group cannot represent millions*. B — стоимость не обсуждается; C — эксперты выступают перед собранием; D — нежелание граждан не упоминается"
+   "*the members have no need to please voters in order to keep their jobs, so they can consider long-term consequences*. A — знания специалистов дают эксперты; B — оплата не упоминается; D — выбор случайный, а не по мнениям",
+   "*members are not accountable to anyone and that a small group cannot represent millions*. B — стоимость не обсуждается; C — эксперты выступают перед собранием; D — нежелание граждан не упоминается"
   ],
   "qtypes": [
    "Main Idea",
@@ -36874,9 +36874,9 @@
    {
     "stem": "Why does the professor mention methane?",
     "opts": [
-     "It is produced only by Arctic animals in most cases",
-     "It makes the permafrost freeze again for most people",
-     "It is easier to measure than carbon dioxide at that time",
+     "It is produced only by animals in the Arctic",
+     "It makes the permafrost freeze again",
+     "It is much easier to measure than carbon dioxide",
      "It holds heat in the air more strongly than carbon dioxide"
     ]
    },
@@ -36898,7 +36898,7 @@
   ],
   "explain": [
    "*beneath its surface lies one of the most important features of our climate system: permafrost*. A — животные не описываются; B — Арктика теплеет быстрее среднего; C — сравнения ландшафтов нет",
-   "*the remains of plants and animals that froze before they could decompose*. A — микробы, наоборот, разлагают материал; B — мёрзлый грунт не поглощает воздух; D — вулканы не упоминаются",
+   "*the remains of plants and animals that froze before they could decompose*. A — микробы, наоборот, разлагают материал; B — о поглощении углерода из воздуха мёрзлым грунтом не говорится; D — вулканы не упоминаются",
    "*methane, a gas that traps heat even more effectively*. A — производят его микробы; B — замерзание не вызывает; C — измерение не обсуждается",
    "*Researchers are not certain how fast the thaw will proceed, which is why long-term monitoring stations are so valuable.* A — остановить таяние станции не могут; C — ремонт зданий не их цель; D — медленное таяние не доказано"
   ],
@@ -36943,28 +36943,28 @@
    {
     "stem": "Why does the professor compare improvisation to grammar?",
     "opts": [
-     "To prove that jazz is a kind of language in the end",
-     "To explain why musicians study writing by itself",
+     "To prove that jazz is a real language of its own",
+     "To explain why musicians study written grammar",
      "To show that new music is built within a fixed structure",
-     "To show that jazz cannot be written down in most cases"
+     "To show that jazz can never be written down"
     ]
    },
    {
     "stem": "What did Louis Armstrong's recordings demonstrate?",
     "opts": [
-     "Jazz should be played more quietly for most people",
-     "All instruments must improvise together at that time",
-     "Trumpets are better than other instruments in the end",
+     "Jazz should be played more quietly than before",
+     "All of the instruments had to improvise together",
+     "Trumpets are better than all other instruments",
      "One performer could matter as much as the entire group"
     ]
    },
    {
     "stem": "What effect did recordings have on improvisation?",
     "opts": [
-     "They stopped musicians from improvising by itself",
-     "A moment-only solo could be studied again and again",
-     "They made jazz tunes much shorter in most cases",
-     "They helped groups stay together longer in the end"
+     "They stopped musicians from improvising on stage",
+     "A solo could be heard and studied again and again",
+     "They made jazz tunes much shorter and simpler",
+     "They helped jazz groups stay together longer"
     ]
    }
   ],
@@ -36975,8 +36975,8 @@
    1
   ],
   "explain": [
-   "*the role of improvisation in early jazz, because it is often misunderstood*. A — мировая популярность не обсуждается; B — уроки игры на трубе не даются; C — история звукозаписи лишь деталь",
-   "*in a way that is similar to how a speaker can say new sentences using the same grammar*. A — «джаз — язык» не доказывается; B — изучение письма не упоминается; D — запись нот не обсуждается",
+   "*the role of improvisation in early jazz, because it is often misunderstood*. A — мировая популярность не обсуждается; B — уроки игры на трубе не даются; C — история звукозаписи — лишь деталь",
+   "*in a way that is similar to how a speaker can say new sentences using the same grammar*. A — «джаз — язык» не доказывается; B — о том, что музыканты изучают грамматику, не говорится; D — запись нот не обсуждается",
    "*his recorded solos showed that an individual could be as important as the whole band*. A — громкость не обсуждается; B — совместная импровизация была раньше; C — превосходство трубы не утверждается",
    "*A solo that was meant to exist only in the moment could now be heard repeatedly*. A — импровизация не прекратилась; C — длина мелодий не обсуждается; D — судьба групп не обсуждается"
   ],
@@ -37021,28 +37021,28 @@
    {
     "stem": "According to the professor, why is one dialect usually treated as the standard?",
     "opts": [
-     "It has the simplest grammar of all dialects in the end",
-     "It is the oldest form of the language in the end",
-     "It is easier for foreigners to learn by itself",
+     "It has the simplest grammar of all the dialects",
+     "It is the oldest form of the language",
+     "It is the easiest form for foreigners to learn",
      "Its speakers had the most political and economic power"
     ]
    },
    {
     "stem": "Why does the professor mention Latin?",
     "opts": [
-     "To explain why Latin is no longer spoken in most cases",
-     "To prove that Romance languages are alike for most people",
-     "To show that isolation can eventually create new languages",
-     "To show how grammar is taught in schools at that time"
+     "To explain why Latin is no longer spoken today",
+     "To prove that the Romance languages are alike",
+     "To show that isolation can create new languages",
+     "To show how grammar was once taught in schools"
     ]
    },
    {
     "stem": "What does the professor say about the effect of media?",
     "opts": [
      "New words spread quickly but pronunciation changes slowly",
-     "Pronunciation changes faster than vocabulary in the end",
-     "Media encourages people to hide their accents by itself",
-     "Only young people are influenced by broadcasts in the end"
+     "Pronunciation changes faster than vocabulary does",
+     "Media encourages people to hide their accents",
+     "Only young people are influenced by broadcasts"
     ]
    }
   ],
@@ -37056,7 +37056,7 @@
    "*Dialects arise mainly because of separation*, and local forms are *a sign of identity*. B — ни один диалект не лучше другого; C — медиа не стирает акценты полностью; D — латынь лишь пример, а не источник всех",
    "*the dialect of the people with the most political and economic power*. A — простая грамматика не упоминается; B — возраст формы не упоминается; C — удобство для иностранцев не упоминается",
    "*the differences can become so large that the varieties turn into distinct languages, which is how Latin gave rise to French, Spanish, and Italian*. A — причина исчезновения латыни не обсуждается; B — схожесть языков не доказывается; D — школьное обучение лишь про стандарт",
-   "*the media does change vocabulary, as new words spread rapidly, while pronunciation... tends to resist change*. B — всё наоборот: произношение устойчиво; C — скрывать акцент не упоминается; D — молодёжь не упоминается"
+   "*What the media does change, however, is vocabulary… while pronunciation… tends to resist change*. B — всё наоборот: произношение устойчиво; C — о скрывании акцента речи нет; D — молодёжь не упоминается"
   ],
   "qtypes": [
    "Main Idea",
@@ -37491,9 +37491,9 @@
     ]
    },
    {
-    "stem": "Why does the professor say she will not punish the student?",
+    "stem": "Why does the professor probably treat the problem as a mistake?",
     "opts": [
-     "She wants to see if he is able to do better",
+     "He is one of the best students in her course",
      "The mistake appeared only once in the paper",
      "The source was not important for the topic",
      "She believes he did not understand the rule"
@@ -37506,7 +37506,7 @@
   ],
   "explain": [
    "*Very close to a source on your list, but there are no quotation marks.*",
-   "*I'll treat it as a mistake rather than a violation, provided you revise*; he *thought that listing the article at the end was enough*. A — цель не проверка способностей; B — ошибка не единичная (несколько абзацев); C — важность источника не обсуждается"
+   "*I'll treat it as a mistake rather than a violation, provided you revise*; he *thought that listing the article at the end was enough*. A — об успехах студента не говорят; B — ошибка не единичная (несколько абзацев); C — важность источника не обсуждается"
   ],
   "qtypes": [
    "Factual",
@@ -37727,7 +37727,7 @@
    2
   ],
   "explain": [
-   "*I have some experience with audio editing from the university radio station.* A — специальность не названа; C — в лаборатории он не работал; D — участников он не знает",
+   "*I have some experience with audio editing from the university radio station.* A — специальность не названа; C — о работе в этой лаборатории он не говорит; D — о знакомстве с участниками речи нет",
    "*My classes are mainly in the morning. Could I work in the afternoons instead?* A — десять часов — не слишком много; B — о зарплате не говорится; D — об опыте в исследованиях не говорится"
   ],
   "qtypes": [
@@ -37741,7 +37741,7 @@
   "task": "lco",
   "level": "C",
   "short": "CONV-145",
-  "status": "active",
+  "status": "pretest",
   "test": null,
   "audio": "audio/L/CONV-145.mp3",
   "voices": "Narrator, Woman = TOEFL CA-F, Man = TOEFL UK-M2",
@@ -37802,7 +37802,7 @@
   ],
   "explain": [
    "*That's unusual, though logical.*",
-   "*I can't change the score myself, but I can pass it to Professor Hill.* A — он не уверен, что ответ верный («необычное чтение»); C — кто писал вопрос, не говорится; D — срок не пропущен"
+   "*I can't change the score myself, but I can pass it to Professor Hill.* A — в верности ответа он не уверен: называет объяснение необычным, хотя и логичным; C — кто писал вопрос, не говорится; D — срок не пропущен"
   ],
   "qtypes": [
    "Inference",
@@ -37909,7 +37909,7 @@
    2
   ],
   "explain": [
-   "*If it does, you will receive up to half of the original price*. A — бумаги влияют не на цену; C — в среду цена обычно ниже; D — друг не упоминается",
+   "*If the store needs the title for next term, you will receive up to half of the original price.* A — о вложенных листах речь не идёт; C — в среду цена обычно ниже; D — друг не упоминается",
    "*The price will usually be lower.*"
   ],
   "qtypes": [
@@ -38199,7 +38199,7 @@
    1
   ],
   "explain": [
-   "*huge storms that form over warm ocean water*, and the talk explains how they work and what damage they do. A — зимой ураганы не усиливаются; C — устройство самолётов не обсуждается; D — города не сравниваются",
+   "*huge storms that form over warm ocean water* — лекция объясняет, как они возникают и чем опасны. A — ураганы образуются летом и ранней осенью, а не зимой; C — устройство самолётов не обсуждается; D — города не сравниваются.",
    "*needs sea water that is at least about twenty-six degrees Celsius*. A — ветер с суши не нужен; B — горы не упоминаются; D — холодный воздух у земли не нужен",
    "*it loses its supply of warm water and slowly weakens*. B — ветер с океана не усиливается; C — глаз бури не растёт; D — самолёты бурю не останавливают",
    "*sea water pushed ashore by the wind, called a storm surge, does the most damage*. A — образование глаза не объясняется через нагон; C — остановить шторм нельзя; D — место зарождения не описывается"
@@ -38277,8 +38277,8 @@
    2
   ],
   "explain": [
-   "*very low sounds called rumbles* that *humans cannot hear*. B — размер слонов не обсуждается как угроза; C — вода найдена через матриарха, но это не главная мысль; D — звук нужен не только для детёнышей",
-   "*so low that humans cannot hear them. This kind of sound is known as infrasound*. A — короткие звуки не названы; B — страх не единственная причина; D — инфразвук слышно на километры",
+   "*very low sounds called rumbles* that *humans cannot hear*. B — размер слонов не обсуждается как угроза; C — о том, что матриарх помнит, где вода, говорится, но это не главная мысль; D — звук нужен не только для детёнышей",
+   "*so low that humans cannot hear them. This kind of sound is known as infrasound*. A — короткие звуки не названы; B — страх не единственная причина; D — инфразвук распространяется на километры",
    "*others far away stand still and press their feet to the ground, as if they are listening*. A — поиск воды под землёй не упоминается; C — они сами замирают, а не останавливают стадо; D — матриарх не призывается",
    "*Young elephants watch her and learn. Because knowledge is passed on in this way*. A — размер слонов не объясняется; B — громкость рокота не сравнивается; D — продолжительность жизни не сравнивается"
   ],
@@ -38357,7 +38357,7 @@
   "explain": [
    "*how people make pottery*, and why *archaeologists love pottery*. A — происхождение глины у рек не обсуждается; C — заводское производство не обсуждается; D — инструменты не перечисляются",
    "*a pot that dries too fast can crack*. A — твёрдость при сушке не упоминается; B — глазурь не зависит от скорости сушки; C — остывание в печи не обсуждается",
-   "*makes the surface smooth and keeps liquid from soaking through*. A — сушку глазурь не ускоряет; C — глазурь наносят после обжига; D — цвет глины внутри не меняется",
+   "*makes the surface smooth, and it keeps liquid from soaking through*. A — сушку глазурь не ускоряет; C — глазурь наносят после обжига; D — о цвете глины внутри не говорится",
    "*pieces break but do not rot. A broken bowl can tell them where people lived, what they ate*. A — другие ремёсла тоже были; C — надписи не упоминаются; D — находят разбитые черепки"
   ],
   "qtypes": [
@@ -38436,7 +38436,7 @@
    "*a change that transformed European painting in the fifteenth century: linear perspective*. A — важные фигуры рисовали и раньше; B — слава архитекторов не сравнивается; C — заимствование методов не обсуждается",
    "*painters usually showed important figures larger than less important ones*. A — горизонт не упоминается; C — цвета не упоминаются; D — здания не упоминаются",
    "*a flat surface suddenly looked like a window onto a three-dimensional space*. A — размер фигур был прежним приёмом; C — проектирование в камне не обсуждается; D — яркость цвета не упоминается",
-   "*many artists outside Europe developed other ways to show depth, and these were not less sophisticated*. A — они не учились первыми; B — глубина у них была; C — книга Альберти не связана с ними"
+   "*many artists outside Europe developed other ways to show depth, and these were not less sophisticated*. A — о том, что они освоили перспективу первыми, не говорится; B — глубину они передавать умели; C — книга Альберти с ними не связана"
   ],
   "qtypes": [
    "Main Idea",
@@ -38514,7 +38514,7 @@
    "*Sign languages ... have their own grammar, vocabulary, and even regional accents*. B — сравнения лёгкости нет; C — жесты речь не заменяют; D — скорость обучения не обсуждается",
    "*quite different, although English is spoken in both places*. A — число пользователей не сравнивается; B — акценты английского не обсуждаются; C — перевод не называется лёгким",
    "*A raised eyebrow, for instance, can turn a statement into a question*. B — акцент связан с регионом, не с бровью; C — форма руки не заменяется; D — конец предложения не упоминается",
-   "*deaf children brought together in a new school began to create a sign language of their own*. A — обучения с нуля не было; B — сравнения со старшими нет; C — язык как раз усложнялся"
+   "*deaf children brought together in a new school began to create a sign language of their own*. A — о том, что школы обязаны с самого начала учить жестовому языку, не говорится; B — сравнения со старшими нет; C — язык как раз усложнялся"
   ],
   "qtypes": [
    "Main Idea",
@@ -39100,7 +39100,7 @@
   ],
   "explain": [
    "*we cannot follow up with participants who give unclear answers*. A — длина ответов не обсуждается; C — число участников не обсуждается; D — сложность анализа не обсуждается",
-   "*collect email addresses separately and keep them apart from the answers*. A — сокращение анкеты не обсуждается; B — выбор метода доктору не отдают, идею предлагают ей; C — очные интервью не обсуждаются"
+   "*collect email addresses separately and keep them apart from the answers*. A — сокращение анкеты не обсуждается; B — Dr. Wong не просят выбирать метод, а собираются предложить готовую идею; C — очные интервью не обсуждаются."
   ],
   "qtypes": [
    "Factual",
@@ -39699,7 +39699,7 @@
    2
   ],
   "explain": [
-   "- A — это «how old»\n- B — это «how»\n- D — это «why»"
+   "Спрашивают, откуда вы: называем родное место — маленький город в Техасе. A — это ответ на «how old»; B — это ответ на «how»; D — это ответ на «when», к тому же о семье"
   ],
   "qtypes": [
    "Choose a Response"
@@ -40345,7 +40345,7 @@
    2
   ],
   "explain": [
-   "- A — не реакция на реплику\n- B — не по смыслу\n- D — не по смыслу"
+   "Зонт остался в машине собеседника: он проверит и принесёт завтра. A — про дождь, а не про забытый зонт; B — где стоит машина, не спрашивали; D — повторяет *I think*, но согласие «вы правы» не решает проблему."
   ],
   "qtypes": [
    "Choose a Response"
@@ -40828,7 +40828,7 @@
    {
     "stem": "Choose the best response.",
     "opts": [
-     "It closes at six o'clock on weekdays.",
+     "At a large table near the window.",
      "There was a problem with the kitchen.",
      "Yes, the cafeteria is good.",
      "I came early today as well."
@@ -40839,7 +40839,7 @@
    1
   ],
   "explain": [
-   "- A — отвечает на «when»\n- C — *Yes* не к «how come»\n- D — не отвечает на вопрос"
+   "*How come…?* — «Почему?»; в ответе названа причина: проблема на кухне. A — отвечает на «where»; C — на *how come* не отвечают *Yes*; D — не отвечает на вопрос"
   ],
   "qtypes": [
    "Choose a Response"
@@ -41979,7 +41979,7 @@
    3
   ],
   "explain": [
-   "- A — описание, а не место\n- B — время не то\n- C — *Yes* не к «where»"
+   "- A — описание, а не место\n- B — это «when», а не «where»\n- C — *Yes* не к «where»"
   ],
   "qtypes": [
    "Choose a Response"
@@ -42321,7 +42321,7 @@
    1
   ],
   "explain": [
-   "- A — время не то\n- C — *Yes* не к «what»\n- D — не по смыслу"
+   "Спрашивают, что вы читаете сейчас: книгу о космических путешествиях. A — это ответ на «when»; C — о привычке, а не о том, что читают сейчас; D — не по смыслу"
   ],
   "qtypes": [
    "Choose a Response"
@@ -42663,7 +42663,7 @@
    2
   ],
   "explain": [
-   "Просят пересесть; есть свободное место у окна."
+   "Человек хочет пересесть; есть свободное место у окна."
   ],
   "qtypes": [
    "Choose a Response"
@@ -43147,7 +43147,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "Sure. Let's lift it together on three.",
-     "I hurt my right hand last week.",
+     "My watch has a broken second hand.",
      "The front desk is open all night.",
      "I'm moving to Boston in the spring."
     ]
@@ -44213,7 +44213,7 @@
      "The mailbox is on the corner.",
      "Not yet. It usually comes at noon.",
      "I mailed a package yesterday.",
-     "The mail truck is parked behind the bank."
+     "My email address is new."
     ]
    }
   ],
@@ -44221,7 +44221,7 @@
    1
   ],
   "explain": [
-   "- A — это «where»\n- C — время не то\n- D — не по смыслу"
+   "- A — это «where»\n- C — о своей вчерашней посылке, а не о том, пришла ли почта\n- D — путает «mail» и «email»"
   ],
   "qtypes": [
    "Choose a Response"
@@ -44859,7 +44859,7 @@
      "I grabbed my coat from the closet.",
      "A tea would be great, if you don't mind.",
      "The coffee shop closes at eight today.",
-     "I had coffee with my roommate earlier."
+     "My roommate works at a coffee shop."
     ]
    }
   ],
@@ -44867,7 +44867,7 @@
    1
   ],
   "explain": [
-   "- A — путает «grab»\n- C — это «when»\n- D — время не то"
+   "*Want anything?* — предлагают что-нибудь взять; вежливый ответ: был бы рад чаю, если не трудно. A — другое значение *grab*; C — о времени закрытия; D — о работе соседа, а не о заказе"
   ],
   "qtypes": [
    "Choose a Response"
@@ -45010,8 +45010,8 @@
     "opts": [
      "The lab is open until ten tonight.",
      "It jammed earlier, but it works now.",
-     "Yes, I print my essays there often.",
-     "I printed twenty pages yesterday."
+     "I usually print in black and white.",
+     "The lab report is due tomorrow."
     ]
    }
   ],
@@ -45019,7 +45019,7 @@
    1
   ],
   "explain": [
-   "- A — это «when»\n- C — не отвечает на вопрос\n- D — время не то"
+   "- A — это «when»\n- C — не отвечает на вопрос\n- D — повторяет слово «lab», но речь об отчёте по лабораторной, а не о принтере"
   ],
   "qtypes": [
    "Choose a Response"
@@ -45285,7 +45285,7 @@
    1
   ],
   "explain": [
-   "- A — *Yes* не к смыслу\n- C — это «how often»\n- D — это «when»"
+   "Спрашивают, останавливается ли этот автобус у стадиона: нет, нужен двенадцатый номер. A — о размере стадиона, а не об остановке; C — это ответ на «how often»; D — это ответ на «when»"
   ],
   "qtypes": [
    "Choose a Response"
@@ -45513,7 +45513,7 @@
    0
   ],
   "explain": [
-   "Стоит ли идти на лекцию: собеседник слышал, что она нужна для экзамена."
+   "Говорящий считает, что идти на лекцию вряд ли стоит (hardly worth); собеседник удивлён: он слышал, что на ней разбирают материал экзамена."
   ],
   "qtypes": [
    "Choose a Response"
@@ -46522,7 +46522,7 @@
   ],
   "explain": [
    "*Most students pass on the first try.*",
-   "*you can take a short lesson and try again for free*. A — платить за новый тест не нужно; B — доступ с спасателем не упоминается; D — ждать месяц не нужно"
+   "*you can take a short lesson and try again for free*. A — платить за новый тест не нужно; B — пользоваться бассейном со спасателем вместо теста не предлагают; D — ждать месяц не нужно"
   ],
   "qtypes": [
    "Factual",
@@ -46773,7 +46773,7 @@
    },
    {
     "who": "Man",
-    "text": "Let's talk about camels today. Camels live in some of the hottest places on Earth, and they have several special features that help them to survive. Many people believe that a camel stores water in its hump. This is not true. The hump is made of fat. When a camel cannot find food, its body uses the fat as energy, and the hump becomes smaller and softer. What about water? A camel can drink more than one hundred liters in only a few minutes, and then it can walk for many days without drinking again. Camels also have long eyelashes and thick eyebrows that protect their eyes from the sand. They can even close their nostrils in a sandstorm. Their wide feet do not sink into the sand, just like snow shoes on snow. For thousands of years, people have used camels to carry heavy loads across deserts. A camel can carry about two hundred kilograms and walk for many hours. So camels are not only strong, but also perfectly made for their environment. That is why they are sometimes called the ships of the desert."
+    "text": "Let's talk about camels today. Camels live in some of the hottest places on Earth, and they have several special features that help them to survive. Many people believe that a camel stores water in its hump. This is not true. The hump is made of fat. When a camel cannot find food, its body uses the fat as energy, and the hump becomes smaller and softer. What about water? A camel can drink more than one hundred liters in only a few minutes, and then it can walk for many days without drinking again. Camels also have long eyelashes and thick eyebrows that protect their eyes from the sand. They can even close their nostrils in a sandstorm. Their wide feet do not sink into the sand, just like snowshoes on snow. For thousands of years, people have used camels to carry heavy loads across deserts. A camel can carry about two hundred kilograms and walk for many hours. So camels are not only strong, but also perfectly made for their environment. That is why they are sometimes called the ships of the desert."
    }
   ],
   "qs": [
@@ -46796,7 +46796,7 @@
     ]
    },
    {
-    "stem": "Why does the professor mention snow shoes?",
+    "stem": "Why does the professor mention snowshoes?",
     "opts": [
      "To show that camels can walk on snow",
      "To explain how a camel's feet work on sand",
@@ -46823,7 +46823,7 @@
   "explain": [
    "*they have several special features that help them to survive*. A — самым сильным верблюда не называют; B — ему не нужно много еды; C — работа верблюдов не осуждается",
    "*The hump is made of fat.* A — воду там не хранят, лектор это опровергает; B — песок не упоминается; D — мышцы не упоминаются",
-   "*Their wide feet do not sink into the sand, just like snow shoes on snow.* A — по снегу верблюды не ходят в этом рассказе; C — защита ног людей не обсуждается; D — других животных не сравнивают",
+   "*Their wide feet do not sink into the sand, just like snowshoes on snow.* A — по снегу верблюды не ходят в этом рассказе; C — защита ног людей не обсуждается; D — других животных не сравнивают",
    "*the hump becomes smaller and softer*. A — ресницы не связаны с голодом; B — про меньшую воду не говорится; D — ноги не меняются"
   ],
   "qtypes": [
@@ -46952,12 +46952,12 @@
     ]
    },
    {
-    "stem": "Why do reefs grow only in shallow, clear water?",
+    "stem": "According to the professor, why are reefs found in shallow, clear water?",
     "opts": [
      "Corals need sunlight",
      "Corals cannot live near fish",
      "Cold water breaks the shells",
-     "Plants cannot grow in deep water"
+     "Deep water is too salty for corals"
     ]
    },
    {
@@ -46979,8 +46979,8 @@
   "explain": [
    "*Reefs are built by very small animals called corals.* A — риф — не камни, а живые существа; B — тёплая вода не главная тема; C — туристы упомянуты вскользь",
    "*It makes a hard shell of stone around itself to stay safe.* B — рыбу они так не ловят; C — запасов на зиму нет; D — солнце им нужно",
-   "*Reefs are found in warm, clear, shallow water, because corals need sunlight.* B — рыбы живут в рифах; C — холодная вода не ломает раковины в лекции; D — растения живут внутри кораллов",
-   "*If the water becomes too warm, corals lose their color and may die.* A — рост ускоряется не говорится; C — животные не прибавляются; D — раковины не твердеют"
+   "*Reefs are found in warm, clear, shallow water, because corals need sunlight.* B — рыбы живут в рифах; C — о том, что холодная вода ломает раковины, не говорится; D — солёность воды не упоминается",
+   "*If the water becomes too warm, corals lose their color and may die.* A — об ускорении роста не говорится; C — о том, что животных станет больше, не говорится; D — о более твёрдых раковинах не говорится"
   ],
   "qtypes": [
    "Main Idea",
@@ -47090,7 +47090,7 @@
   ],
   "explain": [
    "*During exam week, the recreation center will change its hours.* A — уроков плавания нет; B — цены карт не меняются; D — расширение зала не планируется",
-   "*guests will not be allowed until the week is over.* A — бассейн работает как обычно; B — открытие в шесть — это нововведение, а не запрет; D — карту нужно показывать"
+   "*guests will not be allowed until the week is over.* A — бассейн работает как обычно; B — зал и так открывается в шесть, о новом запрете речи нет; D — карту нужно показывать"
   ],
   "qtypes": [
    "Main Idea",
@@ -47144,7 +47144,7 @@
   ],
   "explain": [
    "*Because the waiting list is too long.*",
-   "*a student who returns a laptop late will lose borrowing rights for two weeks.* A — дневной штраф отменяется; B — речь о праве брать на две недели, а не только о брони; C — письмо не упоминается"
+   "*a student who returns a laptop late will lose borrowing rights for two weeks.* A — дневной штраф отменяется; B — студент на две недели теряет право брать ноутбуки, а не только бронь; C — письмо не упоминается"
   ],
   "qtypes": [
    "Inference",
@@ -47197,8 +47197,8 @@
    2
   ],
   "explain": [
-   "*transcript requests will be accepted only through the online student portal.* A — почта остаётся способом доставки, но не единственным; C — закрывается приём бумажных форм, а не стойка; D — бесплатны только первые две в год",
-   "*Paper request forms at the front desk will no longer be processed.* A — в течение дня идут электронные; B — восемь долларов — плата после двух бесплатных; D — другим школам отправляют копии"
+   "*transcript requests will be accepted only through the online student portal.* A — об отправке по почте не говорят; C — прекращают принимать бумажные формы, а о закрытии стойки речи нет; D — бесплатны только первые две в год",
+   "*Paper request forms at the front desk will no longer be processed.* A — в течение одного рабочего дня отправляют электронные справки; B — восемь долларов — плата после двух бесплатных; D — о пересылке в другие учебные заведения не говорят"
   ],
   "qtypes": [
    "Main Idea",
@@ -47346,7 +47346,7 @@
   ],
   "explain": [
    "*What if we attend the first hour and then move to the library to practice problems?* A — заниматься в одиночку они не решают; B — частные уроки не обсуждаются; C — библиотека — только после первого часа",
-   "*he sometimes gives hints about what will be on the exam.* A — занятие обычно многолюдно; C — ассистент разбирает только простые вопросы; D — конспекты он принесёт, главы не пропущены"
+   "*he sometimes gives hints about what will be on the exam.* A — в прошлый раз было многолюдно; C — в прошлый раз он разбирал только простые вопросы; D — конспекты мужчина принесёт, главы не пропущены"
   ],
   "qtypes": [
    "Main Idea",
@@ -47473,7 +47473,7 @@
     "stem": "Why is the woman unhappy with the committee's decision?",
     "opts": [
      "The club was not approved for transportation",
-     "The club did not receive enough money for tents",
+     "The club was given no money for new tents",
      "The committee did not read the request",
      "The trip was moved to another date"
     ]
@@ -47484,7 +47484,7 @@
      "Ask for a smaller amount next semester",
      "Take the beginners on a shorter trip",
      "Wait for the committee's next decision",
-     "Send a letter of appeal before Monday"
+     "Send a letter of appeal by Monday"
     ]
    }
   ],
@@ -47646,7 +47646,7 @@
   ],
   "explain": [
    "*a keystone species has a much larger effect on its environment than its size or number would suggest.* A — многочисленность волков не обсуждается; C — речь о Йеллоустоне, а не обо всех парках; D — бобры — лишь часть цепочки",
-   "*The elk ate young trees along the rivers, so willows and aspens almost disappeared.* A — реки менялись уже после возвращения волков; C — бобры появились благодаря деревьям; D — воды в парке хватало",
+   "*The elk ate young trees along the rivers, so willows and aspens almost disappeared.* A — о переменах в реках говорят уже после возвращения волков; C — бобры выиграли от роста деревьев, а не губили их; D — о нехватке воды не говорится",
    "*A keystone is the stone at the top of an arch. If you remove it, the whole arch falls.* A — плотины бобров упоминаются отдельно; B — сила волков не обсуждается; C — породы камней не сравниваются",
    "*not everyone agrees about how large the wolves' role was*. A — волки в парке были до этого; B — лоси деревья ели; C — пруды бобров не оспариваются"
   ],
@@ -47804,7 +47804,7 @@
    "*The point is that progress has costs, and the first farmers paid some of them with their health.* B — сравнение с современными людьми не делается; C — земледелие не бросили, оно поддерживало большие группы; D — города не строили из-за болезней",
    "*the farmers were often shorter and had weaker bones and more tooth decay.* A — кариес был у земледельцев; B — земледельцы были ниже, а не выше; D — здоровье различалось",
    "*early farmers depended on a few crops, such as wheat or rice, which lacked certain nutrients.* A — еды стало больше, а не меньше; B — о переездах охотников речи нет; C — города упоминаются в другом контексте",
-   "*Farming supported far larger populations*; *the first farmers paid some of them with their health.* A — лектор не называет земледелие вредным; B — популяции как раз выросли; D — здоровье первых земледельцев ухудшилось"
+   "*Farming supported far larger populations*; *the first farmers paid some of them with their health.* A — вред для здоровья лектор признаёт, но ошибкой земледелие не считает; B — популяции как раз выросли; D — здоровье первых земледельцев ухудшилось"
   ],
   "qtypes": [
    "Main Idea",
@@ -47914,7 +47914,7 @@
   ],
   "explain": [
    "*The computer labs have a new printing system starting Monday.* B — часы библиотеки не меняются; C — компьютеры не продают; D — правило о карте — только способ оплаты",
-   "*you can add money to your student card at the machines in the library.* A — ждать семестра не обязательно; B — в библиотеке печать платная; C — дополнительных бесплатных страниц нет"
+   "*you can add money to your student card at the machines in the library.* A — ждать семестра не обязательно; B — в библиотеке лишь пополняют карту, о бесплатной печати там не говорят; C — дополнительные бесплатные страницы не предлагаются."
   ],
   "qtypes": [
    "Main Idea",
@@ -48284,7 +48284,7 @@
   ],
   "explain": [
    "*I'm making a Mexican rice dish.*",
-   "*Fruit is a good idea, because many guests don't eat meat.* A — фрукты не готовят, но причина не в этом; B — рис — его блюдо, но причина другая; C — о цене не говорится"
+   "*Fruit is a good idea, because many guests don't eat meat.* A — он не говорит о том, легко ли это приготовить; B — рис — его блюдо, но причина другая; C — о цене не говорится"
   ],
   "qtypes": [
    "Factual",
@@ -48813,7 +48813,7 @@
     "opts": [
      "It explains how to use a telescope",
      "Students can find it in the library",
-     "Students should read it before Wednesday",
+     "Students should read it first",
      "It will be discussed after her visit"
     ]
    }
@@ -49438,7 +49438,7 @@
   ],
   "explain": [
    "*And you'd like to trade.* — *I'd take your Friday.* A — на концерт хочет мужчина; B — подвезти её она не просит; C — часов больше не станет: это обмен",
-   "*Mind? There's a concert on Friday I thought I'd have to miss!* A — он хочет только на этот концерт; B — он знает, что она любит быть в курсе; D — о сне в воскресенье не говорят"
+   "*Mind? There's a concert on Friday I thought I'd have to miss!* A — он рад освободить эту пятницу из-за концерта, а не из-за нелюбви к пятницам; B — он знает, что Ms. Ortiz любит быть в курсе; D — о сне в воскресенье не говорят"
   ],
   "qtypes": [
    "Main Idea",
@@ -49771,7 +49771,7 @@
      "There is some soap in the bathroom.",
      "It's my grandmother's recipe.",
      "It opens for lunch at noon.",
-     "I have a really bad cold."
+     "The bowls are made of glass."
     ]
    }
   ],
@@ -49779,7 +49779,7 @@
    1
   ],
   "explain": [
-   "- A — созвучие «soup» и «soap»\n- C — так говорят о кафе\n- D — не реакция на похвалу"
+   "На похвалу запаху супа естественно ответить, что это бабушкин рецепт. A — созвучие *soup* и *soap*; C — так говорят о кафе; D — не реакция на похвалу"
   ],
   "qtypes": [
    "Choose a Response"
@@ -49845,7 +49845,7 @@
     "stem": "Choose the best response.",
     "opts": [
      "It's a size medium.",
-     "I hung it by the door.",
+     "The jacket has two pockets.",
      "I think it's Daniel's.",
      "No, I left mine at home."
     ]
@@ -49855,7 +49855,7 @@
    2
   ],
   "explain": [
-   "- A — это «what size»\n- B — где висит, не спрашивали\n- D — *No* не отвечает на «whose»"
+   "- A — это «what size»\n- B — описание куртки, а не хозяин\n- D — *No* не отвечает на «whose»"
   ],
   "qtypes": [
    "Choose a Response"
@@ -50007,7 +50007,7 @@
    1
   ],
   "explain": [
-   "- A — путает «water»: вода для купания\n- C — так просят воды\n- D — путает «plant»: завод у реки"
+   "Помнил ли полить растения: нет, совсем забыл. A — *water* здесь существительное «вода», а не «поливать»; C — так просят воды; D — путает «plant»: завод у реки."
   ],
   "qtypes": [
    "Choose a Response"
