@@ -1,7 +1,7 @@
 // E2E: full mock test — Reading M1 → M2 (by score) → Listening M1 → M2 → Writing (BaS, Email, Discussion) → Speaking.
 // UI path runs until the end of Listen and Repeat; the Interview and the final result are completed over the API (45 s answers are too slow for CI).
 // FULL=1 takes the Interview on the screen as well (about 4 minutes more).
-// MOCK=T6 node e2e/e2e-mock.cjs — the same run for a closed mock (needs its items and recordings in the local D1/R2, see content/private/pack.mjs).
+// MOCK=T8 node e2e/e2e-mock.cjs — the same run for a closed mock (needs its items and recordings in the local D1/R2, see content/private/pack.mjs).
 const { chromium } = require('playwright');
 const MOCK = process.env.MOCK || 'T1', CLOSED = Number(MOCK.slice(1)) >= 6;
 const fs = require('fs');
