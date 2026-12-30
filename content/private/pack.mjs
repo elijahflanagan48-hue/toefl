@@ -21,9 +21,10 @@ const audioPacks = () => readdirSync(HERE).filter(f => /^audio-T\d+\.enc$/.test(
 const mode = process.argv[2], KEY = process.env.CONTENT_KEY;
 if (mode === 'pack') {
   process.env.NOEON_ROOT = ROOT; // the T1–T5 sources take passages and transcripts from the public files
-  const [R0, L0, R1, L1] = await Promise.all(['rw', 'ls', 't15_reading', 't15_rest'].map(f => import(pathToFileURL(join(SRC, f + '.mjs')))));
-  const R = { CTW: R0.CTW, MOCKS: R0.MOCKS, RDL: [...R0.RDL, ...R1.RDL], RAP: [...R0.RAP, ...R1.RAP], BAS: [...R0.BAS, ...L1.BAS], EML: [...R0.EML, ...L1.EML], DSC: [...R0.DSC, ...L1.DSC] };
-  const L = { LRP: L0.LRP, INT: L0.INT, MOD: L0.MOD, LIS: [...L0.LIS, ...L1.LIS] };
+  const [R0, L0, R1, L1, R2, L2] = await Promise.all(['rw', 'ls', 't15_reading', 't15_rest', 't89_rw', 't89_ls'].map(f => import(pathToFileURL(join(SRC, f + '.mjs')))));
+  const cat = (k, ...m) => m.flatMap(x => x[k]);
+  const R = { MOCKS: { ...R0.MOCKS, ...R2.MOCKS }, CTW: cat('CTW', R0, R2), RDL: cat('RDL', R0, R1, R2), RAP: cat('RAP', R0, R1, R2), BAS: cat('BAS', R0, L1, R2), EML: cat('EML', R0, L1, R2), DSC: cat('DSC', R0, L1, R2) };
+  const L = { MOD: { ...L0.MOD, ...L2.MOD }, LRP: cat('LRP', L0, L2), INT: cat('INT', L0, L2), LIS: cat('LIS', L0, L1, L2) };
   const spk = a => a.map(({ voice, test, ...x }) => ({ ...x, clips: `mocks/${test}/audio/${x.id.replace('S-LRP-', 'SP-LR-').replace('S-INT-', 'SP-INT-')}-` }));
   const LRP = spk(L.LRP), INT = spk(L.INT), sp = Object.fromEntries([...L.LRP.map(x => [x.test + 'lrp', x.id]), ...L.INT.map(x => [x.test + 'int', x.id])]);
   const MOCKS = Object.fromEntries(Object.entries(R.MOCKS).map(([t, m]) => [t, { ...m, L: L.MOD[t], S: { lrp: sp[t + 'lrp'], int: sp[t + 'int'] } }]));

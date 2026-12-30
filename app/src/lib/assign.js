@@ -21,7 +21,9 @@ export const ASSIGN_TASKS = [
   { v: 'M:T4', section: 'M', task: 'T4', nm: 'Полный пробник 4', mock: true },
   { v: 'M:T5', section: 'M', task: 'T5', nm: 'Полный пробник 5', mock: true },
   { v: 'M:T6', section: 'M', task: 'T6', nm: 'Пробник 6 (по образцу Official Guide)', mock: true, group: 'OG' },
-  { v: 'M:T7', section: 'M', task: 'T7', nm: 'Пробник 7 (по образцу Official Guide)', mock: true, group: 'OG' }
+  { v: 'M:T7', section: 'M', task: 'T7', nm: 'Пробник 7 (по образцу Official Guide)', mock: true, group: 'OG' },
+  { v: 'M:T8', section: 'M', task: 'T8', nm: 'Пробник 8 (по образцу Official Guide)', mock: true, group: 'OG' },
+  { v: 'M:T9', section: 'M', task: 'T9', nm: 'Пробник 9 (по образцу Official Guide)', mock: true, group: 'OG' }
 ];
 export const SECTION_NAMES = { R: 'Reading', L: 'Listening', W: 'Writing', S: 'Speaking', M: 'Полные пробники', OG: 'Пробники по образцу Official Guide' };
 export const MODE_NAMES = { learn: 'учебный режим', timed: 'на время / как на экзамене' };

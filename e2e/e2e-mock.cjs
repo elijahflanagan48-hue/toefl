@@ -38,7 +38,7 @@ const hash = p => p.evaluate(() => location.hash);
   ok(!(await s.$('[data-act="mock-start"]')) && /открывает учитель/.test(await s.textContent('#app')), 'student: mock page is locked until assigned');
   const closed = (tok, f) => fetch(API + `/mocks/${MOCK}/audio/${f}`, { headers: tok ? { Authorization: 'Bearer ' + tok } : {} });
   if (CLOSED) {
-    const st = await s.evaluate(() => localStorage.getItem('nt.token')), tt = await t.evaluate(() => localStorage.getItem('nt.token')), file = MOCK === 'T6' ? 'LCR-901.mp3' : 'LCR-923.mp3';
+    const st = await s.evaluate(() => localStorage.getItem('nt.token')), tt = await t.evaluate(() => localStorage.getItem('nt.token')), file = `LCR-${901 + 22 * (Number(MOCK.slice(1)) - 6)}.mp3`;
     ok((await closed(null, file)).status === 401, 'closed recording: anonymous → 401');
     ok((await closed(st, file)).status === 403, 'closed recording: student without the assignment → 403');
     const r = await closed(tt, file), b = new Uint8Array(await r.arrayBuffer());
@@ -126,7 +126,7 @@ const hash = p => p.evaluate(() => location.hash);
   const subs0 = await api(s, 'GET', '/me/submissions');
   const mine = subs0.submissions || subs0;
   ok(mine.filter(x => x.attempt_id === flow.attempt || true).length >= 3, 'email, discussion and speaking submissions exist');
-  const sub = await api(s, 'POST', '/submissions', { section: 'S', task: 'int', item_id: CLOSED ? (MOCK === 'T6' ? 'S-INT-B-901' : 'S-INT-B-902') : 'S-INT-B-006', parts: 4, prompt: {}, attempt_id: flow.attempt });
+  const sub = await api(s, 'POST', '/submissions', { section: 'S', task: 'int', item_id: CLOSED ? 'S-INT-B-90' + (Number(MOCK.slice(1)) - 5) : 'S-INT-B-006', parts: 4, prompt: {}, attempt_id: flow.attempt });
   const au = await fetch(API + `/submissions/${sub.id}/audio/0`, { method: 'PUT', headers: { Authorization: 'Bearer ' + await s.evaluate(() => localStorage.getItem('nt.token')), 'Content-Type': 'audio/webm' }, body: new Uint8Array(2000) });
   await api(s, 'POST', `/submissions/${sub.id}/submit`);
   await api(s, 'POST', `/attempts/${flow.attempt}/finish`);
