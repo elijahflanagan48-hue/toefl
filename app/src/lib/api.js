@@ -121,7 +121,7 @@ export async function audioUrl(subId, part) {
 /* Recordings load on the first press of play. Chromium on a computer fires no `play` event for an <audio controls> that has no source at all
    (Safari and phones do), so the player starts with a silent placeholder: the press is seen, the real file is fetched with the sign-in and played. */
 const SILENT = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQAAAAA=';
-/* Closed recordings (mocks T6, T7…): not on the public site. body.audio = 'mocks/<id>/audio/<file>' is an API path; the server gives the file
+/* Closed recordings (mocks T6–T9): not on the public site. body.audio = 'mocks/<id>/audio/<file>' is an API path; the server gives the file
    only to a teacher or to a student who has that mock assigned. Each file is fetched once per page load and played from memory. */
 export const isClosed = p => /^mocks\//.test(p || '');
 const media = new Map(), mediaReady = new Map();

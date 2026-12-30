@@ -1,4 +1,4 @@
-// Closed mocks (T6, T7 … and the remade parts of T1–T5, whose definitions are in content/mocks/mocks.json with "closed": true). Plaintext lives only in content/private/src and content/private/media (git-ignored);
+// Closed mocks (T6–T9 and the remade parts of T1–T5, whose definitions are in content/mocks/mocks.json with "closed": true). Plaintext lives only in content/private/src and content/private/media (git-ignored);
 // the public repo holds bundle.enc (items) and audio-<mock>.enc (recordings).
 // AES-256-GCM key: D1 table private_keys, name 'content' (hex). Recordings go to R2 closed/<mock>/<file>, served by GET /mocks/:id/audio/:file.
 //   CONTENT_KEY=… node content/private/pack.mjs pack     src/*.mjs + media/<mock>/audio/*.mp3 → checked by content/build.mjs in a temp copy → *.enc
