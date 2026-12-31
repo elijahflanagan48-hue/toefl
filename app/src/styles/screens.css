@@ -429,7 +429,14 @@ a.qb{color:inherit!important}
 @media (min-width:700px){.kpis.k5{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media (max-width:699px){.kpis.k5 .kpi.hot{grid-column:1/-1}}
 .hmlist{display:none}
-@media (max-width:640px){.g-thome .tblwrap:has(.heatmap){display:none}.hmlist{display:block}}
+/* the table always fits its card: number columns are fixed, the name takes the rest and wraps; a very narrow card shows the list instead */
+.g-thome>section{container-type:inline-size}
+.heatmap{table-layout:fixed}
+.heatmap th,.heatmap td{padding-left:5px;padding-right:5px}
+.heatmap th:first-child,.heatmap td:first-child{padding-left:14px}
+.heatmap th:nth-child(n+2){width:60px;text-align:center}.heatmap th:nth-child(6){width:64px}.heatmap th:last-child{width:58px;padding-right:12px}.heatmap td:last-child{padding-right:12px}
+.heatmap .who-s>div{min-width:0}.heatmap .who-s>div b,.heatmap .who-s>div span{white-space:normal;overflow-wrap:anywhere}.heatmap .av{flex:none}
+@container (max-width:480px){.tblwrap:has(.heatmap){display:none}.hmlist{display:block}}
 .hmlist .row{align-items:center}
 .hm4{display:flex;gap:5px;margin:5px 0 3px;flex-wrap:wrap}
 .hm4 .sc{font-size:12.5px;padding:2px 7px}
