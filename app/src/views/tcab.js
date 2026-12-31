@@ -263,7 +263,7 @@ on('imp-go', async () => {
 
 /* ------------------------------------------------------------------ content overview (live) */
 export async function contentLive() {
-  const [rows, mocks] = await Promise.all([src.bankStats(), src.teacherMocks()]);
+  const [rows, mocks] = await Promise.all([src.bankStats(), src.teacherMocks().catch(() => [])]);
   const by = {};
   rows.forEach(r => { const k = r.section + ':' + r.task, o = (by[k] ||= { section: r.section, task: r.task, lv: { A: 0, B: 0, C: 0 }, n: 0, cal: 0 }); o.lv[r.level] += r.n; o.n += r.n; o.cal += r.calibrated || 0; });
   const list = Object.values(by).sort((a, b) => 'RLWS'.indexOf(a.section) - 'RLWS'.indexOf(b.section));
