@@ -23,6 +23,7 @@ import speak from './views/speak.js';
 import listen from './views/listen.js';
 import { studentLog, studentHistory, studentMocks } from './views/slog.js';
 import { studentCard, assignView, bankView, assignResults, calibrationView } from './views/tcab.js';
+import { teacherMockView } from './views/tmocks.js';
 import { login, join, setup, password, forgot, reset } from './views/auth.js';
 
 /* ---------- routes ---------- */
@@ -33,7 +34,7 @@ const ROUTES = {
   login, join, setup, password, forgot, reset
 };
 const PUBLIC = new Set(['login', 'join', 'setup', 'forgot', 'reset']);
-const PARAM_ROUTES = [['mock/result/', mockResult], ['train/', train], ['t/review/', reviewItem], ['practice/', practice], ['write/', write], ['speak/', speak], ['listen/', listen], ['t/student/', params => (params[1] === 'mocks' ? studentMocks(params) : params[1] === 'history' ? studentHistory(params) : params[1] === 'log' || params[1] === 'attempt' ? studentLog(params) : studentCard(params))], ['t/assign/', assignResults], ['work/', work]];
+const PARAM_ROUTES = [['mock/result/', mockResult], ['t/mock/', teacherMockView], ['train/', train], ['t/review/', reviewItem], ['practice/', practice], ['write/', write], ['speak/', speak], ['listen/', listen], ['t/student/', params => (params[1] === 'mocks' ? studentMocks(params) : params[1] === 'history' ? studentHistory(params) : params[1] === 'log' || params[1] === 'attempt' ? studentLog(params) : studentCard(params))], ['t/assign/', assignResults], ['work/', work]];
 
 const NAV = {
   // «Пробники»: results of the passed mocks, apart from trainings. A new mock still opens only when the teacher assigns it.
@@ -45,7 +46,7 @@ const NAV = {
 function activeTab(path, r) {
   const T = r === 'teacher';
   const rules = [
-    [/^t\/student\//, 't/students'], [/^t\/(bank|calibration)/, 't/content'], [/^t\/assign/, 't/assign'], [/^t\/review/, 't/review'],
+    [/^t\/student\//, 't/students'], [/^t\/(bank|calibration|mock)/, 't/content'], [/^t\/assign/, 't/assign'], [/^t\/review/, 't/review'],
     [/^(train|practice|write|speak|listen|exam)/, T ? 't/content' : 'train'], [/^mock\/result/, T ? 't/students' : 'mock'], [/^mock/, T ? 't/content' : 'mock'],
     [/^work\//, 'progress'], [/^profile/, T ? '' : 'profile']
   ];

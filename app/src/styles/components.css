@@ -288,3 +288,14 @@ a.qb svg{color:var(--mut,#8a93a6)}
 .tc-time{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:8px 0 0;font-size:13px;color:var(--mut)}.tc-time svg{flex:none}
 .tswitch{display:flex;align-items:flex-start;gap:10px;margin:12px 2px 0;cursor:pointer}.tswitch input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--pri);flex:none}
 .tswitch b{display:block;font-size:14px}.tswitch small{display:block;font-size:12.5px;color:var(--mut);line-height:1.4}
+
+/* teacher: a mock test from the inside */
+.mklist .row{align-items:center}.mk-g{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.mk-tools{margin:0 0 14px;flex-wrap:wrap;justify-content:flex-start}.mk-tools .btn{flex:none}.mk-note{font-weight:500;letter-spacing:0;text-transform:none}
+.mk-it{margin-bottom:8px}.mk-it>summary{display:flex;gap:12px;align-items:center;cursor:pointer;list-style:none}.mk-it>summary::-webkit-details-marker{display:none}
+.mk-it>summary .t{flex:1;min-width:0}.mk-it>summary>span{flex:none}.mk-it[open]>summary{margin-bottom:10px}
+.mk-it>summary:focus-visible{outline:2px solid var(--focus);outline-offset:4px;border-radius:6px}
+.mk-one+.mk-one{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.mk-text{line-height:1.6;max-width:75ch}.mk-text p{margin:0 0 10px}.mk-text ul{margin:0 0 10px;padding-left:20px}.mk-ol{padding-left:22px}.mk-ol li{margin:8px 0}
+.mk-gap{text-decoration:underline;text-underline-offset:3px}.mk-line{display:none}.mk-sq{color:var(--mut)}.mk-chunks{margin:8px 0}.mk-id{margin-top:10px}
+.nokeys .mk-key{display:none}.nokeys .mk-line{display:inline}.nokeys .mk-gap{text-decoration:none}.nokeys .rq-o li.key{background:var(--surf2)}

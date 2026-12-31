@@ -939,6 +939,35 @@ on('GET', '/mocks/:id/part', async ({ env, user, params, url }) => {
   return { items: out };
 });
 
+/** teacher's overview: what is inside every mock and who has it */
+const inList = async (env, ids, sql) => { const out = []; for (let i = 0; i < ids.length; i += 90) { const c = ids.slice(i, i + 90); out.push(...await all(env, sql(c.map(() => '?').join(',')), ...c)); } return out; };
+const mockIds = def => [...new Set(Object.values(def).flatMap(s => Object.values(s)).flat())];
+async function mockGiven(env, user, only) {
+  const rows = await all(env, `SELECT a.id, a.due_at, json_extract(a.spec, '$.task') AS task, g.name AS group_name, u.name AS student_name,
+      (SELECT COUNT(DISTINCT t.user_id) FROM attempts t WHERE t.assignment_id = a.id AND t.finished_at IS NOT NULL) AS done
+    FROM assignments a LEFT JOIN groups g ON g.id = a.group_id LEFT JOIN users u ON u.id = a.student_id
+    WHERE a.teacher_id = ? AND json_extract(a.spec, '$.section') = 'M' ORDER BY a.id DESC`, user.id);
+  return rows.filter(r => !only || r.task === only).map(r => ({ id: r.id, task: r.task, to: r.student_name || r.group_name || '—', group: !r.student_name, due_at: r.due_at, done: r.done }));
+}
+on('GET', '/teacher/mocks', async ({ env, user }) => {
+  requireTeacher(user);
+  const mocks = (await all(env, 'SELECT id, title, def FROM mocks ORDER BY id')).map(m => ({ id: m.id, title: m.title, def: parse(m.def) }));
+  const themed = m => mockIds({ R: m.def.R, W: { a: m.def.W.eml, b: m.def.W.dsc }, S: m.def.S }).filter(id => /-(RAP|EML|DSC|LRP|INT)-/.test(id));
+  const rows = await inList(env, [...new Set(mocks.flatMap(themed))], q => `SELECT id, task, COALESCE(json_extract(body, '$.title'), json_extract(body, '$.subject'), json_extract(body, '$.course')) AS title FROM items WHERE id IN (${q})`);
+  const by = new Map(rows.map(r => [r.id, r])), given = await mockGiven(env, user);
+  return { mocks: mocks.map(m => ({ id: m.id, title: m.title, tasks: mockIds(m.def).length, topics: themed(m).map(id => by.get(id)).filter(Boolean).map(r => ({ task: r.task, title: r.title })), given: given.filter(g => g.task === m.id) })) };
+});
+/** the whole mock with keys and explanations: the teacher reads it before assigning */
+on('GET', '/teacher/mocks/:id', async ({ env, user, params }) => {
+  requireTeacher(user);
+  const m = await one(env, 'SELECT id, title, def FROM mocks WHERE id = ?', params.id);
+  if (!m) throw notFound();
+  const def = parse(m.def), items = {};
+  for (const it of await inList(env, mockIds(def), q => `SELECT id, section, task, level, body, key, explain, qtypes FROM items WHERE id IN (${q})`))
+    items[it.id] = { ...it, body: parse(it.body), key: parse(it.key), explain: parse(it.explain), qtypes: parse(it.qtypes) };
+  return { mock: { id: m.id, title: m.title, def }, items, given: await mockGiven(env, user, m.id) };
+});
+
 /** closed recording of a mock (R2 closed/<mock>/<file>): teachers, and students who have this mock assigned */
 on('GET', '/mocks/:id/audio/:file', async ({ env, user, params }) => {
   requireUser(user);

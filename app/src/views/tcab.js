@@ -5,6 +5,7 @@ import { ic } from '../lib/icons.js';
 import { band, cefr, fullBand, secCount, heat, SEC, esc, plural } from '../lib/util.js';
 import { hdr, on, toast, modal, closeModal } from '../lib/ui.js';
 import { mockCards } from '../lib/mocklist.js';
+import { mocksCard } from './tmocks.js';
 import { readyCard } from '../lib/ready.js';
 import { ASSIGN_TASKS, MODE_NAMES, SECTION_NAMES, buildAssignments } from '../lib/assign.js';
 
@@ -159,6 +160,8 @@ on('assign', async el => {
     <div class="field"><label for="a-due">Срок (необязательно)</label><input class="inp" id="a-due" type="date" value="${tomorrow}"></div>
     <div class="row-btns"><button class="btn" data-act="modal-close">Отмена</button><button class="btn pri" data-act="assign-go" disabled>Назначить</button></div>`);
   if (sid) document.getElementById('a-to').value = 's' + sid;
+  const pre = el.dataset.task && document.querySelector(`input[name="a-task"][value="${el.dataset.task}"]`);
+  if (pre) { pre.checked = true; syncPick(); pre.closest('fieldset').scrollIntoView({ block: 'nearest' }); }
 });
 const pickBoxes = () => [...document.querySelectorAll('input[name="a-task"]')];
 function syncPick() {
@@ -193,7 +196,7 @@ on('assign-go', async el => {
 /* ------------------------------------------------------------------ bank */
 const TASKS = { R: ['ctw', 'rdl', 'rap'], L: ['lcr', 'lco', 'lan', 'lat'], W: ['bas', 'eml', 'dsc'], S: ['lrp', 'int'] };
 const STATUS = { active: 'в тренировке', pretest: 'банк пробников', draft: 'черновик', retired: 'снято' };
-const TNAME = { ctw: 'Complete the Words', rdl: 'Read in Daily Life', rap: 'Academic Passage', lcr: 'Choose a Response', lco: 'Conversation', lan: 'Announcement', lat: 'Academic Talk', bas: 'Build a Sentence', eml: 'Write an Email', dsc: 'Academic Discussion', lrp: 'Listen and Repeat', int: 'Take an Interview' };
+export const TNAME = { ctw: 'Complete the Words', rdl: 'Read in Daily Life', rap: 'Academic Passage', lcr: 'Choose a Response', lco: 'Conversation', lan: 'Announcement', lat: 'Academic Talk', bas: 'Build a Sentence', eml: 'Write an Email', dsc: 'Academic Discussion', lrp: 'Listen and Repeat', int: 'Take an Interview' };
 const headText = h => { const m = String(h || '').match(/"(?:title|subject|course|a|stem|text|situation|kind)":"([^"]{0,80})/); return m ? m[1] : ''; };
 
 export async function bankView() {
@@ -260,14 +263,16 @@ on('imp-go', async () => {
 
 /* ------------------------------------------------------------------ content overview (live) */
 export async function contentLive() {
-  const rows = await src.bankStats();
+  const [rows, mocks] = await Promise.all([src.bankStats(), src.teacherMocks()]);
   const by = {};
   rows.forEach(r => { const k = r.section + ':' + r.task, o = (by[k] ||= { section: r.section, task: r.task, lv: { A: 0, B: 0, C: 0 }, n: 0, cal: 0 }); o.lv[r.level] += r.n; o.n += r.n; o.cal += r.calibrated || 0; });
   const list = Object.values(by).sort((a, b) => 'RLWS'.indexOf(a.section) - 'RLWS'.indexOf(b.section));
   return {
     title: 'Контент', wide: true,
-    html: `${hdr('Контент', { sub: `Банк заданий · ${list.reduce((a, b) => a + b.n, 0)} единиц`, right: `<a class="btn sm" href="#/t/bank">${ic('list', 16)} Все задания</a> <button class="btn sm" data-act="imp">${ic('upload', 16)} Импорт JSON</button>` })}
+    html: `${hdr('Контент', { sub: `${mocks.length} mock ${plural(mocks.length, 'test', 'tests', 'tests')} · банк: ${list.reduce((a, b) => a + b.n, 0)} заданий`, right: `<a class="btn sm" href="#/t/bank">${ic('list', 16)} Все задания</a> <button class="btn sm" data-act="imp">${ic('upload', 16)} Импорт JSON</button>` })}
     <div class="pv-row"><span class="fade small">Глазами ученика:</span><a class="btn sm" href="#/train">${ic('layers', 16)} Тренировка</a><a class="btn sm" href="#/mock">${ic('timer', 16)} Пробник</a><a class="btn sm" href="#/exam/reading">${ic('book', 16)} Модуль Reading</a></div>
+    ${mocksCard(mocks)}
+    <div class="lbl">Банк заданий</div>
     <a class="note info" href="#/t/calibration" style="margin-bottom:12px">${ic('trend', 22)}<div class="t"><div class="nm">Калибровка заданий</div><div class="mt">Сложность и качество заданий по ответам учеников: какие перевести на другой уровень, где проверить ключ</div></div></a>
     <div class="card tblwrap"><table class="tbl bank"><thead><tr><th>Задание</th><th>Всего</th><th>A · B · C</th><th>Откалибровано</th><th></th></tr></thead>
       <tbody>${list.map(b => `<tr data-act="go" data-go="#/t/bank?section=${b.section}&task=${b.task}"><td><div class="who-s c${b.section}"><span class="sq sm">${ic(SEC[b.section].ic, 16)}</span><b>${TNAME[b.task] || b.task}</b></div></td>

@@ -427,6 +427,8 @@ ok(!pre2.headers.get('Access-Control-Allow-Origin'), 'other origins get no CORS 
     ok(h.mocks === 1 && !h.rows.some(x => x.kind === 'mock' || (x.type === 'sub' && x.id === w)), 'history of trainings has neither the mock nor its works');
     ok((await call('GET', '/me/submissions', { token: T })).data.submissions.find(x => x.id === w)?.mock === 1, 'mock works are marked');
   } else ok(false, 'teacher can start a mock', JSON.stringify(at));
+  ok((await call('GET', '/teacher/mocks', { token: S3 })).status === 403 && (await call('GET', '/teacher/mocks/T1', { token: S3 })).status === 403, 'students cannot open the mocks with keys');
+  ok((await call('GET', '/teacher/mocks', { token: T })).data.mocks.length > 0, 'teacher sees the list of mocks');
   ok((await call('GET', `/teacher/students/${uidT}/mocks`, { token: S3 })).status === 403, 'students cannot read other people\'s mocks');
 }
 
