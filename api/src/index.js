@@ -967,7 +967,7 @@ async function mocksOf(env, uid) {
   const out = [], met = new Set();
   for (const a of rows.reverse()) { // oldest first: a later run of the same mock has familiar tasks
     const s = await attemptSummary(env, a);
-    out.unshift({ id: a.id, task: a.task, title: a.title || 'Пробник ' + String(a.task || '').replace(/^T/, ''), at: a.finished_at || a.started_at, finished: !!a.finished_at, repeat: met.has(a.task), route: s.route, bands: s.bands, modules: s.modules, W: s.W, S: s.S });
+    out.unshift({ id: a.id, task: a.task, title: a.title || 'Mock test ' + String(a.task || '').replace(/^T/, ''), at: a.finished_at || a.started_at, finished: !!a.finished_at, repeat: met.has(a.task), route: s.route, bands: s.bands, modules: s.modules, W: s.W, S: s.S });
     met.add(a.task);
   }
   return out;

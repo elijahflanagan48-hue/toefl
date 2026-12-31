@@ -1,6 +1,6 @@
 {
  "T1": {
-  "title": "Пробник 1",
+  "title": "Mock test 1",
   "closed": true,
   "R": {
    "M1": [
@@ -88,7 +88,7 @@
   }
  },
  "T2": {
-  "title": "Пробник 2",
+  "title": "Mock test 2",
   "closed": true,
   "R": {
    "M1": [
@@ -176,7 +176,7 @@
   }
  },
  "T3": {
-  "title": "Пробник 3",
+  "title": "Mock test 3",
   "closed": true,
   "R": {
    "M1": [
@@ -264,7 +264,7 @@
   }
  },
  "T4": {
-  "title": "Пробник 4",
+  "title": "Mock test 4",
   "closed": true,
   "R": {
    "M1": [
@@ -352,7 +352,7 @@
   }
  },
  "T5": {
-  "title": "Пробник 5",
+  "title": "Mock test 5",
   "closed": true,
   "R": {
    "M1": [

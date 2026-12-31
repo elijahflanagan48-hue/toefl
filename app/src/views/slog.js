@@ -135,7 +135,7 @@ function histRow(r, sid) {
         ${done && r.comment ? `<div class="mt hcm">«${esc(r.comment)}»</div>` : ''}</div>
       <div class="end">${done ? `<b class="serif">${band(r.score)}</b>` : '<span class="chip warn">ждёт проверки</span>'}${ic('right', 18)}</div></a>`;
   }
-  const what = r.kind === 'mock' ? `Пробник ${esc(String(r.task || '').replace(/^T/, ''))}` : `${KIND[r.kind] || r.kind}${r.section ? ' · ' + (SEC[r.section]?.name || '') : ''}${r.task ? ' · ' + esc(src.TASK_NAMES[r.task] || NAMES[r.task] || r.task) : ''}`;
+  const what = r.kind === 'mock' ? `Mock test ${esc(String(r.task || '').replace(/^T/, ''))}` : `${KIND[r.kind] || r.kind}${r.section ? ' · ' + (SEC[r.section]?.name || '') : ''}${r.task ? ' · ' + esc(src.TASK_NAMES[r.task] || NAMES[r.task] || r.task) : ''}`;
   const bands = ['R', 'L', 'W', 'S'].filter(k => r.bands?.[k] != null).map(k => `${k} ${band(r.bands[k])}`).join(' · ');
   return `<a class="row c${r.section || ''}" href="#/t/student/${sid}/attempt/${r.id}">${sq}
     <div class="t"><div class="nm">${what}</div><div class="mt">${dayOf(r.at)}${r.mode ? ' · ' + (MODE[r.mode] || r.mode) : ''}${r.assignment ? ` · «${esc(r.assignment)}»` : ''}</div></div>

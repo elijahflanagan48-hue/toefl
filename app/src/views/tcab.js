@@ -65,7 +65,7 @@ export async function studentCard(params) {
         <div class="lbl">Последние тренировки</div>
         <a class="btn sm" href="#/t/student/${st.id}/log/all" style="margin-bottom:10px">Журнал ответов по вопросам</a>
         ${att.length ? `<div class="card tblwrap"><table class="tbl"><thead><tr><th>Дата</th><th>Что</th><th>Результат</th></tr></thead><tbody>${att.map(a => `<tr><td>${dateLabel(a.finished_at)}</td>
-          <td>${a.kind === 'mock' ? `<a href="#/mock/result/${a.id}"><b>Пробник ${esc((a.task || '').replace(/^T/, ''))}</b></a> · <a href="#/t/student/${st.id}/attempt/${a.id}">ответы</a>` : `<a href="#/t/student/${st.id}/attempt/${a.id}"><b>${KIND[a.kind] || a.kind}</b></a>`}${a.section ? ' · ' + SEC[a.section].name : ''}${a.route?.R ? ` · ${a.route.R === 'upper' ? 'трудный' : 'лёгкий'} модуль 2` : ''}</td>
+          <td>${a.kind === 'mock' ? `<a href="#/mock/result/${a.id}"><b>Mock test ${esc((a.task || '').replace(/^T/, ''))}</b></a> · <a href="#/t/student/${st.id}/attempt/${a.id}">ответы</a>` : `<a href="#/t/student/${st.id}/attempt/${a.id}"><b>${KIND[a.kind] || a.kind}</b></a>`}${a.section ? ' · ' + SEC[a.section].name : ''}${a.route?.R ? ` · ${a.route.R === 'upper' ? 'трудный' : 'лёгкий'} модуль 2` : ''}</td>
           <td class="num">${['R', 'L', 'W', 'S'].filter(k => a.kind !== 'practice' && a.bands?.[k] != null).map(k => `${k} ${band(a.bands[k])}`).join(' · ') || Object.values(a.raw || {}).map(x => `${x.got} из ${x.of}`).join(' · ') || '—'}</td></tr>`).join('')}</tbody></table></div>` : '<div class="card empty"><b>Тренировок пока нет</b></div>'}
       </section>
       <section><div class="lbl">Работы Writing и Speaking из тренировок</div>
@@ -148,8 +148,8 @@ on('assign', async el => {
       <optgroup label="Группа">${groups.map(g => `<option value="g${g.id}">${esc(g.name)} · ${g.students ?? ''} уч.</option>`).join('')}</optgroup>
       <optgroup label="Ученик">${students.map(s => `<option value="s${s.id}" ${String(s.id) === sid ? 'selected' : ''}>${esc(s.name)}</option>`).join('')}</optgroup></select></div>
     <div class="field"><label>Что назначить <span class="fade small">— можно отметить несколько заданий или сразу весь раздел</span></label>
-      <div class="picklist">${['R', 'L', 'W', 'S', 'M', 'OG'].map(sec => {
-        const ts = ASSIGN_TASKS.filter(t => (t.group || t.section) === sec), core = ts.filter(t => t.core);
+      <div class="picklist">${['R', 'L', 'W', 'S', 'M'].map(sec => {
+        const ts = ASSIGN_TASKS.filter(t => (t.section) === sec), core = ts.filter(t => t.core);
         return `<fieldset class="pickgrp"><legend>${SECTION_NAMES[sec]}</legend>
           ${core.length ? `<label class="pick all"><input type="checkbox" data-pick="all" data-sec="${sec}"> <b>Весь ${SECTION_NAMES[sec]}</b> <span class="fade small">${core.length} типа заданий</span></label>` : ''}
           ${ts.map(t => `<label class="pick"><input type="checkbox" name="a-task" value="${t.v}" data-core="${t.core ? 1 : ''}" data-sec="${sec}" data-pick="one"> ${esc(t.nm.replace(/^[^·]*· /, ''))}</label>`).join('')}</fieldset>`;

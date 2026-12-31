@@ -46,7 +46,7 @@ export function mockNext() {
       const steps = mockflow.stepsOf(f), prev = steps[f.at - 1]?.sec, cur = steps[f.at].sec;
       const tip = { L: 'Наденьте наушники. Каждая запись звучит один раз, вернуться к вопросу нельзя.', W: 'Три задания, у каждого свой таймер: Build a Sentence 6 мин, Email 7 мин, Academic Discussion 10 мин.',
         S: 'Разрешите микрофон. Ответ записывается сразу после сигнала; перезаписать и пропустить нельзя.', R: '' }[cur];
-      root.innerHTML = `<div class="exam xres"><div class="xbar"><div class="xb-l"><span class="xsec">Пробник<span> · ${f.mock}</span></span></div></div><div class="xres-in">
+      root.innerHTML = `<div class="exam xres"><div class="xbar"><div class="xb-l"><span class="xsec">Mock test ${f.mock.slice(1)}</span></div></div><div class="xres-in">
         <div class="xres-hero"><div class="k">${SEC[prev].name} завершён</div><div class="xr-n serif" style="font-size:44px">${SEC[cur].name}</div>
           <p class="mut">≈ ${mockflow.MIN[cur]} минут. ${tip}</p></div>
         <div class="xr-ft"><a class="btn pri" href="${mockflow.urlOf(f, f.at)}">${ic('play', 17)} Начать ${SEC[cur].name}</a></div></div></div>`;

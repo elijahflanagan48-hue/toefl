@@ -35,14 +35,14 @@ const call = async (tok, m, p, b, raw) => { const r = await fetch(API + p, { met
   await s.click('#pill a.tab[href="#/mock"]'); await s.waitForTimeout(1500);
   const rows = p => p.$$eval('.mockrow', r => r.map(x => x.textContent.replace(/\s+/g, ' ')));
   let r = await rows(s);
-  ok(r.length === 2 && /Пробник 2.*ждёт проверки: 4 работы/.test(r[0]) && /Пробник 1.*проверен/.test(r[1]), 'student: tab «Пробники» lists both, newest first', JSON.stringify(r));
+  ok(r.length === 2 && /Mock test 2.*ждёт проверки: 4 работы/.test(r[0]) && /Mock test 1.*проверен/.test(r[1]), 'student: tab «Пробники» lists both, newest first', JSON.stringify(r));
   ok(/Reading \d,\d\s*Listening \d,\d\s*Writing \d,\d\s*Speaking \d,\d/.test(r[1]), 'all four bands of the checked mock are shown', r[1]);
   ok(await s.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), 'fits the phone width');
   await s.screenshot({ path: OUT + '/ml-student.png' });
   const overall = await s.$eval(`.mockrow[href$="/${m1.at}"] .big`, e => e.textContent);
   await s.click(`.mockrow[href$="/${m1.at}"]`); await s.waitForTimeout(1500);
   let x = await s.textContent('#app');
-  ok(x.includes('Пробник 1') && (await s.textContent('.mock-hero h2')) === overall, 'student: result opens with the same overall', overall);
+  ok(x.includes('Mock test 1') && (await s.textContent('.mock-hero h2')) === overall, 'student: result opens with the same overall', overall);
   ok((await s.$$('.rs-card a[href^="#/work/"]')).length === 4, 'student: works open from the result');
   x = await go(s, '#/progress');
   ok(!x.includes('MOCKWORK'), 'student: mock works are not among training works');
@@ -61,7 +61,7 @@ const call = async (tok, m, p, b, raw) => { const r = await fetch(API + p, { met
   await t.click('a:has-text("Ответы по вопросам")'); await t.waitForTimeout(1500);
   ok((await t.$$('.card')).length > 3, 'teacher: answers of the mock open');
   await go(t, '#/t/review'); await t.click('.qseg [data-v="M"]'); await t.waitForTimeout(1000);
-  ok((await t.$$('.qlist .row')).length === 4 && /Пробник 2/.test(await t.textContent('.qlist')), 'queue: filter «Пробники» and a label on each work');
+  ok((await t.$$('.qlist .row')).length === 4 && /Mock test 2/.test(await t.textContent('.qlist')), 'queue: filter «Пробники» and a label on each work');
   await t.click('.qseg [data-v="all"]');
   ok(!errs.length, 'no page errors', errs.join(' | '));
   console.log(`${pass} passed, ${fail} failed`); await b.close(); process.exit(fail ? 1 : 0);
