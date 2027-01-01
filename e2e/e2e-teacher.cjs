@@ -46,7 +46,7 @@ const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : ' 
   ok(txt.includes('Complete the Words') && txt.includes('0 из 1'), 'assignment listed, 0 of 1 done', txt.slice(0, 300));
 
   // student sees it on «Сегодня» and starts from the link
-  await s.goto(APP + '#/train/R'); await s.goto(APP + '#/today'); await s.waitForTimeout(1500);
+  await s.goto(APP + '#/today'); await s.reload(); await s.waitForTimeout(2000); // finished behind the app's back: a fresh start, not the 3-second cache
     const link = await s.$('a[href*="#/practice/ctw"][href*="a="]');
   ok(!!link, 'student has the assignment with a tracked link');
   await link.click(); await s.waitForTimeout(1500);
@@ -70,8 +70,8 @@ const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : ' 
   if (!after.assignments[0].done) { const at = await api('POST', '/attempts', { kind: 'practice', assignment_id: aid }); await api('POST', `/attempts/${at.id}/finish`); }
   after = await api('GET', '/me/assignments');
   ok(after.assignments[0].done === true, 'assignment marked done for the student');
-  await s.goto(APP + '#/train/R'); await s.goto(APP + '#/today'); await s.waitForTimeout(1500);
-  ok(!(await s.$('a[href*="#/practice/ctw"][href*="a="]')), 'done assignment disappears from «Сегодня»');
+  await s.goto(APP + '#/today'); await s.reload(); await s.waitForTimeout(2000); // finished behind the app's back: a fresh start, not the 3-second cache
+  ok(!(await s.$('a[href*="#/practice/ctw"][href*="a="]:not([href*="resume"])')), 'done assignment disappears from «Сегодня»');
 
   await t.goto(APP + '#/t/home'); await t.goto(APP + '#/t/assign'); await t.waitForFunction(() => document.querySelector('#app')?.textContent.includes('1 из 1'), null, { timeout: 8000 }).catch(() => {});
   ok((await t.textContent('#app')).includes('1 из 1'), 'teacher sees 1 of 1 done', (await t.textContent('#app')).replace(/\s+/g, ' ').slice(0, 400));

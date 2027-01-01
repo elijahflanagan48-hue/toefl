@@ -8,6 +8,9 @@ const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : ' 
 const rap = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'rap.json')).map(i => [i.id, i]));
 const rdl = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'rdl.json')).map(i => [i.id, i]));
 
+// reads travel together in POST /batch: picks the answer to «/items?…task=X» out of it
+const itemsOf = (page, task) => page.waitForResponse(r => r.url().endsWith('/batch') && (r.request().postData() || '').includes('/items?') && r.request().postData().includes('task=' + task))
+  .then(async r => { const i = JSON.parse(r.request().postData()).get.findIndex(x => x.startsWith('/items?')); const d = (await r.json()).results[i].data; return { json: async () => d, url: () => r.request().postData() }; });
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
   const { makeCtw } = await import('/home/claude/toefl/app/src/lib/ctw.js');
@@ -34,7 +37,7 @@ const rdl = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'rdl.json')).map(i
   await s.screenshot({ path: OUT + '/1-train.png' });
 
   // ---- learn: Complete the Words
-  const itemsResp = s.waitForResponse(r => r.url().includes('/items?') && r.url().includes('task=ctw'));
+  const itemsResp = itemsOf(s, 'ctw');
   await s.goto(APP + '#/practice/ctw?mode=learn');
   const ctwItems = (await (await itemsResp).json()).items;
   await s.waitForTimeout(900);
@@ -57,7 +60,7 @@ const rdl = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'rdl.json')).map(i
   await s.screenshot({ path: OUT + '/4-ctw-results.png', fullPage: true });
 
   // ---- learn: Academic Passage (one item = 5 questions incl. select / insert)
-  const r2 = s.waitForResponse(r => r.url().includes('/items?') && r.url().includes('task=rap'));
+  const r2 = itemsOf(s, 'rap');
   await s.goto(APP + '#/practice/rap?mode=learn');
   const ap = (await (await r2).json()).items[0];
   await s.waitForTimeout(900);
@@ -80,7 +83,7 @@ const rdl = Object.fromEntries(JSON.parse(fs.readFileSync(C + 'rdl.json')).map(i
   ok((await s.textContent('.xr-n')).replace(/\s/g, '').replace('из', '/') === '4/5', 'AP results 4/5');
 
   // ---- timed: Daily Life (3 items), all correct
-  const r3 = s.waitForResponse(r => r.url().includes('/items?') && r.url().includes('task=rdl'));
+  const r3 = itemsOf(s, 'rdl');
   await s.goto(APP + '#/practice/rdl?mode=timed');
   const dl = (await (await r3).json()).items;
   await s.waitForTimeout(900);

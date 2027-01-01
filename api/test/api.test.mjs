@@ -2,6 +2,7 @@
 // Run: npm run migrate:local && npm run dev   (other terminal)   then   npm test
 import { pushTests } from './push.mjs';
 import { resetTests } from './reset.mjs';
+import { batchTests } from './batch.mjs';
 const BASE = process.env.API || 'http://127.0.0.1:8787';
 let pass = 0, fail = 0;
 const ok = (cond, name, extra = '') => { if (cond) { pass++; console.log('  ✓', name); } else { fail++; console.log('  ✗', name, extra); } };
@@ -433,6 +434,7 @@ ok(!pre2.headers.get('Access-Control-Allow-Origin'), 'other origins get no CORS 
 }
 
 await resetTests({ call, ok, T, code, tag });
+await batchTests({ call, ok, T, S: S3 });
 
 r = await call('POST', '/auth/logout', { token: S3 });
 r = await call('GET', '/me', { token: S3 });

@@ -405,7 +405,7 @@ export function content() {
   const sum = bank.reduce((a, b) => a + b.total, 0);
   return {
     title: 'Контент', wide: true,
-    html: `${hdr('Контент', { sub: isLive() ? 'Банк заданий · импорт появится на этапе P9' : `Банк заданий · ${sum} единиц (пример)`, right: `<button class="btn sm" data-act="imp">${ic('upload', 16)} Импорт JSON</button>` })}
+    html: `${hdr('Контент', { sub: isLive() ? 'Банк заданий' : `Банк заданий · ${sum} единиц (пример)`, right: `<button class="btn sm" data-act="imp">${ic('upload', 16)} Импорт JSON</button>` })}
     <div class="card tblwrap"><table class="tbl bank">
       <thead><tr><th>Задание</th><th>Всего</th><th>A · B · C</th><th>Откалибровано</th><th>Флаги</th><th></th></tr></thead>
       <tbody>${bank.map(b => `<tr data-act="open-bank"><td><div class="who-s c${b.k}"><span class="sq sm">${ic(SEC[b.k].ic, 16)}</span><b>${b.nm}</b></div></td>

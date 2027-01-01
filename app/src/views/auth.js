@@ -14,7 +14,7 @@ const shell = (title, sub, form, foot = '') => `<div class="auth">
   </div>
   <aside class="auth-side on-hero"><div class="as-in">
     <div class="as-k">TOEFL iBT · формат 2026</div>
-    <p class="serif">Reading, Writing и Speaking — как на экзамене: адаптивные модули, таймеры, шкала 1–6.</p>
+    <p class="serif">Reading, Listening, Writing и Speaking — как на экзамене: адаптивные модули, таймеры, шкала 1–6.</p>
     <div class="as-scale">${[1, 2, 3, 4, 5, 6].map(n => `<i style="height:${18 + n * 12}px" class="${n >= 5 ? 'g' : ''}"></i>`).join('')}</div>
   </div></aside>
 </div>`;

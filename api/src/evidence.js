@@ -1,6 +1,6 @@
 // Everything the app derives from a student's answers, computed from ONE read of those answers (pure functions, no I/O).
 // Before this, each screen ran 6–8 window queries over the same rows and used up D1's daily read allowance. Limits: 5M rows read per day on the free plan, shared by the whole account.
-// rows: { id, attempt_id, item_id, section, q, qtype, correct (0|1|null), scored, at, kind, mode, task, isec, b } — task / isec / b come from the bank item
+// rows: { id, attempt_id, item_id, section, q, qtype, correct (0|1|null), scored, at, kind, mode, task, isec, status, b } — task / isec / b come from the bank item
 
 const PER_SECTION = 500; // the latest answers that take part in the forecast
 const tally = (o, k, ok) => { const t = (o[k] ||= { n: 0, got: 0 }); t.n++; t.got += ok ? 1 : 0; };
@@ -50,7 +50,8 @@ export function derive(rows, sections = ['R', 'L', 'W', 'S']) {
     // questions whose latest answer is wrong
     const last = new Map();
     for (const r of graded) { if (r.isec !== s) continue; const k = r.item_id + '|' + r.q, p = last.get(k); if (!p || newer(p, r) > 0) last.set(k, r); }
-    mistakes[s] = [...last.values()].filter(r => !r.correct).sort((a, b) => (a.item_id < b.item_id ? -1 : a.item_id > b.item_id ? 1 : a.q - b.q)).map(r => [r.item_id, r.task, r.q, r.qtype]);
+    // closed tasks (mock tests) and withdrawn ones cannot be repeated: a student may not open them
+    mistakes[s] = [...last.values()].filter(r => !r.correct && (r.status == null || r.status === 'active')).sort((a, b) => (a.item_id < b.item_id ? -1 : a.item_id > b.item_id ? 1 : a.q - b.q)).map(r => [r.item_id, r.task, r.q, r.qtype]);
   }
   return { evidence, levels, stats, mistakes };
 }

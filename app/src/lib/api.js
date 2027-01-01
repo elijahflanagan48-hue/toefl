@@ -32,15 +32,15 @@ async function once(base, method, path, h, body, ms) {
   finally { clearTimeout(timer); }
 }
 
-export async function api(method, path, data, { raw, type, headers = {} } = {}) {
-  if (method !== 'GET') { dropCache(); dropStore(); }
+export async function api(method, path, data, { raw, type, headers = {}, read = method === 'GET' } = {}) {
+  if (!read) { dropCache(); dropStore(/^\/(me|auth)\b/.test(path)); }
   const h = { ...headers };
   if (session.token) h.Authorization = 'Bearer ' + session.token;
   let body;
   if (raw !== undefined) { h['Content-Type'] = type; body = raw; }
   else if (data !== undefined) { h['Content-Type'] = 'application/json'; body = JSON.stringify(data); }
   let r, dead = false;
-  if (method === 'GET') {
+  if (read) {
     // reads are safe to repeat: 8 s on the main address, again on it, then on the spare one
     const tries = [[API_URL, 8000], [API_URL, 12000], ...ALT.map(u => [u, 10000])];
     for (const [base, ms] of tries) {
@@ -54,32 +54,60 @@ export async function api(method, path, data, { raw, type, headers = {} } = {}) 
   if (!r) throw new ApiError(0, 'offline', dead ? 'Нет связи с сервером' : 'Ошибка');
   const ct = r.headers.get('Content-Type') || '';
   const out = ct.includes('json') ? await r.json().catch(() => ({})) : r;
-  if (!r.ok) {
-    if (r.status === 401 && out.error !== 'bad_credentials') { session.set(null); session.user = null; dropStore(); }
-    throw new ApiError(r.status, out.error || 'error', out.message || 'Ошибка');
-  }
+  if (!r.ok) fail(r.status, out);
   return out;
 }
+function fail(status, out) {
+  if (status === 401 && out.error !== 'bad_credentials') { session.set(null); session.user = null; }
+  throw new ApiError(status, out.error || 'error', out.message || 'Ошибка');
+}
 
-/* Last good answers are kept on the phone. On a slow network a screen opens at once from them (after 0.6 s of waiting)
-   and refreshes itself when the real answer arrives. Any write or sign-out clears them, so nothing stale survives an action. */
-const PFX = 'nt.c:', STALE_MS = 600, MAX_AGE = 3 * 864e5;
+/* Reads asked for at the same moment travel in one request (POST /batch). The browser sends an extra check request (CORS preflight) before every
+   new address and remembers the answer per address; one shared address is checked once, so a screen costs one round trip instead of two per read. */
+let waiting = null, noBatch = false;
+function read(path) {
+  if (!session.token || noBatch) return api('GET', path);
+  if (!waiting || waiting.length >= 12) { const list = waiting = []; queueMicrotask(() => setTimeout(() => { if (waiting === list) waiting = null; flush(list); }, 0)); }
+  return new Promise((ok, no) => waiting.push({ path, ok, no }));
+}
+async function flush(list) {
+  const sent = session.token;
+  let res;
+  try { res = (await api('POST', '/batch', { get: list.map(x => x.path) }, { read: true })).results; }
+  catch (e) {
+    if (e.status !== 404) { list.forEach(x => x.no(e)); return; }
+    noBatch = true; // an older server: ask one by one
+    list.forEach(x => api('GET', x.path).then(x.ok, x.no)); return;
+  }
+  list.forEach((x, i) => {
+    const r = res[i];
+    if (r.status === 200) { x.ok(r.data); return; }
+    try { if (r.status === 401 && session.token !== sent) throw new ApiError(401, r.data.error, r.data.message); fail(r.status, r.data); } catch (e) { x.no(e); }
+  });
+}
+
+/* Last good answers are kept on the phone. On a slow network a screen opens from them (after 0.25 s of waiting)
+   and refreshes itself when the real answer arrives. Any write or sign-out clears them, so nothing stale survives an action
+   (the profile /me stays: only its own changes touch it). Tasks are never kept: each must be new, and mock tests are closed. */
+const PFX = 'nt.c:', STALE_MS = 250, MAX_AGE = 3 * 864e5;
 const pkey = p => PFX + (session.token || '').slice(-8) + ':' + p;
-function dropStore() { try { Object.keys(localStorage).filter(k => k.startsWith(PFX)).forEach(k => localStorage.removeItem(k)); } catch (e) {} }
-const pread = p => { try { const x = JSON.parse(localStorage.getItem(pkey(p))); return x && Date.now() - x.t < MAX_AGE ? x : null; } catch (e) { return null; } };
-function pwrite(p, v) { try { const j = JSON.stringify({ t: Date.now(), v }); if (j.length < 250000) localStorage.setItem(pkey(p), j); } catch (e) {} }
+const KEEP = /^\/(me|mocks|teacher\/(students|queue|groups|settings|assignments|mocks|items\/stats))$|^\/me\/|^\/teacher\/(students\/\d+$|queue\?)/;
+function dropStore(all = true) { const me = pkey('/me'); try { Object.keys(localStorage).filter(k => k.startsWith(PFX) && (all || k !== me)).forEach(k => localStorage.removeItem(k)); } catch (e) {} }
+const pread = p => { if (!KEEP.test(p)) return null; try { const x = JSON.parse(localStorage.getItem(pkey(p))); return x && Date.now() - x.t < MAX_AGE ? x : null; } catch (e) { return null; } };
+function pwrite(p, v) { if (!KEEP.test(p)) return; try { const j = JSON.stringify({ t: Date.now(), v }); if (j.length < 250000) localStorage.setItem(pkey(p), j); } catch (e) {} }
 
 /* GET cache: identical requests within 3 s share one answer (and one in-flight request), so switching between sections is instant
    and the nav can warm the data on touch-down. Any write clears everything, so screens never show stale results after an action. */
 const cache = new Map(), TTL = 3000;
 const clone = v => { try { return structuredClone(v); } catch (e) { return JSON.parse(JSON.stringify(v)); } };
 export const dropCache = () => cache.clear();
-export function get(p) {
+/** fresh: wait for the server, never the saved answer */
+export function get(p, { fresh = false } = {}) {
   let ent = cache.get(p);
   if (!(ent && Date.now() - ent.t < TTL)) {
     const old = session.token ? pread(p) : null;
     ent = { t: Date.now(), old, done: false, shown: false };
-    ent.p = api('GET', p).then(v => {
+    ent.p = read(p).then(v => {
       ent.done = true;
       if (!(v instanceof Response)) {
         const same = old && JSON.stringify(old.v) === JSON.stringify(v);
@@ -94,7 +122,7 @@ export function get(p) {
   }
   // a second caller sharing a request that is still in flight gets the saved answer after the same short wait
   let out = ent.p;
-  if (ent.old && !ent.done) { const e = ent; out = Promise.race([e.p, new Promise(res => setTimeout(() => { if (!e.done) { e.shown = true; res(e.old.v); } }, Math.max(0, STALE_MS - (Date.now() - e.t))))]); }
+  if (ent.old && !ent.done && !fresh) { const e = ent; out = Promise.race([e.p.catch(err => { if (err.status) throw err; return e.old.v; }) /* no connection: the saved answer */, new Promise(res => setTimeout(() => { if (!e.done) { e.shown = true; res(e.old.v); } }, Math.max(0, STALE_MS - (Date.now() - e.t))))]); }
   return out.then(v => (v instanceof Response ? v : clone(v)));
 }
 const write = (m, p, d) => api(m, p, d);
@@ -106,10 +134,16 @@ export const put = (p, d) => write('PUT', p, d);
 export async function loadMe(force = false) {
   if (!isLive()) return null;
   if (session.user && !force) return session.user;
-  const r = await get('/me');
-  session.user = { ...r.user, teacher: r.teacher, group: r.group };
-  setResumeUser(session.user.id);
-  return session.user;
+  const use = r => { session.user = { ...r.user, teacher: r.teacher, group: r.group }; setResumeUser(session.user.id); return session.user; };
+  // who this is was saved on this device for this very sign-in: open at once and check in the background (rights are checked by the server anyway)
+  const saved = !force && pread('/me')?.v, tk = session.token;
+  if (saved?.user) {
+    use(saved);
+    get('/me', { fresh: true }).then(r => { if (session.token === tk && JSON.stringify(r) !== JSON.stringify(saved)) { use(r); window.dispatchEvent(new Event('nt-fresh')); } },
+      e => { if (e.status === 401) window.dispatchEvent(new Event('hashchange')); });
+    return session.user;
+  }
+  return use(await get('/me', { fresh: true }));
 }
 
 /** authenticated audio URL → object URL for <audio> */

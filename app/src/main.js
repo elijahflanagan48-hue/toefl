@@ -66,6 +66,7 @@ function resolve(path) {
 export const navRole = () => (isLive() && session.user ? (session.user.role === 'student' ? 'student' : 'teacher') : role());
 const home = () => (navRole() === 'teacher' ? 't/home' : 'today');
 
+let newVersion = false;
 let current = null, seq = 0, lastPath = null, pushSynced = null;
 
 function renderNav(path) {
@@ -163,6 +164,9 @@ async function route() {
     document.title = (view.title ? view.title + ' · ' : '') + 'NOEON TOEFL';
     if (!keep) window.scrollTo(0, restore || 0);
   };
+
+  // a new version of the site has been installed in the background: moving between tabs is the moment to switch to it
+  if (newVersion && !soft && lastPath !== null && TAB_PATHS.has(path)) { location.reload(); return; }
 
   const key = vkey(path), canCache = TAB_PATHS.has(path);
   const stale = canCache && !soft ? vcache.get(key) : null;
@@ -274,7 +278,13 @@ route();
 /* installable app: offline shell via the service worker; the install prompt is kept for the profile page */
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); window.__installEvt = e; });
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-  window.addEventListener('load', () => { try { navigator.serviceWorker.register('./sw.js').catch(() => {}); } catch (e) {} });
+  window.addEventListener('load', () => { try { navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then(r => {
+    // an app left open for days looks for a new version when it comes back to the screen
+    let at = Date.now(); document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - at > 36e5) { at = Date.now(); r.update().catch(() => {}); } });
+  }).catch(() => {}); } catch (e) {} });
+  if (navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', () => { newVersion = true; });
+  // … or to switch unseen, while the app is in the background on one of the main tabs
+  document.addEventListener('visibilitychange', () => { if (document.hidden && newVersion && TAB_PATHS.has(lastPath) && !document.body.classList.contains('examing') && !document.querySelector('.scrim') && !busy()) location.reload(); });
   // a tapped notification asks an open window to show its screen
   navigator.serviceWorker.addEventListener('message', e => { const n = e.data && e.data.nav; if (typeof n === 'string' && n.startsWith('#/')) location.hash = n; });
 }

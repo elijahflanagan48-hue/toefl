@@ -20,6 +20,9 @@ async function placeAll(p, slots, { wrong = false, dragFirst = false } = {}) {
   }
 }
 
+// reads travel together in POST /batch: picks the answer to «/items?…task=X» out of it
+const itemsOf = (page, task) => page.waitForResponse(r => r.url().endsWith('/batch') && (r.request().postData() || '').includes('/items?') && r.request().postData().includes('task=' + task))
+  .then(async r => { const i = JSON.parse(r.request().postData()).get.findIndex(x => x.startsWith('/items?')); const d = (await r.json()).results[i].data; return { json: async () => d, url: () => r.request().postData() }; });
 (async () => {
   fs.mkdirSync(OUT, { recursive: true });
   const b = await chromium.launch(); const errs = [];
@@ -35,7 +38,7 @@ async function placeAll(p, slots, { wrong = false, dragFirst = false } = {}) {
   await p.screenshot({ path: OUT + '/1-train-w.png' });
 
   // learn
-  const resp = p.waitForResponse(r => r.url().includes('/items?') && r.url().includes('task=bas'));
+  const resp = itemsOf(p, 'bas');
   await p.click('a[href="#/practice/bas?mode=learn"]');
   const items = (await (await resp).json()).items;
   await p.waitForTimeout(900);
@@ -82,7 +85,7 @@ async function placeAll(p, slots, { wrong = false, dragFirst = false } = {}) {
 
   // timed
   await p.click('[data-act="train-mode"][data-v="timed"]').catch(() => {});
-  const r2 = p.waitForResponse(r => r.url().includes('/items?') && r.url().includes('task=bas'));
+  const r2 = itemsOf(p, 'bas');
   await p.goto(APP + '#/practice/bas?mode=timed');
   const t = (await (await r2).json()).items;
   await p.waitForTimeout(800);

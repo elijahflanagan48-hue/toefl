@@ -27,6 +27,15 @@ const on = (method, pattern, handler) => {
   routes.push({ method, re, keys, handler });
 };
 
+function find(method, path) {
+  for (const r of routes) {
+    if (r.method !== method) continue;
+    const m = path.match(r.re);
+    if (m) return { handler: r.handler, params: Object.fromEntries(r.keys.map((k, i) => [k, decodeURIComponent(m[i + 1])])) };
+  }
+  return null;
+}
+
 export default {
   /** hourly: remind students of deadlines within the next 24 h */
   async scheduled(_ev, env, ctx) { ctx.waitUntil(remindDeadlines(env)); },
@@ -35,23 +44,19 @@ export default {
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
     const url = new URL(req.url);
     try {
-      for (const r of routes) {
-        if (r.method !== req.method) continue;
-        const m = url.pathname.match(r.re);
-        if (!m) continue;
-        const params = Object.fromEntries(r.keys.map((k, i) => [k, decodeURIComponent(m[i + 1])]));
-        const user = await currentUser(req, env);
-        const later = p => { const q = Promise.resolve(p).catch(e => console.error('bg', e)); if (ctx?.waitUntil) ctx.waitUntil(q); };
-        const res = await r.handler({ req, env, url, params, user, later });
-        if (user && req.method !== 'GET') {
-          if (CHANGES.test(url.pathname)) await touchUser(env, user.id);
-          else if (/^\/teacher\/(items|calibration)/.test(url.pathname)) await touchBank(env);
-        }
-        const out = res instanceof Response ? res : json(res);
-        for (const [k, v] of Object.entries(cors)) out.headers.set(k, v);
-        return out;
+      const hit = find(req.method, url.pathname);
+      if (!hit) throw notFound('no_route');
+      const user = await currentUser(req, env);
+      const later = p => { const q = Promise.resolve(p).catch(e => console.error('bg', e)); if (ctx?.waitUntil) ctx.waitUntil(q); };
+      const renv = Object.create(env, { memo: { value: new Map() } }); // what one request has already computed is not computed twice
+      const res = await hit.handler({ req, env: renv, url, params: hit.params, user, later });
+      if (user && req.method !== 'GET') {
+        if (CHANGES.test(url.pathname)) await touchUser(env, user.id);
+        else if (/^\/teacher\/(items|calibration)/.test(url.pathname)) await touchBank(env);
       }
-      throw notFound('no_route');
+      const out = res instanceof Response ? res : json(res);
+      for (const [k, v] of Object.entries(cors)) out.headers.set(k, v);
+      return out;
     } catch (e) {
       if (e instanceof HttpError) return json({ error: e.code, message: e.message, ...(e.details ? { details: e.details } : {}) }, e.status, cors);
       console.error(e);
@@ -60,11 +65,43 @@ export default {
   }
 };
 
+/** Several reads in one request: { get: ['/me', '/me/summary', …] } → { results: [{ status, data }] }, each as if asked alone.
+ *  The browser sends a CORS preflight for every new address, so a screen with four reads used to cost eight round trips; this is one address. */
+on('POST', '/batch', async ({ req, env, user, later }) => {
+  const list = (await body(req)).get;
+  if (!Array.isArray(list) || !list.length || list.length > 12 || !list.every(p => typeof p === 'string' && p.startsWith('/') && p.length < 4000)) throw bad('get');
+  return { results: await Promise.all(list.map(async p => {
+    try {
+      const url = new URL(p, 'https://api.local'), hit = find('GET', url.pathname);
+      if (!hit || /\/audio\//.test(url.pathname)) throw notFound('no_route');
+      return { status: 200, data: await hit.handler({ req, env, url, params: hit.params, user, later }) };
+    } catch (e) {
+      if (e instanceof HttpError) return { status: e.status, data: { error: e.code, message: e.message } };
+      console.error(e);
+      return { status: 500, data: { error: 'server_error', message: 'Ошибка сервера' } };
+    }
+  })) };
+});
+
 /* ------------------------------------------------------------------ helpers */
 const db = env => env.DB;
 const one = (env, sql, ...b) => db(env).prepare(sql).bind(...b).first();
 const all = async (env, sql, ...b) => (await db(env).prepare(sql).bind(...b).all()).results;
 const run = (env, sql, ...b) => db(env).prepare(sql).bind(...b).run();
+/** SELECT … IN (ids) in portions (D1 binds at most 100 values) */
+const inList = async (env, ids, sql) => {
+  const parts = [];
+  for (let i = 0; i < ids.length; i += 90) { const c = ids.slice(i, i + 90); parts.push(all(env, sql(c.map(() => '?').join(',')), ...c)); }
+  return (await Promise.all(parts)).flat();
+};
+/** id → parsed bank item, read in one query instead of one per item */
+async function itemsById(env, ids) {
+  const rows = await inList(env, [...new Set(ids)].filter(Boolean), q => `SELECT id, section, task, level, body, key, explain, qtypes, status FROM items WHERE id IN (${q})`);
+  return new Map(rows.map(it => [it.id, { ...it, body: parse(it.body), key: parse(it.key), explain: parse(it.explain), qtypes: parse(it.qtypes) }]));
+}
+/** Moscow calendar day (UTC+3, no DST): a lesson after midnight belongs to the new day */
+const MSK = 3 * 36e5;
+const mskDay = ms => new Date(ms + MSK).toISOString().slice(0, 10);
 
 async function settingsFor(env, teacherId) {
   if (!teacherId) return { ...DEFAULT_SETTINGS };
@@ -220,8 +257,9 @@ on('POST', '/auth/reset', async ({ req, env }) => {
 /* ------------------------------------------------------------------ me */
 on('GET', '/me', async ({ env, user }) => {
   requireUser(user);
-  const teacher = user.teacher_id ? await one(env, 'SELECT id, name FROM users WHERE id = ?', user.teacher_id) : null;
-  const group = user.group_id ? await one(env, 'SELECT id, name FROM groups WHERE id = ?', user.group_id) : null;
+  const [teacher, group] = await Promise.all([
+    user.teacher_id ? one(env, 'SELECT id, name FROM users WHERE id = ?', user.teacher_id) : null,
+    user.group_id ? one(env, 'SELECT id, name FROM groups WHERE id = ?', user.group_id) : null]);
   return { user: publicUser(user), teacher, group };
 });
 
@@ -245,15 +283,23 @@ const TASK_MIN = { eml: 7, dsc: 10, int: 4, lrp: 3 };
 /** What follows from the student's answers and works: forecast, statistics, adaptive levels, mistakes. One read of his answers, then the result is
  *  kept until something changes (touchUser / touchBank). Rules (first tries only etc.) live in evidence.js. */
 const DERIVED_TTL = 864e5;
-async function derivedFor(env, uid) {
+const DERIVED_V = 2; // raise when derive() changes: saved results of the previous version are not used
+/** cached: rows of user_cache already read for this person and the bank (user_id 0) */
+function derivedFor(env, uid, cached) {
+  const k = 'd' + uid;
+  if (!env.memo) return derivedNow(env, uid, cached);
+  if (!env.memo.has(k)) env.memo.set(k, derivedNow(env, uid, cached));
+  return env.memo.get(k);
+}
+async function derivedNow(env, uid, cached) {
   let row = null, stamp = null;
   try {
-    const rs = await all(env, 'SELECT user_id, rev, stamp, at, data FROM user_cache WHERE user_id IN (?, 0)', uid);
+    const rs = cached || await all(env, 'SELECT user_id, rev, stamp, at, data FROM user_cache WHERE user_id IN (?, 0)', uid);
     row = rs.find(r => r.user_id === uid);
-    stamp = `${row?.rev || 0}.${rs.find(r => r.user_id === 0)?.rev || 0}`;
+    stamp = `v${DERIVED_V}.${row?.rev || 0}.${rs.find(r => r.user_id === 0)?.rev || 0}`;
     if (row?.data && row.stamp === stamp && now() - row.at < DERIVED_TTL) return JSON.parse(row.data);
   } catch (e) { console.error('cache read', e); }
-  const rows = await all(env, `SELECT r.id, r.attempt_id, r.item_id, r.section, r.q, r.qtype, r.correct, r.scored, r.created_at AS at, a.kind, a.mode, i.task, i.section AS isec,
+  const rows = await all(env, `SELECT r.id, r.attempt_id, r.item_id, r.section, r.q, r.qtype, r.correct, r.scored, r.created_at AS at, a.kind, a.mode, i.task, i.section AS isec, i.status,
       COALESCE(i.cal_b, i.b, CASE i.level WHEN 'A' THEN -1 WHEN 'C' THEN 1 ELSE 0 END) AS b
     FROM attempts a JOIN responses r ON r.attempt_id = a.id LEFT JOIN items i ON i.id = r.item_id WHERE a.user_id = ?`, uid);
   const { evidence, ...rest } = derive(rows);
@@ -284,29 +330,40 @@ async function readinessFor(env, uid, ev) {
   };
 }
 
-async function summaryFor(env, uid) {
-  const { readiness } = await derivedFor(env, uid);
-  const forecast = Object.fromEntries(['R', 'L', 'W', 'S'].map(k => [k, readiness[k].band]));
-  // week activity: minutes per day per section from attempts (capped at 90 min each) and sent Writing/Speaking works
-  const since = now() - 7 * 864e5;
-  const recent = await all(env, `SELECT section, started_at, COALESCE(finished_at, started_at) AS f FROM attempts WHERE user_id = ? AND started_at > ?`, uid, since);
-  const days = {};
-  const add = (ms, k, min) => { const d = new Date(ms).toISOString().slice(0, 10); (days[d] ||= {})[k] = (days[d][k] || 0) + min; };
-  for (const a of recent) add(a.started_at, a.section || 'R', Math.min(90, Math.max(1, Math.round((a.f - a.started_at) / 6e4))));
-  const sent = await all(env, `SELECT section, task, submitted_at FROM submissions WHERE user_id = ? AND submitted_at > ? AND status != 'draft'`, uid, since);
-  for (const x of sent) add(x.submitted_at, x.section, TASK_MIN[x.task] || 5);
-  // streak: consecutive days with any attempt or sent work, ending today or yesterday
-  const from = now() - 400 * 864e5;
-  const actDays = new Set((await all(env, `SELECT DISTINCT date(started_at / 1000, 'unixepoch') AS d FROM attempts WHERE user_id = ? AND started_at > ?
-    UNION SELECT DISTINCT date(submitted_at / 1000, 'unixepoch') FROM submissions WHERE user_id = ? AND submitted_at > ? AND status != 'draft'`, uid, from, uid, from)).map(r => r.d));
-  let streak = 0;
-  const cur = new Date();
-  if (!actDays.has(cur.toISOString().slice(0, 10))) cur.setUTCDate(cur.getUTCDate() - 1);
-  while (actDays.has(cur.toISOString().slice(0, 10))) { streak++; cur.setUTCDate(cur.getUTCDate() - 1); }
-  // overall score only when all four sections have a forecast (one section is not a TOEFL score)
-  const vals = Object.values(forecast), sections = vals.filter(v => v != null).length;
-  const ov = sections === 4 ? overall(vals) : null;
-  return { forecast, readiness, overall: ov, cefr: cefr(ov), sections, week: days, streak };
+const summaryFor = async (env, uid) => (await summariesFor(env, [uid])).get(uid);
+/** forecast, week and streak for several people at once: the number of queries does not grow with the number of students */
+async function summariesFor(env, uids) {
+  const t = now(), since = t - 8 * 864e5, from = t - 400 * 864e5;
+  const by = (rows, k = 'user_id') => { const m = new Map(uids.map(id => [id, []])); for (const r of rows) m.get(r[k])?.push(r); return m; };
+  const [cache, bank, recent, sent, active] = await Promise.all([
+    inList(env, uids, q => `SELECT user_id, rev, stamp, at, data FROM user_cache WHERE user_id IN (${q})`).catch(() => null),
+    all(env, 'SELECT user_id, rev, stamp, at, data FROM user_cache WHERE user_id = 0').catch(() => null),
+    inList(env, uids, q => `SELECT user_id, section, started_at, COALESCE(finished_at, started_at) AS f FROM attempts WHERE user_id IN (${q}) AND started_at > ${since}`),
+    inList(env, uids, q => `SELECT user_id, section, task, submitted_at FROM submissions WHERE user_id IN (${q}) AND submitted_at > ${since} AND status != 'draft'`),
+    inList(env, uids, q => `WITH u AS (SELECT id FROM users WHERE id IN (${q}))
+      SELECT DISTINCT user_id, date((started_at + ${MSK}) / 1000, 'unixepoch') AS d FROM attempts WHERE user_id IN (SELECT id FROM u) AND started_at > ${from}
+      UNION SELECT DISTINCT user_id, date((submitted_at + ${MSK}) / 1000, 'unixepoch') FROM submissions WHERE user_id IN (SELECT id FROM u) AND submitted_at > ${from} AND status != 'draft'`)
+  ]);
+  const cached = cache && bank && by(cache), R = by(recent), S = by(sent), A = by(active), out = new Map();
+  await Promise.all(uids.map(async uid => {
+    const { readiness } = await derivedFor(env, uid, cached ? [...cached.get(uid), ...bank] : undefined);
+    const forecast = Object.fromEntries(['R', 'L', 'W', 'S'].map(k => [k, readiness[k].band]));
+    // week activity: minutes per day per section from attempts (capped at 90 min each) and sent Writing/Speaking works
+    const days = {};
+    const add = (ms, k, min) => { const d = mskDay(ms); (days[d] ||= {})[k] = (days[d][k] || 0) + min; };
+    for (const a of R.get(uid)) add(a.started_at, a.section || 'R', Math.min(90, Math.max(1, Math.round((a.f - a.started_at) / 6e4))));
+    for (const x of S.get(uid)) add(x.submitted_at, x.section, TASK_MIN[x.task] || 5);
+    // streak: consecutive days with any attempt or sent work, ending today or yesterday
+    const act = new Set(A.get(uid).map(r => r.d));
+    let streak = 0, cur = t;
+    if (!act.has(mskDay(cur))) cur -= 864e5;
+    while (act.has(mskDay(cur))) { streak++; cur -= 864e5; }
+    // overall score only when all four sections have a forecast (one section is not a TOEFL score)
+    const vals = Object.values(forecast), sections = vals.filter(v => v != null).length;
+    const ov = sections === 4 ? overall(vals) : null;
+    out.set(uid, { forecast, readiness, overall: ov, cefr: cefr(ov), sections, week: days, streak });
+  }));
+  return out;
 }
 
 on('GET', '/me/summary', async ({ env, user }) => { requireUser(user); return summaryFor(env, user.id); });
@@ -325,10 +382,13 @@ on('GET', '/me/submissions', async ({ env, user }) => {
 
 on('GET', '/me/assignments', async ({ env, user }) => {
   requireUser(user);
-  const rows = await all(env, `SELECT a.*, u.name AS teacher_name FROM assignments a JOIN users u ON u.id = a.teacher_id
-    WHERE a.student_id = ? OR (a.group_id IS NOT NULL AND a.group_id = ?) ORDER BY COALESCE(a.due_at, a.created_at) ASC LIMIT 50`, user.id, user.group_id ?? -1);
-  const done = new Set((await all(env, `SELECT assignment_id AS id FROM attempts WHERE user_id = ? AND assignment_id IS NOT NULL AND finished_at IS NOT NULL
-    UNION SELECT assignment_id FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL AND status != 'draft'`, user.id, user.id)).map(r => r.id));
+  const [rows, fin] = await Promise.all([
+    all(env, `SELECT a.*, u.name AS teacher_name FROM assignments a JOIN users u ON u.id = a.teacher_id
+      WHERE a.student_id = ? OR (a.group_id IS NOT NULL AND a.group_id = ?) ORDER BY a.id DESC LIMIT 100`, user.id, user.group_id ?? -1),
+    all(env, `SELECT assignment_id AS id FROM attempts WHERE user_id = ? AND assignment_id IS NOT NULL AND finished_at IS NOT NULL
+      UNION SELECT assignment_id FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL AND status != 'draft'`, user.id, user.id)]);
+  rows.sort((x, y) => (x.due_at ?? x.created_at) - (y.due_at ?? y.created_at));
+  const done = new Set(fin.map(r => r.id));
   return { assignments: rows.map(r => ({ ...r, spec: parse(r.spec), done: done.has(r.id) })) };
 });
 
@@ -440,12 +500,14 @@ on('GET', '/teacher/students', async ({ env, user }) => {
   requireTeacher(user);
   const rows = await all(env, `SELECT u.id, u.name, u.email, u.group_id, g.name AS group_name, u.target, u.exam_date, u.last_seen_at, u.created_at
     FROM users u LEFT JOIN groups g ON g.id = u.group_id WHERE u.teacher_id = ? ORDER BY u.name`, user.id);
-  const out = [];
-  for (const r of rows) {
-    const s = await summaryFor(env, r.id);
-    const pending = await one(env, `SELECT COUNT(*) AS n FROM submissions WHERE user_id = ? AND status = 'pending'`, r.id);
-    out.push({ ...r, forecast: s.forecast, prelim: Object.keys(s.readiness).filter(k => s.readiness[k].status === 'prelim'), overall: s.overall, streak: s.streak, pending: pending.n });
-  }
+  const ids = rows.map(r => r.id);
+  const [sum, pend] = await Promise.all([summariesFor(env, ids),
+    inList(env, ids, q => `SELECT user_id, COUNT(*) AS n FROM submissions WHERE user_id IN (${q}) AND status = 'pending' GROUP BY user_id`)]);
+  const pending = new Map(pend.map(p => [p.user_id, p.n]));
+  const out = rows.map(r => {
+    const s = sum.get(r.id);
+    return { ...r, forecast: s.forecast, prelim: Object.keys(s.readiness).filter(k => s.readiness[k].status === 'prelim'), overall: s.overall, streak: s.streak, pending: pending.get(r.id) || 0 };
+  });
   return { students: out };
 });
 
@@ -454,19 +516,20 @@ on('GET', '/teacher/students/:id', async ({ env, user, params }) => {
   const sid = Number(params.id);
   if (!(await canSeeStudent(env, user, sid))) throw notFound();
   const s = await one(env, 'SELECT * FROM users WHERE id = ?', sid);
-  const attempts = await all(env, 'SELECT id, kind, mode, section, task, route, raw, bands, started_at, finished_at FROM attempts WHERE user_id = ? ORDER BY started_at DESC LIMIT 100', sid);
   // everything assigned to this student (personally or through his group) and where he stands: new / in progress / done
-  const asg = await all(env, `SELECT a.id, a.title, a.spec, a.due_at, a.created_at, a.group_id, a.student_id FROM assignments a
+  const [summary, submissions, attempts, asg, met] = await Promise.all([
+    summaryFor(env, sid), submissionsList(env, 'WHERE s.user_id = ?', sid),
+    all(env, 'SELECT id, kind, mode, section, task, route, raw, bands, started_at, finished_at FROM attempts WHERE user_id = ? ORDER BY started_at DESC LIMIT 100', sid),
+    all(env, `SELECT a.id, a.title, a.spec, a.due_at, a.created_at, a.group_id, a.student_id FROM assignments a
     WHERE (a.student_id = ? OR (a.group_id IS NOT NULL AND a.group_id = ?))${user.role === 'admin' ? '' : ' AND a.teacher_id = ?'}
-    ORDER BY a.created_at DESC LIMIT 200`, ...(user.role === 'admin' ? [sid, s.group_id ?? -1] : [sid, s.group_id ?? -1, user.id]));
-  const doneIds = new Set((await all(env, `SELECT assignment_id AS id FROM attempts WHERE user_id = ? AND assignment_id IS NOT NULL AND finished_at IS NOT NULL
-    UNION SELECT assignment_id FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL AND status != 'draft'`, sid, sid)).map(r => r.id));
-  const startedIds = new Set((await all(env, `SELECT assignment_id AS id FROM attempts WHERE user_id = ? AND assignment_id IS NOT NULL
-    UNION SELECT assignment_id FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL`, sid, sid)).map(r => r.id));
+    ORDER BY a.created_at DESC LIMIT 200`, ...(user.role === 'admin' ? [sid, s.group_id ?? -1] : [sid, s.group_id ?? -1, user.id])),
+    all(env, `SELECT assignment_id AS id, finished_at IS NOT NULL AS done FROM attempts WHERE user_id = ? AND assignment_id IS NOT NULL
+      UNION SELECT assignment_id, status != 'draft' FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL`, sid, sid)]);
+  const startedIds = new Set(met.map(r => r.id)), doneIds = new Set(met.filter(r => r.done).map(r => r.id));
   return {
-    student: publicUser(s), summary: await summaryFor(env, sid),
+    student: publicUser(s), summary,
     attempts: attempts.map(a => ({ ...a, route: parse(a.route), raw: parse(a.raw), bands: parse(a.bands) })),
-    submissions: await submissionsList(env, 'WHERE s.user_id = ?', sid),
+    submissions,
     assignments: asg.map(a => ({ ...a, spec: parse(a.spec), status: doneIds.has(a.id) ? 'done' : startedIds.has(a.id) ? 'progress' : 'new' }))
   };
 });
@@ -490,13 +553,17 @@ on('GET', '/teacher/students/:id/log', async ({ env, user, params, url }) => {
   const pairs = await all(env, `SELECT a.id AS attempt_id, r.item_id, MAX(r.created_at) AS at
     FROM responses r JOIN attempts a ON a.id = r.attempt_id LEFT JOIN items i ON i.id = r.item_id
     WHERE ${where.join(' AND ')} AND r.item_id != '' AND r.correct IS NOT NULL GROUP BY a.id, r.item_id ORDER BY at DESC LIMIT ? OFFSET ?`, ...b, limit, offset);
-  const attempts = {}, items = {}, groups = [];
+  const aids = [...new Set(pairs.map(p => p.attempt_id))], iids = new Set(pairs.map(p => p.item_id)), groups = [];
+  const [bankItems, atts, resp] = await Promise.all([itemsById(env, [...iids]),
+    inList(env, aids, q => `SELECT id, kind, mode, section, task, assignment_id, started_at, finished_at FROM attempts WHERE id IN (${q})`),
+    inList(env, aids, q => `SELECT attempt_id, item_id, q, module, qtype, answer, correct, ms FROM responses WHERE attempt_id IN (${q}) ORDER BY module, q`)]);
+  const attOf = new Map(atts.map(a => [a.id, a])), rsOf = new Map();
+  for (const { attempt_id, item_id, ...r } of resp) { if (!iids.has(item_id)) continue; const k = attempt_id + '|' + item_id; if (!rsOf.has(k)) rsOf.set(k, []); rsOf.get(k).push({ ...r, answer: parse(r.answer) }); }
   for (const p of pairs) {
-    if (!(p.attempt_id in attempts)) attempts[p.attempt_id] = await one(env, 'SELECT id, kind, mode, section, task, assignment_id, started_at, finished_at FROM attempts WHERE id = ?', p.attempt_id);
-    if (!(p.item_id in items)) { const it = await one(env, 'SELECT id, section, task, level, body, key, explain, qtypes FROM items WHERE id = ?', p.item_id); items[p.item_id] = it && { id: it.id, section: it.section, task: it.task, level: it.level, body: parse(it.body), key: parse(it.key), explain: parse(it.explain), qtypes: parse(it.qtypes) }; }
-    if (!items[p.item_id]) continue;
-    const rs = await all(env, 'SELECT q, module, qtype, answer, correct, ms FROM responses WHERE attempt_id = ? AND item_id = ? ORDER BY module, q', p.attempt_id, p.item_id);
-    groups.push({ attempt: attempts[p.attempt_id], item: items[p.item_id], at: p.at, rs: rs.map(r => ({ ...r, answer: parse(r.answer) })) });
+    const it = bankItems.get(p.item_id);
+    if (!it) continue;
+    const { status, ...item } = it;
+    groups.push({ attempt: attOf.get(p.attempt_id), item, at: p.at, rs: rsOf.get(p.attempt_id + '|' + p.item_id) || [] });
   }
   const st = await one(env, 'SELECT id, name FROM users WHERE id = ?', sid);
   // teacher-graded work (Writing / Speaking) belongs to the same history; sent with the first page only
@@ -608,10 +675,7 @@ on('GET', '/teacher/assignments/:id/results', async ({ env, user, params }) => {
     (SELECT score FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY r.created_at DESC LIMIT 1) AS score
     FROM submissions s WHERE s.assignment_id = ? AND s.status != 'draft' ORDER BY s.id`, a.id);
   const items = {};
-  for (const id of [...new Set(rs.map(r => r.item_id))]) {
-    const it = await one(env, 'SELECT id, task, level, body, key, explain, qtypes FROM items WHERE id = ?', id);
-    if (it) items[id] = { id, task: it.task, level: it.level, body: parse(it.body), key: parse(it.key), explain: parse(it.explain), qtypes: parse(it.qtypes) };
-  }
+  for (const [id, it] of await itemsById(env, rs.map(r => r.item_id))) items[id] = { id, task: it.task, level: it.level, body: it.body, key: it.key, explain: it.explain, qtypes: it.qtypes };
   const per = Object.fromEntries(students.map(s => [s.id, { id: s.id, name: s.name, attempts: 0, finished: false, n: 0, got: 0, subs: [] }]));
   for (const t of atts) { const p = per[t.user_id]; if (p) { p.attempts++; if (t.finished_at) p.finished = true; } }
   for (const r of rs) { const p = per[r.user_id]; if (p && r.correct != null && r.scored) { p.n++; p.got += r.correct; } }
@@ -634,14 +698,10 @@ on('DELETE', '/teacher/assignments/:id', async ({ env, user, params }) => {
 async function setDue(env, user, ids, b) {
   if (!('due_at' in b)) throw bad('missing_due_at', 'Не указан срок');
   const due = b.due_at === null ? null : num(b, 'due_at', { min: 0 });
-  const mine = [];
-  for (const id of ids) {
-    const a = await one(env, 'SELECT id FROM assignments WHERE id = ? AND teacher_id = ?', id, user.id);
-    if (!a) throw notFound();
-    mine.push(a.id);
-  }
-  for (const id of mine) await run(env, 'UPDATE assignments SET due_at = ? WHERE id = ?', due, id);
-  return { ok: true, due_at: due, ids: mine };
+  const mine = (await inList(env, ids, q => `SELECT id, teacher_id FROM assignments WHERE id IN (${q})`)).filter(a => a.teacher_id === user.id).map(a => a.id);
+  if (mine.length !== ids.length) throw notFound();
+  await db(env).batch(ids.map(id => db(env).prepare('UPDATE assignments SET due_at = ? WHERE id = ?').bind(due, id)));
+  return { ok: true, due_at: due, ids };
 }
 on('PATCH', '/teacher/assignments/:id', async ({ req, env, user, params }) => {
   requireTeacher(user);
@@ -700,8 +760,8 @@ on('GET', '/me/stats', async ({ env, user, url }) => {
   const uid = url.searchParams.get('user') ? Number(url.searchParams.get('user')) : user.id;
   if (!(await canSeeStudent(env, user, uid))) throw notFound();
   const section = url.searchParams.get('section') || 'R';
-  const d = await derivedFor(env, uid), st = d.stats[section] || { tasks: {}, types: {}, done: {} };
-  const bank = await all(env, `SELECT task, COUNT(*) AS n FROM items WHERE section = ? AND status = 'active' GROUP BY task`, section);
+  const [d, bank] = await Promise.all([derivedFor(env, uid), all(env, `SELECT task, COUNT(*) AS n FROM items WHERE section = ? AND status = 'active' GROUP BY task`, section)]);
+  const st = d.stats[section] || { tasks: {}, types: {}, done: {} };
   const levels = {};
   for (const t of TASKS[section] || []) if (!LINEAR.has(t)) levels[t] = d.levels[t] || 'B';
   return { ...st, levels, bank: Object.fromEntries(bank.map(r => [r.task, r.n])) };
@@ -783,7 +843,7 @@ on('GET', '/items', async ({ env, user, url }) => {
 on('GET', '/items/:id', async ({ env, user, params }) => {
   requireUser(user);
   const it = await one(env, `SELECT * FROM items WHERE id = ? AND status != 'retired'`, params.id);
-  if (!it) throw notFound();
+  if (!it || (user.role === 'student' && it.status !== 'active')) throw notFound(); // mock tests are opened only through the mock
   return { item: publicItem(it) };
 });
 
@@ -791,7 +851,7 @@ on('GET', '/items/:id', async ({ env, user, params }) => {
 on('POST', '/items/:id/check', async ({ req, env, user, params }) => {
   requireUser(user);
   const it = await one(env, 'SELECT * FROM items WHERE id = ?', params.id);
-  if (!it) throw notFound();
+  if (!it || (user.role === 'student' && it.status !== 'active')) throw notFound(); // never the key of a mock test
   const b = await body(req);
   const q = Number(b.q || 0), key = parse(it.key), ex = parse(it.explain);
   return { correct: grade(it.task, key, q, b.answer), key: Array.isArray(key) ? key[q] : key, explain: Array.isArray(ex) ? ex[q] : ex };
@@ -864,11 +924,13 @@ on('POST', '/teacher/calibration/apply', async ({ req, env, user }) => {
   const ids = Array.isArray(b.ids) ? new Set(b.ids.map(String)) : null;
   const list = (await calibrationRows(env)).filter(x => x.rec && (!ids || ids.has(x.id)));
   let moved = 0;
+  const stmts = [];
   for (const x of list) {
     const lvl = b.levels === false ? x.level : x.rec;
     if (lvl !== x.level) moved++;
-    await run(env, 'UPDATE items SET cal_b = ?, cal_n = ?, cal_level = ?, level = ?, b = ?, updated_at = ? WHERE id = ?', x.b, x.n, lvl, lvl, x.b, now(), x.id);
+    stmts.push(db(env).prepare('UPDATE items SET cal_b = ?, cal_n = ?, cal_level = ?, level = ?, b = ?, updated_at = ? WHERE id = ?').bind(x.b, x.n, lvl, lvl, x.b, now(), x.id));
   }
+  for (let i = 0; i < stmts.length; i += 100) await db(env).batch(stmts.slice(i, i + 100));
   return { updated: list.length, moved };
 });
 
@@ -908,9 +970,11 @@ const MOCK_PARTS = { 'R:M1': ['R', 'M1'], 'R:lower': ['R', 'lower'], 'R:upper': 
 
 /** mocks a student may take: only those the teacher assigned (to them or to their group); teachers see all */
 async function mockAssignments(env, user) {
-  const rows = await all(env, `SELECT a.id, a.title, a.spec, a.due_at FROM assignments a
-    WHERE a.student_id = ? OR (a.group_id IS NOT NULL AND a.group_id = ?) ORDER BY a.id DESC`, user.id, user.group_id ?? -1);
-  const done = new Set((await all(env, `SELECT assignment_id AS id FROM attempts WHERE user_id = ? AND kind = 'mock' AND finished_at IS NOT NULL AND assignment_id IS NOT NULL`, user.id)).map(r => r.id));
+  const [rows, fin] = await Promise.all([
+    all(env, `SELECT a.id, a.title, a.spec, a.due_at FROM assignments a
+      WHERE a.student_id = ? OR (a.group_id IS NOT NULL AND a.group_id = ?) ORDER BY a.id DESC`, user.id, user.group_id ?? -1),
+    all(env, `SELECT assignment_id AS id FROM attempts WHERE user_id = ? AND kind = 'mock' AND finished_at IS NOT NULL AND assignment_id IS NOT NULL`, user.id)]);
+  const done = new Set(fin.map(r => r.id));
   return rows.map(r => ({ ...r, spec: parse(r.spec), done: done.has(r.id) })).filter(r => r.spec && r.spec.section === 'M');
 }
 
@@ -934,13 +998,11 @@ on('GET', '/mocks/:id/part', async ({ env, user, params, url }) => {
   const def = parse(m.def);
   let ids = def[spec[0]][spec[1]];
   if (!Array.isArray(ids)) ids = [ids];
-  const out = [];
-  for (const id of ids) { const it = await one(env, 'SELECT * FROM items WHERE id = ?', id); if (it) out.push(publicItem(it)); }
-  return { items: out };
+  const by = await itemsById(env, ids);
+  return { items: ids.map(id => by.get(id)).filter(Boolean).map(({ id, section, task, level, body, qtypes }) => ({ id, section, task, level, body, qtypes })) };
 });
 
 /** teacher's overview: what is inside every mock and who has it */
-const inList = async (env, ids, sql) => { const out = []; for (let i = 0; i < ids.length; i += 90) { const c = ids.slice(i, i + 90); out.push(...await all(env, sql(c.map(() => '?').join(',')), ...c)); } return out; };
 const mockIds = def => [...new Set(Object.values(def).flatMap(s => Object.values(s)).flat())];
 async function mockGiven(env, user, only) {
   const rows = await all(env, `SELECT a.id, a.due_at, json_extract(a.spec, '$.task') AS task, g.name AS group_name, u.name AS student_name,
@@ -993,9 +1055,9 @@ async function mocksOf(env, uid) {
   const rows = await all(env, `SELECT a.*, m.title FROM attempts a LEFT JOIN mocks m ON m.id = a.task WHERE a.user_id = ? AND a.kind = 'mock'
       AND (a.finished_at IS NOT NULL OR EXISTS (SELECT 1 FROM responses r WHERE r.attempt_id = a.id) OR EXISTS (SELECT 1 FROM submissions s WHERE s.attempt_id = a.id AND s.status != 'draft'))
     ORDER BY a.started_at DESC, a.id DESC LIMIT 60`, uid);
-  const out = [], met = new Set();
+  const out = [], met = new Set(), data = await attemptsData(env, rows.map(a => a.id));
   for (const a of rows.reverse()) { // oldest first: a later run of the same mock has familiar tasks
-    const s = await attemptSummary(env, a);
+    const s = attemptSummaryOf(a, data);
     out.unshift({ id: a.id, task: a.task, title: a.title || 'Mock test ' + String(a.task || '').replace(/^T/, ''), at: a.finished_at || a.started_at, finished: !!a.finished_at, repeat: met.has(a.task), route: s.route, bands: s.bands, modules: s.modules, W: s.W, S: s.S });
     met.add(a.task);
   }
@@ -1009,12 +1071,19 @@ on('GET', '/teacher/students/:id/mocks', async ({ env, user, params }) => {
   return { student: await one(env, 'SELECT id, name FROM users WHERE id = ?', sid), mocks: await mocksOf(env, sid) };
 });
 
-async function attemptSummary(env, a) {
-  const secs = await all(env, `SELECT section, module, COUNT(*) AS n, SUM(correct) AS got FROM responses WHERE attempt_id = ? AND correct IS NOT NULL GROUP BY section, module`, a.id);
-  const subs = await all(env, `SELECT s.id, s.section, s.task, s.status, s.item_id,
-      (SELECT score FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY id DESC LIMIT 1) AS score,
-      (SELECT parts FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY id DESC LIMIT 1) AS parts
-    FROM submissions s WHERE s.attempt_id = ? ORDER BY s.id`, a.id);
+const attemptSummary = async (env, a) => attemptSummaryOf(a, await attemptsData(env, [a.id]));
+/** graded answers and works of several attempts, in two queries */
+async function attemptsData(env, ids) {
+  const [secs, subs] = await Promise.all([
+    inList(env, ids, q => `SELECT attempt_id, section, module, COUNT(*) AS n, SUM(correct) AS got FROM responses WHERE attempt_id IN (${q}) AND correct IS NOT NULL GROUP BY attempt_id, section, module`),
+    inList(env, ids, q => `SELECT s.attempt_id, s.id, s.section, s.task, s.status, s.item_id,
+        (SELECT score FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY id DESC LIMIT 1) AS score,
+        (SELECT parts FROM ratings r WHERE r.submission_id = s.id AND r.is_final = 1 ORDER BY id DESC LIMIT 1) AS parts
+      FROM submissions s WHERE s.attempt_id IN (${q}) ORDER BY s.id`)]);
+  return { secs, subs };
+}
+function attemptSummaryOf(a, data) {
+  const secs = data.secs.filter(x => x.attempt_id === a.id), subs = data.subs.filter(x => x.attempt_id === a.id);
   const bands = parse(a.bands) || {};
   const route = parse(a.route) || {};
   const bas = secs.filter(x => x.section === 'W').reduce((t, x) => ({ got: t.got + (x.got || 0), n: t.n + x.n }), { got: 0, n: 0 });
@@ -1070,7 +1139,7 @@ on('POST', '/attempts/:id/responses', async ({ req, env, user, params }) => {
   const b = await body(req);
   const list = Array.isArray(b.responses) ? b.responses : null;
   if (!list || list.length > 200) throw bad('responses');
-  const keys = {};
+  const keys = await itemsById(env, list.map(x => x.item_id).filter(x => typeof x === 'string'));
   const stmts = [];
   const results = [];
   const reveal = a.mode === 'learn' || a.mode === 'mistakes';
@@ -1082,8 +1151,7 @@ on('POST', '/attempts/:id/responses', async ({ req, env, user, params }) => {
     let qtype = x.qtype ?? null;
     let correct = null;
     if (itemId) {
-      if (!(itemId in keys)) { const it = await one(env, 'SELECT section, task, key, explain, qtypes, status FROM items WHERE id = ?', itemId); keys[itemId] = it ? { section: it.section, task: it.task, key: parse(it.key), explain: parse(it.explain), qtypes: parse(it.qtypes), status: it.status } : null; }
-      const k = keys[itemId];
+      const k = keys.get(itemId);
       if (k) {
         section = k.section;
         if (Array.isArray(k.qtypes) && k.qtypes[q]) qtype = k.qtypes[q];
@@ -1091,7 +1159,7 @@ on('POST', '/attempts/:id/responses', async ({ req, env, user, params }) => {
         if (reveal && !(k.status === 'pretest' && user.role === 'student')) results.push({ item_id: itemId, q, correct, key: Array.isArray(k.key) ? k.key[q] : k.key, explain: Array.isArray(k.explain) ? k.explain[q] : k.explain, transcript: transcriptOf(k.task, k.key, k.explain) });
       }
     }
-    if (correct == null && (x.correct === 0 || x.correct === 1 || x.correct === true || x.correct === false)) correct = x.correct ? 1 : 0; // built-in demo content
+    if (!itemId && correct == null && (x.correct === 0 || x.correct === 1 || x.correct === true || x.correct === false)) correct = x.correct ? 1 : 0; // built-in demo content
     if (correct != null) graded++;
     stmts.push(db(env).prepare(`INSERT INTO responses (attempt_id, item_id, section, q, module, qtype, answer, correct, scored, ms, created_at)
       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
@@ -1153,13 +1221,12 @@ on('GET', '/attempts/:id', async ({ env, user, params }) => {
   const rs = await all(env, 'SELECT item_id, section, q, module, qtype, answer, correct, scored, ms FROM responses WHERE attempt_id = ? ORDER BY id', a.id);
   // after the attempt is finished (or in learn mode) the keys and explanations can be shown
   const reveal = a.finished_at || a.mode === 'learn' || a.mode === 'mistakes';
-  const cache = {};
+  const cache = reveal ? await itemsById(env, rs.map(r => r.item_id)) : new Map();
   const out = [];
   for (const r of rs) {
     const x = { ...r, answer: parse(r.answer) };
     if (reveal && r.item_id) {
-      if (!(r.item_id in cache)) { const it = await one(env, 'SELECT task, key, explain FROM items WHERE id = ?', r.item_id); cache[r.item_id] = it ? { task: it.task, key: parse(it.key), explain: parse(it.explain) } : null; }
-      const c = cache[r.item_id];
+      const c = cache.get(r.item_id);
       if (c) { x.key = Array.isArray(c.key) ? c.key[r.q] : c.key; x.explain = Array.isArray(c.explain) ? c.explain[r.q] : c.explain; x.transcript = transcriptOf(c.task, c.key, c.explain); }
     }
     out.push(x);
@@ -1242,8 +1309,9 @@ on('GET', '/submissions/:id', async ({ env, user, params }) => {
   requireUser(user);
   const s = await one(env, 'SELECT s.*, u.name AS student FROM submissions s JOIN users u ON u.id = s.user_id WHERE s.id = ?', Number(params.id));
   if (!s || !(await canSeeStudent(env, user, s.user_id))) throw notFound();
-  const audio = await all(env, 'SELECT part, mime, bytes, duration_ms FROM audio WHERE submission_id = ? ORDER BY part', s.id);
-  const ratings = await all(env, 'SELECT id, source, rater_id, score, parts, criteria, comment, marks, is_final, created_at FROM ratings WHERE submission_id = ? ORDER BY created_at DESC', s.id);
+  const [audio, ratings] = await Promise.all([
+    all(env, 'SELECT part, mime, bytes, duration_ms FROM audio WHERE submission_id = ? ORDER BY part', s.id),
+    all(env, 'SELECT id, source, rater_id, score, parts, criteria, comment, marks, is_final, created_at FROM ratings WHERE submission_id = ? ORDER BY created_at DESC', s.id)]);
   return {
     submission: { ...s, prompt: parse(s.prompt) }, audio,
     ratings: ratings.map(r => ({ ...r, parts: parse(r.parts), criteria: parse(r.criteria), marks: parse(r.marks) }))

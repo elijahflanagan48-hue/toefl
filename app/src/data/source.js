@@ -70,7 +70,7 @@ export async function today() {
   let weekMin = 0;
   const week = names.map((n, i) => {
     const d = new Date(mon); d.setDate(mon.getDate() + i);
-    const key = d.toISOString().slice(0, 10);
+    const key = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; // the calendar day, as on the server (not UTC: after midnight it is still yesterday there)
     const isToday = d.toDateString() === now.toDateString();
     if (d > now && !isToday) return [n, null];
     const m = s.week[key] || {};
