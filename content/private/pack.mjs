@@ -1,4 +1,4 @@
-// Closed mocks (T6–T9 and the remade parts of T1–T5, whose definitions are in content/mocks/mocks.json with "closed": true). Plaintext lives only in content/private/src and content/private/media (git-ignored);
+// Closed mocks (T6–T10 and the remade parts of T1–T5, whose definitions are in content/mocks/mocks.json with "closed": true). Plaintext lives only in content/private/src and content/private/media (git-ignored);
 // the public repo holds bundle.enc (items) and audio-<mock>.enc (recordings).
 // AES-256-GCM key: D1 table private_keys, name 'content' (hex). Recordings go to R2 closed/<mock>/<file>, served by GET /mocks/:id/audio/:file.
 //   CONTENT_KEY=… node content/private/pack.mjs pack     src/*.mjs + media/<mock>/audio/*.mp3 → checked by content/build.mjs in a temp copy → *.enc
@@ -21,10 +21,10 @@ const audioPacks = () => readdirSync(HERE).filter(f => /^audio-T\d+\.enc$/.test(
 const mode = process.argv[2], KEY = process.env.CONTENT_KEY;
 if (mode === 'pack') {
   process.env.NOEON_ROOT = ROOT; // the T1–T5 sources take passages and transcripts from the public files
-  const [R0, L0, R1, L1, R2, L2] = await Promise.all(['rw', 'ls', 't15_reading', 't15_rest', 't89_rw', 't89_ls'].map(f => import(pathToFileURL(join(SRC, f + '.mjs')))));
+  const [R0, L0, R1, L1, R2, L2, R3, L3] = await Promise.all(['rw', 'ls', 't15_reading', 't15_rest', 't89_rw', 't89_ls', 't10_rw', 't10_ls'].map(f => import(pathToFileURL(join(SRC, f + '.mjs')))));
   const cat = (k, ...m) => m.flatMap(x => x[k]);
-  const R = { MOCKS: { ...R0.MOCKS, ...R2.MOCKS }, CTW: cat('CTW', R0, R2), RDL: cat('RDL', R0, R1, R2), RAP: cat('RAP', R0, R1, R2), BAS: cat('BAS', R0, L1, R2), EML: cat('EML', R0, L1, R2), DSC: cat('DSC', R0, L1, R2) };
-  const L = { MOD: { ...L0.MOD, ...L2.MOD }, LRP: cat('LRP', L0, L2), INT: cat('INT', L0, L2), LIS: cat('LIS', L0, L1, L2) };
+  const R = { MOCKS: { ...R0.MOCKS, ...R2.MOCKS, ...R3.MOCKS }, CTW: cat('CTW', R0, R2, R3), RDL: cat('RDL', R0, R1, R2, R3), RAP: cat('RAP', R0, R1, R2, R3), BAS: cat('BAS', R0, L1, R2, R3), EML: cat('EML', R0, L1, R2, R3), DSC: cat('DSC', R0, L1, R2, R3) };
+  const L = { MOD: { ...L0.MOD, ...L2.MOD, ...L3.MOD }, LRP: cat('LRP', L0, L2, L3), INT: cat('INT', L0, L2, L3), LIS: cat('LIS', L0, L1, L2, L3) };
   const spk = a => a.map(({ voice, test, ...x }) => ({ ...x, clips: `mocks/${test}/audio/${x.id.replace('S-LRP-', 'SP-LR-').replace('S-INT-', 'SP-INT-')}-` }));
   const LRP = spk(L.LRP), INT = spk(L.INT), sp = Object.fromEntries([...L.LRP.map(x => [x.test + 'lrp', x.id]), ...L.INT.map(x => [x.test + 'int', x.id])]);
   const MOCKS = Object.fromEntries(Object.entries(R.MOCKS).map(([t, m]) => [t, { ...m, L: L.MOD[t], S: { lrp: sp[t + 'lrp'], int: sp[t + 'int'] } }]));
@@ -41,7 +41,7 @@ if (mode === 'pack') {
   const mf = join(tmp, 'content/mocks/mocks.json'), pub = JSON.parse(readFileSync(mf));
   for (const [t, { closed, ...m }] of Object.entries(pub)) if (closed) MOCKS[t] = m;
   writeFileSync(mf, JSON.stringify({ ...pub, ...MOCKS }));
-  console.log(execFileSync('node', ['content/build.mjs'], { cwd: tmp, encoding: 'utf8' }).split('\n').filter(l => /-[89]\d\d\b|^mocks|T\d/.test(l)).join('\n'));
+  console.log(execFileSync('node', ['content/build.mjs'], { cwd: tmp, encoding: 'utf8' }).split('\n').filter(l => /-[789]\d\d\b|^mocks|T\d/.test(l)).join('\n'));
   const own = new Set([...R.CTW, ...R.RDL, ...R.RAP, ...R.BAS, ...R.EML, ...R.DSC, ...L.LIS, ...LRP, ...INT].map(x => x.id)), sql = [];
   for (const f of ['reading', 'writing', 'listening', 'speaking', 'mocks']) for (const st of readFileSync(join(tmp, `api/seed/${f}.sql`), 'utf8').split(/\n(?=INSERT INTO)/)) {
     const id = /VALUES \('([^']+)'/.exec(st)?.[1]; if (own.has(id) || Object.keys(MOCKS).includes(id)) sql.push(st.trim()); }

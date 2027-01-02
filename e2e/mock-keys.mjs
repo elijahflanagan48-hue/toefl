@@ -4,7 +4,7 @@ const call = async (tok, m, p, b) => { const r = await fetch(API + p, { method: 
 const T = (await call(null, 'POST', '/auth/login', { email: 'teacher@example.com', password: 'teacher-pass-1' })).token, S = (await call(null, 'POST', '/auth/login', { email: 'anna@example.com', password: 'student-pass-1' })).token;
 if (!T || !S) throw Error('no login');
 const sid = (await call(S, 'GET', '/me')).user.id; let bad = 0;
-for (const t of (process.env.MOCKS || 'T1,T2,T3,T4,T5,T6,T7,T8,T9').split(',')) for (const right of [true, false]) {
+for (const t of (process.env.MOCKS || 'T1,T2,T3,T4,T5,T6,T7,T8,T9,T10').split(',')) for (const right of [true, false]) {
   const asg = (await call(T, 'POST', '/teacher/assignments', { title: t, student_id: sid, spec: { section: 'M', task: t } })).id;
   const at = (await call(S, 'POST', '/attempts', { kind: 'mock', mode: 'exam', task: t, assignment_id: asg })).id;
   const send = async (part, module) => { const its = (await call(S, 'GET', `/mocks/${t}/part?part=${part}`)).items, rs = [];

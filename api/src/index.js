@@ -981,7 +981,7 @@ async function mockAssignments(env, user) {
 
 on('GET', '/mocks', async ({ env, user }) => {
   requireUser(user);
-  const rows = await all(env, 'SELECT id, title FROM mocks ORDER BY id');
+  const rows = await all(env, 'SELECT id, title FROM mocks ORDER BY length(id), id');
   if (user.role !== 'student') return { mocks: rows };
   const mine = await mockAssignments(env, user), out = [];
   for (const a of mine) { const m = rows.find(r => r.id === a.spec.task); if (m) out.push({ ...m, assignment_id: a.id, due_at: a.due_at, done: a.done }); }
@@ -1014,7 +1014,7 @@ async function mockGiven(env, user, only) {
 }
 on('GET', '/teacher/mocks', async ({ env, user }) => {
   requireTeacher(user);
-  const mocks = (await all(env, 'SELECT id, title, def FROM mocks ORDER BY id')).map(m => ({ id: m.id, title: m.title, def: parse(m.def) }));
+  const mocks = (await all(env, 'SELECT id, title, def FROM mocks ORDER BY length(id), id')).map(m => ({ id: m.id, title: m.title, def: parse(m.def) }));
   const themed = m => mockIds({ R: m.def.R, W: { a: m.def.W.eml, b: m.def.W.dsc }, S: m.def.S }).filter(id => /-(RAP|EML|DSC|LRP|INT)-/.test(id));
   const rows = await inList(env, [...new Set(mocks.flatMap(themed))], q => `SELECT id, task, COALESCE(json_extract(body, '$.title'), json_extract(body, '$.subject'), json_extract(body, '$.course')) AS title FROM items WHERE id IN (${q})`);
   const by = new Map(rows.map(r => [r.id, r])), given = await mockGiven(env, user);

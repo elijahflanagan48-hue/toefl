@@ -38,7 +38,7 @@ const hash = p => p.evaluate(() => location.hash);
   ok(!(await s.$('[data-act="mock-start"]')) && /открывает учитель/.test(await s.textContent('#app')), 'student: mock page is locked until assigned');
   const closed = (tok, f) => fetch(API + `/mocks/${MOCK}/audio/${f}`, { headers: tok ? { Authorization: 'Bearer ' + tok } : {} });
   if (CLOSED) {
-    const st = await s.evaluate(() => localStorage.getItem('nt.token')), tt = await t.evaluate(() => localStorage.getItem('nt.token')), file = `LCR-${901 + 22 * (Number(MOCK.slice(1)) - 6)}.mp3`;
+    const st = await s.evaluate(() => localStorage.getItem('nt.token')), tt = await t.evaluate(() => localStorage.getItem('nt.token')), file = `LCR-${MOCK === 'T10' ? 701 : 901 + 22 * (Number(MOCK.slice(1)) - 6)}.mp3`;
     ok((await closed(null, file)).status === 401, 'closed recording: anonymous → 401');
     ok((await closed(st, file)).status === 403, 'closed recording: student without the assignment → 403');
     const r = await closed(tt, file), b = new Uint8Array(await r.arrayBuffer());

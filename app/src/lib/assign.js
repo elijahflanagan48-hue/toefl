@@ -23,7 +23,8 @@ export const ASSIGN_TASKS = [
   { v: 'M:T6', section: 'M', task: 'T6', nm: 'Mock test 6', mock: true },
   { v: 'M:T7', section: 'M', task: 'T7', nm: 'Mock test 7', mock: true },
   { v: 'M:T8', section: 'M', task: 'T8', nm: 'Mock test 8', mock: true },
-  { v: 'M:T9', section: 'M', task: 'T9', nm: 'Mock test 9', mock: true }
+  { v: 'M:T9', section: 'M', task: 'T9', nm: 'Mock test 9', mock: true },
+  { v: 'M:T10', section: 'M', task: 'T10', nm: 'Mock test 10', mock: true }
 ];
 export const SECTION_NAMES = { R: 'Reading', L: 'Listening', W: 'Writing', S: 'Speaking', M: 'Mock tests' };
 export const MODE_NAMES = { learn: 'учебный режим', timed: 'на время / как на экзамене' };
