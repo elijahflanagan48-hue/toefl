@@ -38,7 +38,8 @@ export default async function work(params) {
     : `<div class="card rows audios">${Array.from({ length: Math.max(s.parts, r.audio.length) }, (_, i) => {
       const has = r.audio.some(a => a.part === i), sc = rate?.parts?.[i];
       return `<div class="row arow audio-row"><div class="t"><div class="nm">${i + 1}. ${esc(p?.questions?.[i] || '')}</div>
-        ${has ? `<audio controls preload="none" data-sub="${s.id}" data-part="${i}"></audio>` : '<div class="fade small">нет записи</div>'}</div>
+        ${has ? `<audio controls preload="none" data-sub="${s.id}" data-part="${i}"></audio>` : '<div class="fade small">нет записи</div>'}
+        ${(r.redo || []).some(x => x.part === i && !x.done_at) ? `<a class="btn sm" style="margin-top:8px" href="#/redo/${s.id}/${i}">${ic('mic', 16)} Перезаписать этот ответ</a>` : ''}</div>
         ${sc != null ? `<div class="end"><b class="serif">${band(sc)}</b><span class="fade small"> / 5</span></div>` : ''}</div>`;
     }).join('')}</div>`;
 

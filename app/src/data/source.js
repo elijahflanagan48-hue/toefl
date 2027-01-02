@@ -81,7 +81,7 @@ export async function today() {
     name: u.name.split(' ')[0], full: u.name, teacher: u.teacher?.name || '', target: u.target ?? 4.5,
     examDate: u.exam_date, examLabel: u.exam_date ? dayLabel(u.exam_date) : '',
     forecast: s.forecast, readiness: s.readiness, streak: s.streak, weekMin, week, plan: planFor(s.forecast),
-    tasks: (navCache.tasks = openTasks(a.assignments)),
+    tasks: (navCache.tasks = openTasks(a.assignments)), redo: a.redo || [],
     graded: w.submissions.filter(x => x.status === 'graded').map(x => ({ id: x.id, nm: TASK_NAMES[x.task] || x.task }))
   };
 }
@@ -148,6 +148,9 @@ export async function uploadAudio(subId, part, blob, ms) {
   if (!isLive() || !subId) return null;
   return api('PUT', `/submissions/${subId}/audio/${part}`, undefined, { raw: blob, type: String(blob.type || 'audio/webm').split(';')[0], headers: { 'X-Duration-Ms': String(ms || 0) } });
 }
+/** one answer the teacher has opened for a new recording */
+export const openRedo = async (id, part) => ((await get('/me/assignments', { fresh: true })).redo || []).find(x => x.id === Number(id) && x.part === Number(part)) || null;
+export const setRedo = (id, part, on) => api(on ? 'POST' : 'DELETE', `/teacher/submissions/${id}/redo/${part}`);
 export const submitSpeaking = subId => (isLive() && subId ? post(`/submissions/${subId}/submit`) : null);
 export async function submitWriting({ task, item_id, prompt, text, mode }) {
   if (!isLive()) return { id: null, status: 'demo' };

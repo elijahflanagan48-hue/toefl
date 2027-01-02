@@ -165,6 +165,7 @@ async function begin() {
 async function runPart(tok) {
   const k = S.k, text = lines()[k], lim = limitFor(S.task, k);
   S.phase = 'listen'; render();
+  if (S.micUsed) { await rec.warmUp(900); if (!alive(tok)) return; } // the microphone has just been closed: headphones switch back from call mode, until then the sound is hiss
   await say(k + 1, text, S.task === 'int' ? 'int' : 'lrp', S.task === 'lrp' ? 0.92 : 0.95);
   if (!alive(tok)) return;
   // switch the microphone on only now, during the pause
@@ -173,7 +174,7 @@ async function runPart(tok) {
   const m = await micP;
   if (!alive(tok)) { rec.releaseMic(); return; }
   if (m.e) throw m.e;
-  S.stream = m.st;
+  S.stream = m.st; S.micUsed = true;
   await rec.beep();
   if (!alive(tok)) return;
   const r = rec.recorder(S.stream);

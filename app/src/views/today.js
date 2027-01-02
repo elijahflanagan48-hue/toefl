@@ -100,6 +100,7 @@ export default async function today() {
       <div class="t"><div class="nm">${p.nm}</div><div class="mt">${p.mt} · ${p.min} мин</div></div>
       <span class="go">${p.done ? 'готово' : 'Начать'}</span></a>`).join('')}</div>`;
 
+  const redoCard = (me.redo || []).map(r => `<a class="note" href="#/redo/${r.id}/${r.part}" style="margin-bottom:8px">${ic('mic', 22)}<div class="t"><div class="nm">Перезапишите один ответ: ${r.task === 'lrp' ? 'предложение' : 'вопрос'} ${r.part + 1}</div><div class="mt">${esc([r.mock, r.task === 'lrp' ? 'Listen and Repeat' : 'Take an Interview'].filter(Boolean).join(' · '))} · около минуты</div></div><span class="go">Открыть</span></a>`).join('');
   const mocksDue = me.tasks.filter(t => t.mock), other = me.tasks.filter(t => !t.mock);
   const mockCard = mocksDue.map(t => `<a class="mockdue on-hero" href="${t.to}">${ic('timer', 24)}<div class="t"><div class="k">Учитель назначил пробник</div><div class="nm">${esc(t.nm)}</div><div class="mt">Reading → Listening → Writing → Speaking · ${t.due}</div></div><span class="btn gold sm">${ic('play', 16)} Открыть</span></a>`).join('');
   const tasks = !other.length ? '' : `<div class="lbl">От учителя <b>${other.length}</b></div>
@@ -117,7 +118,7 @@ export default async function today() {
     html: `${hdr('Привет, ' + me.name, { right: bell })}
       <div class="g-today">
         <div class="col-a"><div class="tb tb-hero">${hero}</div><div class="tb tb-week"><div class="lbl">Эта неделя <b>${me.weekMin} мин</b></div>${weekCard(me.week, me.streak, me.weekMin)}</div></div>
-        <div class="col-b">${resumeCard() ? `<div class="tb tb-resume">${resumeCard()}</div>` : ''}${ask ? `<div class="tb tb-push">${ask}</div>` : ''}${mockCard ? `<div class="tb tb-mock">${mockCard}</div>` : ''}<div class="tb tb-route">${route}</div>${tasks ? `<div class="tb tb-tasks">${tasks}</div>` : ''}
+        <div class="col-b">${resumeCard() ? `<div class="tb tb-resume">${resumeCard()}</div>` : ''}${ask ? `<div class="tb tb-push">${ask}</div>` : ''}${redoCard ? `<div class="tb tb-redo"><div class="lbl">От учителя</div>${redoCard}</div>` : ''}${mockCard ? `<div class="tb tb-mock">${mockCard}</div>` : ''}<div class="tb tb-route">${route}</div>${tasks ? `<div class="tb tb-tasks">${tasks}</div>` : ''}
           <div class="tb tb-quick"><div class="lbl">Быстрый старт</div>
           <div class="quick">${Object.values(SEC).map(s => `<a class="qk c${s.k}" href="#/train/${s.k}"><span class="sq">${ic(s.ic, 19)}</span><span>${s.name}</span></a>`).join('')}</div></div>
         </div>

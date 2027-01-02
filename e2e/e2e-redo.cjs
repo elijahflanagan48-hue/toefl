@@ -1,0 +1,40 @@
+// One Speaking answer again: teacher opens question 4 → student hears only it, records → the recording is replaced and returns to the teacher.
+// Needs a clean local database with migrations and api/seed/speaking.sql, the API on :8787 and the site on :4173.
+const { chromium } = require('playwright');
+const APP = 'http://localhost:4173/', API = process.env.API || 'http://127.0.0.1:8787';
+let pass = 0, fail = 0;
+const ok = (c, n, x = '') => { c ? pass++ : fail++; console.log(c ? '  ✓' : '  ✗', n, c ? '' : x); };
+const call = async (m, p, t, b, type) => (await fetch(API + p, { method: m, headers: { ...(t ? { Authorization: 'Bearer ' + t } : {}), 'Content-Type': type || 'application/json' }, body: b && (type ? b : JSON.stringify(b)) })).json();
+(async () => {
+  const T = await call('POST', '/auth/setup', null, { name: 'Илья', email: 'teacher@example.com', password: 'teacher-pass-1' });
+  const S = await call('POST', '/auth/register', null, { name: 'Виктор Тестов', email: 'anna@example.com', password: 'student-pass-1', code: T.group.code });
+  const id = (await call('POST', '/submissions', S.token, { section: 'S', task: 'int', item_id: 'S-INT-B-008', prompt: { title: 'Choosing a major', questions: ['Q one', 'Q two', 'Q three', 'Q four'] }, parts: 4, mode: 'timed' })).id;
+  for (let p = 0; p < 4; p++) await call('PUT', `/submissions/${id}/audio/${p}`, S.token, new Uint8Array(20 + p), 'audio/webm');
+  await call('POST', `/submissions/${id}/submit`, S.token, {});
+  const b = await chromium.launch({ args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
+  const errs = [];
+  const open = async (mail, pw, vp) => { const p = await (await b.newContext({ viewport: vp, permissions: ['microphone'] })).newPage(); p.on('pageerror', e => errs.push(e.message)); await p.goto(APP + '#/login'); await p.waitForTimeout(800); await p.fill('#email', mail); await p.fill('#password', pw); await p.click('button[type=submit]'); await p.waitForTimeout(2000); return p; };
+  const t = await open('teacher@example.com', 'teacher-pass-1', { width: 1280, height: 1000 }), s = await open('anna@example.com', 'student-pass-1', { width: 390, height: 844 });
+  ok(!(await s.textContent('#app')).includes('Перезапишите'), 'nothing to record again at first');
+  await t.goto(APP + '#/t/review/' + id); await t.waitForTimeout(1500);
+  ok(await t.locator('[data-act="redo-ask"]').count() === 4, 'every answer has the button');
+  await t.locator('[data-act="redo-ask"]').nth(3).click(); await t.waitForTimeout(300); await t.screenshot({ path: '/tmp/redo-ask.png' });
+  await t.click('[data-act="redo-on"]'); await t.waitForTimeout(1500);
+  ok((await t.textContent('#app')).includes('ученик перезаписывает'), 'teacher sees that it is open'); await t.screenshot({ path: '/tmp/redo-t.png' });
+  await s.waitForTimeout(3200); await s.reload(); await s.waitForTimeout(2500);
+  ok(/Перезапишите один ответ: вопрос 4/.test(await s.textContent('#app')), 'card on «Сегодня»'); await s.screenshot({ path: '/tmp/redo-s.png' });
+  const clips = []; s.on('request', r => { if (/\/audio\/S\//.test(r.url())) clips.push(r.url().split('/').pop()); });
+  await s.click(`a[href="#/redo/${id}/3"]`); await s.waitForTimeout(1200); await s.screenshot({ path: '/tmp/redo-1.png' });
+  await s.click('[data-act="rd-mic"]'); await s.waitForTimeout(1200);
+  await s.click('[data-act="rd-go"]'); await s.waitForSelector('text=Говорите', { timeout: 20000 }); await s.screenshot({ path: '/tmp/redo-2.png' });
+  ok(clips.join() === 'SP-INT-B-008-4.mp3', 'only question 4 is played', clips.join());
+  await s.waitForSelector('text=Ответ отправлен учителю', { timeout: 60000 }); ok(true, 'recorded for 45 seconds and sent'); await s.screenshot({ path: '/tmp/redo-3.png' });
+  const w = await call('GET', '/submissions/' + id, T.token);
+  ok(w.audio[3].bytes > 1000 && w.audio[3].duration_ms > 44000 && w.audio[0].bytes === 20 && w.submission.status === 'pending', 'only answer 4 is replaced', JSON.stringify(w.audio));
+  await s.goto(APP + '#/today'); await s.waitForTimeout(3500); ok(!(await s.textContent('#app')).includes('Перезапишите'), 'the card is gone');
+  await s.goto(APP + `#/redo/${id}/3`); await s.waitForTimeout(1500); ok((await s.textContent('#app')).includes('Перезаписывать нечего'), 'the link does not open twice');
+  await t.goto(APP + '#/t/home'); await t.waitForTimeout(3500); await t.goto(APP + '#/t/review/' + id); await t.waitForTimeout(2000);
+  ok((await t.textContent('#app')).includes('перезаписано'), 'teacher sees the mark'); await t.screenshot({ path: '/tmp/redo-t2.png' });
+  console.log(errs.length ? 'page errors: ' + errs.join(' | ') : 'no page errors', `\n${pass} passed, ${fail} failed`);
+  await b.close(); process.exit(fail || errs.length ? 1 : 0);
+})();

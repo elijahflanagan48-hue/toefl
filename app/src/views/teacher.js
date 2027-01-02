@@ -124,10 +124,10 @@ function promptHtml(task, p) {
 
 export async function reviewItem(params) {
   const live = isLive();
-  let q, sub = null, text, prompt, task, audios = [], prev = null;
+  let q, sub = null, text, prompt, task, audios = [], redo = [], prev = null;
   if (live) {
     const r = await src.submission(params[0]);
-    sub = r.submission; task = sub.task; prompt = sub.prompt; text = sub.text; audios = r.audio; prev = r.ratings.find(x => x.is_final) || null;
+    sub = r.submission; task = sub.task; prompt = sub.prompt; text = sub.text; audios = r.audio; redo = r.redo || []; prev = r.ratings.find(x => x.is_final) || null;
     q = { id: sub.id, k: sub.section, student: sub.student, task: src.TASK_NAMES[task] || task, title: prompt?.title || prompt?.subject || '', words: sub.words, when: '' };
   } else {
     const demoQ = await src.queue();
@@ -162,7 +162,7 @@ export async function reviewItem(params) {
       const has = !live || audios.some(a => a.part === i);
       const qtext = prompt?.questions?.[i] || (live ? '' : ['What do you like most about the place where you live?', 'Describe a change in your neighborhood in recent years.', 'Do you think cities should limit cars in the center? Why?', 'How will cities be different in twenty years?'][i] || '');
       return `<div class="row arow audio-row"><div class="t"><div class="nm">${i + 1}. ${esc(qtext)}</div>
-        ${has ? (live ? `<audio controls preload="none" data-sub="${q.id}" data-part="${i}"></audio>` : `<div class="wave" aria-hidden="true">${Array.from({ length: 48 }, (_, j) => `<i style="height:${6 + Math.round(Math.abs(Math.sin(j * 1.7 + i) * 18 + Math.cos(j * .6) * 6))}px"></i>`).join('')}</div>`) : '<div class="fade small">нет записи</div>'}</div>
+        ${has ? (live ? `<audio controls preload="none" data-sub="${q.id}" data-part="${i}"></audio>` : `<div class="wave" aria-hidden="true">${Array.from({ length: 48 }, (_, j) => `<i style="height:${6 + Math.round(Math.abs(Math.sin(j * 1.7 + i) * 18 + Math.cos(j * .6) * 6))}px"></i>`).join('')}</div>`) : '<div class="fade small">нет записи</div>'}${live ? redoLine(q.id, i, redo.find(x => x.part === i), kind) : ''}</div>
         <div class="end"><div class="minis">${[0, 1, 2, 3, 4, 5].map(n => `<button class="mini ${(pref.get('sc.' + q.id + '.' + i) ?? partScores[i]) === n ? 'on' : ''}" data-act="mini" data-q="${q.id}" data-i="${i}" data-n="${n}">${n}</button>`).join('')}</div></div></div>`;
     }).join('')}</div>`;
 
@@ -224,6 +224,24 @@ export async function reviewItem(params) {
   };
 }
 let RV = null;
+/* ---- one answer again: the student records only this question, the rest of the work stays ---- */
+function redoLine(id, i, r, kind) {
+  if (r && !r.done_at) return `<div class="redo-l"><span class="chip warn">ученик перезаписывает</span><button class="lnk" data-act="redo-off" data-id="${id}" data-i="${i}">Отменить</button></div>`;
+  return `<div class="redo-l">${r ? `<span class="chip ok">перезаписано ${new Date(r.done_at).toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' })}</span>` : ''}<button class="lnk" data-act="redo-ask" data-id="${id}" data-i="${i}" data-k="${kind}">Дать перезаписать</button></div>`;
+}
+on('redo-ask', el => {
+  const n = Number(el.dataset.i) + 1;
+  modal(`<h2>Дать перезаписать ответ ${n}?</h2><p class="mut" style="margin-bottom:14px">Ученик услышит только ${el.dataset.k === 'lrp' ? 'это предложение' : 'этот вопрос'} и запишет ответ ещё раз. Остальные ответы не изменятся. Новая запись заменит старую, и работа вернётся к вам на проверку.</p>
+    <button class="btn pri block" data-act="redo-on" data-id="${el.dataset.id}" data-i="${el.dataset.i}">Открыть ученику</button>
+    <button class="btn ghost block" data-act="modal-close" style="margin-top:6px">Отмена</button>`);
+});
+async function setRedo(el, open) {
+  el.disabled = true;
+  try { await src.setRedo(el.dataset.id, el.dataset.i, open); closeModal(); toast(open ? 'Открыто: ученик увидит это на «Сегодня»' : 'Отменено'); rerender(); }
+  catch (e) { el.disabled = false; toast(e.message || 'Не получилось'); }
+}
+on('redo-on', el => setRedo(el, true));
+on('redo-off', el => setRedo(el, false));
 /* ---- delete a work: the recording is unusable, sent by mistake… ---- */
 on('work-del', () => {
   const d = RV?.del; if (!d) return;

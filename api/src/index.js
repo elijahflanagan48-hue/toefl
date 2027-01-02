@@ -382,14 +382,15 @@ on('GET', '/me/submissions', async ({ env, user }) => {
 
 on('GET', '/me/assignments', async ({ env, user }) => {
   requireUser(user);
-  const [rows, fin] = await Promise.all([
+  const [rows, fin, redo] = await Promise.all([
     all(env, `SELECT a.*, u.name AS teacher_name FROM assignments a JOIN users u ON u.id = a.teacher_id
       WHERE a.student_id = ? OR (a.group_id IS NOT NULL AND a.group_id = ?) ORDER BY a.id DESC LIMIT 100`, user.id, user.group_id ?? -1),
     all(env, `SELECT assignment_id AS id FROM attempts WHERE user_id = ? AND assignment_id IS NOT NULL AND finished_at IS NOT NULL
-      UNION SELECT assignment_id FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL AND status != 'draft'`, user.id, user.id)]);
+      UNION SELECT assignment_id FROM submissions WHERE user_id = ? AND assignment_id IS NOT NULL AND status != 'draft'`, user.id, user.id),
+    openRedos(env, user.id)]);
   rows.sort((x, y) => (x.due_at ?? x.created_at) - (y.due_at ?? y.created_at));
   const done = new Set(fin.map(r => r.id));
-  return { assignments: rows.map(r => ({ ...r, spec: parse(r.spec), done: done.has(r.id) })) };
+  return { assignments: rows.map(r => ({ ...r, spec: parse(r.spec), done: done.has(r.id) })), redo };
 });
 
 /* ------------------------------------------------------------------ push notifications */
@@ -1269,10 +1270,39 @@ async function ownSubmission(env, user, id) {
   return s;
 }
 
-on('PUT', '/submissions/:id/audio/:part', async ({ req, env, user, params }) => {
+/** Speaking answers the teacher has opened for one more recording, not recorded yet */
+const openRedos = (env, uid) => all(env, `SELECT r.submission_id AS id, r.part, s.task, s.item_id, s.parts, json_extract(s.prompt, '$.title') AS title, json_extract(i.body, '$.clips') AS clips, m.title AS mock
+  FROM submissions s JOIN redos r ON r.submission_id = s.id LEFT JOIN items i ON i.id = s.item_id
+    LEFT JOIN attempts a ON a.id = s.attempt_id AND a.kind = 'mock' LEFT JOIN mocks m ON m.id = a.task
+  WHERE s.user_id = ? AND r.done_at IS NULL ORDER BY r.created_at, r.part`, uid);
+
+/** the teacher opens one answer of a submitted Speaking work again; the rest of the work (and of the mock) stays as it is */
+on('POST', '/teacher/submissions/:id/redo/:part', async ({ env, user, params, later }) => {
+  requireTeacher(user);
+  const s = await one(env, 'SELECT id, user_id, section, task, parts, status FROM submissions WHERE id = ?', Number(params.id));
+  if (!s || !(await canSeeStudent(env, user, s.user_id))) throw notFound();
+  const part = Number(params.part);
+  if (s.section !== 'S' || s.status === 'draft') throw bad('not_submitted', 'Переписать можно только ответ из отправленной работы Speaking');
+  if (!Number.isInteger(part) || part < 0 || part >= s.parts) throw bad('bad_part');
+  await run(env, `INSERT INTO redos (submission_id, part, created_at) VALUES (?, ?, ?)
+    ON CONFLICT(submission_id, part) DO UPDATE SET created_at = excluded.created_at, done_at = NULL`, s.id, part, now());
+  later(notify(env, [s.user_id], { title: 'Перезапишите один ответ', body: `${TASK_NAME[s.task] || s.task} · ${s.task === 'lrp' ? 'предложение' : 'вопрос'} ${part + 1}`, url: `#/redo/${s.id}/${part}`, tag: `redo-${s.id}-${part}` }));
+  return { ok: true };
+});
+on('DELETE', '/teacher/submissions/:id/redo/:part', async ({ env, user, params }) => {
+  requireTeacher(user);
+  const s = await one(env, 'SELECT id, user_id FROM submissions WHERE id = ?', Number(params.id));
+  if (!s || !(await canSeeStudent(env, user, s.user_id))) throw notFound();
+  await run(env, 'DELETE FROM redos WHERE submission_id = ? AND part = ? AND done_at IS NULL', s.id, Number(params.part));
+  return { ok: true };
+});
+
+on('PUT', '/submissions/:id/audio/:part', async ({ req, env, user, params, later }) => {
   requireUser(user);
   const s = await ownSubmission(env, user, params.id);
-  if (s.status !== 'draft') throw bad('locked', 'Работа уже отправлена');
+  // a submitted work is closed, except for an answer the teacher has opened again
+  const redo = s.status === 'draft' ? null : await one(env, 'SELECT part FROM redos WHERE submission_id = ? AND part = ? AND done_at IS NULL', s.id, Number(params.part));
+  if (s.status !== 'draft' && !redo) throw bad('locked', 'Работа уже отправлена');
   const part = Number(params.part);
   if (!Number.isInteger(part) || part < 0 || part >= s.parts) throw bad('bad_part');
   const mime = (req.headers.get('Content-Type') || '').split(';')[0].trim();
@@ -1286,11 +1316,18 @@ on('PUT', '/submissions/:id/audio/:part', async ({ req, env, user, params }) => 
   const key = `u${user.id}/s${s.id}/p${part}-${(await sha256(String(now()) + Math.random())).replace(/[^A-Za-z0-9]/g, '').slice(0, 10)}`;
   await env.AUDIO.put(key, buf, { httpMetadata: { contentType: mime } });
   const old = await one(env, 'SELECT r2_key FROM audio WHERE submission_id = ? AND part = ?', s.id, part);
-  if (old) await env.AUDIO.delete(old.r2_key);
   const dur = Number(req.headers.get('X-Duration-Ms') || 0) || null;
   await run(env, `INSERT INTO audio (submission_id, part, r2_key, mime, bytes, duration_ms, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)
     ON CONFLICT(submission_id, part) DO UPDATE SET r2_key = excluded.r2_key, mime = excluded.mime, bytes = excluded.bytes, duration_ms = excluded.duration_ms, created_at = excluded.created_at`,
   s.id, part, key, mime, buf.byteLength, dur, now());
+  if (redo) { // back to the teacher's queue; the submission time stays, so the work does not become late
+    await env.DB.batch([
+      env.DB.prepare('UPDATE redos SET done_at = ? WHERE submission_id = ? AND part = ?').bind(now(), s.id, part),
+      env.DB.prepare(`UPDATE submissions SET status = 'pending' WHERE id = ?`).bind(s.id)]);
+    await touchUser(env, user.id);
+    later(notifyTeacherOf(env, user, { title: 'Ответ перезаписан', body: `${user.name} · ${TASK_NAME[s.task] || s.task} · ${s.task === 'lrp' ? 'предложение' : 'вопрос'} ${part + 1}`, url: '#/t/review/' + s.id, tag: `redo-${s.id}-${part}` }));
+  }
+  if (old) { try { await env.AUDIO.delete(old.r2_key); } catch (e) { console.error('orphan audio', old.r2_key, e); } } // only after the new one is in place
   return { ok: true, part, bytes: buf.byteLength };
 });
 
@@ -1309,11 +1346,12 @@ on('GET', '/submissions/:id', async ({ env, user, params }) => {
   requireUser(user);
   const s = await one(env, 'SELECT s.*, u.name AS student FROM submissions s JOIN users u ON u.id = s.user_id WHERE s.id = ?', Number(params.id));
   if (!s || !(await canSeeStudent(env, user, s.user_id))) throw notFound();
-  const [audio, ratings] = await Promise.all([
+  const [audio, redo, ratings] = await Promise.all([
     all(env, 'SELECT part, mime, bytes, duration_ms FROM audio WHERE submission_id = ? ORDER BY part', s.id),
+    s.section === 'S' ? all(env, 'SELECT part, done_at FROM redos WHERE submission_id = ? ORDER BY part', s.id) : [],
     all(env, 'SELECT id, source, rater_id, score, parts, criteria, comment, marks, is_final, created_at FROM ratings WHERE submission_id = ? ORDER BY created_at DESC', s.id)]);
   return {
-    submission: { ...s, prompt: parse(s.prompt) }, audio,
+    submission: { ...s, prompt: parse(s.prompt) }, audio, redo,
     ratings: ratings.map(r => ({ ...r, parts: parse(r.parts), criteria: parse(r.criteria), marks: parse(r.marks) }))
   };
 });
@@ -1326,7 +1364,7 @@ on('GET', '/submissions/:id/audio/:part', async ({ env, user, params }) => {
   if (!a) throw notFound();
   const obj = await env.AUDIO.get(a.r2_key);
   if (!obj) throw notFound();
-  return new Response(obj.body, { headers: { 'Content-Type': a.mime, 'Content-Length': String(a.bytes), 'Cache-Control': 'private, max-age=3600' } });
+  return new Response(obj.body, { headers: { 'Content-Type': a.mime, 'Content-Length': String(a.bytes), 'Cache-Control': 'private, no-store' } } /* an answer may be recorded again under the same address */);
 });
 
 on('GET', '/teacher/queue', async ({ env, user, url }) => {
@@ -1352,6 +1390,7 @@ on('DELETE', '/teacher/submissions/:id', async ({ env, user, params }) => {
   await env.DB.batch([
     env.DB.prepare('DELETE FROM ratings WHERE submission_id = ?').bind(s.id),
     env.DB.prepare('DELETE FROM audio WHERE submission_id = ?').bind(s.id),
+    env.DB.prepare('DELETE FROM redos WHERE submission_id = ?').bind(s.id),
     env.DB.prepare('DELETE FROM submissions WHERE id = ?').bind(s.id)
   ]);
   await touchUser(env, s.user_id);

@@ -382,6 +382,35 @@ ok(!pre2.headers.get('Access-Control-Allow-Origin'), 'other origins get no CORS 
   await call('DELETE', `/teacher/assignments/${asg}`, { token: T });
 }
 
+// --- one Speaking answer again: opened by the teacher, recorded once, the rest of the work stays
+{
+  const id = (await call('POST', '/submissions', { token: S3, json: { section: 'S', task: 'int', item_id: 'T-INT-R', prompt: { title: 'Redo' }, parts: 2 } })).data.id;
+  for (const p of [0, 1]) await call('PUT', `/submissions/${id}/audio/${p}`, { token: S3, raw: fake, type: 'audio/webm' });
+  ok((await call('POST', `/teacher/submissions/${id}/redo/1`, { token: T })).status === 400, 'redo: not before the work is sent');
+  await call('POST', `/submissions/${id}/submit`, { token: S3 });
+  const sent = (await call('GET', `/submissions/${id}`, { token: S3 })).data.submission.submitted_at;
+  await call('POST', `/teacher/submissions/${id}/rating`, { token: T, json: { parts: [4, 0] } });
+  const open = async () => (await call('GET', '/me/assignments', { token: S3 })).data.redo.filter(x => x.id === id);
+  ok((await call('POST', `/teacher/submissions/${id}/redo/1`, { token: S3 })).status === 403, 'redo: a student cannot open it');
+  ok((await call('POST', `/teacher/submissions/${id}/redo/2`, { token: T })).status === 400, 'redo: only an existing answer');
+  await call('POST', `/teacher/submissions/${id}/redo/1`, { token: T });
+  ok((await open()).length === 1, 'redo: the student sees it');
+  await call('DELETE', `/teacher/submissions/${id}/redo/1`, { token: T });
+  ok(!(await open()).length && (await call('PUT', `/submissions/${id}/audio/1`, { token: S3, raw: fake, type: 'audio/webm' })).status === 400, 'redo: cancelled → closed again');
+  await call('POST', `/teacher/submissions/${id}/redo/1`, { token: T });
+  const o = (await open())[0];
+  ok(o.part === 1 && o.task === 'int' && o.title === 'Redo' && !('questions' in o), 'redo: what the student gets has no text of the question', JSON.stringify(o));
+  const other = new Uint8Array([...fake, 9, 9]);
+  ok((await call('PUT', `/submissions/${id}/audio/0`, { token: S3, raw: other, type: 'audio/webm' })).status === 400, 'redo: the other answers stay closed');
+  ok((await call('PUT', `/submissions/${id}/audio/1`, { token: T, raw: other, type: 'audio/webm' })).status === 404, 'redo: nobody else can record');
+  ok((await call('PUT', `/submissions/${id}/audio/1`, { token: S3, raw: other, type: 'audio/webm' })).status === 200, 'redo: the new answer is accepted');
+  const a = (await call('GET', `/submissions/${id}`, { token: T })).data;
+  ok(a.submission.status === 'pending' && a.submission.submitted_at === sent && a.audio.map(x => x.bytes).join() === '12,14' && a.redo[0].done_at > 0, 'redo: answer replaced, work is back in the queue, time of sending kept', JSON.stringify([a.submission.status, a.audio, a.redo]));
+  ok(new Uint8Array((await call('GET', `/submissions/${id}/audio/1`, { token: T })).data).length === 14, 'redo: the teacher hears the new recording');
+  ok(!(await open()).length && (await call('PUT', `/submissions/${id}/audio/1`, { token: S3, raw: fake, type: 'audio/webm' })).status === 400, 'redo: only once');
+  ok((await call('DELETE', `/teacher/submissions/${id}`, { token: T })).status === 200 && (await call('GET', `/submissions/${id}`, { token: T })).status === 404, 'redo: the work can be deleted');
+}
+
 // --- readiness: only first tries count; mistakes, repeats and skipped answers cannot raise it
 {
   const opts = ['a', 'b', 'c', 'd'], mk = (id, section, task, n) => ({ id, section, task, level: 'B', body: { qs: Array.from({ length: n }, () => ({ stem: 'Q', opts })) }, key: Array(n).fill(0), explain: Array(n).fill('x'), qtypes: Array(n).fill('Factual') });

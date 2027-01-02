@@ -41,7 +41,7 @@
 @media (max-width:959px){
   .g-today{display:flex;flex-direction:column}
   .g-today .col-a,.g-today .col-b{display:contents}
-  .tb-mock{order:1}.tb-route{order:2}.tb-tasks{order:3}.tb-hero{order:4}.tb-week{order:5}.tb-quick{order:6}
+  .tb-redo{order:0}.tb-mock{order:1}.tb-route{order:2}.tb-tasks{order:3}.tb-hero{order:4}.tb-week{order:5}.tb-quick{order:6}
   .tb-route>.lbl:first-child{margin-top:4px}
   .tb-hero{margin-top:22px}
   .today-hero .ladder{--lh:118px;margin-top:14px}
